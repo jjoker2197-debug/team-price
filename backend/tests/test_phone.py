@@ -1,0 +1,70 @@
+"""The phone's own maths (web/js/money.js) against the server's (deal.py), and its QR codes against a real reader."""
+
+import json
+import random
+import shutil
+import subprocess
+from fractions import Fraction
+from pathlib import Path
+
+import pytest
+
+from teamprice import deal
+
+ROOT = Path(__file__).resolve().parent.parent.parent
+pytestmark = pytest.mark.skipif(not shutil.which("node"), reason="needs Node")
+
+
+def phone(ask):
+    empty = {"quotes": [], "splits": [], "parse": [], "round": [], "packs": [], "qr": []}
+    r = subprocess.run(["node", str(ROOT / "tools/check_money.mjs")], input=json.dumps(empty | ask).encode(), capture_output=True, timeout=60)
+    assert r.returncode == 0, r.stderr.decode()[-800:]
+    return json.loads(r.stdout)
+
+
+def test_same_prices_as_the_server():
+    r, quotes, splits = random.Random(7), [], []
+    for _ in range(4000):
+        steps = [1, *sorted(r.sample(range(2, 60), r.randint(0, 5)))]
+        prices = sorted((r.randint(1, 10 ** r.randint(1, 9)) for _ in steps), reverse=True)
+        fees = [["f", r.randint(0, 99999), r.choice(deal.FEE_PER)] for _ in range(r.randint(0, 4))]
+        quotes.append({"o": {"tiers": list(zip(steps, prices)), "fees": fees}, "q": [r.randint(1, 30) for _ in range(r.randint(1, 40))]})
+        splits.append([r.randint(0, 10 ** r.randint(1, 13)), [r.randint(1, 1000) for _ in range(r.randint(1, 30))]])
+    got = phone({"quotes": quotes, "splits": splits})
+    for ask, js in zip(quotes, got["quotes"]):
+        o = deal.Offer("x", tuple(map(tuple, ask["o"]["tiers"])), tuple(map(tuple, ask["o"]["fees"])))
+        py = deal.quote(o, [deal.Part(str(i), q) for i, q in enumerate(ask["q"])])
+        assert js["quote"] == {"qty": py.qty, "unit": py.unit, "total": py.total, "each": list(py.each.values())}
+        assert js["total"] == deal.total(o, py.qty, py.people) == py.total and js["alone"] == deal.alone(o, ask["q"][0])
+    assert got["splits"] == [deal.split(a, w) for a, w in splits]
+
+
+def test_typed_amounts():
+    cases = [("1,299.50", "INR", 129950), ("1.299,50", "EUR", 129950), ("₹ १२९९", "INR", 129900), ("1299", "INR", 129900), ("1,00,000", "INR", 10000000), ("1.299", "EUR", 129900), ("0.5", "USD", 50),
+             (".99", "USD", 99), ("12,5", "EUR", 1250), ("1,299", "JPY", 1299), ("1299.50", "JPY", None), ("1299.00", "JPY", 1299), ("1.250", "KWD", 1250), ("1,250", "KWD", 1250000), ("1,250.750", "KWD", 1250750),
+             ("", "INR", None), ("abc", "INR", None), ("1 299,99 €", "EUR", 129999), ("1.234.567", "EUR", 123456700), ("99999999999999999", "INR", None), ("12.345", "USD", 1234500), ("٣٥٠", "SAR", 35000)]
+    r = random.Random(1)
+    amounts = [(r.randint(1, 10 ** r.randint(1, 11)), r.choice(["INR", "JPY", "KWD", "USD", "EUR", "XOF"])) for _ in range(3000)]
+    got = phone({"parse": [c[:2] for c in cases], "round": amounts})
+    assert [(c[0], g) for c, g in zip(cases, got["parsed"])] == [(c[0], c[2]) for c in cases]
+    assert got["round"] == [m for m, _ in amounts]
+    assert got["shown"] == [m for m, c in amounts]  # what the screen shows reads back as the same amount
+
+
+def test_which_pack_is_cheaper():
+    r = random.Random(3)
+    packs = [[{"price": r.randint(1, 10**6), "size": r.choice([0.1, 0.25, 0.4, 0.5, 0.75, 1, 1.5, 2, 5, 10, 14.2, 25])} for _ in range(r.randint(2, 5))] for _ in range(2000)]
+    for ask, js in zip(packs, phone({"packs": packs})["packs"]):
+        per = [Fraction(p["price"]) / Fraction(str(p["size"])) for p in ask]
+        assert per[js["best"]] == min(per)
+        assert all(abs(float(p / min(per) - 1) * 100 - m) <= 0.06 for p, m in zip(per, js["more"]))
+
+
+def test_qr_codes_can_be_read():
+    zxingcpp = pytest.importorskip("zxingcpp")
+    import numpy as np
+    texts = ["https://jjoker2197-debug.github.io/team-price/#t/abc2345", "a", "नमस्ते टीम", *("https://example.com/#t/" + "k" * n for n in (5, 20, 40, 60, 80, 110, 140, 170, 200, 230, 260))]
+    for text, rows in zip(texts, phone({"qr": texts})["qr"]):
+        img = np.kron(np.pad(1 - np.array(rows, np.uint8), 4, constant_values=1), np.ones((8, 8), np.uint8)) * 255
+        found = zxingcpp.read_barcodes(img)
+        assert [f.text for f in found] == [text], (len(rows), text)

@@ -1,0 +1,84 @@
+// Starts the app and shows the right screen for the address after "#".
+import { config, get, loadConfig, signedIn, store } from "./api.js";
+import { t, useLang } from "./i18n.js";
+import { S, setMe } from "./state.js";
+import { $, html, icon, patch, sheet, toast } from "./ui.js";
+import { home, list, nearby } from "./screens/home.js";
+import { ask } from "./screens/ask.js";
+import { askShops, team } from "./screens/team.js";
+import { editShop, offer, shop, shopPage } from "./screens/shop.js";
+import { alerts, newsScreen, newsText, savings, teams } from "./screens/mine.js";
+import { bill, bulk, pack, price, tools, trip } from "./screens/tools.js";
+import { admin, credits, how, me, recover, rules } from "./screens/me.js";
+
+const ROUTES = { "": home, near: nearby, list, ask, new: ask, again: ask, teams, saved: savings, news: newsScreen, alerts, tools, shop, s: shopPage, me, how, rules, credits, admin, t: team };
+const SUB = { "t/offer": offer, "t/shops": askShops, "shop/edit": editShop, "shop/usual": offer, "me/recover": recover, "tools/price": price, "tools/pack": pack, "tools/split": bill, "tools/bulk": bulk, "tools/trip": trip };
+let screen = null, shown = "", steps = 0;
+
+function find() {
+  const parts = location.hash.slice(1).split("/").map((x) => { try { return decodeURIComponent(x); } catch { return x; } }), [name, ...p] = parts;
+  if (name === "t" && SUB["t/" + p[1]]) return [SUB["t/" + p[1]], p, p[1]];
+  if (SUB[`${name}/${p[0]}`]) return [SUB[`${name}/${p[0]}`], p, p[0]];
+  return [ROUTES[name] || home, p, name];
+}
+const NAV = () => [["", "home", t("Home"), icon.home], ["teams", "teams", t("My teams"), icon.teams], ["tools", "tools", t("Tools"), icon.tools], ["shop", "shop", t("My shop"), icon.shop], ["me", "me", t("Me"), icon.me]];
+function draw() {
+  patch($("#view"), screen.render());
+  patch($("#nav"), html`<a class="logo" href="#">Team Price</a>${NAV().map(([to, k, label, pic]) => html`<a href="#${to}" ${screen.nav === k ? html`aria-current="page"` : ""}>${pic}<span>${label}</span></a>`)}`);
+}
+S.draw = () => screen && draw();
+
+async function go() {
+  sheet.close();
+  const [next, p, name] = find(), here = location.hash;
+  if (screen) { screen.leave?.(); steps++; }
+  const other = shown.split("/").slice(0, 2).join() !== here.split("/").slice(0, 2).join() || next !== screen;
+  screen = next; shown = here;
+  if (other) $("#view").textContent = "";
+  document.body.dataset.nav = next.nav;
+  await Promise.resolve(next.enter(p, name)).catch((e) => { console.error(e); toast(t("Something went wrong. Try again."), true); });
+  if (other && shown === here) { scrollTo(0, 0); if (steps) $("#view h1")?.focus({ preventScroll: true }); }
+}
+const back = () => { if (steps > 0) { steps -= 2; history.back(); } else location.replace("#"); };
+
+// ---- one place for every press, form and field: the element says which action it wants
+const common = { back, "sheet-close": () => sheet.close() };
+function run(name, el, e) {
+  const fn = $("#sheet").contains(el) ? sheet.acts[name] || common[name] : screen.acts[name] || common[name];
+  if (!fn) return console.warn("no action", name);
+  if (el.tagName !== "A") e.preventDefault();
+  return fn(el, e);
+}
+addEventListener("click", (e) => { const el = e.target.closest("[data-do]"); if (el && !el.disabled) run(el.dataset.do, el, e); });
+addEventListener("submit", (e) => { e.preventDefault(); const el = e.target.closest("[data-submit]"); if (el && !$("button.busy", el)) run(el.dataset.submit, el, e); });
+for (const kind of ["input", "change"]) addEventListener(kind, (e) => { const el = e.target.closest(kind === "input" ? "[data-in]" : "[data-change]"); if (el) run(kind === "input" ? el.dataset.in : el.dataset.change, el, e); });
+$("#sheet").addEventListener("cancel", (e) => { e.preventDefault(); sheet.close(); });
+$("#sheet").addEventListener("click", (e) => { if (e.target.id === "sheet") sheet.close(); });
+window.tpBack = () => { if ($("#sheet").open) { sheet.close(); return true; } if (location.hash.length > 1) { back(); return true; } return false; };  // Android's back button
+
+// ---- news while the app is open
+let count = null;
+async function news() {
+  if (!signedIn() || document.hidden) return;
+  try {
+    const m = await get("/v1/me", null, { wait: 20 }), more = count !== null && m.unread > count;
+    count = m.unread; setMe(m); S.draw();
+    if (more && screen !== newsScreen) { const n = (await get("/v1/news", null, { wait: 20 })).find((x) => !x.read); if (n && !(screen === team && location.hash === "#t/" + n.team_id)) toast(`${n.names?.[document.documentElement.lang] || n.title || "Team Price"}: ${newsText(n)}`); }
+  } catch { /* the next round tries again */ }
+}
+
+async function start() {
+  document.documentElement.dataset.theme = store.get("look") || "";
+  const like = store.get("lang") || (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2)).find((l) => l === "hi" || l === "en");
+  const [, , list] = await Promise.all([loadConfig(), useLang(like), fetch("data/things.json").then((r) => r.json()).catch(() => null)]);
+  if (list) S.things = list;
+  addEventListener("hashchange", go); await go();
+  $("#boot")?.remove();
+  addEventListener("online", () => toast(t("Connected again."))); addEventListener("offline", () => toast(t("No internet right now. What you see may be old."), true));
+  addEventListener("signed-in", () => { count = 0; news(); });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) news(); });
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+  try { S.start = await get("/v1/start", { cc: S.place?.cc }); S.draw(); if (S.start.lasting === false && location.hostname !== "localhost") $("#test").hidden = false; } catch { /* the first real question will say what is wrong */ }
+  news(); setInterval(news, 45000);
+}
+start();

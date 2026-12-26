@@ -411,6 +411,17 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         usual = needs.usual(row["item_code"], row["unit"], row["size"], row["cc"], row["currency"])
         return market.look(row, usual, service.now())
 
+    @app.get("/v1/online")
+    def online_price(request: Request, title: str = Query(min_length=2, max_length=60), details: str = Query(default="", max_length=200), code: str | None = Query(default=None, max_length=80),
+                     unit: str = Query(max_length=12), size: str = Query(pattern=r"^\d{1,6}(\.\d{1,3})?$"), cc: str = Query(pattern=r"^[A-Z]{2}$")) -> dict:
+        """The same search without a team, for the price check in the tools."""
+        limit.check(address(request), "online", 12, 3600)
+        if not needs.allowed(title, details):
+            raise Refused("not_here", 422)
+        currency = CURRENCY.get(cc, "USD")
+        asked = {"title": clean(title, 60), "details": clean(details, 200), "item_code": code if needs.thing(code) else None, "unit": unit, "size": size, "cc": cc, "currency": currency}
+        return market.look(asked, needs.usual(code, unit, size, cc, currency), service.now())
+
     @app.post("/v1/report")
     def report(pid: Me, kind: Literal["message", "team", "shop"], target: str = Query(max_length=40), why: str = Query(default="", max_length=300)) -> dict:
         limit.check(pid, "report", 20, 86400)
