@@ -39,6 +39,8 @@ there, and run `tests/test_deal.py`. The phone shows the same sums from `web/js/
 - After changing `needs.txt`: `python tools/make_things.py`. New sentences in the app: English is the key, add Hindi to `web/i18n/hi.json`;
   `node tools/words.mjs hi` lists what is missing (the tests do too).
 - Pictures and fonts are kept on phones for good. When one changes, give it a new name or raise `teamprice-media-1` in `web/sw.js`.
+- Both apps live under one web address (`jjoker2197-debug.github.io`), so they share the browser's storage: every name here starts with `tp.` or
+  `teamprice-`. When the first app gets a new version it empties all offline copies, also this app's; they fill again at the next visit.
 - New files in `web/js` must be added to the list in `web/sw.js` (tested).
 - Overpass and Photon are free public services with fair-use rules: one question at a time, answers kept for two weeks.
 - Online prices are asked from the first app's server (`PRICEFAIR_API`), which has its own monthly limit.
