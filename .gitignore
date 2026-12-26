@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.db
+*.db-*
+.pytest_cache/
+.hypothesis/
+.gradle/
+build/
+local.properties
+*.jks
+media-src/
