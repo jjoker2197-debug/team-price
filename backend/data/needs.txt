@@ -176,7 +176,7 @@ Toys | goods | fun | piece | 1 | toys | Toy | toy;toys;खिलौने
 
 ## Events
 Wedding photographer | service | event | job | 1 | photo | Wedding photography | wedding photographer;wedding photography;photographer;photo shoot;photography;event photographer;फोटोग्राफर;fotografo
-Catering | service | event | person | 100,50,200 | caterer | Catering per plate | catering;caterer;food for people;food for guests;लोगों का खाना;लोगों खाना;wedding food;halwai;catering per plate;कैटरिंग
+Catering | service | event | person | 100,50,200 | caterer | Catering per plate | catering;caterer;food for people;food for guests;कैटरिंग;लोगों का खाना;लोगों खाना;wedding food;halwai;catering per plate
 Party and wedding decoration | service | event | job | 1 | party | Wedding decoration | decoration;wedding decoration;birthday decoration;flower decoration;balloon decoration;decorator;सजावट
 Tent and chairs | service | event | job | 1 | party;hire | Tent house | tent house;tent;chair rental;chairs rent;shamiana;marquee hire;table hire;टेंट
 DJ and sound | service | event | job | 1 | party | DJ | dj;sound system;speaker hire;live band;डीजे
