@@ -21,11 +21,17 @@ export function scene({ theme, people, goal, small, price, share }) {
     <text class="s" x="180" y="33">${small}</text><text x="180" y="68" style="font-size:${size}px">${price}</text></g>${raw(crowd)}</svg></div>`;
 }
 const THEMES = "any food grocery bike car fuel travel hotel health electronics appliance home build utility fashion beauty jewellery furniture education event fun pets farm courier office rent".split(" ");
+const FILMS = ["hero", "how", "how2", "how3", "how4", "shop"];
 export const themeOf = (x) => (THEMES.includes(x) ? x : "any");
+/** The cut-out picture of a thing, with a sticker edge. */
+export const sticker = (theme, cls = "sticker") => html`<img class="${cls}" src="media/c/${themeOf(theme)}.webp" alt="" data-k="st-${themeOf(theme)}">`;
 export const quiet = () => matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
 /** A silent loop of the theme; people who asked for less movement or less data get the photo. */
-export const film = (theme, cls = "film") => { const m = themeOf(theme); return html`<div class="${cls}" data-k="film-${m}" data-same="${m}">${quiet() ? "" : html`<video src="media/${m}.mp4" poster="media/${m}.webp" muted loop playsinline autoplay disablepictureinpicture tabindex="-1" aria-hidden="true"></video>`}<img src="media/${m}.webp" alt=""></div>`; };
-export const crowd = (n = 9) => raw(`<svg class="crowd" viewBox="0 0 ${n * 40} 66" aria-hidden="true">${Array.from({ length: n }, (_, i) => person(20 + i * 40, i % 2 ? 72 : 66, i + 1, CLOTH[[1, 2, 3, 4, 1, 5, 2, 3, 1][i % 9]])).join("")}</svg>`);
+export const film = (theme, cls = "film") => { const m = FILMS.includes(theme) ? theme : themeOf(theme); return html`<div class="${cls}" data-k="film-${m}" data-same="${m}">${quiet() ? "" : html`<video src="media/${m}.mp4" poster="media/${m}.webp" muted loop playsinline autoplay disablepictureinpicture tabindex="-1" aria-hidden="true"></video>`}<img src="media/${m}.webp" alt=""></div>`; };
+/** People with raised arms. What they buy together can stand on their hands: one thing for every two people, or a big one in the middle. */
+export const crowd = (n = 9, lift = []) => raw(`<svg class="crowd" viewBox="0 ${lift.length ? -64 : 0} ${n * 40} ${lift.length ? 130 : 66}" aria-hidden="true">${lift.map((x, i) => {
+  const w = lift.length === 1 ? 104 : 74, at = lift.length === 1 ? n * 20 : [40, 122, 238, 320][i];
+  return `<image class="lift" style="animation-delay:${-i * .7}s" href="media/c/${themeOf(x)}.webp" x="${at - w / 2}" y="-62" width="${w}" height="70" preserveAspectRatio="xMidYMax meet"/>`; }).join("")}${Array.from({ length: n }, (_, i) => person(20 + i * 40, i % 2 ? 72 : 66, i + 1, CLOTH[[1, 2, 3, 4, 1, 5, 2, 3, 1][i % 9]])).join("")}</svg>`);
 
 /** How the best price for the whole team moved: only prices that were really offered. */
 export function chart(moves, label) {

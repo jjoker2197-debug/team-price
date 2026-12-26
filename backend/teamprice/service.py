@@ -818,7 +818,7 @@ class Service:
                 person = t.one("SELECT lang FROM people WHERE id = ?", pid)
                 thing = self.needs.thing(team.get("item_code"))
                 self.push.send(subs, {"kind": kind, "team": tid, "title": (thing.names.get(person["lang"]) if thing else None) or team.get("title", ""),
-                                      "currency": team.get("currency"), "lang": person["lang"], **data})
+                                      "currency": team.get("currency"), "exp": deal.exponent(team.get("currency") or ""), "lang": person["lang"], **data})
 
     def _tell_team(self, t: Tx, tid: str, kind: str, but: str | None = None, **data) -> None:
         for m in t.all("SELECT person_id FROM members WHERE team_id = ? AND state IN ('in','booked')", tid):

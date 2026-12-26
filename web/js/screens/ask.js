@@ -3,7 +3,7 @@ import { fail, get, post, store } from "../api.js";
 import { fair } from "../fair.js";
 import { lang, nameOf, num, t, tn } from "../i18n.js";
 import { money, parseMoney, plain } from "../money.js";
-import { film } from "../scene.js";
+import { film, sticker } from "../scene.js";
 import { sizeText } from "../share.js";
 import { cur, needMe, needPlace, S, thing } from "../state.js";
 import { $, busy, chips, empty, head, html, icon, raw, stepper, toast } from "../ui.js";
@@ -38,14 +38,14 @@ export const ask = {
     const u = UNITS(), size = sizeText(f.unit, f.size), usualOne = f.usual && !f.alone ? f.usual : null;
     return html`<div class="wide two"><div class="left">${head(t("Is this right?"), S.place.name)}
       ${needs.length > 1 ? html`<div class="pad">${chips("need", needs.map((n, k) => [k, (n.done ? "✓ " : "") + nameOf(n)]), i)}<p class="q">${t("You asked for {n} things. Each gets its own team.", { n: needs.length })}</p></div>` : ""}
-      <section class="need">${film(f.theme)}<div><h2>${f.code ? nameOf(f) : f.title}</h2><p>${[size, f.details].filter(Boolean).join(", ") || THEME_NAMES()[f.theme]}</p></div></section>
+      <section class="need">${film(f.theme)}${sticker(f.theme)}<div><h2>${f.code ? nameOf(f) : f.title}</h2><p>${[size, f.details].filter(Boolean).join(", ") || THEME_NAMES()[f.theme]}</p></div></section>
       ${f.others.length ? html`<div class="pad"><p class="q">${f.code ? t("Did you mean something else?") : t("Is it one of these? Then more people can find your team.")}</p><div class="pick">${f.others.map((o, k) => html`<button data-do="other" data-v="${k}">${nameOf(o)}</button>`)}</div></div>` : ""}
       ${near?.length ? html`<section class="pad"><h2>${tn(near.length, "A team for this exists already", "{n} teams for this exist already")}</h2><p class="q">${t("Joining is better than starting a second one: more people, lower price.")}</p><div class="list">${near.slice(0, 4).map(teamRow)}</div></section>` : ""}</div>
       <form class="right pad" data-submit="start"><h2>${near?.length ? t("Or start your own") : t("Start a team")}</h2>
       ${!f.code ? html`<div class="field"><label for="f-title">${t("What is it?")}</label><input id="f-title" maxlength="60" value="${f.title}" required></div><label for="f-theme" class="lab">${t("What kind of thing?")}</label><div class="scrollx">${chips("theme", Object.entries(THEME_NAMES()), f.theme)}</div>` : ""}
       <div class="field"><label for="f-details">${t("Details, so that all want the same")}</label><input id="f-details" maxlength="200" value="${f.details}" placeholder="${f.kind === "goods" ? t("Brand, model, colour") : t("What exactly has to be done?")}"></div>
-      <p class="lab">${t("Size for one")}</p>${f.sizes.length > 1 ? chips("size", f.sizes.map((s) => [s, sizeText(f.unit, s) || s]), f.size) : ""}
-      <details ${raw(f.sizes.length > 1 ? "" : "open")}><summary>${t("Another size")}</summary><div class="pair"><input inputmode="decimal" id="f-size" aria-label="${t("Size")}" value="${f.size}" data-in="size-in" maxlength="8"><select id="f-unit" aria-label="${t("Unit")}" data-change="unit">${Object.entries(u).map(([k, v]) => html`<option value="${k}" ${raw(k === f.unit ? "selected" : "")}>${v}</option>`)}</select></div></details>
+      ${f.kind !== "goods" && f.unit === "job" && f.sizes.length < 2 ? "" : html`<p class="lab">${t("Size for one")}</p>${f.sizes.length > 1 ? chips("size", f.sizes.map((s) => [s, sizeText(f.unit, s) || s]), f.size) : ""}
+      <details ${raw(f.sizes.length > 1 ? "" : "open")}><summary>${t("Another size")}</summary><div class="pair"><input inputmode="decimal" id="f-size" aria-label="${t("Size")}" value="${f.size}" data-in="size-in" maxlength="8"><select id="f-unit" aria-label="${t("Unit")}" data-change="unit">${Object.entries(u).map(([k, v]) => html`<option value="${k}" ${raw(k === f.unit ? "selected" : "")}>${v}</option>`)}</select></div></details>`}
       ${stepper("qty", f.qty, t("How many do you want?"))}
       ${f.code ? fair(usualOne, null, cur()) : ""}
       <div class="field"><label for="f-alone">${t("What does one cost you now, alone?")}</label><div class="money"><input id="f-alone" inputmode="decimal" autocomplete="off" value="${f.alone}" placeholder="${t("Leave empty if you do not know")}"><span>${cur()}</span></div><small>${t("Your saving is counted against this. Only you see it.")}</small></div>

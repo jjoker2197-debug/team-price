@@ -1,0 +1,24 @@
+{
+  "name": "Team Price: buy together, pay less",
+  "short_name": "Team Price",
+  "description": "Say what you need. Neighbours join your team, real shops compete, everybody pays the lower price.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#d3125c",
+  "theme_color": "#d3125c",
+  "categories": ["shopping", "lifestyle", "finance"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/mask-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/mask-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "My teams", "url": "./#teams", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Which pack is cheaper?", "url": "./#tools/pack", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "share_target": { "action": "./", "method": "GET", "params": { "text": "say", "title": "title" } }
+}

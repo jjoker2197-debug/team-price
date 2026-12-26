@@ -75,7 +75,8 @@ svg{display:block;flex:none}img,video{display:block}
 .msg{margin-top:12px;font-size:16.5px;max-width:42ch}
 .say{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}.say button{min-height:44px;padding:8px 15px;border-radius:22px;background:#ffffffeb;color:#8d0a3c;font-weight:700;font-size:16px}
 .crowd{width:100%;max-width:560px;margin:14px auto 0}
-.hero .crowd{margin-bottom:-1px}
+.hero .crowd{margin-bottom:-1px}.lift{animation:lift 1.6s ease-in-out infinite alternate}@keyframes lift{to{transform:translateY(-4px)}}
+.sticker{object-fit:contain;filter:drop-shadow(4px 5px 0 #2a0b2233)}.need .sticker{position:absolute;z-index:1;right:16px;bottom:14px;width:128px;height:128px}.need>div:last-child{padding-right:150px}.cover .sticker{position:absolute;right:16px;bottom:10px;width:150px;height:150px}.ticket .sticker{float:right;width:84px;height:84px;margin:-6px -4px 0 8px}.ticket dl{clear:both}
 .list{display:grid}.list>*+*{border-top:1px solid var(--line)}
 .team{display:flex;align-items:center;gap:12px;padding:12px 0;color:inherit;text-decoration:none}.team img{border-radius:16px;object-fit:cover;background:var(--soft)}
 .team b{display:block;line-height:1.2}.team .q{display:block;font-size:15px;line-height:1.3}.team .end{text-align:end;flex:none;max-width:35%}.team .num{font-size:21px}
@@ -91,7 +92,7 @@ svg{display:block;flex:none}img,video{display:block}
 /* asking */
 .chat{display:flex;flex-direction:column;gap:10px}.mine,.theirs{position:relative;max-width:86%;border-radius:18px;padding:9px 14px;overflow-wrap:anywhere;margin:0!important}
 .mine{align-self:flex-end;background:var(--pink);color:#fff;border-bottom-right-radius:4px}.theirs{align-self:flex-start;background:var(--soft);border-bottom-left-radius:4px}.theirs.shop{background:light-dark(#fff1b8,#5a4a10)}
-.chat small{display:block;font-size:13.5px;opacity:.8}.who{display:flex;align-items:center;gap:5px;font-weight:700;min-height:28px;color:var(--link)}.who svg{width:18px;height:18px}.theirs.shop .who{color:inherit}
+.chat small{display:block;font-size:13.5px;opacity:.8}.who{display:flex;align-items:center;gap:5px;font-weight:700;min-height:40px;min-width:44px;margin:-6px 0;color:var(--link)}.who svg{width:18px;height:18px}.theirs.shop .who{color:inherit}
 .dots{display:inline-flex;gap:5px;margin-left:8px}.dots i{width:7px;height:7px;border-radius:50%;background:currentColor;animation:hop .7s infinite alternate}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}@keyframes hop{to{transform:translateY(-6px)}}
 .need{position:relative;isolation:isolate;min-height:230px;display:flex;align-items:flex-end;background:var(--sun);color:var(--dark);overflow:hidden}.need .film{position:absolute;inset:0 0 56px;z-index:-1}
 .need>div:last-child{background:var(--sun);width:100%;padding:12px 16px 18px;clip-path:polygon(0 14px,100% 0,100% 100%,0 100%);padding-top:26px}.need h2{font-size:34px;margin:0}
@@ -115,7 +116,7 @@ summary{min-height:44px;display:flex;align-items:center;gap:6px;font-weight:700;
 .countline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px;align-items:center}.countline>*{margin:0!important}
 .count{display:flex;align-items:baseline;gap:8px}.count .num{font-size:46px;flex:none}.time{display:flex;align-items:center;gap:6px;font-weight:700}
 .nextstep{flex-basis:100%;background:var(--sun);color:var(--dark);border-radius:14px;padding:9px 14px;font-weight:700;margin-top:6px!important}
-.offer{padding:14px 0;border-top:1px solid var(--line)}.offer:first-child{border:0;padding-top:4px}.offer .line a{color:inherit;text-decoration:none}.offer .line .num{font-size:25px}.offer.lost{opacity:.65}
+.offer{padding:14px 0;border-top:1px solid var(--line)}.offer:first-child{border:0;padding-top:4px}.offer .line{align-items:center}.offer .line a{color:inherit;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;flex-wrap:wrap;gap:0 6px}.offer .line .num{font-size:25px}.offer.lost{opacity:.65}
 .stars{display:inline-flex;align-items:center;gap:3px;font-weight:700;vertical-align:-1px}.stars svg{color:light-dark(#c98a00,var(--sun))}
 .bar i{display:block;height:100%;border-radius:6px;background:color-mix(in srgb,var(--ink) 30%,transparent);transition:width .8s}.offer .bar{height:14px;border-radius:6px;background:var(--soft);margin:6px 0}.offer.first .bar i{background:var(--pink)}
 .offer details>*+*{margin-top:6px}
@@ -158,7 +159,7 @@ input[type=range]{accent-color:var(--pink);padding:0;border:0!important}
 .recover{font:800 24px/1.4 "Baloo 2";background:var(--soft);border-radius:14px;padding:12px 16px;letter-spacing:.03em;user-select:all;overflow-wrap:anywhere}.codein{font-weight:700;letter-spacing:.04em}
 .text ul{display:grid;gap:10px}.text li{padding-left:18px;position:relative}.text li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--pink)}
 .story section{position:relative;isolation:isolate;min-height:min(70vh,520px);display:flex;align-items:flex-end;color:#fff}.story .film{position:absolute;inset:0;z-index:-1}.story .film::after{content:"";position:absolute;inset:0;background:linear-gradient(#2a0b2200 35%,#2a0b22e6 80%)}.story section>div:last-child{padding:20px 16px 26px;display:grid;grid-template-columns:auto 1fr;gap:2px 14px}.story .num{grid-row:span 2;font-size:64px;color:var(--sun);line-height:.9}.story h2{font-size:32px;margin:0}.story p{font-size:18px;max-width:44ch}
-.empty{text-align:center;padding:26px 16px;display:grid;justify-items:center;gap:8px}.empty .crowd{max-width:220px}.empty h3{font-size:24px;margin:0}.empty p{max-width:36ch;color:var(--quiet)}.empty .btn{max-width:360px;margin-top:6px}
+.empty{text-align:center;padding:26px 16px;display:grid;justify-items:center;gap:8px}.empty .crowd{max-width:240px}.empty h3{font-size:24px;margin:0}.empty p{max-width:36ch;color:var(--quiet)}.empty .btn{max-width:360px;margin-top:6px}
 .wait{height:72px;border-radius:18px;background:linear-gradient(100deg,var(--soft) 40%,color-mix(in srgb,var(--soft) 60%,var(--paper)) 50%,var(--soft) 60%) 0/300% 100%;animation:shine 1.4s infinite linear}@keyframes shine{from{background-position:100% 0}to{background-position:-50% 0}}
 
 dialog{border:0;padding:20px 16px calc(20px + var(--safe-b));width:min(520px,100%);max-width:none;max-height:90dvh;margin:auto auto 0;border-radius:24px 24px 0 0;background:var(--paper);color:var(--ink);overflow-y:auto;overscroll-behavior:contain}

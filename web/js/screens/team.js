@@ -3,7 +3,7 @@ import { call, del, fail, get, post, store } from "../api.js";
 import { fair, online } from "../fair.js";
 import { ago, left, lang, nameOf, num, t, tn } from "../i18n.js";
 import { money, parseMoney, plain } from "../money.js";
-import { chart, crowd, film, scene } from "../scene.js";
+import { chart, crowd, film, scene, sticker } from "../scene.js";
 import { calendar, copy, friendText, poster, qrPath, sharePoster, shareText, shopText, slotText, slotTimes, teamLink, what, whatsapp } from "../share.js";
 import { needMe, S } from "../state.js";
 import { $, ask, busy, chips, empty, head, html, icon, raw, sheet, stars, stepper, toast } from "../ui.js";
@@ -30,6 +30,7 @@ async function load() {
 }
 function again() {
   clearTimeout(timer);
+  if (gone === "no_team" || gone === "not_found") return;
   timer = setTimeout(async () => { if (!document.hidden) await load(); again(); }, quietFor > 24 ? 20000 : quietFor > 8 ? 9000 : 4500);
 }
 async function act(what, el, done) { busy(el, true); try { take(await what()); quietFor = 0; again(); if (done) toast(done); return true; } catch (e) { fail(e); if (e.code === "too_late") load(); return false; } finally { busy(el, false); } }
@@ -87,11 +88,11 @@ function decide() {
 function ticket() {
   const o = best(), y = x.me, saved = y.normal_minor != null ? y.normal_minor - y.pay_minor : 0, slot = y.slot && slotTimes(y.slot);
   return html`<section class="won"><h2>${y.served_at ? t("Done") : t("Booked")}${saved > 0 ? html`. ${t("You save {money}", { money: m(saved) })}` : ""}</h2><p>${tn(x.people, "You are the only buyer.", "{n} people buy together.")}</p>
-    <div class="ticket"><h3>${nameOf(x)}</h3><p>${[what(x), y.qty > 1 ? t("{n} of them", { n: y.qty }) : ""].filter(Boolean).join(", ")}</p><dl><dt>${t("Shop")}</dt><dd>${o.shop.name}</dd>${y.slot ? html`<dt>${t("When")}</dt><dd>${slotText(y.slot)}</dd>` : ""}<dt>${t("You pay")}</dt><dd>${m(y.pay_minor)}</dd></dl>
+    <div class="ticket">${sticker(x.theme)}<h3>${nameOf(x)}</h3><p>${[what(x), y.qty > 1 ? t("{n} of them", { n: y.qty }) : ""].filter(Boolean).join(", ")}</p><dl><dt>${t("Shop")}</dt><dd>${o.shop.name}</dd>${y.slot ? html`<dt>${t("When")}</dt><dd>${slotText(y.slot)}</dd>` : ""}<dt>${t("You pay")}</dt><dd>${m(y.pay_minor)}</dd></dl>
       ${y.served_at ? "" : html`<p class="q">${t("Show this code when you get it")}</p><b class="code">${y.code.split("").join(" ")}</b>`}</div><p class="small">${PAY()[o.pay_when]}. ${t("Never pay anybody who is not the shop.")}</p>
     ${tel && !y.served_at ? html`<div class="grid2"><a class="btn sun" href="tel:${tel.phone}">${icon.phone}${t("Call the shop")}</a><a class="btn sun" target="_blank" rel="noopener" href="${whatsapp(t("Hello {shop}, I am from the Team Price team for {thing}.", { shop: tel.name, thing: nameOf(x) }), tel.phone.replace(/\D/g, ""))}">${icon.chat}WhatsApp</a>
       <a class="btn dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${tel.name} ${tel.place}`)}">${icon.route}${t("Find on the map")}</a>${slot ? html`<button class="btn dark" data-do="calendar">${icon.date}${t("Add to calendar")}</button>` : ""}</div>` : ""}
-    ${!y.served_at && !y.missed_at ? html`<button class="link light" data-do="giveup">${t("I cannot take it after all")}</button>` : ""}${y.missed_at ? html`<p class="small">${t("The shop says you did not come. If that is wrong, show your code there or write in the chat.")}</p>` : ""}${crowd()}</section>
+    ${!y.served_at && !y.missed_at ? html`<button class="link light" data-do="giveup">${t("I cannot take it after all")}</button>` : ""}${y.missed_at ? html`<p class="small">${t("The shop says you did not come. If that is wrong, show your code there or write in the chat.")}</p>` : ""}${crowd(9, [x.theme])}</section>
     ${y.served_at || nowSec() > x.booked_at + 86400 ? review(y, o) : ""}`;
 }
 const review = (y, o) => html`<section class="pad"><h2>${y.stars ? t("Your rating") : t("How was {shop}?", { shop: o.shop.name })}</h2><div class="rate" role="radiogroup" aria-label="${t("Stars")}">${[1, 2, 3, 4, 5].map((n) => html`<button data-do="star" data-v="${n}" role="radio" aria-checked="${(rate.stars ?? y.stars) === n}" class="${n <= (rate.stars ?? y.stars ?? 0) ? "on" : ""}" aria-label="${tn(n, "1 star", "{n} stars")}">${icon.star}</button>`)}</div>
@@ -127,14 +128,14 @@ function side() {
 export const team = {
   nav: "teams",
   render() {
-    if (!x || x.id !== id) return gone ? html`${head("")}${empty(crowd(5), t("This team is not here"), t("The link may be wrong, or the team was removed."), html`<a class="btn" href="#">${t("Go to the start")}</a>`)}` : html`${head("")}<div class="scene wait"></div><div class="pad"><div class="wait"></div><div class="wait"></div></div>`;
+    if (!x || x.id !== id) return gone ? html`${head("")}${empty(crowd(5, ["any"]), t("This team is not here"), t("The link may be wrong, or the team was removed."), html`<a class="btn" href="#">${t("Go to the start")}</a>`)}` : html`${head("")}<div class="scene wait"></div><div class="pad"><div class="wait"></div><div class="wait"></div></div>`;
     return html`${head(nameOf(x), [what(x), x.place].filter(Boolean).join(", "), html`<button class="round" data-do="menu" aria-label="${t("More")}">${icon.more}</button>`)}<div class="wide two"><div class="left">${top()}</div><div class="right">${side()}${main()}</div></div>`;
   },
   async enter(p) {
     if (id !== p[0]) { x = null; web = null; tel = null; rate = {}; pick = {}; }
     id = p[0]; gone = null; quietFor = 0; S.draw(); await load(); again();
     if (x?.started_by_me && store.get("fresh") === id) { store.set("fresh", null); shareSheet(true); }
-    post("/v1/news/read", { team: id }).catch(() => {});
+    if (signedIn()) post("/v1/news/read", { team: id }).catch(() => {});
   },
   leave() { clearTimeout(timer); },
   acts: {

@@ -17,8 +17,13 @@ class Views:
     # ---------------------------------------------------------------- lists of teams
     def _brief(self, t: Tx, team: dict, here: dict | None = None) -> dict:
         tid = team["id"]
-        qty, people = self.s._size(t, tid)
-        offers = [_offer(o) for o in self.s._offers(t, tid)]
+        if team["state"] in ("booked", "done") and team["winner"]:  # the deal is made: those who are booked, with the shop that won
+            r = t.one("SELECT COALESCE(SUM(qty), 0) AS q, COUNT(*) AS n FROM members WHERE team_id = ? AND state = 'booked'", tid)
+            qty, people = int(r["q"]), int(r["n"])
+            offers = [_offer(o) for o in t.all("SELECT * FROM offers WHERE id = ?", team["winner"])]
+        else:
+            qty, people = self.s._size(t, tid)
+            offers = [_offer(o) for o in self.s._offers(t, tid)]
         best = deal.rank(offers, qty, people)[0] if offers and people else None
         thing = self.needs.thing(team["item_code"])
         out = {k: team[k] for k in ("id", "title", "details", "theme", "kind", "unit", "size", "currency", "place", "goal", "state", "ends_at", "decide_until", "private", "version")}
@@ -288,6 +293,7 @@ class Views:
             rows = t.all("SELECT n.id, n.team_id, n.kind, n.data, n.at, n.read, x.title, x.item_code, x.currency, x.theme FROM news n LEFT JOIN teams x ON x.id = n.team_id "
                          "WHERE n.person_id = ? ORDER BY n.id DESC LIMIT 80", pid)
             for r in rows:
+                r["exp"] = deal.exponent(r["currency"] or "")
                 r["data"], r["names"] = json.loads(r["data"]), (self.needs.thing(r.pop("item_code")) or _NONE).names
             return rows
 

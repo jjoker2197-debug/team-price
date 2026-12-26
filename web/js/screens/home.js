@@ -2,7 +2,7 @@
 import { fail, get } from "../api.js";
 import { left, nameOf, num, t, tn } from "../i18n.js";
 import { money } from "../money.js";
-import { crowd, film } from "../scene.js";
+import { crowd, film, sticker } from "../scene.js";
 import { what } from "../share.js";
 import { canListen, listen, stopListening } from "../speech.js";
 import { choosePlace, needPlace, S, things } from "../state.js";
@@ -19,7 +19,7 @@ export const THEME_NAMES = () => ({ grocery: t("Groceries"), food: t("Food"), ho
 export const teamRow = (x) => html`<a class="team" href="#t/${x.id}" data-k="${x.id}"><img src="media/s/${x.theme}.webp" alt="" width="64" height="64" loading="lazy">
   <span class="grow"><b>${nameOf(x)}</b><span class="q">${[what(x), x.place, x.km != null && x.km >= 1 ? t("{km} km", { km: num(x.km) }) : ""].filter(Boolean).join(", ")}</span>
   <span class="meter" role="img" aria-label="${t("{n} of {goal}", { n: x.qty, goal: x.goal })}"><i style="width:${Math.min(100, x.qty / x.goal * 100)}%"></i></span><span class="q">${tn(x.people, "1 person", "{n} people")}${x.state === "open" ? html`, ${t("{time} left", { time: left(x.ends_at - Date.now() / 1000) })}` : ""}</span></span>
-  <span class="end">${x.one != null ? html`<b class="num">${money(x.one, x.currency, lang())}</b><span class="q">${t("each, now")}</span>` : html`<span class="q">${t("no offer yet")}</span>`}</span></a>`;
+  <span class="end">${x.me?.pay_minor != null ? html`<b class="num">${money(x.me.pay_minor, x.currency, lang())}</b><span class="q">${t("You pay")}</span>` : x.one != null ? html`<b class="num">${money(x.one, x.currency, lang())}</b><span class="q">${t("each, now")}</span>` : html`<span class="q">${t("no offer yet")}</span>`}</span></a>`;
 
 const examples = () => (S.place?.cc === "IN" || !S.place ? [t("My AC needs a service"), t("25 kg rice"), t("Clean my water tank"), t("School books for class 5")] : [t("Clean my carpets"), t("Faster internet at home"), t("4 car tyres"), t("Paint my house")]);
 
@@ -31,7 +31,7 @@ export const home = {
     <form class="ask" data-submit="find"><input id="q" aria-label="${t("What do you need?")}" placeholder="${canListen() ? t("Say it or type it") : t("Type what you need")}" autocomplete="off" maxlength="300" enterkeyhint="go">
       ${canListen() ? html`<button type="button" data-do="mic" class="${hearing ? "on" : ""}" aria-label="${hearing ? t("Stop listening") : t("Speak")}">${icon.mic}</button>` : ""}<button class="go" aria-label="${t("Find my team")}">${icon.go}</button></form>
     <p class="msg" role="status">${hearing ? t("Listening. Say what you need.") : t("Ask for almost anything: things to buy, work to be done, monthly plans.")}</p>
-    <div class="say">${examples().map((x) => html`<button data-do="say" data-v="${x}">${x}</button>`)}</div>${crowd()}</section>
+    <div class="say">${examples().map((x) => html`<button data-do="say" data-v="${x}">${x}</button>`)}</div>${crowd(9, ["appliance", "grocery", "bike", "fuel"])}</section>
     <section class="pad"><div class="line"><h2>${t("Teams near you")}</h2>${S.place ? html`<a class="link" href="#near">${t("See all")}</a>` : ""}</div>
       ${!S.place ? html`<p class="q">${t("Choose your area to see who is already buying together.")}</p><button class="btn plain" data-do="place">${icon.pin}${t("Choose your area")}</button>`
       : near === null ? html`<div class="wait"></div><div class="wait"></div>` : near.length ? html`<div class="list">${near.slice(0, 5).map(teamRow)}</div>`
@@ -65,9 +65,9 @@ export const home = {
 /** Everything of one kind, to start a team with one tap. */
 export const list = {
   nav: "home",
-  render: () => html`${head(THEME_NAMES()[theme] || "")}<div class="cover">${film(theme)}</div><div class="pad"><h2>${t("What do you need?")}</h2><div class="list">${things(theme).map((x) => html`<button class="row2" data-do="pick" data-v="${x.code}"><b>${nameOf(x)}</b>${icon.next}</button>`)}
+  render: () => html`${head(THEME_NAMES()[theme] || "")}<div class="cover">${film(theme)}${sticker(theme)}</div><div class="pad"><h2>${t("What do you need?")}</h2><div class="list">${things(theme).map((x) => html`<button class="row2" data-do="pick" data-v="${x.code}"><b>${nameOf(x)}</b>${icon.next}</button>`)}
     <button class="row2" data-do="other"><b>${t("Something else")}</b>${icon.next}</button></div></div>`,
-  enter(p) { theme = p[0]; },
+  enter(p) { theme = p[0]; S.draw(); },
   acts: { pick: async (el) => { if (await needPlace()) location.hash = "#new/" + el.dataset.v; }, other: () => { location.hash = "#"; setTimeout(() => $("#q")?.focus(), 80); } },
 };
 

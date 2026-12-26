@@ -72,12 +72,14 @@ async function start() {
   const like = store.get("lang") || (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2)).find((l) => l === "hi" || l === "en");
   const [, , list] = await Promise.all([loadConfig(), useLang(like), fetch("data/things.json").then((r) => r.json()).catch(() => null)]);
   if (list) S.things = list;
+  const shared = new URLSearchParams(location.search), said = [shared.get("title"), shared.get("say")].filter(Boolean).join(" ").replace(/https?:\/\/\S+/g, "").trim();
+  if (location.search) history.replaceState(null, "", location.pathname + (said ? "#ask/" + encodeURIComponent(said.slice(0, 300)) : location.hash));  // text shared from another app
   addEventListener("hashchange", go); await go();
   $("#boot")?.remove();
   addEventListener("online", () => toast(t("Connected again."))); addEventListener("offline", () => toast(t("No internet right now. What you see may be old."), true));
   addEventListener("signed-in", () => { count = 0; news(); });
   document.addEventListener("visibilitychange", () => { if (!document.hidden) news(); });
-  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(() => {});
   try { S.start = await get("/v1/start", { cc: S.place?.cc }); S.draw(); if (S.start.lasting === false && location.hostname !== "localhost") $("#test").hidden = false; } catch { /* the first real question will say what is wrong */ }
   news(); setInterval(news, 45000);
 }

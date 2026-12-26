@@ -9,7 +9,7 @@ import { teamRow, THEME_NAMES } from "./home.js";
 
 let mine = null, saved = null, news = null, pick = { theme: "grocery", code: "", km: 10 };
 const waits = html`<div class="pad"><div class="wait"></div><div class="wait"></div><div class="wait"></div></div>`;
-const signIn = (text) => empty(crowd(5), t("Nothing here yet"), text, html`<a class="btn" href="#">${t("Ask for something")}</a><a class="btn plain" href="#me/recover">${t("I used Team Price on another phone")}</a>`);
+const signIn = (text) => empty(crowd(5, ["any"]), t("Nothing here yet"), text, html`<a class="btn" href="#">${t("Ask for something")}</a><a class="btn plain" href="#me/recover">${t("I used Team Price on another phone")}</a>`);
 export const newsText = (n) => { const [say] = self.TP_NEWS[n.kind] || [""]; const d = n.data, m = (v) => (v != null && n.currency ? money(v, n.currency, lang()) : ""); return t(say, { ...d, pay: m(d.pay), total: m(d.total) }); };
 
 export const teams = {
@@ -33,7 +33,7 @@ export const savings = {
     if (!signedIn()) return html`${head(t("What I saved"))}${signIn(t("Here you will see what you really saved, order by order."))}`;
     if (!saved) return html`${head(t("What I saved"))}${waits}`;
     const sums = Object.entries(saved.sums);
-    if (!sums.length) return html`${head(t("What I saved"))}${empty(crowd(5), t("Nothing saved yet"), t("Only orders you really got are counted here, never estimates."), html`<a class="btn" href="#">${t("Ask for something")}</a>`)}`;
+    if (!sums.length) return html`${head(t("What I saved"))}${empty(crowd(5, ["any"]), t("Nothing saved yet"), t("Only orders you really got are counted here, never estimates."), html`<a class="btn" href="#">${t("Ask for something")}</a>`)}`;
     return html`${head(t("What I saved"))}<section class="slab">${sums.map(([c, s]) => html`<b class="num">${money(s.saved, c, lang())}</b><p>${tn(s.deals, "in 1 order, {paid} paid", "in {n} orders, {paid} paid", { paid: money(s.paid, c, lang()) })}</p>`)}${crowd()}</section>
       <div class="pad"><div class="list">${saved.deals.map((d) => html`<a class="row2" href="#t/${d.team_id}"><span class="grow"><b>${nameOf(d)}</b><span class="q">${[d.shop, day(d.served_at)].join(", ")}</span><span class="q">${d.normal_minor == null ? "" : d.against === "you" ? t("{a} instead of {b}, your old price", { a: money(d.pay_minor, d.currency, lang()), b: money(d.normal_minor, d.currency, lang()) }) : t("{a} instead of {b}, the cheapest price for one buyer", { a: money(d.pay_minor, d.currency, lang()), b: money(d.normal_minor, d.currency, lang()) })}</span></span><b class="num">${money(d.saved, d.currency, lang())}</b></a>`)}</div></div>`;
   },
@@ -42,7 +42,7 @@ export const savings = {
 
 export const newsScreen = {
   nav: "home",
-  render: () => html`${head(t("News"))}${!signedIn() ? signIn(t("When something happens in your teams, you will read it here.")) : !news ? waits : news.length ? html`<div class="pad list">${news.map((n) => html`<a class="row2 ${n.read ? "" : "new"}" href="${n.kind === "again" ? "#again/" + n.team_id : n.team_id ? "#t/" + n.team_id : "#"}" data-k="${n.id}"><img src="media/s/${n.theme || "any"}.webp" alt="" width="44" height="44" loading="lazy"><span class="grow"><b>${nameOf(n)}</b><span>${newsText(n)}</span></span><span class="q">${ago(Date.now() / 1000 - n.at)}</span></a>`)}</div>` : empty(crowd(5), t("No news yet"), t("When something happens in your teams, you will read it here."))}`,
+  render: () => html`${head(t("News"))}${!signedIn() ? signIn(t("When something happens in your teams, you will read it here.")) : !news ? waits : news.length ? html`<div class="pad list">${news.map((n) => html`<a class="row2 ${n.read ? "" : "new"}" href="${n.kind === "again" ? "#again/" + n.team_id : n.team_id ? "#t/" + n.team_id : "#"}" data-k="${n.id}"><img src="media/s/${n.theme || "any"}.webp" alt="" width="44" height="44" loading="lazy"><span class="grow"><b>${nameOf(n)}</b><span>${newsText(n)}</span></span><span class="q">${ago(Date.now() / 1000 - n.at)}</span></a>`)}</div>` : empty(crowd(5, ["any"]), t("No news yet"), t("When something happens in your teams, you will read it here."))}`,
   async enter() { if (!signedIn()) return S.draw(); try { news = await get("/v1/news"); S.draw(); await post("/v1/news/read"); setMe({ ...S.me, unread: 0 }); } catch (e) { news ??= []; fail(e); S.draw(); } }, acts: {},
 };
 

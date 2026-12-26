@@ -28,7 +28,7 @@ export const shop = {
       <div class="right pad"><h2>${t("Teams looking for you")}</h2>${data.fresh.length ? html`<div class="list">${data.fresh.map((x) => html`${teamRow(x)}<a class="btn sun small" href="#t/${x.id}/offer">${t("Make an offer")}</a>`)}</div>` : empty(crowd(5), t("No new team right now"), t("You get a message when neighbours want something you sell. Tell your customers to start a team."))}
       ${old.length ? html`<h2>${t("Earlier")}</h2><div class="list">${old.slice(0, 20).map((x) => html`<a class="row2" href="#t/${x.id}"><span class="grow"><b>${nameOf(x)}</b><span class="q">${x.offer_state === "won" ? t("You won this one") : x.offer_state === "withdrawn" ? t("Taken back") : t("Another shop won, or the team ended")}</span></span>${icon.next}</a>`)}</div>` : ""}</div></div>`;
   },
-  async enter() { data = null; S.draw(); if (signedIn()) try { data = await get("/v1/shop"); setMe({ ...S.me, shop: data.shop }); } catch (x) { if (x.code === "no_shop") setMe({ ...S.me, shop: null }); else fail(x); } S.draw(); },
+  async enter() { data = null; S.draw(); if (signedIn() && (!S.me || S.me.shop)) try { data = await get("/v1/shop"); setMe({ ...S.me, shop: data.shop }); } catch (x) { if (x.code === "no_shop") setMe({ ...S.me, shop: null }); else fail(x); } S.draw(); },
   acts: { drop: async (el) => { if (await ask(t("Remove these team prices?"), t("Offers you already made stay as they are."), t("Remove"))) try { data = await del("/v1/shop/usual/" + el.dataset.v); S.draw(); } catch (x) { fail(x); } } },
 };
 

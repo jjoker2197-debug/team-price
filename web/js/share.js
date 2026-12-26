@@ -14,7 +14,7 @@ const PER = { kg: "kg", g: "g", litre: "l", ml: "ml", metre: "m", sq_ft: "sq ft"
 export function sizeText(unit, size) {
   const n = Number(size);
   if (PER[unit]) return `${size} ${PER[unit]}`;
-  if (["job", "piece", "visit"].includes(unit)) return n === 1 ? "" : `${size}`;
+  if (["job", "piece", "visit"].includes(unit)) return n === 1 ? "" : unit === "piece" ? t("size {n}", { n: size }) : `${size}`;
   const many = { bag: tn(n, "1 bag", "{n} bags"), dozen: tn(n, "1 dozen", "{n} dozen"), pack: tn(n, "1 pack", "{n} packs"), set: tn(n, "1 set", "{n} sets"), pair: tn(n, "1 pair", "{n} pairs"), person: tn(n, "1 person", "{n} people"),
     month: n === 1 ? t("per month") : tn(n, "1 month", "{n} months"), year: n === 1 ? t("per year") : tn(n, "1 year", "{n} years"), day: tn(n, "1 day", "{n} days"), hour: tn(n, "1 hour", "{n} hours"), night: tn(n, "1 night", "{n} nights"), bottle: tn(n, "1 bottle", "{n} bottles"),
     trip: tn(n, "1 trip", "{n} trips"), plate: tn(n, "1 plate", "{n} plates"), glass: tn(n, "1 glass", "{n} glasses"), acre: tn(n, "1 acre", "{n} acres") };
