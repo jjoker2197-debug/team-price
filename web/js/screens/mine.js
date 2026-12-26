@@ -1,6 +1,6 @@
 // My teams, my savings, my news, my alerts.
 import { del, fail, get, post, signedIn } from "../api.js";
-import { ago, day, lang, nameOf, num, t, tn } from "../i18n.js";
+import { ago, day, lang, nameOf, t, tn } from "../i18n.js";
 import { money } from "../money.js";
 import { crowd } from "../scene.js";
 import { needMe, needPlace, S, setMe, thing } from "../state.js";

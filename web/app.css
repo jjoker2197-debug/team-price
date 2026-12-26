@@ -164,7 +164,7 @@ input[type=range]{accent-color:var(--pink);padding:0;border:0!important}
 
 dialog{border:0;padding:20px 16px calc(20px + var(--safe-b));width:min(520px,100%);max-width:none;max-height:90dvh;margin:auto auto 0;border-radius:24px 24px 0 0;background:var(--paper);color:var(--ink);overflow-y:auto;overscroll-behavior:contain}
 dialog[open]{animation:up .25s cubic-bezier(.2,.9,.3,1)}@keyframes up{from{transform:translateY(40px);opacity:0}}
-dialog::backdrop{background:#2a0b22a6}dialog h2{font-size:27px;padding-right:48px}dialog>*+*{margin-top:10px}.x{position:absolute;top:14px;right:12px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;margin:0!important}
+dialog::backdrop{background:#2a0b22a6}dialog h2{font-size:27px;padding-right:48px}dialog>*+*{margin-top:10px}dialog>*+.field{margin-top:16px}dialog>.field+.btn{margin-top:20px}.x{position:absolute;top:14px;right:12px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;margin:0!important}
 .qr{display:grid;justify-items:center;gap:6px;margin-top:18px}.qr svg{width:min(210px,60vw);background:#fff;border-radius:14px}.qr path{fill:#2a0b22}
 .poster{width:min(320px,80%);aspect-ratio:4/5;margin-inline:auto;border-radius:16px;height:auto}
 #toast{position:fixed;z-index:20;left:50%;bottom:calc(var(--nav) + var(--safe-b) + 14px);width:max-content;max-width:min(460px,calc(100% - 32px));padding:13px 18px;border-radius:16px;background:var(--dark);color:#fff;font-weight:500;line-height:1.35;transform:translate(-50%,30px);opacity:0;visibility:hidden;transition:.25s;box-shadow:0 0 0 2px #ffffff26}#toast.on{transform:translate(-50%,0);opacity:1;visibility:visible}#toast.bad{background:#8a2f00}

@@ -32,7 +32,10 @@ class Market:
     def look(self, team: dict, usual, now: int) -> dict:
         if not self.on:
             return {"found": None}
-        words = f"{team['details'] or team['title']}" + (f" {team['size']} {UNIT_WORDS[team['unit']]}" if team["unit"] in UNIT_WORDS else "")
+        title, details = team["title"], team["details"] or ""
+        # "Rice" with "Basmati" is "Rice Basmati"; "AC service" with "AC service, foam wash" says it once.
+        name = details if title.casefold() in details.casefold() else f"{title} {details}".strip()
+        words = name + (f" {team['size']} {UNIT_WORDS[team['unit']]}" if team["unit"] in UNIT_WORDS else "")
         key = f"online|{team['cc']}|{words.casefold()}"
         kept = self.db.recall(key, now)
         if kept is not None:

@@ -1,15 +1,15 @@
 // From words to a team: check that the app understood, see teams that exist already, start a new one.
 import { fail, get, post, store } from "../api.js";
 import { fair } from "../fair.js";
-import { lang, nameOf, num, t, tn } from "../i18n.js";
-import { money, parseMoney, plain } from "../money.js";
+import { nameOf, num, t, tn } from "../i18n.js";
+import { parseMoney, plain } from "../money.js";
 import { film, sticker } from "../scene.js";
 import { sizeText } from "../share.js";
 import { cur, needMe, needPlace, S, thing } from "../state.js";
-import { $, busy, chips, empty, head, html, icon, raw, stepper, toast } from "../ui.js";
+import { $, busy, chips, empty, head, html, raw, stepper, toast } from "../ui.js";
 import { teamRow, THEME_NAMES } from "./home.js";
 
-let said = "", needs = null, i = 0, f = null, near = null, usual, looking = 0;
+let said = "", needs = null, i = 0, f = null, near = null, looking = 0;
 export const UNITS = () => ({ piece: t("piece"), job: t("job"), kg: "kg", g: "g", litre: t("litre"), ml: "ml", bag: t("bag"), dozen: t("dozen"), pack: t("pack"), set: t("set"), pair: t("pair"), metre: t("metre"), sq_ft: t("sq ft"), person: t("person"), month: t("month"), year: t("year"), day: t("day"), hour: t("hour"), trip: t("trip"), plate: t("plate"), bottle: t("bottle"), acre: t("acre") });
 
 function form(n) {

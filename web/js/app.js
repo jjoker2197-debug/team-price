@@ -1,5 +1,5 @@
 // Starts the app and shows the right screen for the address after "#".
-import { config, get, loadConfig, signedIn, store } from "./api.js";
+import { get, loadConfig, signedIn, store } from "./api.js";
 import { t, useLang } from "./i18n.js";
 import { S, setMe } from "./state.js";
 import { $, html, icon, patch, sheet, toast } from "./ui.js";

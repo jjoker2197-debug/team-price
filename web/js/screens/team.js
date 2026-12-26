@@ -1,5 +1,5 @@
 // One team, from the first member to the review. The server sends every number; this file only shows them.
-import { call, del, fail, get, post, store } from "../api.js";
+import { call, del, fail, get, post, signedIn, store } from "../api.js";
 import { fair, online } from "../fair.js";
 import { ago, left, lang, nameOf, num, t, tn } from "../i18n.js";
 import { money, parseMoney, plain } from "../money.js";
@@ -14,6 +14,7 @@ const nowSec = () => Date.now() / 1000 + skew;
 const PAY = () => ({ after: t("You pay the shop after the work is done"), delivery: t("You pay the shop when you get your order"), monthly: t("You pay the shop every month"), before: t("The shop wants the money before. Meet the shop first and ask for a receipt") });
 const best = () => x.offers.find((o) => o.id === x.best);
 const myQty = () => x.me?.qty || 1;
+const selling = () => !x.in_it && !!x.shop?.offer && x.people > 0;
 
 function take(r) {
   if (r.now) skew = r.now - Date.now() / 1000;
@@ -41,6 +42,10 @@ const per = () => ({ unit: t("each"), person: t("per person"), team: t("for the 
 
 /** The sum, step by step, exactly as the server made it. */
 function sum(o) {
+  if (selling()) { // a shop looks at the team: what the team pays, not what one more buyer would
+    const n = { unit: x.qty, person: x.people, team: 1 }, all = [[`${num(x.qty)} × ${m(o.unit)}`, o.unit * x.qty], ...o.fees.map(([label, fee, p]) => [n[p] === 1 ? label : `${label}, ${num(n[p])} × ${m(fee)}`, fee * n[p]])];
+    return html`<table class="sum"><tbody>${all.map(([a, v]) => html`<tr><td>${a}</td><td>${m(v)}</td></tr>`)}<tr class="all"><td>${t("The whole team, {n} ordered", { n: num(x.qty) })}</td><td>${m(o.total)}</td></tr></tbody></table>`;
+  }
   const q = x.in_it ? x.qty : x.qty + 1, mine = myQty(), rows = [[`${num(mine)} × ${m(o.unit)}`, o.unit * mine]];
   let rest = o.mine - o.unit * mine;
   for (const [label, fee, p] of o.fees) if (p !== "team") { const v = p === "unit" ? fee * mine : fee; rows.push([`${label} (${per()[p]})`, v]); rest -= v; }
@@ -65,7 +70,7 @@ function top() {
   if (["failed", "cancelled"].includes(x.state) || (["booked", "done"].includes(x.state) && !x.shop?.customers))
     return html`<section class="over">${film(x.theme)}<div><h2>${x.state === "failed" || x.state === "cancelled" ? t("This team has ended") : x.me ? t("You are not in this deal") : t("This team has made its deal")}</h2><p>${why()[x.why] || (x.me?.state === "out" ? t("You said no, did not answer, or the price went over what you agreed to.") : t("Start your own for the same thing."))}</p><a class="btn sun" href="#again/${x.id}">${t("Start it again")}</a></div></section>`;
   const share = Math.min(1, x.qty / x.goal), price = b ? m(b.mine) : t("No offer yet");
-  return html`${scene({ theme: x.theme, people: x.people, goal: x.goal, share, price, small: b ? (myQty() > 1 ? t("you pay now for {n}", { n: myQty() }) : x.in_it ? t("you pay now, all in") : t("you would pay now, all in")) : t("shops can offer") })}
+  return html`${scene({ theme: x.theme, people: x.people, goal: x.goal, share, price, small: b ? (myQty() > 1 ? t("you pay now for {n}", { n: myQty() }) : x.in_it ? t("you pay now, all in") : selling() ? t("one costs now, all in") : t("you would pay now, all in")) : t("shops can offer") })}
     <div class="pad countline"><p class="count"><b class="num">${num(x.qty)}</b><span>${x.qty !== x.people ? t("of {goal} wanted, by {n} people", { goal: num(x.goal), n: num(x.people) }) : t("of {goal} people", { goal: num(x.goal) })}</span></p>
     <p class="time">${icon.clock}<span>${open ? t("{time} left", { time: left(x.ends_at - nowSec()) }) : t("Answer within {time}", { time: left(x.decide_until - nowSec()) })}</span></p>
     ${x.next && open ? html`<p class="nextstep">${tn(x.next.more, "1 more and one costs {price}", "{n} more and one costs {price}", { price: m(x.next.unit) })}</p>` : ""}</div>`;

@@ -3,7 +3,6 @@ import { fail, get } from "../api.js";
 import { fair, online } from "../fair.js";
 import { lang, nameOf, num, t, tn } from "../i18n.js";
 import { cheapest, latin, money, parseMoney, quote, split } from "../money.js";
-import { film } from "../scene.js";
 import { sizeText, shareText } from "../share.js";
 import { cur, needPlace, S } from "../state.js";
 import { $, busy, chips, head, html, icon, raw } from "../ui.js";

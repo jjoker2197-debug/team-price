@@ -10,6 +10,11 @@ from .places import box, distance_km
 from .service import Refused, Service, _hash, _offer
 
 
+def _each(total: int, qty: int) -> int:
+    """What one costs when everything is shared. Rounded up, so that nobody ever pays more than what is shown."""
+    return -(-total // qty)
+
+
 class Views:
     def __init__(self, service: Service):
         self.s, self.db, self.needs = service, service.db, service.needs
@@ -18,17 +23,20 @@ class Views:
     def _brief(self, t: Tx, team: dict, here: dict | None = None) -> dict:
         tid = team["id"]
         if team["state"] in ("booked", "done") and team["winner"]:  # the deal is made: those who are booked, with the shop that won
-            r = t.one("SELECT COALESCE(SUM(qty), 0) AS q, COUNT(*) AS n FROM members WHERE team_id = ? AND state = 'booked'", tid)
-            qty, people = int(r["q"]), int(r["n"])
+            # The price was fixed for everybody who said yes, also when one of them cancels later.
+            r = t.one("SELECT COALESCE(SUM(qty), 0) AS q, COUNT(*) AS n, COALESCE(SUM(CASE WHEN state = 'booked' THEN 1 ELSE 0 END), 0) AS b "
+                      "FROM members WHERE team_id = ? AND state IN ('booked', 'gave_up')", tid)
+            qty, people, booked = int(r["q"]), int(r["n"]), int(r["b"])
             offers = [_offer(o) for o in t.all("SELECT * FROM offers WHERE id = ?", team["winner"])]
         else:
             qty, people = self.s._size(t, tid)
+            booked = people
             offers = [_offer(o) for o in self.s._offers(t, tid)]
         best = deal.rank(offers, qty, people)[0] if offers and people else None
         thing = self.needs.thing(team["item_code"])
         out = {k: team[k] for k in ("id", "title", "details", "theme", "kind", "unit", "size", "currency", "place", "goal", "state", "ends_at", "decide_until", "private", "version")}
-        out |= {"code": team["item_code"], "names": thing.names if thing else {}, "qty": qty, "people": people, "offers": len(offers),
-                "one": deal.total(best, qty, people) // qty if best else None,  # what one costs now, every fee shared in
+        out |= {"code": team["item_code"], "names": thing.names if thing else {}, "qty": qty, "people": booked, "offers": len(offers),
+                "one": _each(deal.total(best, qty, people), qty) if best else None,  # what one costs now, every fee shared in
                 "alone": min((deal.alone(o, 1) for o in offers), default=None)}
         if here:
             out["km"] = round(distance_km(here["lat"], here["lon"], team["lat"], team["lon"]), 1)
@@ -121,7 +129,7 @@ class Views:
             out |= {"now": s.now(), "code": team["item_code"], "names": thing.names if thing else {}, "sizes": thing.sizes if thing else [], "private": bool(team["private"]),
                     "qty": qty, "people": people, "started_by_me": team["owner"] == pid, "in_it": in_it, "sees_names": in_it,
                     "usual": vars(usual) if usual else None}
-            out["offers"], out["best"] = self._offers(t, team, rows, parts, pid, in_it, my_qty), None
+            out["offers"], out["best"] = self._offers(t, team, rows, parts, pid, in_it, my_qty, bool(own) and own["state"] != "withdrawn"), None
             open_rows = [o for o in out["offers"] if o["state"] in ("open", "won")]
             if team["winner"]:
                 out["best"] = team["winner"]
@@ -145,7 +153,7 @@ class Views:
                 out["shop"] = self._shop_side(t, team, shop, own, rows, qty, people, pid, in_it)
             return out
 
-    def _offers(self, t: Tx, team: dict, rows: list[dict], parts: list, pid, in_it: bool, my_qty: int) -> list[dict]:
+    def _offers(self, t: Tx, team: dict, rows: list[dict], parts: list, pid, in_it: bool, my_qty: int, sells: bool) -> list[dict]:
         qty, people = sum(p.qty for p in parts), len(parts)
         votes = {r["vote"]: r["n"] for r in t.all("SELECT vote, COUNT(*) AS n FROM members WHERE team_id = ? AND state = 'in' AND vote IS NOT NULL GROUP BY vote", team["id"])}
         order = [o.id for o in deal.rank([_offer(r) for r in rows], qty, people)]
@@ -154,12 +162,14 @@ class Views:
             o = _offer(r)
             shop = t.one("SELECT * FROM shops WHERE id = ?", r["shop_id"])
             # Not in the team yet: show the price with this person added, which is what they would get.
-            with_me = parts if in_it else [*parts, deal.Part(pid or "?", my_qty)]
+            # A shop that offers here cannot join: it sees the team as it is, and what one costs now.
+            as_is = in_it or (sells and bool(parts))
+            with_me = parts if as_is else [*parts, deal.Part(pid or "?", my_qty)]
             q = deal.quote(o, with_me)
             who = pid if in_it and pid in q.each else (pid or "?")
             out.append({"id": r["id"], "shop": self.s._shop_view(t, shop), "state": r["state"], "tiers": [[n, p - o.cut] for n, p in o.tiers], "fees": [list(f) for f in o.fees],
                         "includes": r["includes"], "slots": json.loads(r["slots"]), "pay_when": r["pay_when"], "min_qty": o.min_qty, "max_qty": o.max_qty,
-                        "unit": q.unit, "mine": q.each.get(who), "total": q.total, "alone": deal.alone(_first(r, o), my_qty), "fits": o.min_qty <= q.qty and (o.max_qty is None or q.qty <= o.max_qty),
+                        "unit": q.unit, "mine": q.each.get(who) if in_it or not as_is else _each(q.total, q.qty), "total": q.total, "alone": deal.alone(_first(r, o), my_qty), "fits": o.min_qty <= q.qty and (o.max_qty is None or q.qty <= o.max_qty),
                         "votes": votes.get(r["id"], 0), "lowered": r["cut"], "at": r["created_at"], "auto": bool(r["auto"])})
         return out
 
@@ -223,7 +233,7 @@ class Views:
         still = [_offer(r) for r in rows if r["state"] in ("open", "won")]
         if still and people:
             best = deal.rank(still, qty, people)[0]
-            out["to_beat"] = {"total": deal.total(best, qty, people), "one": deal.total(best, qty, people) // qty, "mine": bool(own) and best.id == own["id"]}
+            out["to_beat"] = {"total": deal.total(best, qty, people), "one": _each(deal.total(best, qty, people), qty), "mine": bool(own) and best.id == own["id"]}
         if own and own["state"] != "withdrawn":
             o = _offer(own)
             ranked = [x.id for x in deal.rank(still, qty, people)]
