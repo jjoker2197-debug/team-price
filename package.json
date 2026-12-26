@@ -1,0 +1,7 @@
+{
+  "name": "teamprice-lint",
+  "private": true,
+  "type": "module",
+  "scripts": { "lint": "eslint web/js web/sw.js tools" },
+  "devDependencies": { "eslint": "9.39.5", "globals": "17.15.1" }
+}

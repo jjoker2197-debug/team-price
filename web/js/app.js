@@ -2,6 +2,7 @@
 import { get, link, loadConfig, signedIn, store, tidy } from "./api.js";
 import { ago, t, useLang } from "./i18n.js";
 import { S, setMe } from "./state.js";
+import { tellPhone } from "./speech.js";
 import { $, html, icon, patch, sheet, toast } from "./ui.js";
 import { home, list, nearby } from "./screens/home.js";
 import { ask } from "./screens/ask.js";
@@ -28,7 +29,14 @@ function draw() {
   patch($("#view"), screen.render());
   patch($("#nav"), html`<a class="logo" href="#">Team Price</a>${NAV().map(([to, k, label, pic]) => html`<a href="#${to}" ${screen.nav === k ? html`aria-current="page"` : ""}>${pic}<span>${label}</span></a>`)}`);
 }
-S.draw = () => screen && draw();
+S.draw = () => { if (screen) { draw(); bars(); } };
+/** In the Android app the clock and the battery stand on the page: dark signs on light screens, white ones on dark. */
+let told = null;
+function bars() {
+  const look = store.get("look"), dark = look === "dark" || (look !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+  const light = !dark && !$("#view .hero") && $("#old").hidden && $("#test").hidden;
+  if (light !== told) tellPhone({ do: "bars", light: (told = light) });
+}
 
 async function go() {
   sheet.close();

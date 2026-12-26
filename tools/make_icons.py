@@ -52,6 +52,13 @@ def main():
     white = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="3"/><path d="M12 8.8v6M9 12l3 3 3-3M7 2v4M17 2v4"/></svg>'
     png(white, 96, 96).save(out / "badge-96.png", optimize=True)  # the small sign in the phone's top line
 
+    # Android cuts the middle two thirds out of these two layers and moves them a little against each other.
+    res = WEB.parent / "android" / "app" / "src" / "main" / "res" / "drawable-nodpi"
+    res.mkdir(parents=True, exist_ok=True)
+    box = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">{}</svg>'
+    png(box.format(rays(512, 512, 256, 219, "#d3125c", "#e02f73")), 432, 432).save(res / "ic_launcher_background.webp", quality=90)
+    png(box.format(board(.5)), 432, 432).save(res / "ic_launcher_foreground.webp", quality=90)
+
     with tempfile.TemporaryDirectory() as d:
         font = TTFont(WEB / "fonts" / "baloo2-700_800-latin.woff2")
         font.flavor = None

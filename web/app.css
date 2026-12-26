@@ -37,7 +37,7 @@ svg{display:block;flex:none}img,video{display:block}
 #nav .logo{display:none}
 #nav a{display:grid;justify-items:center;align-content:center;gap:1px;font-size:13.5px;font-weight:500;color:var(--quiet);text-decoration:none;text-align:center;line-height:1.15}
 #nav a[aria-current]{color:var(--link);font-weight:700}
-#test,#old{background:var(--dark);color:#fff;padding:6px 16px;font-size:14.5px;text-align:center}#old button{min-height:44px;padding:0 8px;color:var(--sun);font-weight:700;text-decoration:underline}
+#test,#old{background:var(--dark);color:#fff;padding:6px 16px;font-size:14.5px;text-align:center}#test,#old{padding-top:calc(6px + var(--safe-t))}#old:not([hidden])~#test{padding-top:6px}#old:not([hidden])~main,#test:not([hidden])~main{--safe-t:0px}#old button{min-height:44px;padding:0 8px;color:var(--sun);font-weight:700;text-decoration:underline}
 
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:10px 18px;border-radius:16px;background:var(--pink);color:#fff;font-weight:700;font-size:18px;line-height:1.2;text-align:center;text-decoration:none}
 .btn:active{transform:translateY(2px)}.btn:disabled{opacity:.55;cursor:default}

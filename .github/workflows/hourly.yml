@@ -1,0 +1,17 @@
+# Wakes the sleeping free server once an hour, so that "2 hours left" messages, bookings and reminders are sent on time.
+# GitHub switches this off after 60 days without a change in the repository; press "Enable" in the Actions tab then.
+name: Hourly
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: curl --fail --silent --show-error --retry 4 --retry-delay 20 --max-time 90 -X POST https://teamprice-api.onrender.com/v1/tick

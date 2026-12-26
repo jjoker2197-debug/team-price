@@ -11,6 +11,8 @@ let note = null;  // are messages on for this phone?
 const canPush = () => inApp() || ("PushManager" in window && "Notification" in window && !!S.start?.push_key);
 const b64 = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((s.length + 3) % 4)), (c) => c.charCodeAt(0));
 
+// The Android app answers whether the phone allows messages.
+addEventListener("phone", ({ detail: m }) => { if (m.type !== "notes") return; note = m.on; store.set("notes", m.on || null); S.draw(); if (!m.on) toast(t("This phone blocks messages from Team Price. Allow them in the phone's settings."), true); });
 export async function notifyState() {
   if (inApp()) { note = store.get("notes") === true; return; }
   if (!("serviceWorker" in navigator) || !("PushManager" in window)) return;

@@ -376,3 +376,14 @@ def test_nothing_private_in_addresses(world):
         assert w.http.post(path, headers=head, json={}).status_code == 422, path
     w.call("POST", f"/v1/teams/{tid}/say", a, json={"text": "Is Sunday ok?"})
     assert w.team(a, tid)["messages"][-1]["body"] == "Is Sunday ok?"
+
+
+def test_guessing_codes_is_stopped(world):
+    """Eleven tries for a recovery code from one address, each with another made-up x-forwarded-for."""
+    from fastapi.testclient import TestClient
+
+    from teamprice.api import create_app
+    with TestClient(create_app(db=world.app.state.db, needs=world.app.state.views.needs, clock=world.clock)) as http:
+        seen = [http.post("/v1/recover", json={"code": "aaaa-bbbb-cccc-dddd-eeee"}, headers={"cf-connecting-ip": "203.0.113.9", "x-forwarded-for": f"10.0.0.{i}"}).status_code for i in range(12)]
+        assert seen[:10] == [404] * 10 and seen[10:] == [429] * 2, seen
+        assert http.post("/v1/recover", json={"code": "aaaa-bbbb-cccc-dddd-eeee"}, headers={"cf-connecting-ip": "203.0.113.10"}).status_code == 404

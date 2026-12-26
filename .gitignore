@@ -9,3 +9,10 @@ build/
 local.properties
 *.jks
 media-src/
+node_modules/
+out/
+package-lock.json
+local.properties
+android/.kotlin/
+*.keystore
+*.apk

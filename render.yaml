@@ -1,0 +1,26 @@
+# Render Blueprint: the server of Team Price on Render's free plan (https://render.com/docs/blueprint-spec).
+# Free servers sleep after about 15 minutes without visits and take up to a minute to wake.
+# Settings the owner adds in the Render dashboard (Environment), never in this file:
+#   DATABASE_URL  a free PostgreSQL that stays (neon.tech). Without it teams are lost at every restart, and the app says "Test version".
+#   ADMIN_KEY     made by Render itself on the first start; look it up there to open the reports page (#admin)
+services:
+  - type: web
+    name: teamprice-api
+    runtime: python
+    plan: free                    # never leave this out: the default is a paid size
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn teamprice.api:app --host 0.0.0.0 --port $PORT --no-access-log   # what people ask for is nobody's business, also not a log file's
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: TEAMPRICE_DB
+        value: /tmp/teamprice.db
+      - key: PRICEFAIR_API
+        value: https://pricefair-api.onrender.com
+      - key: ADMIN_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false

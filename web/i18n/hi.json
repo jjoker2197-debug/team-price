@@ -795,5 +795,6 @@
 "agreed for one, all in": "एक का तय दाम, सब मिलाकर",
 "No answer from the server. Last answer: {time}.": "सर्वर से जवाब नहीं मिला। पिछला जवाब: {time}।",
 "No shop has offered yet. If a shop near you uses Team Price, it gets a message. You can also ask real shops around you: it takes one tap each.": "अभी किसी दुकान ने दाम नहीं दिया। अगर आपके पास की कोई दुकान Team Price चलाती है, तो उसे संदेश जाता है। आप आसपास की असली दुकानों से भी पूछ सकते हैं: हर एक के लिए बस एक टैप।",
-"{n} pieces": "{n} पीस"
+"{n} pieces": "{n} पीस",
+"This phone blocks messages from Team Price. Allow them in the phone's settings.": "इस फोन ने Team Price के संदेश रोक रखे हैं। फोन की सेटिंग में इन्हें चालू करें।"
 }

@@ -177,8 +177,10 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return JSONResponse({"error": e.code, **e.more}, status_code=e.status)
 
     def address(request: Request) -> str:
-        """The visitor's address behind Render's proxy: the last one it added, which a visitor cannot make up."""
-        return (request.headers.get("x-forwarded-for") or (request.client.host if request.client else "")).split(",")[0].strip()
+        """The visitor's address. Render's doorkeeper (Cloudflare) writes it into cf-connecting-ip itself; the first part of
+        x-forwarded-for can be made up by the visitor, so it only counts when there is nothing better."""
+        h = request.headers
+        return (h.get("cf-connecting-ip") or h.get("x-forwarded-for") or (request.client.host if request.client else "")).split(",")[0].strip()
 
     def anybody(authorization: Annotated[str, Header()] = "") -> dict | None:
         token = authorization.removeprefix("Bearer ").strip()
