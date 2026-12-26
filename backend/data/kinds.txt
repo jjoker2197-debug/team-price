@@ -1,0 +1,79 @@
+# The short shop kinds of needs.txt -> codes of shop_kinds.csv (the world shop map). How OpenStreetMap marks them is in teamprice/shops.py.
+ac | hvac_service appliance_repair_service
+repair | appliance_repair_service electronics_repair_shop washer_and_dryer_repair_service
+heating | hvac_service fireplace_service water_heater_installation_repair chimney_service plumbing
+clean | home_cleaning cleaning_service carpet_cleaning window_washing janitorial_service pressure_washing
+pest | pest_control_service
+plumber | plumbing water_heater_installation_repair hydro_jetting
+electrician | electrician electrical_supply_store
+carpenter | carpenter furniture_repair handyman
+painter | painting paint_store
+garden | gardener lawn_service tree_service landscaping nursery_and_gardening_store
+nursery | nursery_and_gardening_store florist
+mover | mover packing_service
+locksmith | key_and_locksmith
+hardware | hardware_store building_supply_store do_it_yourself_store hardware_home_and_garden_store
+security | security_systems home_security electronics_store
+roof | roofing ceiling_and_roofing_repair_and_service waterproofing
+laundry | laundromat dry_cleaning laundry_service
+tailor | tailor sewing_and_alterations
+homegoods | home_goods_store linen_store window_treatment_store bedding_and_bath_store kitchen_supply_store
+solar | solar_installation solar_panel_cleaning
+builder | building_contractor contractor masonry_contractor altering_and_remodeling_contractor
+carwash | car_wash auto_detailing
+garage | automotive_repair automotive_service
+motorcycle | motorcycle_repair motorcycle_service motorcycle_dealer
+bicycle | bike_store bike_repair_maintenance
+tyre | tire_shop tire_dealer_and_repair wheel_and_rim_repair
+driving | driving_school
+taxi | taxi_service car_rental_service taxi_or_ride_share_service limo_service
+grocer | grocery_store convenience_store superstore wholesale_grocer indian_grocery_store rice_store warehouse_club_store
+mill | grocery_store rice_store
+dairy | dairy_store cheese_shop
+veg | produce_store farmers_market market
+meat | butcher_shop
+fish | fishmonger seafood_market
+water | water_delivery water_store
+restaurant | restaurant caterer indian_restaurant fast_food_restaurant
+pizza | pizza_restaurant pizza_delivery_service
+bakery | bakery patisserie_cake_shop custom_cakes_shop
+sweets | indian_sweets_shop candy_store dessert_shop
+baby | baby_gear_and_nursery_store pharmacy
+gas | propane_supplier gas_station natural_gas_utility_provider
+fuel | gas_station propane_supplier
+wood | firewood lumber_store
+energy | electric_utility_provider energy_company
+electronics | electronics_store appliance_store
+hire | machine_and_tool_rental party_equipment_rental rental_service
+internet | internet_service_provider telecommunications_company
+phone | mobile_phone_store mobile_phone_repair
+computer | computer_store it_service_and_computer_repair
+furniture | furniture_store
+bed | mattress_store furniture_store
+building | building_supply_store hardware_store lumber_store
+tiles | tile_store flooring_store
+paint | paint_store hardware_store
+books | bookstore academic_bookstore cards_and_stationery_store office_supply_store
+clothes | clothing_store womens_clothing_store mens_clothing_store saree_shop fabric_store
+shoes | shoe_store
+tuition | tutoring_service private_tutor language_school test_preparation
+dance | dance_studio music_school
+toys | toy_store toys_and_games_store
+photo | photography_service event_photography_service session_photography_service videographer
+caterer | caterer restaurant
+party | party_and_event_planning wedding_planning party_supply_store florist party_equipment_rental
+beauty | beauty_salon makeup_artist mehndi_henna skin_care_and_makeup
+hair | hair_salon barber
+gym | gym yoga_studio fitness_trainer
+swim | swimming_pool swimming_instructor
+optician | eyewear_store optometry vision_or_eye_care_clinic
+lab | laboratory_testing diagnostics_imaging_or_lab_service laboratory
+dentist | general_dentistry cosmetic_dentistry
+printing | printing_service commercial_printer
+travel | travel_agent tour_operator bus_rental
+pet | pet_store pet_groomer
+vet | veterinarian animal_hospital
+farm | agricultural_seed_store farming_equipment_and_supply_store livestock_feed_and_supply_store farming_equipment_store
+accountant | accountant tax_service bookkeeper
+web | web_designer software_development marketing_agency advertising_agency
+insurance | insurance_agency

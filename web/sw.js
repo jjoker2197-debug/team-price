@@ -1,16 +1,16 @@
 /* Keeps the app's own files on the phone, so it opens fast and without internet, and shows messages while the app is closed.
  * Prices, teams and offers always come fresh from the server: an old price is never shown as a new one. */
 importScripts("js/news.js");
-const SHELL_CACHE = "teamprice-shell-1", MEDIA = "teamprice-media-1";
-const SHELL = ["./", "index.html", "app.css", "manifest.webmanifest", "config.json", "data/things.json", "i18n/hi.json", "icons/icon-192.png",
-  "js/news.js", "js/app.js", "js/api.js", "js/fair.js", "js/i18n.js", "js/money.js", "js/qr.js", "js/scene.js", "js/share.js", "js/speech.js", "js/state.js", "js/ui.js",
-  "js/screens/ask.js", "js/screens/home.js", "js/screens/me.js", "js/screens/mine.js", "js/screens/shop.js", "js/screens/team.js", "js/screens/tools.js",
-  "fonts/baloo2-700_800-latin.woff2", "fonts/mukta-400-latin.woff2", "fonts/mukta-500-latin.woff2", "fonts/mukta-700-latin.woff2",
-  "media/hero.webp", "media/any.webp", "media/c/any.webp", "media/c/appliance.webp", "media/c/grocery.webp", "media/c/bike.webp", "media/c/fuel.webp"];
+const SHELL_CACHE = "teamprice-shell-2", MEDIA = "teamprice-media-2";
+const SHELL = ["./", "index.html", "app.css", "manifest.webmanifest", "config.json", "data/things.json", "data/needs.json", "data/kinds.json", "places/world.json", "i18n/languages.json",
+  "icons/icon-192.png", "js/api.js", "js/app.js", "js/fair.js", "js/i18n.js", "js/money.js", "js/needs.js", "js/news.js", "js/qr.js", "js/research.js", "js/scene.js", "js/screens/ask.js",
+  "js/screens/guide.js", "js/screens/home.js", "js/screens/item.js", "js/screens/language.js", "js/screens/me.js", "js/screens/mine.js", "js/screens/shop.js", "js/screens/stores.js",
+  "js/screens/team.js", "js/screens/tools.js", "js/share.js", "js/shops-worker.js", "js/shops.js", "js/speech.js", "js/state.js", "js/ui.js", "js/world.js", "fonts/anek-latin.woff2",
+  "media/hero.webp", "media/grocery.webp", "media/any.webp"];
 
 self.addEventListener("install", (e) => e.waitUntil(caches.open(SHELL_CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(
-  caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith("teamprice-") && k !== SHELL_CACHE && k !== MEDIA).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
+  caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith("teamprice-") && k !== SHELL_CACHE && k !== MEDIA && !k.startsWith("teamprice-shops")).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 
 const keep = (cache, request, answer) => { if (answer.ok && answer.status === 200) { const copy = answer.clone(); caches.open(cache).then((c) => c.put(request, copy)); } return answer; };
 self.addEventListener("fetch", (e) => {
@@ -20,6 +20,8 @@ self.addEventListener("fetch", (e) => {
     e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((had) => had || fetch(e.request).then((r) => keep(MEDIA, e.request, r))));
     return;
   }
+  // Places and collected prices are the same for months: the kept file is good enough.
+  if (/\/(places|prices)\//.test(url.pathname)) return e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((had) => had || fetch(e.request).then((r) => keep(MEDIA, e.request, r))));
   // The newest files first; the kept ones when there is no internet or it takes longer than four seconds.
   const fresh = fetch(e.request).then((r) => keep(SHELL_CACHE, e.request, r)), had = () => caches.match(e.request, { ignoreSearch: true }).then((r) => r || (e.request.mode === "navigate" ? caches.match("index.html") : undefined));
   e.respondWith(Promise.race([fresh, new Promise((done) => setTimeout(done, 4000))]).catch(() => null).then((r) => r || had()).then((r) => r || fresh));
@@ -27,8 +29,8 @@ self.addEventListener("fetch", (e) => {
 
 self.addEventListener("push", (e) => e.waitUntil(show(e.data ? e.data.json() : {})));
 async function show(n) {
-  const [say] = self.TP_NEWS[n.kind] || [""], hi = n.lang === "hi";
-  const words = hi && say ? await fetch("i18n/hi.json").catch(() => caches.match("i18n/hi.json")).then((r) => r.json()).catch(() => ({})) : {};
+  const [say] = self.TP_NEWS[n.kind] || [""], file = /^[a-z]{2,3}$/.test(n.lang) && n.lang !== "en" ? `i18n/${n.lang}.json` : "";
+  const words = file && say ? await fetch(file).catch(() => caches.match(file)).then((r) => r.json()).catch(() => ({})) : {};
   const money = (v) => (v == null || !n.currency ? "" : new Intl.NumberFormat(n.currency === "INR" ? "en-IN" : n.lang || "en", { style: "currency", currency: n.currency, currencyDisplay: "narrowSymbol", numberingSystem: "latn",
     minimumFractionDigits: v % 10 ** n.exp ? n.exp : 0, maximumFractionDigits: n.exp }).format(v / 10 ** n.exp));
   const all = { ...n, pay: money(n.pay), total: money(n.total) };

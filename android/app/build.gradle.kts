@@ -55,7 +55,7 @@ android {
 }
 
 val copyWeb by tasks.registering(Sync::class) {
-    from(rootProject.file("../web")) { exclude("sw.js", "manifest.webmanifest", "icons/icon-512.png", "icons/mask-*.png", "media/share.jpg") }
+    from(rootProject.file("../web")) { exclude("sw.js", "manifest.webmanifest", "icons/icon-512.png", "icons/mask-*.png", "media/share.jpg", "places/**", "prices/**") }
     into(layout.buildDirectory.dir("webAssets/web"))
 }
 tasks.named("preBuild") { dependsOn(copyWeb) }

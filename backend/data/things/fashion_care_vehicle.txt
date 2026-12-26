@@ -1,0 +1,2315 @@
+# Clothes, shoes, bags, jewellery, beauty, health goods, baby, pets, cars, two wheelers. Written by hand for this app.
+# Prices: usual range in India in rupees, late 2026, for one unit. "-" where no honest range is known.
+
+## Men's everyday clothes | fashion | goods | piece | 1,2,3 | mens_clothing_store;clothing_store;department_store | clothes
+T-shirt; tee; tshirt; टी शर्ट; camiseta | 200 | 800 |
+Polo shirt; collar t-shirt; polo t-shirt | 350 | 1300 |
+Men's shirt; casual shirt; शर्ट; camisa | 450 | 1800 |
+Jeans; denim pants; blue jeans; जींस | 600 | 2500 |
+Chinos; cotton trousers; khaki pants | 700 | 2200 |
+Cargo pants; cargo trousers; six pocket pants | 600 | 2000 |
+Men's shorts; half pants; bermuda; निक्कर | 250 | 1000 |
+Men's linen shirt; linen shirt | 1000 | 3500 |
+Flannel shirt; checked shirt; check shirt | 500 | 1800 |
+Hawaiian shirt; aloha shirt; beach shirt | 400 | 1500 |
+Denim jacket; jean jacket | 1000 | 3500 |
+Bomber jacket | 1000 | 4000 |
+Leather jacket; चमड़े की जैकेट | 3500 | 12000 |
+Sleeveless t-shirt; muscle tee; sando t-shirt | 180 | 600 |
+Henley shirt; button neck t-shirt | 300 | 1100 |
+
+## Men's formal clothes | fashion | goods | piece | 1,2 | formal_wear_store;mens_clothing_store;tailor;department_store | clothes
+Men's suit; two piece suit; coat pant; कोट पैंट | 4000 | 18000 |
+Blazer; sports coat; suit jacket | 1800 | 8000 |
+Tuxedo; dinner jacket suit; dinner suit | 6000 | 25000 |
+Waistcoat; suit vest; half jacket; वेस्टकोट | 700 | 3000 |
+Formal shirt; dress shirt; office shirt | 600 | 2200 |
+Formal trousers; dress pants; office pants; पैंट | 700 | 2500 |
+Necktie; tie; टाई | 200 | 1200 |
+Bow tie | 150 | 800 |
+Cummerbund; tuxedo waist sash | 400 | 1500 |
+Suspenders; braces for trousers; गैलिस | 250 | 1000 |
+Safari suit; सफारी सूट | 1800 | 5000 | IN,PK,KE,TZ
+Tailcoat; tails suit | - | - | GB,US,DE,FR
+
+## Women's everyday clothes | fashion | goods | piece | 1,2,3 | womens_clothing_store;clothing_store;department_store | clothes
+Women's top; ladies top; टॉप | 300 | 1200 |
+Women's shirt; ladies shirt | 400 | 1500 |
+Blouse; formal blouse; office blouse | 400 | 1600 |
+Tunic; long top | 400 | 1500 |
+Tank top; camisole top; spaghetti top | 180 | 700 |
+Crop top | 250 | 900 |
+Women's jeans; ladies jeans | 600 | 2500 |
+Leggings; लेगिंग | 200 | 700 |
+Jeggings; denim leggings | 350 | 1100 |
+Palazzo pants; palazzo; wide leg pants; प्लाजो | 300 | 1000 |
+Women's trousers; ladies pants | 500 | 1800 |
+Culottes | 400 | 1400 |
+Capri pants; three quarter pants; capris | 250 | 900 |
+Jumpsuit; one piece jumpsuit | 700 | 2800 |
+Romper; playsuit | 500 | 2000 |
+Shrug; bolero jacket | 250 | 1000 |
+Women's blazer; ladies blazer | 1200 | 5000 |
+Women's shorts; ladies shorts | 300 | 1100 |
+Co-ord set; matching top and bottom set; two piece set | 700 | 3000 |
+Housecoat; house dress; duster dress | 350 | 1200 |
+
+## Dresses and skirts | fashion | goods | piece | 1,2 | womens_clothing_store;fashion_boutique;clothing_store;department_store | clothes
+Casual dress; one piece dress; ladies dress; ड्रेस; vestido | 600 | 2500 |
+Maxi dress; long dress | 700 | 3000 |
+Summer dress; sundress | 600 | 2200 |
+Shirtdress; button down dress | 700 | 2500 |
+Evening gown; ball gown; party gown; गाउन | 2000 | 12000 |
+Cocktail dress; party dress | 1200 | 6000 |
+Bridesmaid dress | 2000 | 9000 |
+Prom dress | - | - | US,CA,GB,AU
+Quinceanera dress; vestido de quinceañera; fifteenth birthday gown | - | - | MX,US,CU,CO,PE
+White wedding dress; bridal gown; christian wedding gown; vestido de novia | 12000 | 60000 |
+Mini skirt; short skirt | 350 | 1200 |
+Long skirt; maxi skirt; लंबी स्कर्ट | 450 | 1800 |
+Pencil skirt; office skirt | 450 | 1600 |
+Denim skirt | 500 | 1600 |
+Pleated skirt | 450 | 1800 |
+
+## Boys' and girls' clothes | fashion | goods | piece | 1,2,3 | childrens_clothing_store;clothing_store;department_store | clothes
+Kids t-shirt; children t-shirt; बच्चों की टी शर्ट | 150 | 500 |
+Boys shirt; kids shirt | 250 | 900 |
+Boys shorts; kids shorts; kids half pant | 150 | 600 |
+Kids jeans; children jeans | 350 | 1200 |
+Kids track pants; children joggers | 200 | 800 |
+Girls frock; girls dress; फ्रॉक; baby frock | 300 | 1500 |
+Girls party gown; princess dress | 700 | 3500 |
+Girls skirt | 200 | 900 |
+Girls leggings; kids leggings | 130 | 450 |
+Dungarees; kids overalls; dangri; डंगरी | 400 | 1400 |
+Kids sweater; children cardigan; बच्चों का स्वेटर | 300 | 1200 |
+Kids jacket; children jacket | 600 | 2500 |
+Kids hoodie; children sweatshirt | 350 | 1200 |
+Boys suit; kids coat pant | 1000 | 4000 |
+Kids kurta pyjama; boys kurta pajama; बच्चों का कुर्ता | 400 | 1800 | IN,PK,BD,NP
+Kids lehenga; girls lehenga choli; बच्ची का लहंगा | 600 | 3000 | IN,PK,BD,NP
+Pavadai; pattu pavadai; langa; girls silk skirt set; பட்டு பாவாடை | 600 | 3000 | IN,LK,MY,SG
+Communion dress; first communion dress; vestido de comunión | - | - | ES,IT,PH,MX,PL,BR,CO
+
+## Baby clothes | fashion | goods | piece | 1,3,5 | baby_gear_and_nursery_store;childrens_clothing_store;department_store | clothes
+Baby bodysuit; baby onesie; baby vest | 150 | 500 |
+Baby jhabla; jhabla; झबला; newborn cotton top | 80 | 250 | IN,BD,NP
+Baby romper; baby sleepsuit; footed sleepsuit | 250 | 900 |
+Baby cap; newborn cap; baby bonnet; बेबी कैप | 60 | 250 |
+Baby bib; drool bib; bib | 60 | 250 |
+Swaddle cloth; muslin swaddle; baby wrap | 200 | 700 |
+Baby sleeping bag; baby sleep sack; wearable blanket | 600 | 2500 |
+Baby sweater; newborn sweater | 250 | 900 |
+Snowsuit for babies; baby snowsuit; pram suit | - | - | CA,US,SE,NO,FI,RU,DE
+Christening gown; baptism dress; baptism outfit | 800 | 4000 |
+Baby blanket; receiving blanket; बेबी कंबल | 300 | 1200 |
+
+## Small baby wear in pairs | fashion | goods | pair | 1,3,6 | baby_gear_and_nursery_store;childrens_clothing_store | clothes
+Baby mittens; newborn mittens; anti scratch mittens | 40 | 150 |
+Baby booties; baby socks; बेबी मोजे | 50 | 250 |
+Baby shoes; soft sole shoes; pre walker shoes | 250 | 900 |
+Children's tights; girls tights | 150 | 500 |
+
+## Women's clothes of South Asia | fashion | goods | piece | 1,2 | saree_shop;traditional_clothing;womens_clothing_store;bazaar | clothes
+Saree; sari; साड़ी; শাড়ি; புடவை | 400 | 5000 | IN,BD,LK,NP
+Cotton saree; सूती साड़ी; cotton sari | 400 | 2000 | IN,BD,LK,NP
+Silk saree; silk sari; रेशमी साड़ी; पट्टू साड़ी | 2500 | 15000 | IN,BD,LK,NP
+Banarasi saree; बनारसी साड़ी | 3000 | 25000 | IN,BD,NP
+Kanjivaram saree; kanchipuram silk; காஞ்சிபுரம் பட்டு | 6000 | 40000 | IN,LK,SG,MY
+Chiffon saree; शिफॉन साड़ी | 500 | 2500 | IN,BD,NP,PK
+Georgette saree; जॉर्जेट साड़ी | 500 | 2800 | IN,BD,NP,PK
+Chanderi saree; चंदेरी साड़ी | 1500 | 8000 | IN
+Bandhani saree; bandhej saree; बांधनी साड़ी | 800 | 6000 | IN
+Jamdani saree; jamdani sari; জামদানি শাড়ি | 2500 | 20000 | BD,IN
+Tant saree; bengal cotton saree; তাঁতের শাড়ি | 600 | 2500 | IN,BD
+Paithani saree; पैठणी साड़ी; पैठणी | 4000 | 35000 | IN
+Patola saree; पटोला साड़ी | 5000 | 50000 | IN
+Kasavu saree; kerala set saree; കസവ് സാരി | 800 | 4000 | IN
+Nauvari saree; nine yard saree; नऊवारी साडी | 900 | 5000 | IN
+Bridal lehenga; wedding lehenga; dulhan ka lehenga; दुल्हन का लहंगा | 10000 | 70000 | IN,PK,BD,NP
+Lehenga choli; ghagra choli; chaniya choli; लहंगा चोली; घाघरा चोली | 1500 | 10000 | IN,PK,BD,NP
+Kurti; ladies kurta; women's kurta; कुर्ती | 300 | 1500 | IN,PK,BD,NP
+Salwar kameez; salwar suit; punjabi suit; सलवार सूट; shalwar qameez | 700 | 4000 | IN,PK,BD,NP
+Anarkali suit; अनारकली सूट | 1000 | 6000 | IN,PK
+Sharara suit; sharara set; शरारा | 1200 | 7000 | IN,PK
+Gharara; gharara suit; ग़रारा | 1500 | 8000 | IN,PK
+Unstitched suit piece; dress material; suit ka kapda; ड्रेस मटेरियल | 400 | 2500 | IN,PK,BD
+Dupatta; chunni; दुपट्टा; चुन्नी; orna | 150 | 1000 | IN,PK,BD,NP
+Phulkari dupatta; फुलकारी दुपट्टा; ਫੁਲਕਾਰੀ | 500 | 3000 | IN,PK
+Ready-made saree blouse; saree blouse; choli; ब्लाउज | 300 | 1500 | IN,LK,BD,NP
+Petticoat; saree petticoat; saya; पेटीकोट | 150 | 450 | IN,BD,LK,NP
+Saree shapewear; saree shaper | 300 | 1000 | IN
+Mekhela chador; mekhela sador; মেখেলা চাদৰ | 1200 | 10000 | IN
+Half saree; langa voni; dhavani; தாவணி | 1200 | 7000 | IN
+Kandyan saree; osariya; ඔසරිය | - | - | LK
+Gunyo cholo; गुन्यू चोलो | - | - | NP
+Saree fall; साड़ी फॉल | 20 | 60 | IN,BD,NP
+
+## Men's clothes of South Asia | fashion | goods | piece | 1,2 | traditional_clothing;mens_clothing_store;bazaar | clothes
+Men's kurta; kurta; कुर्ता; panjabi | 400 | 2000 | IN,PK,BD,NP
+Kurta pyjama; kurta pajama set; कुर्ता पजामा | 700 | 3500 | IN,PK,BD,NP
+Pathani suit; pathani kurta; पठानी सूट | 900 | 3500 | IN,PK,AF
+Sherwani; शेरवानी; wedding sherwani | 4000 | 25000 | IN,PK,BD
+Nehru jacket; modi jacket; bandi; नेहरू जैकेट | 600 | 2500 | IN
+Bandhgala suit; jodhpuri suit; जोधपुरी सूट | 4000 | 18000 | IN
+Dhoti; veshti; mundu; धोती; வேட்டி | 250 | 1500 | IN,LK,NP,BD
+Lungi; sarong for men; लुंगी; லுங்கி; লুঙ্গি | 200 | 700 | IN,BD,LK,MM,PK
+Gamcha; gamosa; गमछा; গামছা | 60 | 300 | IN,BD
+Angavastram; uttariya; अंगवस्त्रम | 150 | 1200 | IN,LK
+Turban cloth; pagri; safa; पगड़ी; ਪੱਗ | 200 | 1200 | IN,PK
+Ready turban for groom; wedding safa; दूल्हे का साफा | 400 | 2500 | IN,PK,NP
+Shawl for men; mens shawl; pashmina for men; शॉल | 500 | 4000 | IN,PK,NP
+Daura suruwal; दौरा सुरुवाल | 2500 | 8000 | NP,IN
+Gho; bhutanese gho | - | - | BT
+Peshawari waistcoat; swati waistcoat; afghan waistcoat; واسکٹ | 900 | 3500 | PK,AF
+
+## Clothes of East Asia | fashion | goods | piece | 1 | traditional_clothing;custom_clothing_store;costume_store | clothes
+Kimono; 着物 | - | - | JP
+Yukata; summer kimono; 浴衣 | 1500 | 6000 | JP
+Haori; kimono jacket; 羽織 | - | - | JP
+Hakama; 袴 | - | - | JP
+Obi belt; obi; 帯 | - | - | JP
+Jinbei; 甚平 | - | - | JP
+Happi coat; festival coat; 法被 | - | - | JP
+Furisode; 振袖 | - | - | JP
+Hanbok; 한복; korean traditional dress | - | - | KR
+Cheongsam; qipao; 旗袍 | 1200 | 5000 | CN,HK,TW,SG,MY
+Hanfu; 汉服 | - | - | CN,TW,SG,MY
+Tang jacket; tang suit; 唐装 | - | - | CN,TW,HK,SG,MY
+Changshan; long gown for men; 长衫 | - | - | CN,HK,TW
+Mongolian deel; deel; дээл | - | - | MN
+Chuba; tibetan robe; ཕྱུ་པ | 2000 | 8000 | CN,IN,NP,BT
+
+## Clothes of Southeast Asia | fashion | goods | piece | 1 | traditional_clothing;clothing_store;custom_clothing_store | clothes
+Ao dai; áo dài | - | - | VN
+Ao ba ba; áo bà ba | - | - | VN
+Batik shirt; kemeja batik; baju batik | - | - | ID,MY,SG,BN
+Kebaya; baju kebaya | - | - | ID,MY,SG,BN
+Baju kurung; malay dress | - | - | MY,BN,SG,ID
+Baju melayu | - | - | MY,BN,SG
+Sarong; kain sarung; sarung; sarong cloth | 300 | 1200 | ID,MY,BN,SG,TH,PH,LK,FJ
+Songket cloth; kain songket | - | - | MY,ID,BN
+Songkok; peci; kopiah | 150 | 500 | ID,MY,BN,SG
+Barong tagalog; barong | - | - | PH
+Filipiniana dress; terno; baro't saya | - | - | PH
+Malong; tubular skirt cloth | - | - | PH
+Thai wrap skirt; pha sin; ผ้าซิ่น | - | - | TH,LA
+Chut thai; thai traditional dress; ชุดไทย | - | - | TH
+Fisherman pants; thai fisherman trousers; กางเกงเล | 400 | 1000 | TH
+Elephant pants; กางเกงช้าง | 350 | 900 | TH
+Lao sinh; sinh skirt; ສິ້ນ | - | - | LA
+Longyi; myanmar longyi; htamein; လုံချည် | 300 | 1200 | MM
+Sampot; khmer skirt; សំពត់ | - | - | KH
+Krama; cambodian scarf; ក្រមា | - | - | KH
+Tais cloth; timor woven cloth | - | - | TL
+
+## Clothes of the Middle East and Central Asia | fashion | goods | piece | 1,2 | traditional_clothing;islamic_goods_store;clothing_store;bazaar | clothes
+Abaya; عباية; अबाया | 800 | 4000 | SA,AE,QA,KW,BH,OM,YE,IN,PK,BD,MY,ID,EG
+Burqa; बुर्का; برقع | 600 | 2500 | IN,PK,AF,BD,SA
+Hijab; headscarf; حجاب; हिजाब; tudung; jilbab | 150 | 700 |
+Niqab; نقاب; नकाब | 150 | 500 | SA,YE,IN,PK,BD,EG,GB
+Chador; چادر; iranian chador | - | - | IR,IQ,AF
+Prayer dress for women; mukena; telekung; khimar set; namaz dress | 500 | 2000 | ID,MY,SG,BN,IN,EG,SA
+Thobe; dishdasha; kandura; jubba; ثوب; जुब्बा | 700 | 3500 | SA,AE,QA,KW,BH,OM,YE,IQ,IN,PK,BD
+Bisht; arab cloak; بشت | - | - | SA,AE,QA,KW,BH,OM,IQ
+Keffiyeh; shemagh; ghutra; كوفية | 250 | 1000 | SA,AE,JO,PS,LB,IQ,KW,QA,BH,EG
+Agal; head cord; عقال | - | - | SA,AE,QA,KW,BH,JO,IQ
+Kaftan; caftan; قفطان; काफ्तान | 500 | 3000 | MA,DZ,TN,AE,IN,NG,TR,EG
+Takchita; moroccan wedding dress; تكشيطة | - | - | MA,DZ
+Djellaba; jellaba; جلابة | - | - | MA,DZ,TN
+Gandoura; gandora; قندورة | - | - | MA,DZ,TN
+Galabeya; jalabiya; جلابية | - | - | EG,SD,LY
+Palestinian embroidered dress; tatreez thobe; ثوب فلسطيني | - | - | PS,JO,LB
+Omani dishdasha; دشداشة عمانية | - | - | OM
+Ihram cloth set; ihram; إحرام; एहराम | 600 | 2000 |
+Prayer cap; taqiyah; kufi cap; topi; टोपी; namaz topi | 30 | 250 |
+Omani cap; kumma; كمة | - | - | OM,TZ
+Fez; tarboosh; طربوش | - | - | TR,EG,MA,TN,LB
+Chapan; central asian coat; шапан; чапан | - | - | UZ,KZ,KG,TJ,AF
+Ikat dress; atlas dress; atlas koylak | - | - | UZ,TJ
+Doppa; tubeteika; doʻppi; тюбетейка | - | - | UZ,TJ,KZ,KG,CN
+Kalpak; kyrgyz felt hat; калпак | - | - | KG,KZ
+Pakol; chitrali cap; pakul; پکول | 200 | 700 | AF,PK
+Afghan dress; gand-e afghani; firaq partug | - | - | AF
+Perahan tunban; afghan men's suit; پیراهن تنبان | - | - | AF
+Chokha; ჩოხა; georgian coat | - | - | GE,AZ,RU
+Papakha; caucasian fur hat; папаха | - | - | GE,RU,AZ,AM
+
+## Clothes of Africa | fashion | goods | piece | 1,2 | traditional_clothing;custom_clothing_store;market_stall;clothing_store | clothes
+Dashiki; dashiki shirt | 500 | 1500 | NG,GH,US,CM,CI,SN,TG,BJ
+Agbada; grand boubou for men; babariga | - | - | NG,BJ,TG,SN,ML,NE
+Boubou; bubu gown; grand boubou | - | - | SN,ML,GN,NG,CI,BF,NE,MR
+Kitenge dress; ankara dress; african print dress | - | - | KE,TZ,UG,NG,GH,CD,RW,ZM
+African print shirt; ankara shirt; kitenge shirt | - | - | KE,TZ,UG,NG,GH,CD,RW,ZM
+Senator suit; senator wear; kaftan for men nigerian | - | - | NG,GH
+Iro and buba; iro ati buba | - | - | NG,BJ
+Gele; headtie; african head wrap | - | - | NG,GH,BJ
+Fila cap; aso oke cap; nigerian cap | - | - | NG
+Kente cloth; kente; kente stole | - | - | GH,TG,US
+Smock; fugu; batakari | - | - | GH,BF
+Kanga; khanga; leso | - | - | KE,TZ,UG
+Kikoy; kikoi | - | - | KE,TZ
+Kanzu | - | - | UG,KE,TZ
+Gomesi; busuti | - | - | UG
+Mushanana | - | - | RW,BI
+Maasai shuka; shuka blanket; masai blanket | - | - | KE,TZ
+Habesha kemis; ethiopian dress; ሀበሻ ቀሚስ; zuria | - | - | ET,ER
+Netela; ethiopian shawl; ነጠላ | - | - | ET,ER
+Somali dress; dirac; baati | - | - | SO,DJ,KE,ET
+Toub; sudanese thobe; ثوب سوداني; laffa | - | - | SD,TD,MR
+Melhfa; mauritanian melhfa; ملحفة | - | - | MR,EH,MA
+Shweshwe dress; shoeshoe dress; seshoeshoe | - | - | ZA,LS,BW
+Basotho blanket; seanamarena blanket | - | - | LS,ZA
+Xhosa skirt; umbhaco | - | - | ZA
+Madiba shirt | - | - | ZA
+Capulana; capulana cloth | - | - | MZ
+Chitenge wrap; chitenge | - | - | ZM,MW,ZW,NA
+Lamba; lamba oany; malagasy wrap | - | - | MG
+Tuareg turban; tagelmust; cheche | - | - | NE,ML,DZ,LY
+Bazin outfit; bazin riche boubou | - | - | ML,SN,GN,NE
+
+## Clothes of Europe | fashion | goods | piece | 1 | traditional_clothing;custom_clothing_store;clothing_store | clothes
+Dirndl; dirndl dress; trachtenkleid | - | - | DE,AT,CH
+Lederhosen; leather trousers bavarian; trachtenhose | - | - | DE,AT,CH
+Loden coat; lodenmantel | - | - | DE,AT,IT
+Kilt; scottish kilt; tartan kilt | - | - | GB,IE
+Sporran; kilt pouch | - | - | GB
+Aran sweater; irish fisherman jumper | - | - | IE,GB
+Norwegian bunad; bunad | - | - | NO
+Lopapeysa; icelandic sweater | - | - | IS
+Swedish folk dress; folkdräkt | - | - | SE
+Kosovorotka; russian shirt; косоворотка | - | - | RU
+Sarafan; сарафан; russian dress | - | - | RU,BY
+Vyshyvanka; ukrainian embroidered shirt; вишиванка | - | - | UA
+Romanian blouse; ie românească; ia | - | - | RO,MD
+Flamenco dress; traje de flamenca; vestido de sevillanas | - | - | ES
+Mantilla; spanish lace veil | - | - | ES,MX
+Breton striped shirt; marinière; sailor shirt | - | - | FR
+Greek foustanella; foustanella; φουστανέλα | - | - | GR,AL
+Ushanka; russian fur hat; ушанка | 400 | 1500 | RU,UA,KZ,BY
+Polish folk skirt; strój ludowy; krakow dress | - | - | PL
+Sami jacket; gákti; kofte | - | - | NO,SE,FI
+
+## Clothes of the Americas and the Pacific | fashion | goods | piece | 1 | traditional_clothing;clothing_store;market_stall | clothes
+Poncho; ruana; alpaca poncho | 600 | 2500 | PE,BO,EC,CO,AR,CL,MX
+Alpaca sweater; suéter de alpaca; chompa de alpaca | - | - | PE,BO,EC
+Chullo; andean hat; gorro andino | - | - | PE,BO,EC
+Pollera; pollera boliviana; cholita skirt | - | - | BO,PE,PA,EC
+Aguayo; lliclla; andean carrying cloth | - | - | BO,PE
+Huipil; güipil | - | - | GT,MX
+Rebozo; mexican shawl | - | - | MX
+Sarape; serape; mexican blanket | - | - | MX
+Charro suit; traje de charro; mariachi suit | - | - | MX
+China poblana dress; folklorico dress; vestido folklórico | - | - | MX,US
+Guayabera; cuban shirt | 800 | 2500 | CU,MX,DO,CO,US,PA
+Guatemalan corte; corte skirt; corte típico | - | - | GT
+Bombacha; gaucho pants; bombacha de campo | - | - | AR,UY,BR
+Bahian dress; baiana dress; bata baiana | - | - | BR
+Western shirt; cowboy shirt; snap shirt | 700 | 2500 | US,MX,CA,AU
+Ribbon skirt; indigenous ribbon skirt | - | - | CA,US
+Muumuu; hawaiian dress; muʻumuʻu | - | - | US
+Lavalava; sulu; ie lavalava; pareo | - | - | WS,FJ,TO,PF,NZ
+Puletasi; samoan dress | - | - | WS,AS,NZ
+Meri blouse; meri dress | - | - | PG
+Mother hubbard dress; island dress; aelan dres | - | - | VU,NC,SB
+Ta'ovala; tongan waist mat; kiekie | - | - | TO,NZ
+Bush shirt; wool bush shirt | - | - | NZ,AU
+
+## Religious clothes | fashion | goods | piece | 1,2 | church_supply_store;hindu_goods_store;jewish_goods_store;buddhist_goods_store | clothes
+Priest cassock; soutane | 1500 | 6000 |
+Clergy shirt; clerical collar shirt | 800 | 2500 |
+Choir robe; choir gown | 700 | 2500 |
+Altar server robe; altar boy dress | 500 | 1800 |
+Nun habit; nun dress | - | - |
+Baptism robe for adults; baptism gown | - | - |
+Kippah; yarmulke; כיפה | 50 | 300 | IL,US,FR,GB,CA,AR
+Tallit; jewish prayer shawl; טלית | - | - | IL,US,FR,GB,CA,AR
+Monk robe; buddhist robe; ผ้าไตรจีวร; saffron robe | 600 | 3000 | TH,LK,MM,KH,LA,IN,NP
+Pitambar dhoti; puja dhoti; पीतांबर | 250 | 1500 | IN,NP
+Ram naam shawl; ramnami; रामनामी | 100 | 400 | IN,NP
+Janeu; sacred thread; yajnopavita; जनेऊ | 10 | 60 | IN,NP
+Patka; sikh patka; ਪਟਕਾ; पटका | 60 | 250 | IN,GB,CA,PK
+Kachera; sikh undershorts; ਕਛਹਿਰਾ | 120 | 350 | IN,GB,CA
+
+## School uniform | fashion | goods | piece | 1,2,3 | uniform_store;childrens_clothing_store;department_store | clothes
+School shirt; school uniform shirt; स्कूल शर्ट | 200 | 600 |
+School trousers; school pants; स्कूल पैंट | 300 | 800 |
+School shorts; school half pant | 200 | 500 |
+School skirt; uniform skirt; स्कूल स्कर्ट | 250 | 700 |
+School pinafore; school tunic; school jumper dress | 300 | 900 |
+School summer dress; gingham school dress | - | - | GB,AU,NZ,IE,ZA
+School salwar kameez; school suit for girls | 400 | 1000 | IN,PK,BD,NP
+School blazer; स्कूल ब्लेज़र | 700 | 2000 |
+School sweater; school jumper; school pullover; स्कूल स्वेटर | 300 | 900 |
+School tie | 40 | 150 |
+School belt | 40 | 150 |
+School sports uniform; pe kit; house t-shirt | 250 | 800 |
+School lab coat; student lab coat; lab apron for students | 180 | 500 |
+Graduation gown; convocation gown; academic gown | 400 | 1800 |
+Scout uniform; scout and guide uniform | 500 | 1500 |
+Sailor school uniform; seifuku; セーラー服 | - | - | JP
+
+## Work uniforms | fashion | goods | piece | 1,2,5,10 | uniform_store;tailor;safety_equipment_store | clothes
+Nurse uniform; nurse dress; nursing tunic | 400 | 1200 |
+Scrubs; hospital scrub suit; doctor scrubs; ot dress | 400 | 1500 |
+Doctor coat; white lab coat; apron for doctor; डॉक्टर कोट | 250 | 900 |
+Patient gown; hospital gown | 120 | 400 |
+Security guard uniform; guard uniform; गार्ड की वर्दी | 700 | 1800 |
+Driver uniform; chauffeur uniform | 700 | 1800 |
+Housekeeping uniform; maid uniform; cleaner uniform | 400 | 1100 |
+Chef coat; chef jacket; शेफ कोट | 400 | 1300 |
+Chef hat; toque | 40 | 250 |
+Waiter uniform; server uniform; restaurant staff uniform | 400 | 1500 |
+Kitchen apron; cooking apron; bib apron; एप्रन | 100 | 450 |
+Barber cape; salon apron; hair cutting cloth | 80 | 350 |
+Boiler suit; coverall; dangri suit; overalls; बॉयलर सूट | 500 | 1500 |
+Lawyer gown; advocate gown; वकील का गाउन | 400 | 1500 |
+Lawyer band; advocate neck band | 20 | 80 | IN,PK,BD,NP,LK
+Printed company t-shirt; staff t-shirt; logo t-shirt | 150 | 450 |
+Shop staff apron; half apron; waist apron | 100 | 350 |
+
+## Safety clothes for work | fashion | goods | piece | 1,5,10 | safety_equipment_store;uniform_store;hardware_store | goods
+Reflective safety vest; hi vis vest; safety jacket; high visibility vest; सेफ्टी जैकेट | 50 | 300 |
+Construction helmet; hard hat; safety helmet; सेफ्टी हेलमेट | 80 | 450 |
+Safety goggles; protective glasses; सेफ्टी चश्मा | 40 | 300 |
+Ear muffs for noise; ear defenders; hearing protection muffs | 150 | 900 |
+Full body harness; safety belt for height work; fall protection harness | 500 | 2500 |
+Welding jacket; leather welding jacket | 700 | 2500 |
+Leather welding apron; welding apron | 200 | 900 |
+Welding helmet; welding mask; welding shield | 150 | 1800 |
+Face shield for work; protective face shield | 60 | 400 |
+Fire resistant coverall; flame resistant suit | 2000 | 8000 |
+Cold room jacket; freezer jacket | 1200 | 4500 |
+Beekeeper suit; bee suit | 800 | 3000 |
+Pesticide spraying suit; chemical protection suit; spray suit | 300 | 1500 |
+Reusable dust respirator; half face respirator; gas mask for paint | 300 | 2500 |
+Lumbar back support belt for lifting; weight lifting back belt for work | 250 | 900 |
+
+## Work gloves and guards | fashion | goods | pair | 1,5,10 | safety_equipment_store;hardware_store | goods
+Cotton work gloves; knitted hand gloves; सूती दस्ताने | 10 | 50 |
+Leather work gloves; welding gloves; चमड़े के दस्ताने | 80 | 400 |
+Rubber coated gloves; nitrile coated work gloves | 40 | 200 |
+Cut resistant gloves | 100 | 500 |
+Electrical insulating gloves; electrician gloves; shock proof gloves | 200 | 1200 |
+Chemical gloves; acid proof gloves | 80 | 400 |
+Heat resistant gloves; furnace gloves | 150 | 700 |
+Knee pads for work; tiler knee pads | 200 | 900 |
+
+## Men's underwear | fashion | goods | piece | 2,3,5 | mens_clothing_store;lingerie_store;department_store;market_stall | clothes
+Vest; banyan; baniyan; undershirt; बनियान; sando | 70 | 300 |
+Men's briefs; underwear for men; kachha; अंडरवियर | 70 | 350 |
+Boxer shorts; boxers | 150 | 500 |
+Boxer briefs; trunks underwear | 130 | 500 |
+Langot; kaupina; लंगोट | 60 | 250 | IN,NP
+Athletic supporter; gym supporter; jockstrap | 100 | 500 |
+Compression vest for men; body shaper vest | 300 | 1000 |
+
+## Women's underwear | fashion | goods | piece | 2,3,5 | lingerie_store;womens_clothing_store;department_store | clothes
+Bra; brassiere; ब्रा | 120 | 800 |
+Sports bra; स्पोर्ट्स ब्रा | 200 | 1000 |
+Padded bra; push up bra | 250 | 1200 |
+Strapless bra; tube bra | 200 | 900 |
+Training bra; beginner bra; teenager bra | 100 | 350 |
+Panties; women's briefs; knickers; पैंटी | 60 | 300 |
+Period underwear; period panties; leakproof underwear | 250 | 900 |
+Shapewear; body shaper; tummy tucker; body shaper for women | 350 | 1500 |
+Camisole; slip; समीज; shameez | 80 | 350 |
+Girls slip; kids camisole | 60 | 200 |
+Corset | 600 | 3000 |
+Underskirt; half slip | 200 | 800 |
+Bra extender hooks; bra strap extender | 20 | 100 |
+
+## Night clothes | fashion | goods | piece | 1,2 | sleepwear;lingerie_store;clothing_store;department_store | clothes
+Nightgown; nighty; maxi nighty; नाइटी | 200 | 900 |
+Pyjama bottoms; pajama pants; पजामा; lower | 200 | 800 |
+Bathrobe; dressing gown; towel gown; बाथरोब | 700 | 3000 |
+Kids nightwear; children's pyjamas; kids night suit | 250 | 1000 |
+Kigurumi; animal onesie pyjamas; 着ぐるみ | 700 | 2500 |
+
+## Night suits | fashion | goods | set | 1,2 | sleepwear;lingerie_store;clothing_store | clothes
+Women's night suit; pyjama set for women; ladies night suit; नाइट सूट | 400 | 1800 |
+Men's night suit; pyjama set for men; mens night suit | 500 | 1800 |
+Satin pyjama set; silk pyjamas | 600 | 3000 |
+
+## Socks and stockings | fashion | goods | pair | 3,5,1 | clothing_store;lingerie_store;department_store;market_stall | clothes
+Socks; मोजे; जुराब; calcetines | 30 | 150 |
+Ankle socks; short socks | 30 | 130 |
+No-show socks; loafer socks; invisible socks | 40 | 180 |
+School socks; स्कूल मोजे | 30 | 120 |
+Woollen socks; winter socks; ऊनी मोजे | 60 | 350 |
+Football socks; long sports socks; soccer socks | 100 | 400 |
+Kids socks; children socks | 30 | 120 |
+Stockings; long stockings; thigh high socks | 100 | 500 |
+Tights; pantyhose; nylons | 150 | 600 |
+Toe socks; thumb socks; finger socks | 40 | 200 |
+Tabi socks; japanese split toe socks; 足袋 | 150 | 600 | JP
+Slipper socks; anti-slip socks; grip socks | 100 | 400 |
+Leg warmers | 150 | 600 |
+
+## Sports clothes | fashion | goods | piece | 1,2 | sportswear_store;sporting_goods_store;clothing_store | clothes
+Tracksuit; jogging suit; ट्रैक सूट | 700 | 3000 |
+Track pants; joggers; sweatpants; ट्रैक पैंट; lower for men | 300 | 1300 |
+Gym t-shirt; dry fit t-shirt; sports t-shirt | 200 | 900 |
+Running shorts; sports shorts | 200 | 900 |
+Yoga pants; gym leggings; workout leggings | 350 | 1500 |
+Football jersey; soccer jersey; soccer shirt; camiseta de fútbol | 250 | 1200 |
+Cricket jersey; cricket team t-shirt | 250 | 900 |
+Cricket whites; white cricket dress | 700 | 2200 | IN,PK,BD,LK,GB,AU,NZ,ZA
+Basketball jersey; basketball vest | 250 | 1000 |
+Baseball jersey; baseball shirt | - | - | US,JP,KR,DO,VE,CU,CA
+Rugby shirt; rugby jersey | 600 | 2500 | GB,NZ,AU,ZA,FR,IE,FJ
+Ice hockey jersey | - | - | CA,US,FI,SE,CZ,RU
+Badminton t-shirt; tennis shirt | 250 | 900 |
+Tennis skirt; skort | 350 | 1300 |
+Compression t-shirt; skin tight t-shirt; base layer for sport | 300 | 1200 |
+Windcheater; windbreaker; विंडचीटर | 500 | 2200 |
+Karate uniform; karate gi; karate dress; 空手着 | 500 | 2000 |
+Judo gi; judo uniform; 柔道着 | 1000 | 4000 |
+Taekwondo uniform; dobok; 도복 | 500 | 1800 |
+Martial arts belt; karate belt | 60 | 250 |
+Boxing shorts; muay thai shorts | 400 | 1800 |
+Wrestling singlet; wrestling costume | 400 | 1800 |
+Gymnastics leotard | 500 | 2500 |
+Skating suit; roller skating dress | 700 | 3500 |
+
+## Swimwear | fashion | goods | piece | 1 | swimwear_store;sportswear_store;sporting_goods_store;department_store | clothes
+Women's swimsuit; swimming costume; one piece swimsuit; स्विमिंग कॉस्ट्यूम | 500 | 2200 |
+Bikini; two piece swimsuit; biquíni | 500 | 2500 |
+Burkini; full cover swimsuit; modest swimwear | 900 | 3500 |
+Swim trunks; swimming shorts; men's swimwear | 300 | 1300 |
+Board shorts; surf shorts | 500 | 2000 |
+Kids swimsuit; children swimming costume | 300 | 1200 |
+Rash guard; swim shirt; rash vest | 500 | 2000 |
+Beach cover-up; beach kaftan | 400 | 1800 |
+Swimming cap; swim cap; स्विमिंग कैप | 80 | 500 |
+Swimming goggles; swim goggles | 150 | 1200 |
+Wetsuit; diving suit; neoprene suit | 4000 | 15000 |
+
+## Winter clothes | fashion | goods | piece | 1,2 | clothing_store;department_store;outdoor_store;market_stall | clothes
+Sweater; jumper; pullover; स्वेटर; suéter | 500 | 2200 |
+Cardigan; button sweater; कार्डिगन | 500 | 2000 |
+Hoodie; hooded sweatshirt; हुडी | 500 | 2000 |
+Sweatshirt; स्वेटशर्ट | 400 | 1600 |
+Turtleneck; high neck sweater; polo neck; हाई नेक | 300 | 1300 |
+Sleeveless sweater; sweater vest; half sweater; tank top knit | 350 | 1300 |
+Puffer jacket; quilted jacket; padded jacket; रजाई जैकेट | 1000 | 4000 |
+Down jacket; feather jacket; down coat | 3000 | 12000 |
+Winter jacket; jacket; जैकेट | 1000 | 4500 |
+Parka; arctic coat; expedition jacket | 3000 | 12000 |
+Overcoat; wool coat; long coat; ओवरकोट | 2000 | 9000 |
+Trench coat | 1500 | 6000 |
+Pea coat; reefer coat | 1800 | 6500 |
+Fleece jacket; polar fleece | 600 | 2500 |
+Quilted gilet; body warmer; puffer vest; sleeveless jacket | 600 | 2500 |
+Pheran; phiran; फिरन; کشمیری پھیرن | 800 | 3500 | IN,PK
+Thermal top; thermal vest; इनर; thermal wear | 200 | 800 |
+Thermal bottoms; long johns; long underwear; thermal pajama | 200 | 800 |
+Heated jacket; battery heated vest | 2500 | 9000 |
+Ski jacket; snowboard jacket | 4000 | 15000 |
+Ski pants; snow pants; salopettes | 3000 | 12000 |
+Woollen shawl; wool shawl; ऊनी शॉल | 400 | 2500 |
+Fur coat; faux fur coat; шуба | 3000 | 15000 |
+Balaclava; monkey cap; मंकी कैप | 80 | 400 |
+Beanie; woollen cap; winter cap; ऊनी टोपी; bobble hat | 100 | 500 |
+Muffler; winter scarf; woollen scarf; मफलर | 120 | 700 |
+Neck warmer; neck gaiter; snood | 80 | 400 |
+Ear warmers; earmuffs for winter; ear band | 80 | 350 |
+
+## Winter gloves | fashion | goods | pair | 1,2 | clothing_store;department_store;outdoor_store;fashion_accessories_store | clothes
+Woollen gloves; winter gloves; ऊनी दस्ताने | 80 | 400 |
+Leather gloves; dress gloves | 500 | 2500 |
+Winter mittens; mittens | 100 | 500 |
+Ski gloves; snow gloves | 600 | 3000 |
+Touch screen gloves | 150 | 600 |
+Arm sleeves; arm warmers; sun protection sleeves; आर्म स्लीव | 40 | 250 |
+Ladies sun gloves; long driving gloves for women | 60 | 300 |
+
+## Rain and sun protection | fashion | goods | piece | 1,2 | clothing_store;department_store;market_stall;outdoor_store | goods
+Umbrella; छाता; छतरी; paraguas; paraplu | 200 | 900 |
+Folding umbrella; three fold umbrella; pocket umbrella | 200 | 900 |
+Kids umbrella; children umbrella | 150 | 500 |
+Raincoat; rain jacket; रेनकोट; बरसाती | 400 | 1800 |
+Rain suit; rain coat and pants set; motorcyclist rain suit | 600 | 2200 |
+Rain poncho; plastic poncho; rain cape | 100 | 500 |
+Disposable raincoat; disposable rain poncho; use and throw raincoat | 20 | 80 |
+Kids raincoat; children raincoat; बच्चों का रेनकोट | 300 | 1000 |
+School bag rain cover; backpack rain cover; bag rain cover | 80 | 350 |
+Parasol; paper parasol; wagasa; oil paper umbrella; 和傘 | 200 | 1200 |
+Sun protection jacket; uv jacket; summer coat for scooter | 300 | 1200 |
+
+## Maternity and nursing clothes | fashion | goods | piece | 1,2 | maternity_wear;womens_clothing_store;baby_gear_and_nursery_store | clothes
+Maternity dress; pregnancy dress | 600 | 2200 |
+Maternity pants; pregnancy pants; maternity jeans | 500 | 2000 |
+Nursing bra; feeding bra; maternity bra | 200 | 900 |
+Feeding kurti; nursing top; breastfeeding top | 450 | 1600 |
+Nursing cover; feeding apron; breastfeeding cover | 200 | 700 |
+Maternity panties; over bump underwear | 120 | 450 |
+Pregnancy support belt; maternity belly belt; belly band | 300 | 1200 |
+Postpartum belt; after delivery belly belt; sarashi | 300 | 1200 |
+
+## Costumes and dance clothes | fashion | goods | piece | 1 | costume_store;dancewear_store;party_supply_store | clothes
+Fancy dress costume; kids costume; फैंसी ड्रेस | 300 | 1500 |
+Superhero costume | 300 | 1500 |
+Halloween costume; disfraz | 400 | 2000 | US,CA,GB,IE,MX,AU
+Santa Claus costume; santa suit; सांता ड्रेस | 250 | 1500 |
+Krishna dress for child; kanha dress; कान्हा ड्रेस | 200 | 900 | IN,NP
+Freedom fighter costume for kids; nehru gandhi fancy dress | 200 | 700 | IN
+Bharatanatyam dress; classical dance costume; भरतनाट्यम ड्रेस | 1500 | 6000 | IN,LK,SG,MY
+Garba dress; navratri chaniya choli; kediyu; केडियू | 800 | 5000 | IN
+Ballet leotard | 400 | 1800 |
+Tutu; ballet skirt | 400 | 1800 |
+Belly dance costume; بدلة رقص شرقي | 1000 | 5000 | EG,TR,LB
+Samba costume; carnival costume; fantasia de carnaval | - | - | BR,TT,UY,AR
+Hula skirt; grass skirt | 200 | 700 | US,FJ,WS,PF
+Clown costume | 400 | 1800 |
+Cosplay costume; anime costume; コスプレ衣装 | 1200 | 6000 |
+Party mask; masquerade mask; venetian mask | 50 | 600 |
+Lucha libre mask; máscara de luchador | - | - | MX,US
+Ghungroo; dance ankle bells; घुंघरू | 200 | 1200 | IN,PK,BD,NP
+
+## Used clothes | fashion | goods | piece | 1,5,10 | second_hand_clothing_store;flea_market;market_stall | clothes
+Used jacket; second hand jacket; thrift jacket | 150 | 800 |
+Used jeans; second hand jeans; thrift jeans | 100 | 500 |
+Used shirt; second hand shirt; thrifted shirt | 50 | 300 |
+Used saree; second hand saree; पुरानी साड़ी | 100 | 1500 | IN,BD,NP
+
+## Used clothes by weight | fashion | goods | kg | 5,25,50 | second_hand_clothing_store;market_stall;fabric_wholesaler | clothes
+Mitumba bale; used clothing bale; okrika; second hand clothes bale; paca de ropa | 60 | 250 | KE,TZ,UG,NG,GH,ZM,GT,HN,HT
+Cotton waste cloth; wiping rags; machine cleaning cloth; चिंदी | 40 | 100 |
+Katran; cloth cuttings; fabric scraps; कतरन | 30 | 120 | IN,PK,BD
+
+## Fabrics for clothes | fashion | goods | metre | 2.5,1,5 | fabric_store;tailor;fabric_wholesaler;bazaar | clothes
+Cotton fabric; cotton cloth; सूती कपड़ा; tela de algodón | 80 | 400 |
+Poplin; poplin cloth; पॉपलिन | 70 | 250 |
+Cambric; cambric cotton | 70 | 220 |
+Mulmul; muslin cloth; मलमल | 80 | 300 |
+Voile; rubia voile; रूबिया | 80 | 250 |
+Khadi; khaddar; खादी; hand spun cloth | 150 | 700 | IN,PK,BD
+Linen fabric; linen cloth; लिनन | 300 | 1200 |
+Silk fabric; pure silk cloth; रेशम का कपड़ा | 600 | 2500 |
+Raw silk; dupion silk; dupioni | 500 | 1800 |
+Tussar silk; tasar silk; टसर | 500 | 2000 | IN,BD
+Brocade; banarasi brocade; brocade cloth; ब्रोकेड | 200 | 1500 |
+Satin; satin cloth; साटन | 60 | 300 |
+Velvet; velvet cloth; मखमल | 150 | 700 |
+Georgette; georgette cloth; जॉर्जेट | 80 | 350 |
+Chiffon; chiffon cloth; शिफॉन | 80 | 350 |
+Crepe; crepe cloth; क्रेप | 80 | 350 |
+Organza; organza cloth; ऑर्गेंज़ा | 80 | 400 |
+Net fabric; tulle; net cloth; नेट का कपड़ा | 40 | 250 |
+Lace fabric; lace cloth | 150 | 900 |
+Denim fabric; jeans cloth; जींस का कपड़ा | 180 | 500 |
+Corduroy | 200 | 600 |
+Twill; twill cloth; drill cloth | 120 | 400 |
+Suiting fabric; suit cloth; suit length; सूटिंग | 300 | 2000 |
+Shirting fabric; shirt cloth; शर्टिंग | 150 | 800 |
+Tweed; tweed cloth | 700 | 3000 |
+Wool fabric; woollen cloth; ऊनी कपड़ा | 400 | 2000 |
+Flannel; flannel cloth; फलालैन | 90 | 300 |
+Fleece fabric; polar fleece cloth | 120 | 400 |
+Felt fabric; felt cloth | 80 | 300 |
+Jersey fabric; hosiery cloth; t-shirt cloth; होजरी कपड़ा | 100 | 350 |
+Spandex fabric; spandex cloth; stretch cloth | 150 | 450 |
+Rayon fabric; viscose cloth; रेयॉन | 80 | 250 |
+Polyester fabric; polyester cloth | 50 | 250 |
+
+## Special, lining and traditional fabrics | fashion | goods | metre | 2.5,1,5 | fabric_store;tailor;fabric_wholesaler;bazaar | clothes
+Terry towel fabric; towelling cloth | 150 | 450 |
+Lining fabric; astar; अस्तर; suit lining | 30 | 120 |
+Fusible interlining; iron-on interfacing; fusing cloth | 40 | 180 |
+Buckram; collar canvas; बुकरम | 30 | 120 |
+Faux leather; rexine; artificial leather; रेक्सीन | 150 | 700 |
+Faux fur fabric; fur cloth | 250 | 900 |
+Canvas cloth; duck canvas; tarpaulin canvas | 120 | 450 |
+Rainproof fabric; waterproof cloth; taffeta | 80 | 350 |
+Upholstery fabric; sofa cloth; सोफा का कपड़ा | 200 | 1200 |
+Embroidered fabric; embroidery cloth; schiffli fabric | 200 | 1200 |
+Chikankari fabric; chikan cloth; चिकनकारी कपड़ा | 200 | 1000 | IN,PK,BD
+Block print cotton; hand block print cloth; sanganeri print | 120 | 450 | IN,PK
+Ajrakh; ajrakh fabric; अजरख | 180 | 700 | IN,PK
+Kalamkari fabric; కలంకారి | 120 | 500 | IN
+Ikat fabric; pochampally cloth; इकत | 180 | 700 | IN,ID,UZ
+Batik cloth; kain batik; batik fabric | 150 | 700 | ID,MY,SG,LK,IN
+Ankara fabric; african wax print; kitenge fabric; pagne; dutch wax | - | - | NG,GH,KE,TZ,UG,CI,SN,CD,CM,TG,BJ
+Aso oke fabric; aso ofi | - | - | NG
+Adire fabric; tie dye cloth | - | - | NG
+Bogolanfini; mud cloth; bogolan | - | - | ML,BF
+Bazin fabric; guinea brocade; bazin | - | - | SN,ML,GN,NE,CI
+Tartan fabric; plaid cloth | - | - | GB,CA,US
+Thai silk; ผ้าไหมไทย | - | - | TH
+
+## Sewing things | fashion | goods | piece | 1,2,5 | craft_store;fabric_store;tailor;market_stall | goods
+Sewing thread; thread reel; धागा; hilo de coser; reel | 8 | 60 |
+Overlock thread cone; industrial thread cone | 60 | 200 |
+Zipper; zip; ज़िप; चेन; cremallera | 5 | 60 |
+Tailor scissors; fabric scissors; dressmaking shears; कैंची | 150 | 900 |
+Pinking shears; zigzag scissors | 300 | 1000 |
+Seam ripper; thread opener | 20 | 100 |
+Measuring tape; tailor tape; inch tape; इंच टेप | 10 | 70 |
+Thimble; अंगुश्ताना | 5 | 60 |
+Tailor chalk; marking chalk; दर्ज़ी चॉक | 3 | 25 |
+Pin cushion | 30 | 200 |
+Bobbin; sewing machine bobbin; फिरकी | 5 | 40 |
+Bobbin case; shuttle case | 40 | 250 |
+Sewing machine; hand sewing machine; सिलाई मशीन; máquina de coser | 4500 | 18000 |
+Overlock machine; serger; ओवरलॉक मशीन | 7000 | 25000 |
+Sewing machine motor; silai machine motor; सिलाई मशीन मोटर | 600 | 1800 |
+Sewing machine belt | 30 | 120 |
+Sewing machine oil; machine oil bottle | 20 | 80 |
+Tailoring mannequin; dress form; dummy for tailoring | 1200 | 5000 |
+Pressing ham; tailor's ham | - | - |
+Sewing pattern; paper dress pattern | 50 | 600 |
+Iron-on patch; embroidered patch; badge patch | 15 | 150 |
+Shoulder pads for suits; blouse shoulder pads | 15 | 80 |
+Sewing box; sewing kit; सिलाई किट | 100 | 700 |
+Embroidery hoop; embroidery frame; कढ़ाई का फ्रेम | 30 | 200 |
+Needle threader | 5 | 40 |
+Rotary fabric cutter; rotary cutter | 200 | 900 |
+Steam iron for tailors; heavy tailoring iron | 1200 | 4500 |
+
+## Sewing things in packs | fashion | goods | pack | 1,2,5 | craft_store;fabric_store;embroidery_and_crochet_store;market_stall | goods
+Hand sewing needles; needles; सुई | 10 | 60 |
+Sewing machine needles; मशीन की सुई | 30 | 150 |
+Safety pins; सेफ्टी पिन | 10 | 60 |
+Dressmaker pins; straight pins; ball pins | 20 | 100 |
+Shirt buttons; buttons; बटन; botones | 20 | 150 |
+Snap buttons; press buttons; press studs; टिच बटन | 20 | 150 |
+Hook and eye fasteners; blouse hooks; हुक | 10 | 60 |
+Embroidery thread skeins; embroidery floss; कढ़ाई का धागा; mouline thread | 60 | 400 |
+Sequins; sitara; सितारे; paillettes | 20 | 200 |
+Seed beads; glass beads for embroidery; मोती | 30 | 250 |
+Zardozi material; zari wire; dabka; ज़रदोज़ी | 50 | 400 | IN,PK,BD
+Mirror work mirrors; abhla mirror; शीशा | 30 | 200 | IN,PK
+Cross stitch kit; counted cross stitch | 250 | 1500 |
+Iron-on hemming tape; hem tape | 40 | 200 |
+Fabric dye; cloth colour; कपड़े का रंग | 20 | 250 |
+Eyelets and rivets; grommets | 50 | 300 |
+Quilt batting; wadding; quilt filling sheet | 200 | 900 |
+
+## Trims by the metre | fashion | goods | metre | 5,9,1 | fabric_store;craft_store;tailor;market_stall | goods
+Elastic band for clothes; elastic; इलास्टिक | 5 | 30 |
+Lace trim; लेस; decorative lace | 5 | 60 |
+Saree border; border lace; साड़ी बॉर्डर | 20 | 200 | IN,BD,NP,LK
+Gota patti; gota lace; गोटा पट्टी | 10 | 150 | IN,PK
+Piping cord; dori; डोरी | 3 | 25 |
+Bias tape; bias binding | 5 | 30 |
+Satin ribbon; ribbon; रिबन; फीता | 3 | 30 |
+Hook and loop tape; magic tape for clothes; वेल्क्रो | 15 | 70 |
+Fringe trim; tassel lace; झालर | 15 | 150 |
+Drawstring cord; naada; नाड़ा | 3 | 25 |
+Cotton webbing; bag strap tape; niwar; निवार | 8 | 50 |
+
+## Knitting and crochet | fashion | goods | piece | 1,2,5 | knitting_supply_store;embroidery_and_crochet_store;craft_store | goods
+Knitting wool ball; yarn; ऊन; wool yarn; lana para tejer | 30 | 250 |
+Cotton crochet yarn; crochet thread; क्रोशिया धागा | 30 | 200 |
+Merino yarn; merino wool skein | 350 | 1500 |
+Baby wool yarn; soft baby yarn | 40 | 300 |
+Crochet hook; क्रोशिया; ganchillo | 15 | 150 |
+Circular knitting needle | 80 | 600 |
+Knitting loom; round loom | 200 | 900 |
+Hand knitting machine; स्वेटर बुनने की मशीन | 5000 | 25000 |
+Macrame cord roll; macrame cotton rope | 150 | 700 |
+Punch needle tool; rug tufting needle | 100 | 600 |
+Spindle; drop spindle; takli; तकली | 50 | 400 |
+Charkha; spinning wheel; चरखा | 1200 | 8000 | IN
+Weaving loom small; table loom; handloom frame | 1500 | 12000 |
+Knitting needles; pair of knitting needles; सलाई | 30 | 250 |
+
+## Men's shoes | fashion | goods | pair | 1,2 | shoe_store;department_store;leather_goods_store | clothes
+Leather shoes; formal shoes; office shoes; चमड़े के जूते; zapatos | 900 | 4000 |
+Loafers; slip-on shoes; moccasins; लोफर | 600 | 2500 |
+Oxford shoes; brogues; derby shoes | 1200 | 5000 |
+Casual shoes; canvas shoes for men | 500 | 2200 |
+Boots for men; leather boots; ankle boots for men | 1300 | 5500 |
+Men's sandals; leather sandals; सैंडल | 350 | 1800 |
+Clogs; garden clogs; mules | 300 | 1500 |
+Boat shoes; deck shoes | 900 | 3500 |
+
+## Women's shoes | fashion | goods | pair | 1,2 | shoe_store;department_store;fashion_boutique | clothes
+High heels; heels; stilettos; हील | 500 | 2500 |
+Women's sandals; ladies sandals; लेडीज़ सैंडल | 300 | 1500 |
+Ballerina shoes; ballet flats; bellies; flat shoes; बेली | 300 | 1300 |
+Wedges; wedge heel sandals; platform sandals | 450 | 1900 |
+Court shoes; pumps; closed heels | 500 | 2300 |
+Women's ankle boots; ladies boots | 900 | 4000 |
+Knee high boots; long boots for women | 1300 | 5500 |
+Bridal shoes; wedding heels | 900 | 4500 |
+Espadrilles; alpargatas; jute shoes | 500 | 2000 |
+
+## Children's shoes | fashion | goods | pair | 1,2 | shoe_store;childrens_clothing_store;department_store | clothes
+School shoes; black school shoes; स्कूल के जूते | 350 | 1300 |
+Kids sports shoes; children sneakers; बच्चों के जूते | 350 | 1500 |
+Kids sandals; children sandals | 200 | 900 |
+Light up shoes for kids; led shoes | 400 | 1200 |
+Kids rain boots; children gumboots | 300 | 1000 |
+White canvas school shoes; pt shoes; white pt shoes | 250 | 700 |
+
+## Sports shoes | fashion | goods | pair | 1,2 | shoe_store;sporting_goods_store;sportswear_store | goods
+Sneakers; trainers; स्नीकर्स; tenis; tekkies | 700 | 4000 |
+Running shoes; jogging shoes; sports shoes; स्पोर्ट्स शूज़ | 700 | 5000 |
+Walking shoes | 600 | 3500 |
+Football boots; soccer cleats; football studs; chuteiras | 600 | 4000 |
+Futsal shoes; indoor soccer shoes | 700 | 3500 |
+Cricket shoes; cricket spikes | 900 | 4500 | IN,PK,BD,LK,GB,AU,NZ,ZA,NP
+Badminton shoes; court shoes for badminton | 900 | 5000 |
+Tennis shoes; tennis court shoes | 1500 | 6500 |
+Basketball shoes; basketball sneakers | 1200 | 6500 |
+Trekking shoes; hiking boots; mountain boots | 1300 | 6500 |
+Running spikes; track spikes | 800 | 3500 |
+Golf shoes | 3500 | 12000 |
+Wrestling shoes; boxing shoes; kushti shoes | 900 | 4000 |
+Cycling shoes; clip in cycling shoes | 3000 | 12000 |
+Climbing shoes; rock climbing shoes | 4500 | 12000 |
+Ballet shoes; ballet slippers | 350 | 1300 |
+Pointe shoes; ballet toe shoes | 2000 | 6500 |
+Dance shoes; salsa shoes; ballroom shoes | 1000 | 4500 |
+Water shoes; aqua shoes; reef shoes | 400 | 1600 |
+
+## Work shoes and boots | fashion | goods | pair | 1,2,5 | shoe_store;safety_equipment_store;hardware_store | goods
+Safety shoes; steel toe boots; safety boots; सेफ्टी शूज़ | 500 | 2500 |
+Gumboots; wellington boots; rubber boots; rain boots; गमबूट | 250 | 900 |
+Military boots; combat boots; army boots | 1000 | 4000 |
+Parade boots; police shoes; dms boots; ncc shoes | 700 | 2200 |
+Kitchen safety clogs; chef shoes; anti slip kitchen shoes | 700 | 2500 |
+Nurse shoes; white hospital shoes | 400 | 1800 |
+Waders; fishing waders | 1500 | 6000 |
+Snow boots; winter boots | 1500 | 7000 |
+Cowboy boots; western boots; botas vaqueras | 3000 | 12000 | US,MX,CA,AU,BR
+Horse riding boots; jodhpur boots | 2500 | 9000 |
+
+## Slippers and flip flops | fashion | goods | pair | 1,2,3 | shoe_store;market_stall;department_store;convenience_store | clothes
+Flip flops; hawai chappal; हवाई चप्पल; thongs; chanclas; jandals | 80 | 450 |
+Slippers; chappal; चप्पल | 120 | 800 |
+House slippers; indoor slippers; carpet slippers; pantuflas | 150 | 800 |
+Bathroom slippers; shower slippers; बाथरूम चप्पल | 80 | 350 |
+Slides; pool sliders | 250 | 1300 |
+Orthopaedic slippers; doctor slippers; mcr chappal; acupressure slippers; डॉक्टर चप्पल | 250 | 1300 |
+Disposable slippers; hotel slippers; spa slippers | 15 | 60 |
+
+## Traditional shoes | fashion | goods | pair | 1,2 | shoe_store;leather_goods_store;market_stall;traditional_clothing | clothes
+Kolhapuri chappal; कोल्हापुरी चप्पल | 350 | 1800 | IN
+Mojari; jutti; juti; मोजड़ी; जूती; ਜੁੱਤੀ | 350 | 2000 | IN,PK
+Khussa; کھسہ | 400 | 2200 | PK,IN
+Peshawari chappal; peshawari sandal; پشاوری چپل | 700 | 3000 | PK,AF,IN
+Paduka; khadau; wooden sandals; खड़ाऊ | 200 | 1000 | IN,NP
+Geta; japanese wooden sandals; 下駄 | - | - | JP
+Zori; japanese straw sandals; 草履 | - | - | JP
+Jika-tabi; tabi boots; ninja shoes; 地下足袋 | - | - | JP
+Gomusin; korean rubber shoes; 고무신 | - | - | KR
+Chinese cloth shoes; kung fu shoes; 布鞋 | 300 | 1200 | CN,TW,HK,SG,MY
+Babouche; moroccan slippers; بلغة; belgha | - | - | MA,DZ,TN
+Arab leather sandals; naal; نعال | 600 | 2500 | SA,AE,QA,KW,BH,OM
+Akala sandals; tyre sandals; tire sole sandals | - | - | KE,TZ,RW,UG,ET
+Huaraches; mexican sandals | - | - | MX,US
+Dutch clogs; wooden clogs; klompen | - | - | NL
+Valenki; felt boots; валенки | - | - | RU,BY,KZ,UA
+Sheepskin boots | 1500 | 6000 | AU,NZ,US,GB
+Mukluks; mukluk boots | - | - | CA,US
+Veldskoen; vellies; desert boots | - | - | ZA,NA,BW,ZW
+
+## Shoe care | fashion | goods | piece | 1,2,3 | shoe_store;shoe_repair;convenience_store;department_store | goods
+Shoe polish; boot polish; जूता पॉलिश; betún | 30 | 180 |
+Liquid shoe polish; self shine polish | 60 | 250 |
+Shoe brush; polish brush; जूते का ब्रश | 25 | 150 |
+White shoe cleaner; sneaker cleaner; canvas shoe whitener | 60 | 450 |
+Shoe horn; shoe spoon | 20 | 200 |
+Shoe adhesive; shoe glue; sole glue | 30 | 200 |
+Leather conditioner; leather cream; leather balm | 150 | 700 |
+Shoe deodorant spray; shoe freshener | 120 | 450 |
+
+## Shoe laces and insoles | fashion | goods | pair | 1,2,5 | shoe_store;shoe_repair;market_stall | goods
+Shoe laces; जूते के फीते; shoestrings | 10 | 80 |
+Insoles; shoe inner sole; memory foam insole; जूते का सोल | 60 | 500 |
+Heel grips; shoe bite pads; heel cushions | 40 | 200 |
+Shoe trees; shoe shaper | 200 | 1200 |
+Shoe soles for repair; rubber sole; heel tips | 40 | 300 |
+Reusable shoe covers; rain shoe covers; boot covers | 80 | 400 |
+
+## Bags | fashion | goods | piece | 1,2 | handbag_store;leather_goods_store;department_store;luggage_store | goods
+Handbag; ladies purse; लेडीज़ पर्स; bolso | 400 | 3500 |
+Tote bag; shoulder bag | 250 | 2000 |
+Sling bag; crossbody bag; स्लिंग बैग | 250 | 1500 |
+Clutch; clutch purse; evening bag; क्लच | 200 | 1500 |
+Potli bag; batua; पोटली | 100 | 800 | IN,PK
+Backpack; rucksack; pithu bag; पिट्ठू बैग; mochila | 400 | 2500 |
+School bag; school backpack; स्कूल बैग | 300 | 1500 |
+Laptop bag; office bag | 400 | 2500 |
+Laptop sleeve; laptop cover pouch | 200 | 900 |
+Leather briefcase; briefcase; ब्रीफकेस | 1500 | 7000 |
+Messenger bag; satchel | 500 | 2500 |
+Gym bag; sports bag; duffel for gym | 300 | 1500 |
+Waist bag; fanny pack; bum bag; कमर बैग; riñonera | 150 | 900 |
+Drawstring bag; string backpack | 60 | 350 |
+Lunch bag; tiffin bag; टिफिन बैग | 100 | 600 |
+Cotton shopping bag; cloth bag; थैला; jhola; झोला; canvas shopping bag | 20 | 200 |
+Jute bag; जूट बैग | 50 | 400 |
+Leather travel bag; weekender bag | 1500 | 7000 |
+Makeup bag; cosmetic pouch; vanity pouch | 100 | 700 |
+Vanity box; beauty case; वैनिटी बॉक्स | 400 | 2500 |
+Camera bag | 500 | 3000 |
+Woven basket bag; straw bag; raffia bag; buri bag | 250 | 1500 |
+Kiondo; sisal basket bag; ciondo | - | - | KE,TZ,UG
+Wayuu bag; mochila wayuu; mochila arhuaca | - | - | CO,VE
+Bilum; string bag; noken | - | - | PG,ID
+
+## Luggage and travel bags | travel | goods | piece | 1,2 | luggage_store;department_store;superstore | goods
+Suitcase; trolley bag; सूटकेस; ट्रॉली बैग; maleta | 1500 | 7000 |
+Cabin bag; carry-on suitcase; hand luggage trolley | 1200 | 5000 |
+Kids suitcase; ride on suitcase; kids trolley bag | 900 | 3500 |
+Duffel bag; travel bag; holdall; सफ़री बैग | 400 | 2500 |
+Trekking backpack; hiking rucksack | 1000 | 6000 |
+Garment bag; suit cover; suit carrier | 150 | 1500 |
+Neck pillow; travel pillow; नेक पिलो | 150 | 900 |
+Luggage cover; suitcase cover | 250 | 900 |
+Luggage tag; bag tag | 30 | 200 |
+Luggage lock; number lock; suitcase padlock | 80 | 500 |
+Luggage strap; suitcase belt | 100 | 400 |
+Luggage scale; hanging bag scale | 250 | 800 |
+Travel document holder; travel wallet | 150 | 900 |
+Money belt; hidden waist wallet | 150 | 600 |
+Toiletry bag; wash bag; shaving kit bag | 150 | 900 |
+Packing cubes; suitcase organiser pouches | 300 | 1200 |
+Eye mask for sleep; sleeping mask; आई मास्क | 40 | 350 |
+
+## Belts, wallets and small accessories | fashion | goods | piece | 1,2 | fashion_accessories_store;leather_goods_store;department_store;market_stall | goods
+Leather belt; belt; बेल्ट; चमड़े की बेल्ट; cinturón | 200 | 1500 |
+Women's belt; waist belt; dress belt | 100 | 700 |
+Saree belt; kamarbandh belt; vaddanam belt; साड़ी बेल्ट | 100 | 900 | IN
+Belt buckle | 100 | 800 |
+Wallet; purse for men; बटुआ; पर्स; billetera | 200 | 1500 |
+Women's wallet; ladies wallet | 200 | 1500 |
+Card holder; card wallet; visiting card case | 80 | 700 |
+Coin purse; coin pouch; gulluk pouch | 30 | 300 |
+Key ring; keychain; key chain; चाबी का छल्ला | 20 | 250 |
+Handkerchief; hanky; रूमाल; pañuelo | 15 | 100 |
+Tie pin; tie clip | 100 | 600 |
+Cufflinks; कफ़लिंक | 150 | 1200 |
+Pocket square | 60 | 400 |
+Lapel pin; brooch for suit; collar pin | 80 | 500 |
+Hand fan; folding fan; हाथ का पंखा; abanico; 扇子 | 30 | 400 |
+Bandana; बंडाना | 40 | 250 |
+Scarf; stole; स्कार्फ; स्टोल; foulard | 120 | 1000 |
+Silk scarf; silk stole | 350 | 2500 |
+Pashmina shawl; cashmere shawl; पश्मीना | 3000 | 20000 |
+Kullu shawl; himachali shawl; कुल्लू शॉल | 500 | 3000 | IN
+
+## Hats and caps | fashion | goods | piece | 1,2 | hat_store;fashion_accessories_store;clothing_store;market_stall | clothes
+Baseball cap; cap; कैप; gorra | 100 | 700 |
+Sun hat; wide brim hat; floppy hat; टोपी धूप वाली | 150 | 900 |
+Bucket hat | 150 | 700 |
+Straw hat; chapeau de paille; sombrero de paja | 150 | 900 |
+Panama hat; sombrero de paja toquilla | - | - | EC,PA,US,CO
+Fedora; felt hat | 350 | 1800 |
+Flat cap; golf cap; newsboy cap | 200 | 1000 |
+Beret; boina | 200 | 900 |
+Cowboy hat; western hat; sombrero vaquero | 500 | 3000 | US,MX,CA,AU,BR
+Sombrero; mariachi hat | - | - | MX
+Conical hat; nón lá; caping; asian farmer hat; 斗笠 | - | - | VN,CN,KH,PH,ID,TH
+Australian bush hat; slouch hat | - | - | AU,NZ
+Sun visor; visor cap | 100 | 500 |
+Kids cap; children hat | 80 | 400 |
+Nepali topi; dhaka topi; ढाका टोपी | 150 | 600 | NP,IN
+Himachali topi; pahadi cap; kullu cap; हिमाचली टोपी | 150 | 600 | IN
+Gandhi topi; गांधी टोपी | 20 | 100 | IN
+Mokorotlo; basotho hat | - | - | LS,ZA
+Mongolian fur hat; loovuuz | - | - | MN,KZ
+Fascinator; wedding hat; derby hat | 400 | 2500 | GB,IE,AU,US
+
+## Glasses and sunglasses | fashion | goods | piece | 1,2 | eyewear_store;sunglasses_store | goods
+Spectacle frame; eyeglass frame; glasses frame; चश्मे का फ्रेम; monture de lunettes | 400 | 3000 |
+Reading glasses; near vision glasses; पढ़ने का चश्मा; gafas de lectura | 100 | 900 |
+Sunglasses; goggles; धूप का चश्मा; gafas de sol | 200 | 2500 |
+Polarised sunglasses; polarized sunglasses | 600 | 3500 |
+Kids glasses frame; children spectacles | 400 | 2000 |
+Kids sunglasses; children goggles | 100 | 600 |
+Computer glasses; blue light glasses; blue cut glasses | 300 | 1500 |
+Sports glasses frame; sports spectacles | 700 | 3500 |
+Clip-on sunglasses | 200 | 900 |
+Spectacle case; glasses case; चश्मे का डिब्बा | 40 | 300 |
+Glasses chain; spectacle cord; eyewear strap | 30 | 300 |
+Magnifying glass; आवर्धक लेंस; reading magnifier | 60 | 500 |
+Rimless frame; half rim frame | 600 | 3000 |
+
+## Glasses parts and lenses | fashion | goods | pair | 1 | eyewear_store | goods
+Spectacle lenses; power lenses for glasses; चश्मे का लेंस | 300 | 3000 |
+Bifocal lenses; bifocal glasses; दो पावर का चश्मा | 500 | 3000 |
+Progressive lenses; multifocal glasses lenses; varifocals | 2000 | 12000 |
+Photochromic lenses; day night lenses; colour changing lenses | 900 | 5000 |
+Nose pads for glasses | 20 | 150 |
+
+## Watches | fashion | goods | piece | 1 | watch_store;department_store;jewelry_store | goods
+Men's watch; gents watch; घड़ी; reloj de hombre | 600 | 6000 |
+Women's watch; ladies watch; लेडीज़ घड़ी | 600 | 5500 |
+Kids watch; children watch | 150 | 900 |
+Digital watch; sports digital watch; डिजिटल घड़ी | 200 | 2500 |
+Automatic watch; mechanical watch; self winding watch | 4000 | 20000 |
+Chronograph watch | 2000 | 12000 |
+Pocket watch; जेब घड़ी | 400 | 2500 |
+Couple watch set; pair watch | 1200 | 6000 |
+Nurse fob watch; nurse watch | 200 | 700 |
+Braille watch; talking watch for blind | 500 | 2500 |
+Leather watch strap; watch strap; watch band; घड़ी का पट्टा | 100 | 900 |
+Metal watch chain; steel watch bracelet; घड़ी की चेन | 150 | 1200 |
+Watch battery; button cell for watch; घड़ी का सेल | 30 | 200 |
+Watch box; watch case; watch organiser | 250 | 1500 |
+Watch winder | 2000 | 9000 |
+
+## Gold jewellery by weight | jewellery | goods | g | 10,5,20 | jewelry_store;goldsmith | goods
+Gold chain 22 carat; gold chain; सोने की चेन; cadena de oro | 11800 | 14500 |
+Gold bangles 22 carat; gold bangle; gold kada; सोने की चूड़ी; सोने का कंगन | 11800 | 14800 |
+Gold necklace 22 carat; gold haar; सोने का हार | 12000 | 15000 |
+Gold ring 22 carat; gold ring; सोने की अंगूठी; anillo de oro | 12000 | 15000 |
+Gold earrings 22 carat; gold jhumka; सोने की बाली | 12000 | 15000 |
+Gold jewellery 18 carat; 18k gold jewellery | 9500 | 12500 |
+Gold jewellery 14 carat; 14k gold jewellery | 7500 | 10000 | US,CA,RU,DE,TR,IN
+
+## Silver by weight | jewellery | goods | g | 50,10,100 | jewelry_store;goldsmith | goods
+Silver anklet; payal; पायल; चाँदी की पायल; kolusu; கொலுசு | 165 | 240 | IN,PK,BD,NP,LK
+Silver chain; चाँदी की चेन | 170 | 280 |
+Silver kada; silver bracelet for men; चाँदी का कड़ा | 170 | 270 |
+Silver utensils; silver glass; silver bowl; चाँदी के बर्तन | 165 | 230 |
+Silver puja items; silver lamp; silver idol; चाँदी की मूर्ति | 170 | 260 | IN,NP
+Silver baby bangles; baby nazariya; nazariya; नज़रिया | 170 | 300 | IN,PK,BD,NP
+
+## Fine jewellery | jewellery | goods | piece | 1 | jewelry_store;diamond_dealer;goldsmith | goods
+Diamond ring; solitaire ring; हीरे की अंगूठी; anillo de diamantes | 25000 | 150000 |
+Engagement ring; सगाई की अंगूठी | 15000 | 120000 |
+Lab grown diamond ring; lab diamond ring | 15000 | 80000 |
+Plain wedding band; wedding ring; alliance; alianza | 8000 | 45000 |
+Platinum ring; platinum band; प्लैटिनम की अंगूठी | 18000 | 60000 |
+Diamond pendant; हीरे का पेंडेंट | 12000 | 80000 |
+Diamond necklace; हीरे का हार | 100000 | 500000 |
+Gold nose pin; nose stud; laung; नोज़ पिन; लौंग नाक की | 1500 | 9000 |
+Gold mangalsutra; मंगलसूत्र; thali; tanmaniya; தாலி | 20000 | 120000 | IN,NP,LK
+Mangtika; maang tikka; मांग टीका | 200 | 2500 | IN,PK,BD,NP
+Nath; bridal nose ring; नथ | 200 | 3000 | IN,PK,NP
+Pearl necklace; moti mala; मोती की माला; collar de perlas | 800 | 12000 |
+Silver ring; चाँदी की अंगूठी; anillo de plata | 400 | 2500 |
+Silver pendant; sterling silver pendant | 500 | 3000 |
+Jade bangle; jade bracelet; 玉镯 | 1000 | 10000 | CN,HK,TW,SG,MY,MM,VN
+Gold tooth cap; grillz | - | - | US
+Astrology gemstone ring; rashi ratna ring; राशि रत्न | 1500 | 15000 | IN,NP,LK,TH
+Name necklace; custom name pendant | 400 | 3000 |
+Cross pendant; crucifix necklace; cruz | 150 | 1500 |
+Star of david pendant; magen david necklace | - | - | IL,US
+Allah pendant; islamic pendant; ayatul kursi pendant | 200 | 2500 |
+Om pendant; ॐ लॉकेट; shiva locket | 100 | 1500 | IN,NP
+Claddagh ring | - | - | IE,GB,US
+Evil eye bracelet; nazar bracelet; nazar boncuğu | 60 | 600 | TR,GR,IN,US,EG
+
+## Everyday and fashion jewellery | jewellery | goods | piece | 1,2 | jewelry_store;fashion_accessories_store;market_stall;bazaar | clothes
+Artificial necklace set; imitation necklace set; आर्टिफिशियल हार | 200 | 2500 |
+Bridal jewellery set; dulhan jewellery set; kundan set; कुंदन सेट; rani haar | 1500 | 12000 | IN,PK,BD,NP
+Temple jewellery set; टेंपल ज्वेलरी; kemp jewellery | 500 | 4000 | IN,LK,SG,MY
+Oxidised jewellery set; oxidised necklace; ऑक्सीडाइज़्ड | 150 | 900 | IN
+Choker necklace; choker; चोकर | 120 | 1500 |
+Beaded necklace; bead mala; collar de cuentas | 80 | 700 |
+Pendant locket; locket; लॉकेट; relicario | 80 | 700 |
+Charm bracelet | 150 | 1200 |
+Friendship bracelet; friendship band; फ्रेंडशिप बैंड | 10 | 150 |
+Leather bracelet; wrist band for men | 80 | 500 |
+Steel kada; sikh kara; कड़ा; ਕੜਾ | 50 | 400 |
+Fashion ring; artificial ring; अंगूठी | 40 | 400 |
+Brooch; saree pin; ब्रोच | 50 | 500 |
+Waist chain; kamarbandh; belly chain; कमरबंध | 150 | 2000 |
+Armlet; bajuband; vanki; बाजूबंद | 120 | 1500 | IN,NP,LK
+Matha patti; माथा पट्टी; bridal hair jewellery | 120 | 1500 | IN,PK
+Juda pin; decorative hair stick; bun pin | 30 | 350 | IN,PK,BD,NP
+Navel ring; belly button ring | 80 | 600 |
+Rudraksha mala; रुद्राक्ष माला; rudraksha beads | 100 | 1500 | IN,NP
+Copper bracelet; copper kada; तांबे का कड़ा | 60 | 500 |
+Maasai beaded necklace; maasai jewellery; african bead necklace | - | - | KE,TZ
+Coral bead necklace; edo coral beads; ileke iyun | - | - | NG,BJ,GH
+Zulu beadwork; zulu bracelet; ucu | - | - | ZA
+Waist beads; african waist beads; jigida | - | - | GH,NG,SN,TG,BJ,CI
+Turquoise jewellery; native american turquoise necklace; squash blossom necklace | - | - | US,MX
+Amber necklace; baltic amber beads; янтарь; gintaras | - | - | LT,PL,RU,LV
+Berber silver jewellery; amazigh jewellery; tuareg jewellery | - | - | MA,DZ,NE,ML
+Shell necklace; puka shell necklace; shell lei | 60 | 500 | US,PH,FJ,PF,TO
+Greenstone pendant; pounamu pendant; hei tiki | - | - | NZ
+Jewellery box; ज्वेलरी बॉक्स; jewellery organiser | 150 | 1500 |
+
+## Jewellery in pairs | jewellery | goods | pair | 1,2,3 | jewelry_store;fashion_accessories_store;market_stall;bazaar | clothes
+Earrings; artificial earrings; कान की बाली; झुमके; jhumka; aretes | 50 | 600 |
+Stud earrings; ear tops; टॉप्स कान के | 40 | 500 |
+Hoop earrings; bali; argollas | 50 | 500 |
+Silver earrings; चाँदी की बाली | 400 | 2500 |
+Clip-on earrings; press earrings | 60 | 450 |
+Kids earrings; baby earrings | 50 | 500 |
+Artificial anklets; fashion payal; आर्टिफिशियल पायल | 50 | 400 | IN,PK,BD,NP
+Toe rings; bichiya; bichhiya; बिछिया; metti; மெட்டி | 60 | 700 | IN,NP,LK
+Hand harness; haath phool; hathphool; हाथफूल | 100 | 1200 | IN,PK
+Earring backs; ear nuts; push backs | 5 | 60 |
+
+## Bangles | jewellery | goods | set | 1,2 | jewelry_store;fashion_accessories_store;market_stall;bazaar | clothes
+Glass bangles; kaanch ki chudi; काँच की चूड़ियाँ; चूड़ी; কাচের চুড়ি | 30 | 250 | IN,PK,BD,NP,LK
+Bridal chura; chooda; wedding bangles; चूड़ा; ਚੂੜਾ | 300 | 3000 | IN,PK
+Metal bangles; fashion bangles; कंगन; artificial kangan | 80 | 900 |
+Lac bangles; lakh ki chudi; लाख की चूड़ी | 100 | 900 | IN
+Shankha pola; শাঁখা পলা; conch bangles; शाखा पोला | 150 | 2000 | IN,BD
+Bracelet set; stackable bracelets | 200 | 1500 |
+
+## Soap and body wash | beauty | goods | piece | 4,3,1 | personal_care_and_beauty_store;grocery_store;pharmacy;bath_and_body_store | goods
+Bath soap; nahane ka sabun; नहाने का साबुन; toilet soap; jabón de baño | 25 | 90 |
+Baby soap; बेबी सोप | 40 | 120 |
+Glycerine soap; transparent soap | 40 | 130 |
+Neem soap; tulsi soap; herbal soap; नीम साबुन | 25 | 120 |
+Sandalwood soap; चंदन साबुन | 45 | 150 |
+Black soap; african black soap; alata samina; savon noir | 150 | 500 |
+Aleppo soap; laurel soap; صابون غار | 250 | 700 |
+Castile olive oil soap; olive oil soap | 120 | 450 |
+Germ protection soap; antibacterial soap | 30 | 80 |
+Handmade soap; natural soap bar | 80 | 300 |
+Beldi soap; moroccan black soap; hammam soap; الصابون البلدي | 200 | 700 | MA,DZ,TN,FR
+
+## Washing and bathing liquids | beauty | goods | bottle | 1,2 | personal_care_and_beauty_store;grocery_store;pharmacy;bath_and_body_store | goods
+Body wash; shower gel; बॉडी वॉश; gel de ducha | 120 | 500 |
+Hand wash; liquid hand soap; हैंड वॉश | 60 | 250 |
+Hand sanitizer; hand sanitiser; हैंड सैनिटाइज़र | 40 | 250 |
+Bubble bath; bath foam | 250 | 900 |
+Baby body wash; baby wash | 150 | 500 |
+Intimate wash; feminine wash | 120 | 350 |
+
+## Things for the bath | beauty | goods | piece | 1,2,3 | personal_care_and_beauty_store;bath_and_body_store;market_stall;convenience_store | goods
+Loofah; bath sponge; लूफा; esponja de baño | 20 | 150 |
+Natural sponge gourd; dried loofah; nenua; turai loofah | 30 | 200 |
+Exfoliating gloves; korean scrub mitt; kessa glove; 때밀이; italy towel | 50 | 300 |
+Back scrubber; back brush | 60 | 350 |
+Pumice stone; jhama; foot stone; झांवा | 15 | 120 |
+Shower cap; शावर कैप | 10 | 100 |
+Bath bomb; fizzy bath ball | 80 | 350 |
+Bath salt; epsom bath salt; बाथ सॉल्ट | 150 | 600 |
+Turkish hammam towel; peshtemal; peştemal | 300 | 1200 | TR,EG,GR
+African net sponge; sapo sponge; net bath sponge | - | - | GH,NG,TG,BJ,SN
+
+## Shampoo and hair care | beauty | goods | bottle | 1,2 | personal_care_and_beauty_store;grocery_store;pharmacy;hair_supply_store | goods
+Shampoo; शैंपू; champú | 120 | 550 |
+Anti-dandruff shampoo; dandruff shampoo; रूसी शैंपू | 150 | 600 |
+Baby shampoo | 120 | 450 |
+Dry shampoo | 300 | 900 |
+Hair conditioner; कंडीशनर; acondicionador | 130 | 600 |
+Hair serum; हेयर सीरम | 180 | 800 |
+Hair oil; baalon ka tel; बालों का तेल | 60 | 350 |
+Coconut hair oil; nariyal tel for hair; नारियल तेल बालों का | 60 | 300 |
+Amla hair oil; आंवला तेल | 50 | 250 |
+Almond hair oil; badam tel for hair; बादाम तेल | 60 | 300 |
+Castor oil for hair; arandi ka tel; अरंडी का तेल | 80 | 400 |
+Onion hair oil; pyaz ka tel; प्याज़ का तेल | 150 | 500 |
+Argan oil; زيت الأرغان | 350 | 1500 |
+Jamaican black castor oil | 500 | 1500 | JM,US,GB,TT
+Batana oil; aceite de batana | - | - | HN,US
+Tsubaki oil; camellia hair oil; 椿油 | - | - | JP
+Hair spray; setting spray for hair; हेयर स्प्रे | 180 | 600 |
+Hair mousse; hair foam | 250 | 800 |
+Leave-in conditioner | 250 | 1000 |
+Curl cream; curl defining cream | 250 | 1000 |
+Lice shampoo; joon ka shampoo; जूं का शैंपू | 60 | 200 |
+
+## Hair creams, colours and powders | beauty | goods | pack | 1,2 | personal_care_and_beauty_store;hair_supply_store;pharmacy;grocery_store | goods
+Hair colour; hair dye; बालों का रंग; tinte para el cabello | 40 | 500 |
+Henna powder; mehndi powder; मेहंदी; henné; حناء | 40 | 250 |
+Black henna hair powder; kali mehndi; काली मेहंदी | 20 | 150 | IN,PK,BD,NP
+Indigo powder for hair; नील पाउडर | 80 | 300 |
+Shikakai powder; शिकाकाई | 50 | 250 | IN,LK,BD,NP
+Reetha; soapnut; रीठा; aritha | 50 | 250 | IN,NP,PK
+Hair gel; हेयर जेल | 60 | 300 |
+Hair wax; hair clay; pomade | 120 | 600 |
+Hair mask; hair spa cream; hair treatment cream | 200 | 900 |
+Hair relaxer; straightening cream; hair rebonding cream | 250 | 1200 |
+Keratin treatment pack; brazilian blowout cream | 700 | 4000 |
+Hair bleach powder; hair lightener | 150 | 700 |
+Hair developer; peroxide developer | 100 | 500 |
+Shea butter; karité; beurre de karité; nkuto | 200 | 800 |
+Chebe powder | - | - | TD,NG,US,FR
+Rhassoul clay; ghassoul; غاسول | 250 | 900 | MA,DZ,TN,FR
+Hair building fibre; hair fibre | 300 | 1200 |
+
+## Hair tools | beauty | goods | piece | 1,2 | personal_care_and_beauty_store;hair_supply_store;market_stall;convenience_store | goods
+Comb; kanghi; कंघी; peine | 10 | 120 |
+Hair brush; round brush; हेयर ब्रश; cepillo | 60 | 500 |
+Wooden comb; neem comb; लकड़ी की कंघी | 40 | 300 |
+Lice comb; joon ki kanghi; जूं की कंघी; nit comb | 15 | 150 |
+Afro pick; afro comb | 40 | 250 |
+Kanga for turban; sikh wooden comb; ਕੰਘਾ | 20 | 120 | IN,GB,CA
+Hair dryer; हेयर ड्रायर; blow dryer; secador | 500 | 2500 |
+Hair straightener; flat iron; हेयर स्ट्रेटनर | 500 | 3000 |
+Curling iron; hair curler; curling wand | 500 | 2500 |
+Hair rollers; heatless curler | 80 | 500 |
+Hot comb; pressing comb | - | - | NG,GH,US,ZA,KE,JM
+Spray bottle for hair; water spray bottle | 40 | 200 |
+Hair colour brush and bowl; dye brush | 50 | 250 |
+Scalp massager; shampoo brush; head massager | 40 | 350 |
+Hair turban towel; microfibre hair towel | 120 | 500 |
+Satin bonnet; sleep bonnet; night hair cap | 120 | 500 |
+Durag; du-rag | 150 | 500 | US,NG,GB,JM,CA,ZA
+
+## Hair clips, bands and hair pieces | beauty | goods | piece | 1,3,6 | hair_supply_store;fashion_accessories_store;market_stall;wig_store | goods
+Hair clip; barrette; हेयर क्लिप | 10 | 150 |
+Claw clip; clutcher; क्लचर | 15 | 180 |
+Hair band; headband; हेयर बैंड; diadema | 20 | 250 |
+Hair tie; rubber band for hair; scrunchie; रबर बैंड; juda rubber | 5 | 60 |
+Parandi; paranda; परांदा; ਪਰਾਂਦਾ | 50 | 500 | IN,PK
+Gajra; artificial gajra; गजरा; hair flowers | 20 | 250 | IN,NP,LK
+Hair bun maker; donut bun; juda; जूड़ा | 30 | 250 |
+Kanzashi; japanese hairpin; 簪 | - | - | JP
+Wig; विग; peluca; full head wig | 800 | 8000 |
+Human hair wig; lace front wig | 5000 | 30000 |
+Hair patch for men; toupee; hairpiece | 3000 | 15000 |
+Hair extension; clip-in hair extensions; बालों की एक्सटेंशन | 400 | 5000 |
+Braiding hair; attachment hair | 120 | 500 | NG,GH,KE,ZA,TZ,UG,US,JM
+Weave bundle; hair weave; weavon; human hair bundle | 2500 | 12000 | NG,GH,ZA,KE,US,GB
+
+## Hair pins in packs | beauty | goods | pack | 1,2,3 | hair_supply_store;market_stall;convenience_store;fashion_accessories_store | goods
+Bobby pins; hair pins; हेयर पिन; काली पिन | 10 | 60 |
+Small elastic hair bands; tiny rubber bands for braids | 10 | 80 |
+Hair beads; braid beads; hair cuffs | 40 | 250 |
+Hijab pins; scarf magnets; scarf pins | 20 | 200 |
+
+## Creams for face and body | beauty | goods | piece | 1,2 | cosmetics_and_fragrance_store;personal_care_and_beauty_store;pharmacy;grocery_store | goods
+Face wash; facial cleanser; फेस वॉश; limpiador facial | 80 | 450 |
+Face cream; moisturiser; moisturizer; फेस क्रीम; crema facial | 80 | 700 |
+Cold cream; winter cream; कोल्ड क्रीम | 50 | 350 |
+Body lotion; बॉडी लोशन; crema corporal | 120 | 600 |
+Sunscreen; sun cream; sunblock; सनस्क्रीन; protector solar | 200 | 900 |
+After sun gel | 200 | 700 |
+Aloe vera gel; एलोवेरा जेल; sábila | 80 | 400 |
+Petroleum jelly | 30 | 200 |
+Face serum; vitamin c serum; फेस सीरम | 250 | 1200 |
+Toner; face toner; skin toner; टोनर | 130 | 700 |
+Rose water; gulab jal; गुलाब जल; ماء الورد | 30 | 200 |
+Glycerine; glycerin; ग्लिसरीन | 40 | 150 |
+Face scrub; स्क्रब; exfoliating scrub | 80 | 450 |
+Body scrub; coffee scrub; sugar scrub | 200 | 800 |
+Face mask cream; face pack; फेस पैक; clay mask | 80 | 500 |
+Multani mitti; fuller's earth; मुल्तानी मिट्टी | 30 | 150 | IN,PK,BD,NP
+Sandalwood powder; chandan powder; चंदन पाउडर | 80 | 600 | IN,LK,NP,BD
+Ubtan; herbal bath powder; उबटन | 60 | 350 | IN,PK,BD,NP
+Thanaka; thanaka powder; သနပ်ခါး | - | - | MM
+Boreh; lulur scrub; balinese body scrub | - | - | ID
+Bleach cream for face; facial bleach; फेस ब्लीच | 40 | 250 | IN,PK,BD,NP
+Facial kit; salon facial kit; फेशियल किट | 150 | 1200 |
+Under eye cream; eye gel; anti dark circle cream | 150 | 900 |
+Anti-ageing cream; night cream; wrinkle cream | 200 | 1300 |
+Foot cream; crack heel cream; एड़ी की क्रीम | 60 | 300 |
+Hand cream | 80 | 450 |
+Lip balm; लिप बाम | 40 | 300 |
+Stretch mark cream | 200 | 800 |
+Cocoa butter cream; cocoa butter lotion | 200 | 700 |
+Body oil; massage oil; मालिश का तेल | 80 | 500 |
+Micellar water; cleansing water | 200 | 700 |
+Cleansing balm; cleansing oil | 350 | 1500 |
+Snail mucin essence; korean essence; 에센스 | 700 | 1800 |
+
+## Masks, wipes and cotton | beauty | goods | pack | 1,2,5 | cosmetics_and_fragrance_store;personal_care_and_beauty_store;pharmacy;grocery_store | goods
+Sheet mask; face sheet mask; 마스크팩 | 60 | 300 |
+Nose strips; blackhead strips | 60 | 350 |
+Pimple patches; acne patches | 120 | 450 |
+Cotton balls; cotton wool; रुई; algodón | 30 | 150 |
+Cotton buds; ear buds; cotton swabs; ईयर बड | 20 | 100 |
+Cotton pads; makeup remover pads | 60 | 250 |
+Wet wipes; face wipes; वेट वाइप्स | 40 | 200 |
+Makeup remover wipes | 80 | 300 |
+Blotting paper for face; oil absorbing sheets; aburatorigami | 80 | 300 |
+Facial tissue; tissue box; face tissue; टिशू पेपर | 40 | 150 |
+Pocket tissues | 10 | 60 |
+
+## Make-up | beauty | goods | piece | 1,2 | cosmetics_and_fragrance_store;beauty_supply_store;department_store;market_stall | goods
+Lipstick; लिपस्टिक; pintalabios; batom | 100 | 900 |
+Liquid lipstick; matte liquid lipstick | 130 | 900 |
+Lip gloss; लिप ग्लॉस | 80 | 600 |
+Lip liner; lip pencil | 60 | 450 |
+Lip tint; 립틴트 | 150 | 900 |
+Kajal; kohl; काजल; surma pencil; كحل | 40 | 350 |
+Surma; सुरमा; سرمہ | 20 | 150 | IN,PK,BD,AF
+Eyeliner; आईलाइनर; delineador | 70 | 500 |
+Mascara; मस्कारा; rímel | 120 | 700 |
+Eyeshadow palette; eye shadow; आईशैडो | 150 | 1500 |
+Eyebrow pencil; brow pencil; आइब्रो पेंसिल | 50 | 400 |
+Foundation; फाउंडेशन; base de maquillaje | 200 | 1200 |
+Concealer; कंसीलर | 120 | 800 |
+BB cream; cc cream; बीबी क्रीम | 120 | 700 |
+Cushion foundation; cushion compact; 쿠션 | 600 | 2000 |
+Compact powder; pressed powder; कॉम्पैक्ट पाउडर | 100 | 700 |
+Loose powder; setting powder; banana powder | 150 | 800 |
+Blush; blusher; ब्लश; rubor | 120 | 800 |
+Face highlighter; illuminator | 150 | 800 |
+Contour palette; bronzer; contour stick | 150 | 1000 |
+Face primer; makeup primer | 200 | 900 |
+Makeup setting spray; makeup fixer | 200 | 900 |
+Makeup remover; eye makeup remover | 130 | 600 |
+Bindi packet; bindi; बिंदी; pottu; டிப் | 5 | 80 | IN,NP,LK,BD
+Sindoor; vermilion; सिंदूर; kumkum for hair parting | 20 | 200 | IN,NP,BD
+Alta; mahavar; आलता; আলতা | 20 | 120 | IN,BD,NP
+Mehndi cone; henna cone; मेहंदी कोन | 10 | 60 |
+False eyelashes; false lashes; नकली पलकें; pestañas postizas | 60 | 500 |
+Eyelash curler | 60 | 350 |
+Makeup brush set; मेकअप ब्रश | 200 | 1500 |
+Makeup sponge; puff | 40 | 350 |
+Makeup kit; bridal makeup kit; मेकअप किट | 400 | 3500 |
+Face paint; body paint set; stage makeup | 150 | 900 |
+Temporary tattoo sheet; sticker tattoo | 20 | 200 |
+Body glitter; glitter gel | 60 | 350 |
+Vanity mirror with light; makeup mirror; led mirror for makeup | 250 | 1500 |
+Pocket mirror; compact mirror; छोटा शीशा | 30 | 250 |
+Makeup organiser; cosmetic box; lipstick stand | 150 | 1200 |
+
+## Nail care | beauty | goods | piece | 1,2 | cosmetics_and_fragrance_store;beauty_supply_store;personal_care_and_beauty_store;market_stall | goods
+Nail polish; nail paint; नेल पॉलिश; esmalte de uñas | 30 | 350 |
+Nail polish remover; acetone; नेल रिमूवर | 20 | 150 |
+Nail cutter; nail clipper; नाखून काटने की मशीन; cortaúñas | 20 | 200 |
+Nail file; nail filer | 15 | 120 |
+Manicure and pedicure kit; manicure set; मैनीक्योर किट | 150 | 1200 |
+Press-on nails; artificial nails; false nails; नकली नाखून | 60 | 600 |
+Gel nail polish; gel polish | 120 | 600 |
+UV nail lamp; gel nail lamp | 500 | 2500 |
+Nail drill machine; electric nail file | 600 | 3000 |
+Nail art kit; nail stamping kit | 150 | 700 |
+Nail stickers; nail art stickers | 20 | 150 |
+Nail glue; artificial nail glue | 20 | 120 |
+Nail extension kit; acrylic nail kit | 300 | 1500 |
+Cuticle oil; nail oil | 80 | 400 |
+Foot spa tub; pedicure tub | 600 | 4500 |
+Foot file; heel scraper; एड़ी घिसने वाला | 40 | 300 |
+Electric callus remover; electric foot file | 400 | 1500 |
+
+## Shaving and hair removal | beauty | goods | piece | 1,2 | personal_care_and_beauty_store;pharmacy;grocery_store;convenience_store | goods
+Shaving razor; razor; रेज़र; maquinilla de afeitar | 40 | 400 |
+Disposable razor; use and throw razor | 15 | 60 |
+Women's razor; bikini razor; face razor | 30 | 350 |
+Safety razor; double edge razor; metal razor | 150 | 1200 |
+Straight razor handle; ustra; उस्तरा; barber razor holder | 40 | 300 |
+Shaving cream; शेविंग क्रीम; crema de afeitar | 50 | 250 |
+Shaving foam; shaving gel | 120 | 400 |
+Shaving brush; शेविंग ब्रश | 40 | 350 |
+Aftershave lotion; aftershave; आफ्टर शेव | 120 | 500 |
+Alum block; fitkari; फिटकरी | 15 | 100 |
+Beard oil; दाढ़ी का तेल | 150 | 600 |
+Beard balm; moustache wax; beard wax | 150 | 600 |
+Trimmer; beard trimmer; ट्रिमर; दाढ़ी मशीन | 500 | 2500 |
+Electric shaver; शेवर | 1000 | 6000 |
+Hair clipper; hair cutting machine; बाल काटने की मशीन; zero machine | 700 | 4000 |
+Nose hair trimmer | 200 | 900 |
+Epilator; एपिलेटर | 1300 | 6000 |
+Hair removal cream; हेयर रिमूवल क्रीम | 60 | 300 |
+Home laser hair remover; ipl device | 4000 | 20000 |
+Threading thread; eyebrow thread reel; थ्रेडिंग धागा | 30 | 100 | IN,PK,BD,NP,AE
+Tweezers; plucker; चिमटी; pinza de cejas | 20 | 200 |
+
+## Shaving and waxing packs | beauty | goods | pack | 1,2,5 | personal_care_and_beauty_store;pharmacy;grocery_store;beauty_supply_store | goods
+Razor blades; double edge blades; ब्लेड | 10 | 100 |
+Razor cartridges; razor refill blades | 150 | 900 |
+Wax strips; cold wax strips; वैक्स स्ट्रिप | 80 | 350 |
+Waxing beans; hard wax beans | 150 | 600 |
+Hot wax tin; hair removal wax; chocolate wax; वैक्स का डिब्बा | 150 | 600 |
+Sugaring paste; sugar wax; halawa wax; حلاوة لإزالة الشعر | 150 | 600 | EG,LB,SY,TR,JO,AE
+
+## Perfume and deodorant | beauty | goods | bottle | 1,2 | cosmetics_and_fragrance_store;department_store;personal_care_and_beauty_store | goods
+Perfume; eau de parfum; परफ्यूम; perfume spray | 300 | 3500 |
+Deodorant spray; deo; body spray; डियो | 130 | 400 |
+Roll-on deodorant; antiperspirant; stick deodorant | 80 | 350 |
+Attar; ittar; इत्र; عطر | 100 | 1500 | IN,PK,BD,SA,AE,OM,KW,QA,YE
+Oud oil; oud perfume; دهن العود | 500 | 6000 | SA,AE,QA,KW,BH,OM,IN,BD
+Cologne; eau de cologne; agua de colonia | 150 | 1200 |
+Body mist | 200 | 900 |
+Essential oil; aroma oil; lavender oil | 150 | 900 |
+Tea tree oil | 150 | 700 |
+
+## Scents for the body, dry | beauty | goods | pack | 1,2 | cosmetics_and_fragrance_store;personal_care_and_beauty_store;grocery_store | goods
+Talcum powder; talc; टैल्कम पाउडर; talco | 50 | 300 |
+Prickly heat powder; ghamori powder; घमौरी पाउडर | 60 | 200 | IN,PK,BD,TH,MY,SG,LK,PH
+Alum deodorant stone; crystal deodorant | 100 | 400 |
+Bakhoor; bukhoor; بخور | 150 | 1200 | SA,AE,QA,KW,BH,OM,YE,SO,DJ
+
+## Mouth and teeth care | beauty | goods | piece | 1,2,3 | personal_care_and_beauty_store;pharmacy;grocery_store;convenience_store | goods
+Toothpaste; टूथपेस्ट; pasta de dientes; dentifrice | 40 | 250 |
+Toothbrush; टूथब्रश; cepillo de dientes | 15 | 120 |
+Kids toothbrush; children toothbrush | 25 | 150 |
+Kids toothpaste; children toothpaste | 60 | 250 |
+Electric toothbrush; battery toothbrush | 400 | 3500 |
+Electric toothbrush heads; brush head refill | 150 | 800 |
+Tooth powder; dant manjan; दंत मंजन; लाल दंत मंजन | 20 | 130 | IN,BD,NP,PK,LK
+Neem datun; chewing stick; दातून; miswak; مسواك; siwak | 5 | 50 |
+Mouthwash; माउथवॉश; enjuague bucal | 80 | 350 |
+Dental floss; डेंटल फ्लॉस; hilo dental | 80 | 300 |
+Interdental brush; interdental brushes | 120 | 400 |
+Tongue cleaner; tongue scraper; जीभी; जीभ साफ़ करने वाली | 10 | 150 |
+Water flosser; oral irrigator | 1200 | 6000 |
+Denture cleaning brush; denture brush | 60 | 250 |
+Denture cleaning tablet pack; denture tablets | 120 | 500 |
+Denture adhesive; denture fixing cream | 100 | 500 |
+Mouth guard for teeth grinding; night guard | 150 | 900 |
+Braces cleaning kit; orthodontic brush kit | 100 | 500 |
+
+## Sanitary products | beauty | goods | pack | 1,2,3 | pharmacy;personal_care_and_beauty_store;grocery_store;convenience_store | goods
+Sanitary pads; sanitary napkins; pads; सैनिटरी पैड; toallas sanitarias; serviettes hygiéniques | 30 | 300 |
+Overnight sanitary pads; xl pads; maternity pads | 80 | 400 |
+Panty liners; पैंटी लाइनर | 80 | 300 |
+Tampons; tampones | 120 | 500 |
+Reusable cloth pads; washable sanitary pads | 200 | 900 |
+Adult diapers; adult nappies; बड़ों के डायपर; incontinence pants | 300 | 1000 |
+Incontinence pads; bladder pads | 250 | 900 |
+Underpads; bed underpads; disposable bed sheets for patients | 150 | 600 |
+Sanitary disposal bags | 50 | 200 |
+
+## Sanitary goods, single | beauty | goods | piece | 1,2 | pharmacy;personal_care_and_beauty_store | goods
+Menstrual cup; period cup; मेंस्ट्रुअल कप; copa menstrual | 200 | 800 |
+Menstrual cup steriliser | 250 | 900 |
+Period pain heat belt; menstrual heating pad | 500 | 2000 |
+Toilet seat sanitiser spray | 100 | 300 |
+Female urination funnel; stand and pee device | 60 | 400 |
+
+## Salon and barber equipment | beauty | goods | piece | 1,2,4 | beauty_supply_store;hair_supply_store;beauty_product_supplier | goods
+Barber chair; salon chair; सैलून की कुर्सी | 5000 | 30000 |
+Hydraulic salon stool; salon stool | 1200 | 4500 |
+Shampoo station; hair wash basin chair; salon backwash unit | 9000 | 40000 |
+Facial bed; spa bed; massage table; waxing bed | 5000 | 25000 |
+Salon mirror; barber shop mirror station | 2500 | 15000 |
+Salon trolley; beauty trolley | 1200 | 5000 |
+Hair steamer; salon hair steamer | 1800 | 9000 |
+Hood hair dryer; standing hair dryer | 3500 | 15000 |
+Facial steamer; steam machine for face; स्टीमर | 250 | 1500 |
+Wax heater; wax warmer; वैक्स हीटर | 400 | 2000 |
+Barber scissors; hair cutting scissors; बाल काटने की कैंची | 150 | 2000 |
+Thinning scissors | 150 | 1500 |
+Towel warmer cabinet; towel steamer | 4000 | 15000 |
+Tool steriliser for salon; uv steriliser cabinet | 1500 | 7000 |
+Manicure table; nail desk | 4000 | 18000 |
+Pedicure chair; pedicure spa chair | 12000 | 70000 |
+Hydro facial machine; facial machine | 6000 | 60000 |
+Barber pole; salon sign light | 2000 | 9000 |
+Salon neck strips; neck paper roll | 30 | 150 |
+Training head; dummy head for hair practice; mannequin head | 500 | 3000 |
+Beauty ring light; salon ring lamp | 500 | 3500 |
+Jade roller; face massage roller | 100 | 600 |
+Gua sha stone; gua sha; 刮痧板 | 60 | 400 |
+Blackhead remover machine; pore vacuum | 250 | 1200 |
+LED face mask; light therapy mask | 1500 | 12000 |
+
+## First aid | health | goods | piece | 1,2,5 | pharmacy;medical_supply_store;drugstore | goods
+First aid kit; first aid box; फर्स्ट एड बॉक्स; botiquín | 200 | 1500 |
+Crepe bandage; elastic bandage; गर्म पट्टी; crepe patti | 60 | 250 |
+Gauze roll; bandage roll; पट्टी; gauze bandage | 10 | 80 |
+Surgical tape; medical adhesive tape; paper tape | 20 | 150 |
+Triangular bandage; arm sling bandage | 30 | 150 |
+Hot water bag; hot water bottle; गर्म पानी की थैली; bolsa de agua caliente | 150 | 500 |
+Ice bag; ice pack; cold pack; बर्फ की थैली | 80 | 400 |
+Electric heating pad; heating pad; हीटिंग पैड | 400 | 1800 |
+Gel hot and cold pack; reusable gel pack | 120 | 500 |
+First aid scissors; bandage scissors | 60 | 300 |
+Steel dressing tray; surgical tray | 150 | 700 |
+Emergency blanket; foil blanket; thermal foil sheet | 60 | 250 |
+CPR face shield; rescue breathing mask | 60 | 600 |
+Stretcher; folding stretcher; स्ट्रेचर | 2500 | 12000 |
+Tourniquet band; blood collection band | 30 | 400 |
+Eye wash cup; eye cup | 30 | 200 |
+
+## First aid packs | health | goods | pack | 1,2,5 | pharmacy;medical_supply_store;drugstore;convenience_store | goods
+Adhesive bandages; plasters; sticking plaster; curitas | 20 | 150 |
+Sterile gauze pads; gauze swabs; gauze dressing | 20 | 200 |
+Blister plasters; hydrocolloid dressing; blister patches | 100 | 400 |
+Antiseptic wipes; spirit swabs; first aid cleaning wipes | 40 | 250 |
+Surgical cotton; medical cotton roll; डॉक्टरी रुई | 40 | 250 |
+Butterfly closures; wound closure strips | 40 | 250 |
+Disposable gloves; latex gloves; nitrile gloves; examination gloves; डिस्पोज़ेबल दस्ताने | 250 | 700 |
+Heat patches; warm patches; hokkairo; カイロ | 100 | 500 |
+Cooling patches for fever; fever cooling gel sheet | 60 | 300 |
+Kinesiology tape; sports tape; muscle tape | 100 | 500 |
+
+## Face masks | health | goods | pack | 1,2,5 | pharmacy;medical_supply_store;convenience_store | goods
+Surgical masks; disposable face masks; three ply mask; सर्जिकल मास्क; mascarillas | 60 | 250 |
+N95 masks; ffp2 masks; kn95 masks; N95 मास्क | 100 | 500 |
+Cloth masks; cotton face masks; washable masks | 60 | 300 |
+Kids face masks; children masks | 60 | 250 |
+
+## Health measuring devices | health | goods | piece | 1 | medical_supply_store;pharmacy;drugstore | goods
+Blood pressure monitor; bp machine; बीपी मशीन; tensiómetro; blutdruckmessgerät | 900 | 3000 |
+Manual blood pressure cuff; sphygmomanometer; aneroid bp set | 500 | 2000 |
+Digital thermometer; fever thermometer; थर्मामीटर; termómetro | 80 | 350 |
+Forehead thermometer; infrared thermometer; non contact thermometer | 500 | 2200 |
+Pulse oximeter; oximeter; ऑक्सीमीटर; oxygen meter | 400 | 1500 |
+Blood glucose meter; sugar machine; glucometer; शुगर मशीन; glucómetro | 400 | 1500 |
+Stethoscope; स्टेथोस्कोप; doctor aala; आला | 300 | 3000 |
+Weighing scale for body; bathroom scale; वज़न मशीन; báscula | 500 | 2500 |
+Baby weighing scale; infant scale | 900 | 4000 |
+Peak flow meter | 250 | 900 |
+Home ecg monitor; portable ecg device | 3000 | 12000 |
+Pill organiser; pill box; गोली का डिब्बा; pastillero | 40 | 350 |
+Pill cutter; pill splitter | 40 | 200 |
+Reflex hammer; knee hammer | 100 | 500 |
+Otoscope; ear examination scope | 600 | 3500 |
+Ear camera; ear wax cleaner camera | 500 | 2500 |
+
+## Test and lancet packs | health | goods | pack | 1,2 | pharmacy;medical_supply_store;drugstore | goods
+Glucose test strips; sugar test strips; शुगर स्ट्रिप; tiras reactivas | 400 | 1200 |
+Lancets; sugar test needles | 60 | 250 |
+Pregnancy test kit; pregnancy test; प्रेगनेंसी टेस्ट किट; test de embarazo | 40 | 150 |
+Ovulation test kit | 120 | 500 |
+Antigen self test; covid test kit | 150 | 400 |
+Urine test strips | 100 | 500 |
+
+## Supports and braces | health | goods | piece | 1,2 | medical_supply_store;pharmacy;sporting_goods_store | goods
+Knee support; knee cap; knee brace; घुटने की पट्टी; rodillera | 150 | 1200 |
+Back support belt; lumbar belt; lumbo sacral belt; कमर की बेल्ट; faja lumbar | 350 | 1500 |
+Cervical collar; neck collar; गर्दन का पट्टा | 200 | 900 |
+Wrist support; wrist brace; कलाई की पट्टी; muñequera | 100 | 700 |
+Ankle support; ankle binder; ankle brace; tobillera | 120 | 800 |
+Elbow support; tennis elbow strap | 120 | 700 |
+Shoulder support; shoulder immobiliser | 300 | 1300 |
+Arm sling; arm pouch sling; आर्म स्लिंग | 120 | 500 |
+Finger splint | 40 | 250 |
+Posture corrector; posture belt | 250 | 1200 |
+Abdominal belt; tummy trimmer belt; पेट की बेल्ट | 200 | 1000 |
+Hernia belt; truss belt | 250 | 1000 |
+Cast shoe; plaster shoe | 200 | 700 |
+Walker boot; orthopaedic walking boot; cam boot | 1200 | 4500 |
+Leg splint; knee immobiliser; long knee brace | 400 | 1500 |
+Thumb splint; thumb spica splint; thumb support | 150 | 600 |
+
+## Foot and leg health | health | goods | pair | 1,2 | medical_supply_store;pharmacy;orthopedic_shoe_store | goods
+Compression stockings; varicose vein stockings; medias de compresión | 500 | 3000 |
+Compression socks; flight socks | 250 | 1200 |
+Arch support insoles; flat foot insoles; orthotic insoles | 250 | 2000 |
+Silicone heel pads; heel pain cushion | 120 | 500 |
+Diabetic shoes; orthopaedic shoes; mcr footwear | 700 | 4000 |
+Diabetic socks | 120 | 450 |
+Toe separators; bunion corrector | 80 | 450 |
+
+## Walking and moving aids | health | goods | piece | 1 | medical_supply_store;mobility_equipment_service;pharmacy | goods
+Walking stick; cane; छड़ी; walking cane; bastón | 150 | 1000 |
+Four leg walking stick; quad cane; tripod stick | 400 | 1500 |
+Folding walking stick | 250 | 1000 |
+White cane; blind stick; सफ़ेद छड़ी | 150 | 900 |
+Walker for old people; walking frame; वॉकर; zimmer frame; andador | 700 | 2500 |
+Rollator; walker with wheels and seat | 2500 | 9000 |
+Wheelchair; व्हीलचेयर; silla de ruedas; fauteuil roulant | 5000 | 15000 |
+Electric wheelchair; motorised wheelchair; power wheelchair | 35000 | 150000 |
+Commode wheelchair; wheelchair with toilet seat | 4500 | 14000 |
+Mobility scooter | 60000 | 200000 |
+Handicap tricycle; hand pedal tricycle; विकलांग साइकिल | 6000 | 20000 | IN,PK,BD,NP,KE,GH,NG
+Wheelchair cushion | 400 | 3500 |
+Wheelchair ramp; portable ramp | 3000 | 15000 |
+Knee walker; knee scooter | 6000 | 18000 |
+Stick ferrule; walking stick rubber tip; छड़ी का रबर | 20 | 120 |
+Patient lifter; patient hoist; transfer lift | 15000 | 70000 |
+Transfer belt; patient lifting belt | 400 | 1800 |
+
+## Crutches | health | goods | pair | 1 | medical_supply_store;mobility_equipment_service | goods
+Underarm crutches; axillary crutches; बैसाखी; muletas | 500 | 1600 |
+Elbow crutches; forearm crutches | 700 | 2500 |
+
+## Care of patients at home | health | goods | piece | 1,2 | medical_supply_store;pharmacy;mobility_equipment_service | goods
+Hospital bed for home; patient bed; semi fowler bed; अस्पताल का बेड; cama hospitalaria | 9000 | 45000 |
+Air mattress for bedsores; anti bedsore mattress; एयर बेड मरीज़ के लिए | 1800 | 6000 |
+Bedpan; बेड पैन; cuña | 80 | 500 |
+Urine pot; urinal for bed; यूरिन पॉट | 50 | 350 |
+Commode chair; toilet chair for patients; कमोड चेयर | 1200 | 4500 |
+Toilet seat raiser; raised toilet seat | 900 | 3500 |
+Western toilet stool for indian toilet; portable commode stool | 600 | 2000 | IN,PK,BD,NP,EG
+Shower chair; bath chair; bathing stool for elderly | 1200 | 5000 |
+Toilet safety frame; bathroom safety rail | 700 | 3500 |
+Overbed table; hospital table; patient food table | 1500 | 7000 |
+IV stand; saline stand; ग्लूकोज़ स्टैंड | 500 | 2500 |
+Nebulizer; nebuliser machine; नेबुलाइज़र; nebulizador | 900 | 3000 |
+Nebulizer mask kit; nebulizer cup and tube | 60 | 350 |
+Steam inhaler; steamer for cold; भाप लेने की मशीन; vaporizer | 150 | 700 |
+Oxygen concentrator; ऑक्सीजन मशीन; concentrador de oxígeno | 25000 | 75000 |
+Oxygen cylinder for home; ऑक्सीजन सिलेंडर | 4000 | 12000 |
+CPAP machine; sleep apnea machine | 20000 | 70000 |
+CPAP mask; bipap mask | 1500 | 8000 |
+Suction machine; phlegm suction machine | 3000 | 9000 |
+Urine bag; urine collection bag; यूरिन बैग | 40 | 200 |
+Colostomy bag; ostomy bag; stoma bag | 60 | 500 |
+Sputum mug; spittoon with lid | 80 | 300 |
+Doctor bag; medical bag | 700 | 3500 |
+Bed rail for elderly; bed side rail | 1200 | 4500 |
+Elderly call bell; patient call bell; wireless bell for patient | 300 | 1500 |
+
+## Hearing help | health | goods | piece | 1 | hearing_aid_store;medical_supply_store;pharmacy | goods
+Hearing aid; कान की मशीन; audífono; sunne ki machine | 7000 | 70000 |
+Rechargeable hearing amplifier; sound amplifier for ears | 800 | 5000 |
+Hearing aid dryer box; hearing aid drying jar | 200 | 1500 |
+Hearing aid domes; hearing aid ear tips | 50 | 400 |
+
+## Hearing aid batteries and ear plugs | health | goods | pack | 1,2,5 | hearing_aid_store;pharmacy;medical_supply_store | goods
+Hearing aid batteries; कान की मशीन का सेल; pilas para audífonos | 150 | 450 |
+Ear plugs; sleeping ear plugs; ईयर प्लग; tapones para oídos | 40 | 400 |
+Swimming ear plugs | 60 | 350 |
+
+## Eye and contact lens care | health | goods | piece | 1,2 | eyewear_store;pharmacy;optical_wholesaler | goods
+Contact lens solution; lens solution; लेंस सॉल्यूशन | 150 | 600 |
+Contact lens case; lens case | 30 | 200 |
+Lens inserter and remover; contact lens tweezers | 50 | 300 |
+Lens cleaning spray for glasses; spectacle cleaner spray; चश्मा साफ़ करने का स्प्रे | 60 | 300 |
+Microfibre glasses cloth; spectacle cleaning cloth | 10 | 100 |
+Eye patch; आई पैच; parche ocular | 40 | 250 |
+Steam eye mask; warm eye compress mask | 50 | 600 |
+Electric eye massager; eye massager | 1000 | 4000 |
+
+## Contact lenses | health | goods | pack | 1,2 | eyewear_store;optical_wholesaler | goods
+Monthly contact lenses; contact lenses; कॉन्टैक्ट लेंस; lentes de contacto | 400 | 2000 |
+Daily disposable contact lenses; daily lenses | 900 | 2800 |
+Coloured contact lenses; color lens; circle lens; रंगीन लेंस | 300 | 1800 |
+Toric contact lenses; lenses for astigmatism | 900 | 3500 |
+
+## Exercise and pain relief aids | health | goods | piece | 1,2 | fitness_exercise_store;sporting_goods_store;medical_supply_store | goods
+Resistance band; exercise band; stretch band | 150 | 900 |
+Hand grip strengthener; hand gripper; हैंड ग्रिप | 80 | 400 |
+Exercise ball; gym ball; swiss ball; physio ball | 350 | 1200 |
+Squeeze ball for hand; smiley ball; physiotherapy hand ball | 30 | 200 |
+Yoga mat; exercise mat; योगा मैट; esterilla de yoga | 250 | 1500 |
+Yoga block; yoga brick | 120 | 500 |
+Foam roller; muscle roller | 400 | 1500 |
+Pedal exerciser; mini exercise cycle for elderly | 900 | 3500 |
+Shoulder pulley; shoulder pulley set for physiotherapy | 150 | 700 |
+Ankle weight; wrist weight cuff | 200 | 900 |
+Respiratory exerciser; spirometer three ball; फेफड़ों की कसरत वाली मशीन | 150 | 500 |
+TENS machine; nerve stimulator machine; physiotherapy machine | 800 | 5000 |
+Infrared lamp for pain; infrared therapy lamp | 500 | 2000 |
+Acupressure mat; spike mat; acupressure foot mat | 200 | 1500 |
+Percussion massager; deep tissue massager; muscle massager; मसाजर | 900 | 5000 |
+Foot massager; leg massager; पैर की मसाज मशीन | 2500 | 18000 |
+Neck massager; neck and shoulder massager | 700 | 4000 |
+Massage chair; मसाज चेयर | 60000 | 250000 |
+Cupping set; hijama cups; vacuum cupping set; حجامة | 300 | 1500 |
+Acupuncture needles box; dry needling needles | 250 | 900 |
+Moxa sticks; moxibustion sticks; 艾条 | - | - | CN,TW,HK,JP,KR,VN
+Balance board; wobble board | 700 | 2500 |
+Skipping rope; jump rope; रस्सी कूदने वाली | 60 | 500 |
+
+## Small health aids | health | goods | piece | 1,2 | pharmacy;medical_supply_store;drugstore | goods
+Mosquito repellent band; mosquito patch; मच्छर भगाने वाला बैंड | 40 | 250 |
+Travel sickness band; acupressure wrist band; motion sickness band | 120 | 500 |
+Medical alert bracelet; medical id band | 150 | 900 |
+Anti-snoring nose clip; snore stopper; nose vent | 60 | 400 |
+Neti pot; jala neti pot; जल नेति; nasal wash bottle | 60 | 500 |
+Enema kit; enema pot; एनिमा किट | 120 | 500 |
+
+## Diapers and changing | home | goods | pack | 1,2,4 | baby_gear_and_nursery_store;pharmacy;grocery_store;superstore | goods
+Tape diapers; open diapers for babies; sticker diapers; newborn diapers; pañales | 300 | 1100 |
+Pant style diapers; diaper pants; pull ups; डायपर पैंट | 300 | 1200 |
+Swim diapers; swimming nappies | 250 | 900 |
+Baby wipes; बेबी वाइप्स; toallitas húmedas | 80 | 300 |
+Disposable changing mats; baby changing pads | 150 | 500 |
+Nappy bags; diaper disposal bags | 60 | 300 |
+Diaper liners; cloth diaper inserts | 150 | 600 |
+
+## Changing and bathing the baby | home | goods | piece | 1,2 | baby_gear_and_nursery_store;department_store;pharmacy | goods
+Cloth diaper; reusable nappy; langot for baby; कपड़े का डायपर; लंगोट बच्चे की | 80 | 500 |
+Diaper bag; mother bag; baby changing bag | 500 | 2500 |
+Waterproof baby sheet; baby dry sheet; plastic sheet for baby bed | 120 | 600 |
+Changing table; diaper changing station | 4000 | 15000 |
+Baby bath tub; बेबी बाथ टब; bañera de bebé | 350 | 1500 |
+Baby bath seat; newborn bath net | 300 | 1200 |
+Baby towel; hooded baby towel | 200 | 800 |
+Potty seat; baby potty; बेबी पॉटी; orinal | 250 | 1200 |
+Kids toilet seat ring; toilet training seat | 250 | 1000 |
+Baby nail cutter set; baby grooming kit | 120 | 600 |
+Nasal aspirator for baby; baby nose cleaner | 60 | 500 |
+Diaper bin; nappy bin | 1200 | 4000 |
+
+## Baby care products | beauty | goods | bottle | 1,2 | baby_gear_and_nursery_store;pharmacy;personal_care_and_beauty_store | goods
+Baby lotion; बेबी लोशन | 120 | 450 |
+Baby oil; baby massage oil; बेबी ऑयल; malish oil for baby | 100 | 450 |
+Baby powder; बेबी पाउडर | 80 | 350 |
+Diaper rash cream; nappy cream | 80 | 400 |
+Baby laundry liquid; baby detergent | 180 | 600 |
+Bottle cleaning liquid; baby bottle cleanser | 120 | 400 |
+
+## Feeding the baby | home | goods | piece | 1,2,3 | baby_gear_and_nursery_store;pharmacy;department_store | goods
+Feeding bottle; baby bottle; दूध की बोतल; biberón; nursing bottle | 90 | 700 |
+Bottle nipple; feeding bottle teat; निप्पल | 30 | 250 |
+Sippy cup; spout cup; training cup | 120 | 600 |
+Pacifier; dummy; soother; चूसनी; chupete | 50 | 350 |
+Bottle steriliser; baby bottle sterilizer | 1200 | 4500 |
+Bottle warmer | 700 | 2500 |
+Bottle cleaning brush; feeding bottle brush | 50 | 300 |
+Breast pump; manual breast pump; ब्रेस्ट पंप; sacaleches | 400 | 2000 |
+Electric breast pump | 1500 | 9000 |
+Nipple shield | 120 | 500 |
+Nursing pillow; feeding pillow | 600 | 2200 |
+Baby feeding bowl set; suction bowl; baby plate and spoon | 150 | 900 |
+Palada; paladai; feeding spoon cup; पलाड़ा | 40 | 300 | IN,LK
+Formula milk container; milk powder box | 100 | 450 |
+Baby food maker; baby food grinder | 700 | 4000 |
+High chair; baby feeding chair; trona | 1500 | 6500 |
+
+## Nursing and milk packs | home | goods | pack | 1,2 | baby_gear_and_nursery_store;pharmacy | goods
+Breast pads; nursing pads | 120 | 450 |
+Breast milk storage bags | 200 | 700 |
+
+## Carrying and moving the baby | home | goods | piece | 1 | baby_gear_and_nursery_store;department_store;superstore | goods
+Pram; stroller; pushchair; baby carriage; प्रैम; cochecito | 2500 | 12000 |
+Twin stroller; double pram | 6000 | 20000 |
+Travel system; stroller with car seat | 12000 | 35000 |
+Baby carrier; kangaroo carrier; बेबी कैरियर | 500 | 3500 |
+Baby sling; ring sling; baby wrap carrier | 500 | 2500 |
+Baby walker; walker for baby; बच्चों का वॉकर; andadera | 900 | 3500 |
+Push walker toy; baby push along walker | 700 | 2500 |
+Baby bouncer; baby rocker | 1000 | 4500 |
+Baby swing; electric baby swing | 3000 | 10000 |
+Pram rain cover; stroller rain cover | 250 | 900 |
+Pram hook; stroller organiser | 150 | 800 |
+Baby safety harness; toddler leash; walking helper | 200 | 800 |
+
+## Child car seats | car | goods | piece | 1,2 | baby_gear_and_nursery_store;auto_parts_store;superstore | goods
+Baby car seat; infant car seat; बेबी कार सीट; silla de coche para bebé | 4500 | 18000 |
+Convertible car seat; toddler car seat | 7000 | 25000 |
+Booster seat; child booster cushion; elevador para niños | 2000 | 9000 |
+Baby on board sign | 60 | 250 |
+Car seat cover for baby seat | 500 | 1800 |
+
+## Baby beds and room | furniture | goods | piece | 1 | baby_gear_and_nursery_store;furniture_store;department_store | goods
+Baby cot; crib; बच्चे का पालना; cuna; baby bed | 4000 | 16000 |
+Cradle; palna; jhula; पालना; झूला बच्चे का | 1500 | 8000 |
+Cloth cradle hammock; baby jhoola cloth; thottil; தொட்டில் | 500 | 2500 | IN,LK,MY,SG
+Bassinet; moses basket; bedside crib | 3000 | 12000 |
+Travel cot; playpen; play yard | 3500 | 12000 |
+Baby bed set with mosquito net; baby mattress set; बच्चे का गद्दा | 400 | 1800 |
+Baby mosquito net; umbrella net for baby; बच्चों की मच्छरदानी | 200 | 700 |
+Rai pillow; mustard seed pillow; baby head pillow; राई का तकिया | 150 | 500 | IN,NP,BD
+Bed rail for baby; bed guard | 900 | 3500 |
+Crib mobile; cot mobile; musical cradle toy; jhoomar toy | 350 | 1800 |
+Baby monitor; baby camera | 2000 | 9000 |
+Baby gate; stair gate; safety gate | 1500 | 5000 |
+Baby proofing kit; corner guards; drawer child lock | 100 | 700 |
+Baby play mat; foam play mat; crawling mat | 500 | 3000 |
+
+## Baby toys | fun | goods | piece | 1,2 | toy_store;baby_gear_and_nursery_store;department_store | goods
+Baby rattle; jhunjhuna; झुनझुना; sonajero | 40 | 350 |
+Teether; teething toy; टीथर; mordedor | 50 | 350 |
+Soft toy; teddy bear; stuffed toy; टेडी बियर; peluche | 150 | 1500 |
+Baby gym; play gym; activity gym | 700 | 3000 |
+Stacking rings; stacking toy | 120 | 600 |
+Baby bath toy; rubber duck | 40 | 400 |
+Shape sorter; sorting cube | 200 | 900 |
+Musical toy for baby; baby piano toy | 200 | 1200 |
+Cloth book for baby; soft book | 100 | 600 |
+Ride-on toy car for babies; push car; बच्चों की गाड़ी | 900 | 4000 |
+Rocking horse; झूलने वाला घोड़ा | 700 | 4000 |
+Baby memory book; baby record book | 300 | 1500 |
+
+## Dog food | pets | goods | kg | 3,10,1,20 | pet_store;animal_and_pet_store;superstore | goods
+Dry dog food; dog food; kutte ka khana; कुत्ते का खाना; kibble; croquetas para perro | 180 | 600 |
+Dry food for young dogs; starter dog food | 220 | 750 |
+Grain free dog food | 500 | 1200 |
+Dog rice mix; pet rice; dog cereal | 80 | 200 |
+Frozen raw dog food; barf dog food | 350 | 800 |
+
+## Cat food | pets | goods | kg | 1,3,7 | pet_store;animal_and_pet_store;superstore | goods
+Dry cat food; cat food; billi ka khana; बिल्ली का खाना; croquetas para gato | 230 | 700 |
+Dry food for young cats | 280 | 800 |
+
+## Wet food and treats for dogs and cats | pets | goods | pack | 1,6,12 | pet_store;animal_and_pet_store;superstore;grocery_store | goods
+Wet dog food; dog gravy pouch; canned dog food | 35 | 200 |
+Wet cat food; cat gravy pouch; canned cat food | 35 | 200 |
+Dog treats; dog training treats; कुत्ते के बिस्कुट | 80 | 450 |
+Dog biscuits | 60 | 350 |
+Dog dental sticks; dental chews | 80 | 450 |
+Dog chew bone; rawhide bone; chew sticks; कुत्ते की हड्डी | 40 | 400 |
+Cat treats; creamy cat treats; cat snacks | 80 | 350 |
+Milk powder for pets; pet milk replacer | 250 | 900 |
+Catnip; cat mint | 80 | 400 |
+
+## Food for birds, fish and small pets | pets | goods | kg | 1,2,5 | pet_store;bird_store;aquatic_pet_store;animal_and_pet_store | goods
+Bird seed mix; bird food; चिड़िया का दाना; alpiste | 80 | 300 |
+Millet for birds; kangni for birds; कंगनी; foxtail millet spray | 60 | 180 |
+Sunflower seeds for birds; सूरजमुखी के बीज चिड़िया के | 130 | 300 |
+Pigeon feed; kabutar ka dana; कबूतर का दाना | 35 | 100 |
+Seed mix for large pet birds; macaw and cockatoo food | 150 | 600 |
+Wild bird food; garden bird food; suet balls | 100 | 400 |
+Rabbit food pellets; खरगोश का खाना | 120 | 500 |
+Timothy hay; pet hay; grass hay for rabbits | 250 | 900 |
+Hamster food; guinea pig food | 150 | 600 |
+Fish food; aquarium fish food; मछली का दाना | 200 | 900 |
+Koi food; pond fish food | 150 | 600 |
+Turtle food; tortoise food | 400 | 1500 |
+Dried mealworms | 700 | 2500 |
+
+## Beds, houses and bowls for pets | pets | goods | piece | 1,2 | pet_store;animal_and_pet_store;superstore | goods
+Dog bed; pet bed; कुत्ते का बिस्तर; cama para perro | 500 | 3000 |
+Cat bed; cat cave | 500 | 2500 |
+Dog house; dog kennel; कुत्ते का घर; casa para perro | 2500 | 12000 |
+Dog crate; dog cage; पिंजरा कुत्ते का | 2000 | 10000 |
+Pet carrier; cat carrier; transportadora; pet travel bag | 700 | 4000 |
+Dog car seat cover; pet hammock for car | 700 | 2500 |
+Pet blanket; dog blanket | 250 | 1000 |
+Dog bowl; pet bowl; कुत्ते का बर्तन; food bowl for cats | 80 | 700 |
+Pet water fountain; cat water fountain | 900 | 3500 |
+Automatic pet feeder | 2500 | 9000 |
+Pet gate; dog fence; playpen for dogs | 1200 | 6000 |
+Cat flap; dog door; pet door | 900 | 4000 |
+Pet stairs; dog ramp | 1500 | 6000 |
+Dog cooling mat; pet cooling mat | 400 | 1800 |
+
+## Leads, collars and clothes for pets | pets | goods | piece | 1,2 | pet_store;animal_and_pet_store;market_stall | goods
+Dog collar; कुत्ते का पट्टा; collar para perro | 60 | 700 |
+Dog leash; dog lead; dog chain; कुत्ते की चेन; correa | 100 | 900 |
+Retractable dog leash | 350 | 1500 |
+Dog harness; dog body belt; arnés para perro | 200 | 1500 |
+Dog muzzle; muzzle; कुत्ते का मुँह बंद जाली | 100 | 700 |
+Pet name tag; dog tag; id tag for pets | 80 | 400 |
+Cat collar with bell | 50 | 350 |
+Pet gps tracker; dog tracker | 1500 | 8000 |
+Dog coat; dog sweater; winter jacket for dogs | 250 | 1300 |
+Dog raincoat | 300 | 1200 |
+Dog shoes; dog boots; paw protectors | 250 | 1200 |
+Pet cone; elizabethan collar; e-collar cone | 120 | 600 |
+
+## Toys and scratching for pets | pets | goods | piece | 1,2,3 | pet_store;animal_and_pet_store;superstore | goods
+Dog toy; chew toy; squeaky toy; कुत्ते का खिलौना | 80 | 600 |
+Rope toy for dogs; tug toy | 80 | 400 |
+Dog ball; fetch ball for dogs | 50 | 300 |
+Cat toy; cat teaser wand; laser toy for cats | 50 | 500 |
+Cat scratching post; scratching board; rascador | 300 | 2000 |
+Cat tree; cat tower; cat condo | 2000 | 12000 |
+Bird toy; cage swing; bird ladder | 60 | 500 |
+Hamster wheel; hamster ball | 150 | 700 |
+
+## Pet hygiene and grooming | pets | goods | piece | 1,2 | pet_store;animal_and_pet_store;pet_groomer | goods
+Dog shampoo; pet shampoo; कुत्ते का शैंपू | 150 | 700 |
+Cat shampoo; waterless pet shampoo | 200 | 700 |
+Pet brush; dog comb; deshedding brush | 100 | 900 |
+Flea comb | 60 | 300 |
+Tick remover tool; tick tweezers | 60 | 350 |
+Pet nail clipper; dog nail cutter | 120 | 600 |
+Pet hair trimmer; dog clipper; dog grooming machine | 800 | 5000 |
+Dog toothbrush and toothpaste; pet dental kit | 150 | 600 |
+Pet perfume; dog deodorant spray | 150 | 600 |
+Pet ear cleaner | 150 | 500 |
+Pet towel | 150 | 600 |
+Pet hair remover roller; lint roller for pet hair | 80 | 500 |
+Pet odour remover; pet stain cleaner | 200 | 800 |
+Litter box; cat litter tray; बिल्ली का टॉयलेट; arenero | 250 | 2500 |
+Self cleaning litter box | 12000 | 45000 |
+Litter scoop | 40 | 250 |
+Pooper scooper; dog poop picker | 200 | 900 |
+Pet repellent spray; keep off spray for dogs | 200 | 600 |
+
+## Cat litter and bedding by weight | pets | goods | kg | 5,10,20 | pet_store;animal_and_pet_store;superstore | goods
+Cat litter; bentonite litter; बिल्ली की रेत; arena para gatos | 35 | 120 |
+Tofu cat litter | 120 | 300 |
+Silica cat litter; crystal litter | 150 | 400 |
+Wood shavings for pets; hamster bedding; sawdust bedding | 60 | 300 |
+Horse bedding; straw bedding | 10 | 60 |
+
+## Pet hygiene packs | pets | goods | pack | 1,2 | pet_store;animal_and_pet_store;superstore | goods
+Dog poop bags; dog waste bags; bolsas para excremento | 80 | 400 |
+Pet training pads; pee pads for dogs | 300 | 1200 |
+Dog diapers; pet diapers | 250 | 900 |
+Pet wipes; dog wipes | 120 | 400 |
+
+## Bird cages and small pet homes | pets | goods | piece | 1 | pet_store;bird_store;animal_and_pet_store | goods
+Bird cage; पिंजरा; चिड़िया का पिंजरा; jaula para pájaros | 400 | 4000 |
+Aviary; large flight cage | 6000 | 30000 |
+Nest box; breeding box for birds; budgie box | 80 | 400 |
+Bird feeder; hanging bird feeder; चिड़िया दाना पात्र | 80 | 600 |
+Bird bath; bird water bowl; पक्षी पानी का कटोरा | 100 | 1500 |
+Wooden bird house; sparrow house; गौरैया का घर | 100 | 600 |
+Bird perch; bird stand | 80 | 900 |
+Cuttlebone; samudra jhag; mineral block for birds; समुद्र झाग | 20 | 150 |
+Rabbit hutch; rabbit cage; खरगोश का पिंजरा | 1200 | 6000 |
+Hamster cage; guinea pig cage | 700 | 4000 |
+Drinking bottle for rabbits; small pet water bottle | 80 | 350 |
+Reptile terrarium; vivarium | 3000 | 18000 |
+Reptile heat lamp; basking lamp | 300 | 1200 |
+UVB lamp for reptiles; reptile uv lamp | 700 | 2500 |
+Reptile heat mat | 500 | 2000 |
+Cricket cage; insect cage; 蟋蟀笼 | - | - | CN,TW,JP
+
+## Aquarium goods | pets | goods | piece | 1,2 | aquatic_pet_store;pet_store;animal_and_pet_store | goods
+Aquarium; fish tank; मछलीघर; acuario; एक्वेरियम | 800 | 9000 |
+Fish bowl; मछली का कटोरा | 150 | 900 |
+Aquarium filter; internal power filter; फिश टैंक फ़िल्टर | 200 | 2000 |
+Canister filter; external aquarium filter | 3000 | 12000 |
+Air pump for aquarium; oxygen pump; एक्वेरियम मोटर | 100 | 900 |
+Air stone; aquarium bubble stone | 15 | 120 |
+Aquarium heater | 200 | 1200 |
+Aquarium light; fish tank led light | 250 | 3000 |
+Aquarium stand; fish tank table | 1200 | 6000 |
+Aquarium ornament; fish tank toy; aquarium decoration | 50 | 700 |
+Aquarium background poster; fish tank background | 60 | 400 |
+Live aquarium plant; aquatic plant | 40 | 300 |
+Artificial aquarium plant | 40 | 400 |
+Fish net for aquarium | 30 | 200 |
+Aquarium siphon; gravel cleaner | 100 | 600 |
+Water conditioner for aquarium; dechlorinator; anti chlorine drops | 40 | 400 |
+Aquarium test kit; ph test kit for aquarium | 300 | 2000 |
+Aquarium cover; aquarium hood | 400 | 2500 |
+Protein skimmer; marine aquarium skimmer | 3000 | 15000 |
+CO2 kit for planted aquarium | 1200 | 8000 |
+
+## Aquarium sand and stones | pets | goods | kg | 5,2,10 | aquatic_pet_store;pet_store | goods
+Aquarium gravel; fish tank stones; एक्वेरियम के पत्थर | 25 | 120 |
+Aquarium soil; planted tank substrate | 100 | 400 |
+Marine salt; reef salt | 150 | 500 |
+
+## Things for riding horses | pets | goods | piece | 1 | horse_equipment_shop;animal_and_pet_store;leather_goods_store | goods
+Horse saddle; घोड़े की काठी; silla de montar | 5000 | 35000 |
+Horse bridle; लगाम; brida | 700 | 4500 |
+Horse halter; horse headcollar | 250 | 1500 |
+Saddle pad; saddle blanket; numnah | 500 | 3000 |
+Horse rug; horse blanket; turnout rug | 1500 | 7000 |
+Horse grooming kit; curry comb; खरैरा | 200 | 1800 |
+Horseshoe; घोड़े की नाल; herradura | 60 | 400 |
+Horse riding helmet | 1500 | 7000 |
+Hoof pick | 80 | 400 |
+Hoof oil; hoof dressing | 250 | 900 |
+
+## Car tyres and wheels | car | goods | piece | 4,2,1 | tire_shop;tire_dealer_and_repair;auto_parts_store | parts
+Car tyre; car tire; कार का टायर; llanta para auto; neumático; pneu | 3000 | 9000 |
+SUV tyre; suv tire; jeep tyre | 6000 | 16000 |
+Winter tyre; snow tyre; winter tire; winterreifen | 6000 | 15000 | CA,US,DE,AT,CH,SE,NO,FI,RU,PL,CZ,JP
+All-season tyre; all weather tyre | 4500 | 13000 | US,CA,GB,DE,FR,IT,NL
+Used car tyre; second hand tyre; tokunbo tyre; पुराना टायर | 700 | 2500 |
+Retreaded tyre; remould tyre; रिट्रेड टायर | 1500 | 9000 |
+Tyre inner tube for car; car tube; कार की ट्यूब | 350 | 1000 |
+Alloy wheel; alloy rim; अलॉय व्हील; mag wheel; rin | 3500 | 12000 |
+Steel wheel rim; car rim; stepney rim | 1300 | 4000 |
+Tyre valve; tubeless valve; tyre valve cap | 10 | 100 |
+Truck tyre; lorry tyre; ट्रक का टायर | 12000 | 30000 |
+Tractor tyre; ट्रैक्टर का टायर | 6000 | 40000 |
+Auto rickshaw tyre; three wheeler tyre; ऑटो का टायर; tuk tuk tyre | 900 | 2200 | IN,PK,BD,LK,NP,KE,TZ,NG,TH,EG
+
+## Car wheel things in sets | car | goods | set | 1 | auto_parts_store;tire_shop | parts
+Wheel covers; hubcaps; wheel caps; व्हील कवर | 400 | 1800 |
+Wheel nuts; lug nuts; anti theft wheel nuts | 200 | 1800 |
+Snow chains; tyre chains; schneeketten | 1500 | 7000 |
+
+## Car battery and charging | car | goods | piece | 1 | battery_store;auto_parts_store;auto_electrical_repair | parts
+Car battery; कार की बैटरी; batería para auto | 3500 | 9000 |
+Truck battery; tractor battery; ट्रैक्टर की बैटरी | 7000 | 18000 |
+Car battery charger; 12 volt battery charger | 900 | 4500 |
+Jump starter power bank; portable car jump starter | 2500 | 9000 |
+Jumper cables; jump leads; booster cable; जम्पर केबल | 250 | 1500 |
+Battery terminal; battery clamp | 40 | 300 |
+Electric car home charger; ev wall charger; wallbox | 15000 | 60000 |
+Electric car charging cable; type 2 charging cable | 5000 | 18000 |
+Battery distilled water; battery water; बैटरी का पानी | 20 | 100 |
+
+## Car oils and fluids | car | goods | litre | 4,3,1,5 | auto_parts_store;oil_change_station;automotive_repair | parts
+Car engine oil; motor oil; इंजन ऑयल कार; aceite de motor | 350 | 1100 |
+Diesel engine oil | 300 | 750 |
+Gear oil; transmission oil; गियर ऑयल | 300 | 800 |
+Automatic transmission fluid; atf oil; cvt fluid | 500 | 1400 |
+Brake fluid; brake oil; ब्रेक ऑयल | 300 | 900 |
+Power steering oil; power steering fluid | 300 | 900 |
+Coolant; antifreeze; radiator coolant; कूलेंट; anticongelante | 150 | 500 |
+Windshield washer fluid; wiper washer liquid | 80 | 300 |
+Diesel exhaust fluid; def fluid; urea solution for diesel | 50 | 110 |
+Hydraulic oil; tractor hydraulic oil; हाइड्रोलिक ऑयल | 180 | 450 |
+
+## Car greases and additives | car | goods | pack | 1 | auto_parts_store;automotive_repair;hardware_store | parts
+Automotive grease; wheel bearing grease; ग्रीस | 100 | 500 |
+Fuel additive; fuel injector cleaner; petrol additive | 200 | 900 |
+Engine flush liquid | 200 | 700 |
+Carburettor cleaner spray; throttle body cleaner; choke cleaner | 150 | 450 |
+Rust removing spray; penetrating oil spray; anti rust spray | 120 | 450 |
+Radiator leak stopper; radiator sealant | 150 | 600 |
+Gasket maker; engine sealant tube | 60 | 350 |
+
+## Car service parts | car | goods | piece | 1 | auto_parts_store;automotive_repair;junkyard | parts
+Car oil filter; oil filter for car; ऑयल फ़िल्टर कार | 120 | 600 |
+Car air filter; engine air filter for car; एयर फ़िल्टर कार | 200 | 900 |
+Car fuel filter; diesel filter; डीज़ल फ़िल्टर | 250 | 2000 |
+Cabin filter; car ac filter; pollen filter | 200 | 900 |
+Spark plug for car; स्पार्क प्लग कार; bujía | 120 | 900 |
+Glow plug; heater plug diesel | 300 | 1500 |
+Fan belt; serpentine belt; alternator belt; फैन बेल्ट | 300 | 1500 |
+Timing belt; timing belt kit; correa de distribución | 1000 | 6000 |
+Timing chain kit | 2500 | 9000 |
+Wiper blade; car wiper; वाइपर; limpiaparabrisas | 150 | 800 |
+Wiper motor | 900 | 3500 |
+Car horn; कार का हॉर्न | 250 | 1500 |
+Car fuse; blade fuse; कार फ्यूज़ | 5 | 50 |
+Car relay; horn relay; headlight relay | 60 | 350 |
+
+## Car brakes, clutch and suspension | car | goods | piece | 1,2 | auto_parts_store;automotive_repair;brake_service_and_repair | parts
+Brake disc for car; brake rotor; ब्रेक डिस्क कार | 1000 | 4500 |
+Brake caliper | 2000 | 9000 |
+Brake master cylinder; ब्रेक मास्टर सिलेंडर | 900 | 4500 |
+Wheel cylinder; brake wheel cylinder | 250 | 1000 |
+Handbrake cable; parking brake cable | 300 | 1500 |
+Clutch plate for car; clutch disc; क्लच प्लेट कार | 1000 | 4500 |
+Pressure plate; clutch pressure plate | 1200 | 5000 |
+Clutch cable for car | 200 | 900 |
+Release bearing; clutch bearing | 350 | 1800 |
+Shock absorber; car shocker; शॉकर; amortiguador | 1000 | 4500 |
+Coil spring; suspension spring | 700 | 3000 |
+Leaf spring; kamani; कमानी | 900 | 6000 |
+Lower arm; control arm; track control arm | 800 | 4000 |
+Ball joint; बॉल जॉइंट | 250 | 1200 |
+Tie rod end; टाई रॉड | 250 | 1200 |
+Stabiliser link; sway bar link; link rod | 200 | 1000 |
+Suspension bush; arm bush | 60 | 500 |
+Strut mount; shocker mounting | 250 | 1300 |
+Wheel bearing; व्हील बेयरिंग; rodamiento | 400 | 2500 |
+Wheel hub | 900 | 4000 |
+Steering rack | 5000 | 18000 |
+Power steering pump | 3500 | 12000 |
+Drive shaft; axle shaft; cv axle | 2500 | 9000 |
+CV joint | 1200 | 4500 |
+CV boot; axle boot | 150 | 800 |
+
+## Car brake sets | car | goods | set | 1 | auto_parts_store;automotive_repair;brake_service_and_repair | parts
+Brake pads for car; car brake pads; ब्रेक पैड कार; pastillas de freno | 600 | 3000 |
+Brake shoes for car; ब्रेक शू कार | 500 | 1800 |
+Clutch kit for car; clutch set | 3000 | 10000 |
+
+## Car engine and electrical parts | car | goods | piece | 1 | auto_parts_store;automotive_repair;auto_electrical_repair;junkyard | parts
+Alternator; car dynamo; अल्टरनेटर | 3500 | 13000 |
+Starter motor; self motor; सेल्फ मोटर कार; marcha | 3000 | 11000 |
+Ignition coil | 700 | 3500 |
+Fuel pump; petrol pump motor for car; फ्यूल पंप कार | 1500 | 7000 |
+Fuel injector; diesel injector; इंजेक्टर | 1200 | 12000 |
+Radiator; car radiator; कार का रेडिएटर; radiador | 2000 | 8000 |
+Radiator fan motor; cooling fan | 1200 | 5000 |
+Radiator hose; coolant pipe | 150 | 900 |
+Radiator cap | 80 | 450 |
+Coolant reservoir; coolant bottle for car | 300 | 1300 |
+Water pump for car; वॉटर पंप कार | 800 | 3500 |
+Thermostat for car engine; thermostat valve | 300 | 1800 |
+Head gasket; cylinder head gasket; हेड गैस्केट | 500 | 3500 |
+Engine mount; engine mounting | 500 | 3000 |
+Piston set for car; piston rings | 2500 | 12000 |
+Turbocharger | 12000 | 45000 |
+Car ac compressor; एसी कंप्रेसर कार | 6000 | 20000 |
+Car ac condenser | 2500 | 9000 |
+Car blower motor; heater blower | 1000 | 4000 |
+Oxygen sensor; o2 sensor; lambda sensor | 900 | 5000 |
+Mass air flow sensor; maf sensor; air flow meter | 1200 | 6000 |
+ABS sensor; wheel speed sensor | 700 | 3500 |
+Car silencer; exhaust muffler; साइलेंसर कार; car exhaust; escape de auto | 1500 | 8000 |
+Catalytic converter | 8000 | 45000 |
+Power window motor; window regulator | 900 | 3500 |
+Used engine for car; second hand engine; tokunbo engine; half cut engine | 20000 | 90000 |
+
+## Car body parts and lights | car | goods | piece | 1,2 | auto_parts_store;auto_body_shop;junkyard | parts
+Headlight; headlamp; हेडलाइट कार; faro | 1200 | 9000 |
+Headlight bulb; h4 bulb; h7 bulb; halogen bulb for car | 100 | 700 |
+LED headlight bulb for car; led conversion bulb | 600 | 3500 |
+Tail light; tail lamp; brake light; टेल लाइट कार | 700 | 4500 |
+Fog light; fog lamp; फॉग लाइट | 500 | 3000 |
+Car indicator light; turn signal lamp | 150 | 1000 |
+Side mirror; wing mirror; orvm; साइड मिरर कार; retrovisor | 500 | 4500 |
+Mirror glass for car; side mirror glass | 100 | 700 |
+Bumper; car bumper; बंपर; parachoques | 1500 | 7000 |
+Bonnet; car hood panel; बोनट; capó | 3500 | 12000 |
+Fender; mudguard panel for car; wing panel | 1200 | 5000 |
+Car door panel; car door | 4000 | 15000 |
+Windscreen; windshield; front glass; विंडशील्ड; parabrisas | 3500 | 14000 |
+Car door handle; दरवाज़े का हैंडल कार | 200 | 1200 |
+Car door lock; central locking kit | 600 | 3500 |
+Spare car key; duplicate car key; remote car key | 800 | 7000 |
+Car key cover; key fob cover | 100 | 600 |
+Front grille; radiator grille | 600 | 3500 |
+Number plate; licence plate; नंबर प्लेट; matrícula | 200 | 1000 |
+Number plate frame; licence plate holder | 80 | 500 |
+Car touch up paint; scratch remover; scratch repair pen | 100 | 700 |
+
+## Car accessories inside | car | goods | piece | 1,2 | auto_parts_store;auto_customization;car_stereo_store;superstore | goods
+Steering wheel cover; स्टीयरिंग कवर | 150 | 1200 |
+Gear knob; gear shift cover | 100 | 800 |
+Car seat cushion; seat cushion for driver | 250 | 1500 |
+Bead seat cover; wooden bead car seat; मोती वाला सीट कवर | 250 | 900 |
+Car neck rest; car headrest pillow | 150 | 800 |
+Car air freshener; car perfume; कार परफ्यूम; ambientador | 80 | 700 |
+Dashboard idol; car dashboard figure; कार की मूर्ति | 80 | 800 |
+Phone holder for car; car mobile holder; कार मोबाइल होल्डर | 120 | 900 |
+Car charger; car phone charger; कार चार्जर | 150 | 1000 |
+Dash cam; dashboard camera; डैशकैम | 2000 | 9000 |
+Reverse camera; rear view camera; parking camera | 500 | 3000 |
+Parking sensor kit | 500 | 2500 |
+Car stereo; android car screen; car music system; कार का म्यूज़िक सिस्टम | 2500 | 15000 |
+Car speaker; कार स्पीकर | 600 | 4000 |
+Car amplifier | 1500 | 9000 |
+Car subwoofer; bass tube; car woofer | 2000 | 9000 |
+Car bluetooth receiver; fm transmitter for car | 250 | 1200 |
+Car gps tracker; vehicle tracker; जीपीएस ट्रैकर | 900 | 3500 |
+Car alarm; car security system; central lock with alarm | 1200 | 4500 |
+Steering lock; gear lock; anti theft lock for car | 400 | 2500 |
+Sun shade for car; car window shade; कार का पर्दा; parasol para auto | 100 | 800 |
+Inside rear view mirror; cabin mirror | 200 | 1300 |
+Blind spot mirror | 60 | 350 |
+Seat belt; car seat belt; सीट बेल्ट | 400 | 2500 |
+Seat belt cover pads; seat belt shoulder pads | 80 | 350 |
+Car boot organiser; back seat organiser | 250 | 1200 |
+Car dustbin; car bin | 80 | 500 |
+Car inflatable bed; back seat air bed | 900 | 2500 |
+Car fan; clip on car fan | 250 | 900 |
+Car heater plug-in; defroster fan | - | - |
+Portable car fridge; 12 volt cooler box | 5000 | 20000 |
+Obd scanner; car fault code reader | 400 | 3500 |
+
+## Car mats and covers | car | goods | set | 1 | auto_parts_store;auto_customization;auto_upholstery | goods
+Car floor mats; car foot mats; कार मैट; alfombras para auto | 500 | 4500 |
+Boot mat; trunk mat; डिक्की मैट | 500 | 2000 |
+Car seat covers; कार सीट कवर; fundas para asientos | 1500 | 9000 |
+Door visors; rain visors; wind deflectors | 500 | 2000 |
+Mud flaps; car mudguards; मड फ्लैप कार | 200 | 900 |
+Door edge guards; bumper guard strips; side beading | 150 | 1200 |
+Window sun film roll; tint film; सन फ़िल्म | 400 | 3000 |
+
+## Car accessories outside and tools | car | goods | piece | 1 | auto_parts_store;auto_customization;hardware_store;superstore | goods
+Car cover; car body cover; कार कवर; funda para auto | 600 | 3500 |
+Roof rack; roof carrier; roof rails; कार का कैरियर | 2000 | 12000 |
+Roof box; car top box | 12000 | 35000 |
+Bike carrier for car; bicycle rack for car | 1800 | 12000 |
+Tow bar; trailer hitch; towbar | 2500 | 15000 |
+Tow rope; towing strap; गाड़ी खींचने की रस्सी | 200 | 1200 |
+Bull bar; front guard for suv; nudge guard | 3000 | 15000 |
+Side step; footboard for suv | 4000 | 14000 |
+Car spoiler; rear spoiler | 1200 | 6000 |
+Car antenna; shark fin antenna | 100 | 800 |
+Car sticker; car decal; कार स्टिकर | 30 | 400 |
+Car wrap film; vinyl wrap sheet for car | 500 | 4500 |
+Car jack; scissor jack; hydraulic bottle jack; जैक; gato hidráulico | 600 | 3500 |
+Wheel spanner; lug wrench; cross spanner; व्हील पाना | 200 | 1000 |
+Tyre inflator; car air pump; टायर में हवा भरने की मशीन | 800 | 3500 |
+Tyre pressure gauge; हवा नापने का मीटर | 80 | 700 |
+Tyre pressure monitoring system; tpms kit | 1500 | 6000 |
+Puncture repair kit; tubeless puncture kit; पंचर किट | 100 | 700 |
+Tyre sealant; puncture sealant gel | 200 | 900 |
+Warning triangle; reflective triangle for car; triángulo de emergencia | 150 | 600 |
+Car fire extinguisher; small fire extinguisher for car | 400 | 1300 |
+Emergency window hammer; seat belt cutter and glass breaker | 100 | 500 |
+Roadside emergency kit; car emergency kit | 700 | 3500 |
+Jerry can; petrol can; fuel can; जेरी कैन; bidón | 200 | 1800 |
+Ice scraper for car; snow brush | 100 | 700 |
+Engine block heater | - | - | CA,US,FI,SE,NO,RU
+Car ramp; service ramps for car | 2500 | 8000 |
+
+## Car washing and polish | car | goods | piece | 1,2 | auto_parts_store;auto_detailing;superstore;car_wash | goods
+Car shampoo; car wash soap; कार शैंपू | 120 | 600 |
+Car polish; car wax; कार पॉलिश; cera para auto | 200 | 1200 |
+Dashboard polish; car interior polish | 120 | 500 |
+Tyre polish; tyre shine; टायर पॉलिश | 100 | 500 |
+Car glass cleaner; windscreen cleaner | 80 | 350 |
+Rain repellent for car glass; anti fog spray for car | 150 | 600 |
+Microfibre cloth for car; car cleaning cloth; माइक्रोफाइबर कपड़ा | 40 | 300 |
+Car washing brush; car duster; कार का ब्रश | 100 | 800 |
+Pressure washer for car; car washer machine; कार धोने की मशीन; hidrolavadora | 3500 | 12000 |
+Car vacuum cleaner; portable car vacuum | 600 | 3000 |
+Ceramic coating kit; graphene coating | 500 | 4000 |
+Headlight restoration kit | 200 | 1000 |
+Leather seat cleaner for car; car interior cleaner | 150 | 800 |
+Chamois cloth; car drying towel | 150 | 700 |
+
+## Truck, trailer and tractor parts | car | goods | piece | 1,2 | truck_parts_and_accessories;auto_parts_store;farm_equipment_and_supply | parts
+Truck tarpaulin; lorry tirpal; ट्रक की तिरपाल; lona para camión | 1500 | 9000 |
+Ratchet strap; cargo strap; lashing belt | 250 | 1200 |
+Cargo net; luggage net for pickup | 250 | 1500 |
+Truck air horn; pressure horn | 500 | 2500 |
+Reflective tape for trucks; retro reflective tape roll | 150 | 1200 |
+Trailer light; trailer tail lamp | 150 | 1200 |
+Trailer plug; trailer socket; trailer wiring kit | 200 | 1500 |
+Air brake hose for truck | 200 | 900 |
+Brake chamber for truck | 1200 | 3500 |
+Truck decoration; parandi for truck; ट्रक सजावट का सामान | 100 | 1500 | IN,PK
+Tractor seat; ट्रैक्टर की सीट | 1200 | 6000 |
+Tractor canopy; tractor hood roof; ट्रैक्टर की छतरी | 2500 | 9000 |
+Caravan awning; campervan awning | - | - | GB,DE,FR,NL,AU,NZ,US,ZA
+Caravan toilet; portable camping toilet for van | 5000 | 15000 |
+
+## Motorcycle and scooter tyres | bike | goods | piece | 2,1 | motorcycle_parts_store;tire_shop;motorcycle_repair | parts
+Motorcycle tyre; bike tyre; motorbike tire; बाइक का टायर; llanta para moto | 1100 | 4000 |
+Scooter tyre; scooty tyre; स्कूटी का टायर | 900 | 2200 |
+Motorcycle tube; bike tube; बाइक की ट्यूब; okada tube | 150 | 450 |
+Motorcycle alloy wheel; motorcycle rim; बाइक का रिम | 1200 | 6000 |
+Motorcycle spokes set; बाइक की तीलियाँ | 150 | 600 |
+
+## Two wheeler batteries and oil | bike | goods | piece | 1 | motorcycle_parts_store;motorcycle_repair;battery_store | parts
+Motorcycle battery; bike battery; बाइक की बैटरी; batería para moto | 900 | 2800 |
+Scooter battery; scooty battery; स्कूटी की बैटरी | 900 | 2200 |
+Fork oil; bike front shocker oil | 80 | 350 |
+Chain lube spray; chain lubricant; चेन स्प्रे | 150 | 700 |
+Chain cleaner spray | 120 | 500 |
+
+## Two wheeler engine oil | bike | goods | litre | 1 | motorcycle_parts_store;motorcycle_repair;auto_parts_store | parts
+Motorcycle engine oil; bike engine oil; बाइक का इंजन ऑयल; aceite para moto | 350 | 900 |
+Scooter engine oil; scooty oil; स्कूटी का ऑयल | 350 | 700 |
+Two stroke oil; 2t oil; टू टी ऑयल | 250 | 550 |
+
+## Engine, brake and drive parts of two wheelers | bike | goods | piece | 1 | motorcycle_parts_store;motorcycle_repair;motorcycle_dealer | parts
+Motorcycle oil filter; bike oil filter | 40 | 350 |
+Motorcycle air filter; bike air filter; बाइक का एयर फ़िल्टर | 80 | 600 |
+Motorcycle spark plug; bike plug; बाइक का प्लग | 70 | 400 |
+Motorcycle brake shoes; bike brake shoe; ब्रेक शू बाइक | 120 | 500 |
+Motorcycle brake pads; bike disc pad; डिस्क पैड बाइक | 120 | 700 |
+Motorcycle disc plate; bike brake disc | 700 | 3000 |
+Motorcycle chain sprocket kit; bike chain set; चेन सेट; kit de arrastre | 700 | 3000 |
+Scooter drive belt; cvt belt; scooty belt; स्कूटी की बेल्ट | 300 | 900 |
+Scooter variator; cvt pulley | 500 | 1500 |
+Variator rollers; roller set for scooter; scooty roller | 100 | 500 |
+Motorcycle clutch plates; bike clutch plate; क्लच प्लेट बाइक | 250 | 1200 |
+Motorcycle clutch cable; clutch wire; क्लच वायर | 60 | 300 |
+Throttle cable; accelerator wire; एक्सीलेटर वायर | 60 | 350 |
+Speedometer cable; meter wire; मीटर वायर | 50 | 250 |
+Clutch lever; क्लच लीवर | 60 | 400 |
+Brake lever for bike; front brake lever; ब्रेक लीवर | 60 | 450 |
+Motorcycle shock absorber; bike rear shocker; बाइक का शॉकर | 700 | 3500 |
+Carburettor; carburetor; कार्बोरेटर; carburador | 600 | 2800 |
+Block piston kit; cylinder kit; ब्लॉक पिस्टन; piston kit for bike | 900 | 4000 |
+Motorcycle silencer; bike exhaust; बाइक का साइलेंसर | 900 | 5000 |
+Fuel tap; petrol cock; पेट्रोल कॉक | 80 | 400 |
+Kick starter lever; bike kick; किक | 120 | 500 |
+Gear lever for motorcycle; गियर लीवर | 100 | 500 |
+CDI unit; motorcycle cdi | 300 | 2000 |
+Motorcycle self starter motor; bike self motor; बाइक की सेल्फ मोटर | 600 | 2500 |
+Motorcycle wheel bearing; bike bearing | 60 | 350 |
+
+## Body parts and lights of two wheelers | bike | goods | piece | 1 | motorcycle_parts_store;motorcycle_repair;motorcycle_dealer | parts
+Speedometer; bike meter; मीटर बाइक | 500 | 3500 |
+Handlebar grips for motorcycle; bike grip cover; ग्रिप कवर | 60 | 500 |
+Motorcycle handlebar; bike handle | 300 | 1500 |
+Motorcycle mirror; bike side mirror; बाइक का शीशा; espejo para moto | 80 | 500 |
+Motorcycle headlight; bike headlight; बाइक की हेडलाइट | 300 | 2500 |
+Motorcycle indicator; bike indicator light; इंडिकेटर बाइक | 60 | 400 |
+Motorcycle tail light; bike back light | 150 | 1200 |
+Motorcycle horn; bike horn; बाइक का हॉर्न | 100 | 900 |
+Motorcycle seat; bike seat; बाइक की सीट | 500 | 2500 |
+Motorcycle seat cover; bike seat cover; सीट कवर बाइक | 100 | 700 |
+Motorcycle fuel tank; bike petrol tank; पेट्रोल टंकी बाइक | 1500 | 7000 |
+Motorcycle mudguard; bike mudguard; मडगार्ड | 200 | 1200 |
+Scooter body panel; bike side panel | 300 | 2500 |
+Bike visor; motorcycle headlight visor; बाइक का वाइज़र | 200 | 1200 |
+Motorcycle ignition lock; bike lock set; लॉक सेट | 300 | 1500 |
+Side stand for bike; साइड स्टैंड | 80 | 400 |
+Centre stand for bike; double stand; डबल स्टैंड | 250 | 900 |
+Foot rest for motorcycle; bike footpeg; फुट रेस्ट | 80 | 600 |
+
+## Motorcycle accessories | bike | goods | piece | 1 | motorcycle_parts_store;motorsports_store;motorcycle_dealer;market_stall | goods
+Bike cover; motorcycle cover; scooter cover; बाइक कवर | 200 | 900 |
+Phone holder for bike; motorcycle mobile holder | 120 | 900 |
+Crash guard; leg guard for motorcycle; लेग गार्ड | 400 | 2500 |
+Saree guard; साड़ी गार्ड बाइक | 200 | 800 | IN,LK,BD,NP
+Motorcycle luggage carrier; backrest for bike; बाइक का कैरियर | 400 | 2500 |
+Top box for motorcycle; bike top case; डिक्की बाइक; baúl para moto | 1200 | 7000 |
+Saddle bag for motorcycle; bike side bag | 700 | 4500 |
+Tank bag for motorcycle | 700 | 3500 |
+Delivery box for motorcycle; food delivery bag | 700 | 3500 |
+Bungee cord; luggage elastic rope; सामान बाँधने की रबर | 40 | 250 |
+Disc lock; motorcycle wheel lock; बाइक का ताला | 150 | 1200 |
+Kids seat for scooter; front baby seat for bike | 400 | 1500 |
+Windshield for scooter; bike windshield | 300 | 2500 |
+Rider umbrella; scooter umbrella canopy; boda boda umbrella | 400 | 2000 | UG,KE,TZ,RW,NG,IN,GH
+Motorcycle usb charger; bike mobile charger | 120 | 600 |
+Motorcycle led fog lamp; bike extra light | 200 | 2500 |
+Bike sticker; bike decal; बाइक स्टिकर | 20 | 250 |
+Motorcycle tank pad | 100 | 600 |
+
+## Helmets and riding gear | bike | goods | piece | 1,2 | motorcycle_parts_store;motorsports_store;motorcycle_dealer;market_stall | goods
+Full face helmet; motorcycle helmet; हेलमेट; casco para moto | 900 | 4500 |
+Open face helmet; half helmet; scooter helmet | 500 | 2000 |
+Modular helmet; flip up helmet | 1300 | 5500 |
+Motocross helmet; off road helmet | 1500 | 7000 |
+Kids helmet for two wheeler; child motorcycle helmet; बच्चों का हेलमेट | 500 | 1800 |
+Helmet visor; हेलमेट का शीशा | 100 | 700 |
+Helmet lock | 80 | 450 |
+Helmet bluetooth headset; bike intercom | 1200 | 9000 |
+Riding jacket; motorcycle jacket with armour; राइडिंग जैकेट | 3000 | 12000 |
+Riding pants; motorcycle trousers | 2500 | 9000 |
+Riding face mask; bike balaclava; pollution mask for riders | 60 | 400 |
+
+## Riding gear in pairs | bike | goods | pair | 1 | motorcycle_parts_store;motorsports_store;sporting_goods_store | goods
+Riding gloves; motorcycle gloves; बाइक के दस्ताने | 250 | 2500 |
+Riding boots; motorcycle boots | 3000 | 13000 |
+Knee guards for riders; motorcycle knee and elbow guards | 400 | 3000 |
+Handlebar muffs; winter handle covers; handle gloves for scooter | 150 | 900 |
+
+## Bicycles | bike | goods | piece | 1 | bike_store;sporting_goods_store;superstore | goods
+Bicycle; cycle; साइकिल; bicicleta; vélo; baiskeli | 5000 | 15000 |
+Mountain bike; mtb cycle; bicicleta de montaña | 9000 | 35000 |
+Road bike; racing bicycle; रेसिंग साइकिल | 18000 | 80000 |
+Kids bicycle; children bike; बच्चों की साइकिल | 2500 | 8000 |
+Women's bicycle; ladies cycle; लेडीज़ साइकिल | 5000 | 13000 |
+City bike; dutch bike; commuter bicycle; hybrid cycle | 9000 | 35000 |
+Folding bicycle; folding cycle | 10000 | 35000 |
+BMX bike; stunt cycle | 7000 | 25000 |
+Balance bike; no pedal bike for toddlers | 1500 | 5500 |
+Kids tricycle; baby tricycle; तीन पहिया साइकिल | 900 | 4500 |
+Cargo bicycle; milkman cycle; load carrying bicycle; bakfiets | 7000 | 30000 |
+Tandem bicycle; two seater bicycle | 15000 | 60000 |
+Used bicycle; second hand cycle; पुरानी साइकिल | 1200 | 6000 |
+
+## Bicycle parts | bike | goods | piece | 1,2 | bike_store;bike_repair_maintenance;sporting_goods_store | goods
+Bicycle tyre; cycle tyre; साइकिल का टायर; bike tire for bicycle | 180 | 1500 |
+Bicycle tube; cycle tube; साइकिल की ट्यूब; cámara de bicicleta | 70 | 400 |
+Bicycle chain; cycle chain; साइकिल की चेन | 100 | 1200 |
+Bicycle freewheel; साइकिल का फ्रीव्हील | 120 | 600 |
+Bicycle cassette; rear gear sprockets for cycle | 500 | 3500 |
+Bicycle pedal set; cycle pedals; साइकिल के पैडल | 100 | 1200 |
+Bicycle brake pads; cycle brake shoe | 30 | 350 |
+Bicycle brake cable; gear cable for cycle | 30 | 250 |
+Bicycle saddle; cycle seat; साइकिल की गद्दी | 200 | 1500 |
+Bicycle seat cover; gel seat cover for cycle | 100 | 600 |
+Bicycle handlebar; cycle handle | 200 | 1500 |
+Bicycle grips; cycle handle grips | 50 | 500 |
+Bicycle wheel; cycle rim; साइकिल का रिम | 350 | 3500 |
+Bicycle derailleur | 300 | 3000 |
+Bicycle gear shifter; cycle gear lever | 250 | 2000 |
+Bicycle crankset; chainwheel; साइकिल का क्रैंक | 300 | 3500 |
+Bicycle stand; kickstand; साइकिल स्टैंड | 80 | 500 |
+Bicycle fork; suspension fork for cycle | 400 | 5000 |
+Training wheels; side wheels for kids cycle; supporter wheels | 120 | 500 |
+
+## Bicycle accessories | bike | goods | piece | 1 | bike_store;sporting_goods_store;superstore | goods
+Bicycle helmet; cycling helmet; साइकिल हेलमेट | 500 | 3000 |
+Bicycle lock; cycle lock; साइकिल का ताला; candado para bicicleta | 80 | 1200 |
+Bicycle pump; cycle air pump; साइकिल पंप; हवा भरने का पंप | 150 | 1200 |
+Bicycle bell; cycle bell; साइकिल की घंटी | 30 | 250 |
+Bicycle light; cycle front and back light; साइकिल की लाइट | 120 | 1200 |
+Bicycle basket; cycle basket; साइकिल की टोकरी | 150 | 900 |
+Bicycle carrier; pannier rack; साइकिल का कैरियर | 200 | 1500 |
+Pannier bag; bicycle saddle bag | 250 | 3000 |
+Bicycle mudguard; cycle fenders | 120 | 900 |
+Bicycle water bottle holder; bottle cage | 60 | 500 |
+Child seat for bicycle; baby seat for cycle | 500 | 5000 |
+Bicycle trailer; kids bike trailer | 9000 | 30000 |
+Bicycle phone mount; cycle mobile holder | 120 | 800 |
+Bicycle speedometer; cycle computer | 400 | 4000 |
+Bicycle puncture kit; cycle patch kit; साइकिल पंचर किट | 40 | 300 |
+Bicycle repair stand; cycle work stand | 1500 | 7000 |
+Bicycle tool kit; cycle multi tool | 250 | 1500 |
+Bicycle wall hanger; cycle parking rack | 200 | 2500 |
+Bicycle cover; cycle cover | 200 | 700 |
+Indoor bike trainer; turbo trainer | 6000 | 40000 |
+Cycling jersey; cycling shirt | 500 | 2500 |
+Padded cycling shorts; bib shorts | 600 | 3500 |
+
+## Electric bicycles and scooters | bike | goods | piece | 1 | bike_store;scooter_dealer;motorcycle_dealer;electronics_store | goods
+Electric bicycle; e-bike; ebike; इलेक्ट्रिक साइकिल | 22000 | 60000 |
+Electric scooter; e-scooter; electric scooty; इलेक्ट्रिक स्कूटर; बैटरी वाली स्कूटी | 55000 | 150000 |
+Electric kick scooter; stand on electric scooter; patinete eléctrico; trottinette électrique | 15000 | 50000 |
+Electric motorcycle; e-motorcycle; इलेक्ट्रिक बाइक | 90000 | 250000 |
+Kick scooter for kids; push scooter; बच्चों का स्कूटर | 700 | 4000 |
+Hoverboard; self balancing scooter | 9000 | 25000 |
+Electric unicycle | 40000 | 200000 |
+E-bike conversion kit; hub motor kit; साइकिल में लगाने वाली मोटर | 9000 | 30000 |
+E-bike battery; electric cycle battery | 8000 | 30000 |
+E-bike charger; electric scooter charger; स्कूटी का चार्जर | 1000 | 5000 |
+Electric scooter battery pack; lithium battery for scooter | 18000 | 70000 |
+E-bike controller; electric scooter controller | 1000 | 6000 |
+E-bike display; e-bike screen | 700 | 3500 |
+E-bike throttle; electric scooter throttle | 250 | 900 |
+
+## Motorcycles, scooters and three wheelers | bike | goods | piece | 1 | motorcycle_dealer;scooter_dealer;commercial_vehicle_dealer | goods
+New motorcycle; new bike; नई बाइक; motocicleta; pikipiki | 70000 | 200000 |
+New scooter; new scooty; नई स्कूटी; moped | 75000 | 130000 |
+Used motorcycle; second hand bike; पुरानी बाइक | 20000 | 80000 |
+Used scooter; second hand scooty; पुरानी स्कूटी | 18000 | 65000 |
+E-rickshaw; battery rickshaw; toto; टोटो; ई-रिक्शा | 100000 | 190000 | IN,BD,NP,PK
+Auto rickshaw; three wheeler; tuk tuk; ऑटो रिक्शा; bajaji; keke | 200000 | 400000 | IN,PK,BD,LK,NP,KE,TZ,UG,NG,TH,EG,PE,GT
+Cargo three wheeler; electric cargo loader; ई-लोडर | 130000 | 420000 | IN,PK,BD,NP,CN,KE,NG,GH
+Cycle rickshaw; pedal rickshaw; रिक्शा; becak; trishaw | 12000 | 30000 | IN,BD,NP,ID,MM
+
+## E-rickshaw and auto rickshaw parts | bike | goods | piece | 1,4 | motorcycle_parts_store;auto_parts_store;battery_store;automotive_repair | parts
+E-rickshaw battery; toto battery; ई-रिक्शा बैटरी | 7000 | 14000 | IN,BD,NP,PK
+E-rickshaw charger; toto charger; ई-रिक्शा चार्जर | 2500 | 6500 | IN,BD,NP,PK
+E-rickshaw motor; toto motor; ई-रिक्शा मोटर | 5000 | 11000 | IN,BD,NP,PK
+E-rickshaw controller; toto controller; ई-रिक्शा कंट्रोलर | 1200 | 3500 | IN,BD,NP,PK
+E-rickshaw tyre; toto tyre; ई-रिक्शा टायर | 600 | 1500 | IN,BD,NP,PK
+E-rickshaw differential; toto gear box; ई-रिक्शा डिफरेंशियल | 3500 | 9000 | IN,BD,NP,PK
+E-rickshaw windshield; toto front glass; ई-रिक्शा शीशा | 500 | 1800 | IN,BD,NP,PK
+E-rickshaw roof cover; toto hood; ई-रिक्शा की छत | 1200 | 5000 | IN,BD,NP,PK
+Auto rickshaw hood; auto canopy; ऑटो का हुड; tuk tuk roof cover | 1500 | 5000 | IN,PK,BD,LK,NP,KE,TZ,NG
+Auto rickshaw seat; ऑटो की सीट; tuk tuk seat | 1200 | 4500 | IN,PK,BD,LK,NP,KE,TZ,NG

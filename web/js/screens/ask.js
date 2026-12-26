@@ -1,12 +1,15 @@
 // From words to a team: check that the app understood, see teams that exist already, start a new one.
 import { fail, get, link, post, store } from "../api.js";
+import { allowed, facts, read as understood } from "../needs.js";
+import { ready, wiki } from "../research.js";
 import { fair } from "../fair.js";
 import { nameOf, num, t, tn } from "../i18n.js";
 import { parseMoney, plain } from "../money.js";
-import { film, sticker } from "../scene.js";
+import { view } from "../scene.js";
 import { sizeText } from "../share.js";
-import { cur, needMe, needPlace, S, thing, waiting } from "../state.js";
-import { $, busy, chips, empty, head, html, raw, stepper, toast } from "../ui.js";
+import { cur, needMe, needPlace, S, waiting } from "../state.js";
+import { tip, tipActs } from "./guide.js";
+import { $, busy, chips, empty, head, html, icon, raw, stepper, toast } from "../ui.js";
 import { teamRow, THEME_NAMES } from "./home.js";
 
 let said = "", needs = null, i = 0, f = null, near = null, looking = 0;
@@ -24,7 +27,7 @@ async function choose(k) {
 async function refresh(price = true) {
   const mine = ++looking, p = S.place;
   if (f.code) {
-    if (price) get("/v1/things/" + encodeURIComponent(f.code), { cc: p.cc, unit: f.unit, size: f.size }).then((r) => { if (mine === looking) { f.usual = r.usual; S.draw(); } }).catch(() => {});
+    if (price) { f.usual = facts(f.code, p.cc, cur(), { unit: f.unit, size: f.size })?.usual; S.draw(); }
     get("/v1/near", { lat: p.lat, lon: p.lon, cc: p.cc, km: Math.max(5, f.reach || 100), code: f.code }).then((r) => { if (mine === looking) { near = r; S.draw(); } }).catch(() => {});
   }
 }
@@ -38,7 +41,8 @@ export const ask = {
     const u = UNITS(), size = sizeText(f.unit, f.size), usualOne = f.usual && !f.alone ? f.usual : null;
     return html`<div class="wide two"><div class="left">${head(t("Is this right?"), S.place.name)}
       ${needs.length > 1 ? html`<div class="pad">${chips("need", needs.map((n, k) => [k, (n.done ? "✓ " : "") + nameOf(n)]), i)}<p class="q">${t("You asked for {n} things. Each gets its own team.", { n: needs.length })}</p></div>` : ""}
-      <section class="need">${film(f.theme)}${sticker(f.theme)}<div><h2>${f.code ? nameOf(f) : f.title}</h2><p>${[size, f.details].filter(Boolean).join(", ") || THEME_NAMES()[f.theme]}</p></div></section>
+      <section class="need">${view(f.theme, wiki(f, S.draw))}<div><h2>${f.code ? nameOf(f) : f.title}</h2><p>${[size, f.details].filter(Boolean).join(", ") || THEME_NAMES()[f.theme]}</p></div></section>${tip("ask")}
+      ${f.code ? html`<div class="pad"><div class="grid2"><a class="btn plain" href="#item/${f.code}">${icon.scale}${t("Compare prices")}</a><a class="btn plain" href="#shops/t/${f.code}">${icon.shop}${t("Find shops")}</a></div></div>` : ""}
       ${f.others.length ? html`<div class="pad"><p class="q">${f.code ? t("Did you mean something else?") : t("Is it one of these? Then more people can find your team.")}</p><div class="pick">${f.others.map((o, k) => html`<button data-do="other" data-v="${k}">${nameOf(o)}</button>`)}</div></div>` : ""}
       ${near?.length ? html`<section class="pad"><h2>${tn(near.length, "A team for this exists already", "{n} teams for this exist already")}</h2><p class="q">${t("Joining is better than starting a second one: more people, lower price.")}</p><div class="list">${near.slice(0, 4).map(teamRow)}</div></section>` : ""}</div>
       <form class="right pad" data-submit="start"><h2>${near?.length ? t("Or start your own") : t("Start a team")}</h2>
@@ -60,22 +64,26 @@ export const ask = {
     if (!(await needPlace())) return void (location.hash = "#");
     near = null;
     if (route === "new") {
-      said = ""; const x = thing(p[0]); needs = null; S.draw();
-      try { const r = await get("/v1/things/" + encodeURIComponent(p[0]), { cc: S.place.cc }); needs = [{ ...r, title: r.title || x?.title, others: [] }]; } catch (e) { fail(e); return history.back(); }
+      said = ""; needs = null; S.draw();
+      try { await ready(); } catch (e) { fail(e); return history.back(); }
+      const r = facts(p[0], S.place.cc, cur(), { size: p[1] }); if (!r) return void location.replace("#");
+      needs = [{ ...r, others: [] }];
     } else if (route === "again") {
       needs = null; S.draw();
       try { const o = await get("/v1/teams/" + p[0]); needs = [{ code: o.code, title: o.title, names: o.names, details: o.details, theme: o.theme, kind: o.kind, unit: o.unit, size: o.size, sizes: o.sizes, qty: o.me?.qty || 1, others: [], usual: o.usual, copied: o.id }]; } catch (e) { fail(e); return history.back(); }
     } else {
       said = p.join("/"); needs = null; S.draw();
-      try { needs = await get("/v1/understand", { text: said, cc: S.place.cc, tz: -new Date().getTimezoneOffset() }); } catch (e) { fail(e); if (e.code === "not_here") return void (location.hash = "#"); if (e.code === "need") needs = []; else { link.trouble = e; return S.draw(); } }
+      try { await ready(); } catch (e) { fail(e); link.trouble = e; return S.draw(); }
+      if (!allowed(said)) { fail({ code: "not_here", status: 422 }); return void (location.hash = "#"); }
+      needs = understood(said, S.place.cc, cur());
     }
     if (needs.length) choose(0); else S.draw();
   },
   acts: {
-    need: (el) => { read(); choose(+el.dataset.v); },
-    other: async (el) => {
-      read(); const o = f.others[el.dataset.v];
-      try { const r = await get("/v1/things/" + encodeURIComponent(o.code), { cc: S.place.cc, count: f.qty > 1 ? f.qty : null }); needs[i] = { ...r, others: [], details: "", budget_minor: needs[i].budget_minor, ends_at: needs[i].ends_at }; choose(i); } catch (e) { fail(e); }
+    ...tipActs, need: (el) => { read(); choose(+el.dataset.v); },
+    other: (el) => {
+      read(); const o = f.others[el.dataset.v], r = facts(o.code, S.place.cc, cur(), { count: f.qty > 1 ? f.qty : 0 });
+      needs[i] = { ...r, others: [], details: "", budget_minor: needs[i].budget_minor, ends_at: needs[i].ends_at }; choose(i);
     },
     size: (el) => { read(); f.size = el.dataset.v; S.draw(); refresh(); },
     "size-in": (el) => { const v = el.value.replace(",", "."); if (/^\d{1,6}(\.\d{1,3})?$/.test(v) && Number(v) > 0) { read(); f.size = v; clearTimeout(ask.w); ask.w = setTimeout(() => { S.draw(); refresh(); }, 500); } },

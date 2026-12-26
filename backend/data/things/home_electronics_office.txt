@@ -1,0 +1,1711 @@
+# Home machines, electronics, furniture, things for the house, school and office goods, packing goods.
+# Prices: usual range in India in rupees, late 2026, for one unit.
+
+# ---------- Home machines ----------
+
+## Fridges and freezers | appliance | goods | piece | 1 | appliance_store;electronics_store;department_store | goods
+Single door fridge; single door refrigerator; fridge; फ्रिज | 12000 | 22000 |
+Double door fridge; top freezer refrigerator; डबल डोर फ्रिज | 22000 | 45000 |
+Bottom freezer fridge; fridge freezer | 30000 | 70000 |
+Side by side fridge; American fridge | 55000 | 130000 |
+French door fridge; multi door refrigerator | 70000 | 200000 |
+Mini fridge; bar fridge; small refrigerator; छोटा फ्रिज | 7000 | 13000 |
+Chest freezer; deep freezer; deep fridge; डीप फ्रीजर | 15000 | 35000 |
+Upright freezer; standing freezer | 22000 | 50000 |
+Kimchi fridge; kimchi refrigerator; 김치냉장고 | - | - | KR
+Clay pot fridge; zeer pot; mitti ka fridge; मिट्टी का फ्रिज | 3000 | 8000 | IN,NG,SD,BF,ML
+Solar fridge; DC refrigerator | 20000 | 45000 |
+Car fridge; 12 volt fridge; portable fridge | 8000 | 30000 |
+Ice maker; ice cube machine; बर्फ बनाने की मशीन | 10000 | 25000 |
+
+## Washing, drying and ironing machines | appliance | goods | piece | 1 | appliance_store;electronics_store;department_store | goods
+Top load washing machine; automatic washing machine; kapde dhone ki machine; वॉशिंग मशीन | 15000 | 30000 |
+Front load washing machine; front loader | 25000 | 55000 |
+Semi automatic washing machine; twin tub washing machine; सेमी ऑटोमैटिक वॉशिंग मशीन | 8000 | 15000 |
+Washer dryer; washer dryer combo | 45000 | 90000 |
+Clothes dryer; tumble dryer; कपड़े सुखाने की मशीन | 28000 | 70000 |
+Spin dryer; clothes spinner | 4000 | 9000 |
+Mini washing machine; portable washer; bucket washing machine | 2500 | 6000 |
+Hand crank washing machine; manual washing machine | 2500 | 6000 |
+Heated clothes airer; electric drying rack | 4000 | 12000 | GB,IE,DE,NL,JP,KR
+Dishwasher; dish washing machine; bartan dhone ki machine; बर्तन धोने की मशीन | 25000 | 60000 |
+Table top dishwasher; countertop dishwasher | 18000 | 32000 |
+Steam iron; clothes iron; press; istri; इस्त्री | 1000 | 3500 |
+Dry iron; light weight iron; ड्राई आयरन | 500 | 1200 |
+Charcoal iron; coal iron; koyle ki istri; कोयले की इस्त्री | 800 | 2500 | IN,BD,PK,NP,NG,GH,KE,UG
+Steam generator iron; steam station | 8000 | 25000 |
+Garment steamer; clothes steamer; standing steamer | 2000 | 7000 |
+Fabric shaver; lint remover machine; bobble remover | 400 | 1200 |
+Shoe dryer; boot dryer | 1200 | 3500 |
+Electric sewing machine; silai machine; सिलाई मशीन | 6000 | 18000 |
+Pedal sewing machine; treadle sewing machine; pair wali silai machine; पैर वाली सिलाई मशीन | 5500 | 11000 |
+Overlock machine; serger; interlock machine | 9000 | 30000 |
+
+## Fans and cooling machines | appliance | goods | piece | 1,2,3 | appliance_store;electronics_store;electrical_supply_store | goods
+Ceiling fan; chhat ka pankha; छत का पंखा | 1400 | 3500 |
+Energy saving ceiling fan; BLDC fan; बीएलडीसी पंखा | 2500 | 5000 |
+Table fan; desk fan; टेबल फैन | 1200 | 2800 |
+Pedestal fan; standing fan; floor fan; स्टैंड वाला पंखा | 1800 | 4000 |
+Wall fan; wall mounted fan; दीवार वाला पंखा | 1500 | 3500 |
+Exhaust fan; ventilation fan; extractor fan; एग्जॉस्ट फैन | 900 | 2500 |
+Tower fan; टावर फैन | 2800 | 7000 |
+Bladeless fan | 5000 | 25000 |
+Rechargeable fan; battery fan; चार्जिंग वाला पंखा | 1200 | 4000 |
+Hand held mini fan; USB fan; neck fan | 200 | 800 |
+Misting fan; water spray fan; फव्वारे वाला पंखा | 5000 | 15000 |
+Solar fan; सोलर पंखा | 2500 | 6000 |
+Split air conditioner; split AC; inverter AC; एसी | 30000 | 50000 |
+Window air conditioner; window AC; विंडो एसी | 25000 | 38000 |
+Portable air conditioner; movable AC | 25000 | 40000 |
+Ceiling cassette air conditioner; cassette AC | 65000 | 130000 |
+Desert cooler; evaporative cooler; swamp cooler; कूलर | 5000 | 14000 |
+Personal air cooler; room cooler; mini cooler | 3000 | 7000 |
+
+## Room heating machines | appliance | goods | piece | 1,2 | appliance_store;electronics_store;hvac_supplier | goods
+Fan heater; room heater; blower heater; रूम हीटर | 1000 | 3000 |
+Halogen heater; quartz heater; rod heater; हैलोजन हीटर | 1000 | 3000 |
+Oil filled radiator; oil heater; ऑयल हीटर | 7000 | 15000 |
+Panel heater; convector heater; wall heater | 3000 | 10000 |
+Infrared heater; radiant heater | 4000 | 15000 |
+Gas room heater; portable gas heater; गैस हीटर | 5000 | 14000 |
+Kerosene heater; paraffin heater; 石油ストーブ | - | - | JP,KR,ZA,CL
+Wood burning stove; log burner; bukhari; बुखारी | 15000 | 90000 |
+Pellet stove; stufa a pellet | - | - | IT,FR,DE,AT,US,CA,ES
+Electric fireplace; flame effect fire | 10000 | 35000 |
+Patio heater; outdoor heater | 9000 | 30000 |
+Coal brazier; angeethi; sigri; अंगीठी | 300 | 1500 | IN,PK,NP,BD
+Heat pump; air source heat pump | - | - | GB,IE,FR,DE,NL,SE,NO,FI,DK,US,CA,NZ
+Electric blanket; heated underblanket; बिजली वाला कंबल | 1200 | 3500 |
+Heated floor mat; electric hot mat; 전기장판 | 2500 | 9000 | KR,CN,JP
+Rechargeable hand warmer | 700 | 2000 |
+
+## Water heaters | appliance | goods | piece | 1 | appliance_store;bathroom_fixture_store;electrical_supply_store | goods
+Storage water heater; geyser; hot water tank; गीज़र | 5500 | 14000 |
+Instant water heater; tankless water heater; इंस्टेंट गीज़र | 2500 | 5500 |
+Gas water heater; gas geyser; गैस गीज़र | 4500 | 9000 |
+Solar water heater; सोलर वॉटर हीटर | 18000 | 45000 |
+Immersion rod; immersion heater; pani garam karne ki rod; पानी गरम करने की रॉड | 350 | 900 |
+Electric shower head; chuveiro elétrico; ducha eléctrica | 2000 | 5000 | BR,PE,CO,GT,CR,EC,BO,PY,HN,SV
+Combi boiler; central heating boiler; kombi | - | - | GB,IE,IT,TR,ES,FR,NL,BE,PL,RO,UA,RU
+
+## Stoves, ovens and grills | appliance | goods | piece | 1 | appliance_store;kitchen_supply_store;home_goods_store | goods
+Gas stove; gas chulha; two burner stove; गैस चूल्हा | 1800 | 4500 |
+Single burner gas stove; सिंगल बर्नर चूल्हा | 900 | 2000 |
+Built in gas hob; cooktop; गैस हॉब | 9000 | 28000 |
+Induction cooktop; induction stove; induction chulha; इंडक्शन चूल्हा | 1500 | 4000 |
+Infrared cooktop; ceramic cooktop | 2200 | 4500 |
+Electric hot plate; coil stove; हॉट प्लेट | 900 | 2500 |
+Cooking range; stove with oven; freestanding cooker | 30000 | 90000 |
+Built in oven; wall oven | 25000 | 80000 |
+Toaster oven; OTG; oven toaster griller; ओटीजी | 3500 | 11000 |
+Microwave oven; माइक्रोवेव | 6000 | 14000 |
+Convection microwave; microwave with grill | 12000 | 25000 |
+Pizza oven; outdoor pizza oven | 8000 | 35000 |
+Tandoor; clay oven; tandur; तंदूर | 2500 | 12000 |
+Electric tandoor; इलेक्ट्रिक तंदूर | 1500 | 3500 |
+Portable gas stove; camping stove; butane stove | 1500 | 3500 |
+Kerosene stove; wick stove; mitti tel ka stove; मिट्टी तेल का स्टोव | 500 | 1800 | IN,NG,KE,TZ,ET,ID,BD,LK,NP
+Smokeless wood stove; improved cookstove; rocket stove; धुआँ रहित चूल्हा | 1200 | 4000 |
+Charcoal stove; jiko; ceramic charcoal burner | 400 | 1500 | KE,TZ,UG,RW,ET,GH,NG,ZM
+Biogas stove; gobar gas chulha; गोबर गैस चूल्हा | 1000 | 2500 | IN,NP,BD,CN,VN,KE
+Solar cooker; solar oven; सोलर कुकर | 2500 | 9000 |
+Charcoal barbecue; BBQ grill; braai; बारबेक्यू | 1500 | 9000 |
+Gas barbecue; gas grill | 12000 | 60000 |
+Electric barbecue grill; indoor grill | 1800 | 5000 |
+Meat smoker; pellet grill | - | - | US,CA,AU
+Kitchen chimney; cooker hood; range hood; चिमनी | 8000 | 25000 |
+
+## Small cooking machines | appliance | goods | piece | 1 | appliance_store;kitchen_supply_store;electronics_store | goods
+Electric rice cooker; chawal cooker; राइस कुकर | 1500 | 4500 |
+Electric pressure cooker; multicooker; इलेक्ट्रिक प्रेशर कुकर | 4000 | 10000 |
+Slow cooker | 3000 | 7000 |
+Air fryer; एयर फ्रायर | 3500 | 10000 |
+Electric deep fryer; डीप फ्रायर | 2500 | 8000 |
+Toaster; pop up toaster; टोस्टर | 1000 | 2500 |
+Sandwich maker; sandwich toaster; सैंडविच मेकर | 900 | 2500 |
+Waffle maker; waffle iron; वॉफल मेकर | 1500 | 4500 |
+Panini press; contact grill | 2000 | 6000 |
+Electric roti maker; chapati maker; रोटी मेकर | 1500 | 3500 |
+Electric crepe maker; dosa machine; pancake maker | 1500 | 4000 |
+Egg boiler; egg cooker; अंडा उबालने की मशीन | 400 | 1200 |
+Electric food steamer; veggie steamer | 1800 | 4500 |
+Bread maker; bread machine; ब्रेड बनाने की मशीन | 7000 | 18000 |
+Yogurt maker; curd maker; dahi maker; दही बनाने की मशीन | 900 | 2500 |
+Popcorn maker; पॉपकॉर्न मशीन | 1500 | 4000 |
+Electric griddle; teppanyaki plate; hot plate grill | 2500 | 6000 |
+Electric hot pot; shabu shabu pot; 电火锅 | 2500 | 6000 | CN,TW,HK,JP,KR,SG,MY,TH,VN
+Takoyaki maker; octopus ball pan; たこ焼き器 | 1500 | 4500 | JP
+Arepa maker; tostiarepa; máquina de arepas | - | - | VE,CO
+Soy milk maker; 豆浆机 | 5000 | 12000 | CN,TW,HK,SG,MY,VN
+Food dehydrator; fruit dryer machine | 4000 | 12000 |
+Sous vide cooker; immersion circulator | 5000 | 15000 |
+Ice cream maker; आइसक्रीम मशीन | 3000 | 12000 |
+
+## Mixing, grinding and juicing machines | appliance | goods | piece | 1 | appliance_store;kitchen_supply_store;electronics_store | goods
+Mixer grinder; mixie; mixi; मिक्सी | 2000 | 6000 |
+Jug blender; liquidiser; blender | 1500 | 5000 |
+Personal blender; smoothie maker; portable juicer bottle | 1200 | 3500 |
+Hand blender; stick blender; immersion blender; हैंड ब्लेंडर | 900 | 3000 |
+Hand mixer; electric egg beater; बीटर मशीन | 1000 | 2800 |
+Stand mixer; cake mixer; dough mixer | 6000 | 30000 |
+Food processor; फूड प्रोसेसर | 5000 | 14000 |
+Wet grinder; idli dosa grinder; वेट ग्राइंडर | 4500 | 10000 | IN,LK,MY,SG
+Home flour mill; atta chakki; ghar ki chakki; घरेलू आटा चक्की | 12000 | 25000 | IN,PK,BD,NP,US,DE
+Centrifugal juicer; juicer; juicer machine; जूसर | 2500 | 9000 |
+Cold press juicer; slow juicer; masticating juicer | 6000 | 20000 |
+Electric citrus juicer; orange juicer | 700 | 2000 |
+Electric coffee grinder; coffee mill | 1200 | 6000 |
+Dry spice grinder; masala grinder; मसाला पीसने की मशीन | 1000 | 3500 |
+Electric meat grinder; mincer machine; keema machine; कीमा मशीन | 3000 | 10000 |
+Electric chopper; mini chopper; इलेक्ट्रिक चॉपर | 900 | 2500 |
+Dough kneader; atta gundhne ki machine; आटा गूंथने की मशीन | 3000 | 7000 |
+Electric pasta machine; noodle maker | 5000 | 18000 |
+Yam pounder; fufu machine; pounding machine | - | - | NG,GH,BJ,TG,CI,CM
+Electric coconut scraper; coconut grater machine; नारियल कसने की मशीन | 1500 | 4000 | IN,LK,MY,ID,PH,TH
+Butter churner; madhani; electric mathani; मथनी मशीन | 1500 | 4000 | IN,PK,NP
+Home oil press; oil extractor; ghani machine; तेल निकालने की मशीन | 12000 | 30000 |
+
+## Coffee, tea and water machines | appliance | goods | piece | 1 | appliance_store;electronics_store;coffee_and_tea_supplies;water_softening_equipment_supplier | goods
+Electric kettle; kettle; बिजली की केतली | 700 | 2200 |
+Electric samovar; самовар; semaver | 4000 | 15000 | RU,TR,IR,AZ,UZ,KZ,TJ,AF
+Electric tea maker; chai maker; चाय बनाने की मशीन | 2000 | 5000 |
+Hot water dispenser pot; thermo pot; electric airpot | 3000 | 8000 | JP,CN,TW,KR,MY,SG,HK,TH,VN,PH,ID
+Drip coffee maker; filter coffee machine; कॉफी मशीन | 2000 | 6000 |
+Espresso machine; cappuccino machine | 8000 | 60000 |
+Capsule coffee machine; pod coffee machine | 8000 | 20000 |
+Milk frother; दूध का झाग बनाने की मशीन | 400 | 2500 |
+Soda maker; sparkling water maker | 4000 | 10000 |
+RO water purifier; RO machine; वाटर प्यूरीफायर; आरओ | 8000 | 20000 |
+UV water purifier; ultraviolet water filter | 5000 | 10000 |
+Gravity water filter; non electric water purifier; पानी का फिल्टर | 1000 | 3500 |
+Tap water filter; faucet filter; नल का फिल्टर | 400 | 1800 |
+Water filter jug; filter pitcher | 1500 | 3500 |
+Whole house water filter; sand water filter | 5000 | 25000 |
+Water softener; पानी नरम करने की मशीन | 5000 | 35000 |
+Water dispenser; bottle cooler; water cooler; वाटर डिस्पेंसर | 5000 | 13000 |
+
+## Air and floor cleaning machines | appliance | goods | piece | 1 | appliance_store;electronics_store;cleaning_products_supplier | goods
+Air purifier; hawa saaf karne ki machine; एयर प्यूरीफायर | 6000 | 20000 |
+Humidifier; ह्यूमिडिफायर | 1200 | 5000 |
+Dehumidifier; nami sokhne ki machine; डीह्यूमिडिफायर | 8000 | 25000 |
+Vacuum cleaner; vacuum; वैक्यूम क्लीनर | 4000 | 12000 |
+Cordless vacuum cleaner; stick vacuum | 9000 | 35000 |
+Robot vacuum cleaner; robotic vacuum; रोबोट झाड़ू | 15000 | 50000 |
+Wet and dry vacuum cleaner; shop vac | 5000 | 15000 |
+Handheld vacuum cleaner; mini vacuum | 1500 | 5000 |
+Carpet washer; carpet cleaning machine; कालीन धोने की मशीन | 12000 | 30000 |
+Steam mop; steam cleaner | 4000 | 12000 |
+Pressure washer; car washer pump; प्रेशर वॉशर | 5000 | 15000 |
+Floor scrubber; floor polisher machine; फर्श घिसने की मशीन | 9000 | 40000 |
+Window cleaning robot | 12000 | 30000 |
+Electric hand dryer; हाथ सुखाने की मशीन | 4000 | 15000 |
+Air curtain; एयर कर्टेन | 7000 | 20000 |
+
+## Power backup for the home | appliance | goods | piece | 1 | electrical_supply_store;battery_inverter_supplier;battery_store | goods
+Home inverter; power backup inverter; इन्वर्टर | 5000 | 12000 |
+Inverter battery; tubular battery; इन्वर्टर की बैटरी | 11000 | 20000 |
+Computer UPS; uninterruptible power supply; यूपीएस | 2800 | 6000 |
+Voltage stabilizer; stabiliser; AVR; स्टेबलाइजर | 1800 | 5000 |
+Portable power station; camping battery | 15000 | 90000 |
+Petrol generator; genset; gen; जनरेटर | 20000 | 60000 |
+Solar home kit; solar lighting system; सोलर होम लाइट सिस्टम | 3000 | 20000 |
+Voltage converter; step down transformer; 220 to 110 converter | 800 | 5000 |
+
+## Spare parts of home machines | appliance | goods | piece | 1,2 | hardware_store;electronic_parts_supplier;appliance_store;electrical_supply_store | parts
+Pressure cooker gasket; cooker rubber; sealing ring; कुकर का रबर | 40 | 200 |
+Pressure cooker whistle; cooker weight; कुकर की सीटी | 60 | 200 |
+Mixer jar; mixie jar; मिक्सी का जार | 500 | 1500 |
+Mixer blade; blender blade; मिक्सी का ब्लेड | 100 | 400 |
+Gas stove burner; stove burner head; चूल्हे का बर्नर | 150 | 600 |
+Gas regulator; LPG regulator; गैस रेगुलेटर | 250 | 600 |
+Gas hose; LPG pipe; गैस पाइप | 180 | 500 |
+Fan capacitor; pankhe ka capacitor; पंखे का कैपेसिटर | 40 | 150 |
+Fan regulator; fan speed control; पंखे का रेगुलेटर | 150 | 500 |
+Cooler pad; honeycomb pad; cooler ki ghas; कूलर की घास | 150 | 900 | IN,PK,BD,NP,AU,US,MX,EG,SA,IR
+Cooler pump; submersible cooler pump; कूलर का पंप | 200 | 600 |
+Air conditioner outdoor stand; AC stand; एसी स्टैंड | 500 | 1500 |
+Air conditioner cover; AC cover; एसी कवर | 300 | 800 |
+Fridge compressor; refrigerator compressor; फ्रिज का कंप्रेसर | 3000 | 8000 |
+Fridge door seal; fridge gasket; फ्रिज का रबर | 400 | 1500 |
+Fridge thermostat; फ्रिज का थर्मोस्टेट | 200 | 700 |
+Washing machine hose; inlet pipe; drain pipe; वॉशिंग मशीन का पाइप | 200 | 700 |
+Washing machine cover; वॉशिंग मशीन का कवर | 250 | 700 |
+Washing machine drain pump; वॉशिंग मशीन का पंप | 500 | 1500 |
+Fridge and washing machine stand; machine trolley base; वॉशिंग मशीन स्टैंड | 500 | 1800 |
+Water heater element; geyser rod; गीज़र का एलिमेंट | 250 | 900 |
+RO membrane; आरओ मेम्ब्रेन | 700 | 2200 |
+Water filter cartridge; RO filter candle; sediment filter; फिल्टर कैंडल | 150 | 600 |
+Chimney filter; range hood filter; चिमनी का फिल्टर | 600 | 2000 |
+Air purifier filter; HEPA filter | 1200 | 4000 |
+Vacuum cleaner bag; dust bag | 100 | 500 |
+Microwave glass plate; turntable plate; माइक्रोवेव की प्लेट | 350 | 1200 |
+
+# ---------- Electronics ----------
+
+## Phones | electronics | goods | piece | 1 | mobile_phone_store;electronics_store | goods
+Smartphone; mobile phone; cell phone; mobile; मोबाइल फोन | 9000 | 40000 |
+Folding smartphone; foldable phone; flip smartphone | 50000 | 170000 |
+Button phone; feature phone; basic phone; keypad wala phone; बटन वाला फोन | 1000 | 3000 |
+Phone for seniors; big button phone; बुज़ुर्गों का फोन | 1500 | 4500 |
+Refurbished phone; used phone; second hand mobile; पुराना मोबाइल | 5000 | 25000 |
+Rugged phone; strong outdoor phone | 12000 | 40000 |
+Landline phone; corded telephone; टेलीफोन | 600 | 1800 |
+Cordless phone; wireless landline; कॉर्डलेस फोन | 1800 | 5000 |
+Walkie talkie; two way radio; वॉकी टॉकी | 2500 | 10000 |
+
+## Phone accessories | electronics | goods | piece | 1,2 | mobile_phone_accessory_store;mobile_phone_store;electronics_store | goods
+Phone case; mobile cover; back cover; मोबाइल कवर | 150 | 800 |
+Tempered glass; screen protector; screen guard; टेम्पर्ड ग्लास | 80 | 400 |
+Phone charger; mobile charger; charging adapter; मोबाइल चार्जर | 250 | 1200 |
+Fast charger; GaN charger; फास्ट चार्जर | 900 | 3000 |
+Wireless charger; charging pad; वायरलेस चार्जर | 700 | 2500 |
+Power bank; portable charger; पावर बैंक | 900 | 2500 |
+Car phone charger; 12 volt phone charger; कार चार्जर | 250 | 1000 |
+Car phone holder; phone mount; कार मोबाइल होल्डर | 250 | 1000 |
+Phone stand; mobile stand; मोबाइल स्टैंड | 100 | 500 |
+Bike phone holder; handlebar phone mount; बाइक मोबाइल होल्डर | 250 | 900 |
+Phone ring holder; phone grip | 50 | 250 |
+Selfie stick; सेल्फी स्टिक | 250 | 1000 |
+Waterproof phone pouch; पानी से बचाने वाला मोबाइल कवर | 100 | 400 |
+Phone lanyard; mobile strap; मोबाइल की डोरी | 80 | 350 |
+Phone cooling fan; mobile cooler | 400 | 1500 |
+Tablet case; tablet cover; टैबलेट कवर | 400 | 1500 |
+Touch screen pen; stylus; स्टाइलस | 300 | 2500 |
+Bluetooth key finder; item tracker; tracking tag | 700 | 3000 |
+
+## Phone spare parts | electronics | goods | piece | 1 | electronics_repair_shop;mobile_phone_accessory_store;electronic_parts_supplier | parts
+Phone battery; mobile battery; मोबाइल की बैटरी | 500 | 2000 |
+Phone screen; mobile display; folder; मोबाइल डिस्प्ले | 1200 | 8000 |
+Phone back glass; back panel; मोबाइल का बैक पैनल | 250 | 1500 |
+Phone charging port; charging jack; चार्जिंग जैक | 150 | 600 |
+Phone speaker part; mobile ringer; मोबाइल का स्पीकर | 100 | 500 |
+Phone camera part; mobile camera module | 500 | 4000 |
+Phone repair tool kit; mobile repairing kit; मोबाइल रिपेयर किट | 300 | 1500 |
+
+## Computers and tablets | electronics | goods | piece | 1 | computer_store;electronics_store | goods
+Laptop; notebook computer; लैपटॉप | 32000 | 80000 |
+Gaming laptop; गेमिंग लैपटॉप | 65000 | 180000 |
+Two in one laptop; convertible laptop; touch screen laptop | 50000 | 120000 |
+Refurbished laptop; used laptop; पुराना लैपटॉप | 13000 | 35000 |
+Desktop computer; PC; कंप्यूटर | 25000 | 60000 |
+Gaming PC; custom built PC | 60000 | 200000 |
+All in one computer; all in one PC | 38000 | 90000 |
+Mini PC; small desktop | 14000 | 45000 |
+Workstation computer; video editing PC | 100000 | 350000 |
+Tablet; tab; टैबलेट | 10000 | 40000 |
+Kids tablet; learning tablet; बच्चों का टैबलेट | 6000 | 15000 |
+Drawing tablet; pen tablet; graphics tablet | 2500 | 12000 |
+Drawing display; pen display | 20000 | 80000 |
+E-book reader; e-reader; ई बुक रीडर | 9000 | 25000 |
+Home server; network storage; NAS | 18000 | 70000 |
+
+## Computer parts | electronics | goods | piece | 1 | computer_store;electronic_parts_supplier;computer_wholesaler | goods
+Laptop battery; लैपटॉप की बैटरी | 1500 | 5000 |
+Laptop charger; laptop adapter; लैपटॉप चार्जर | 700 | 3000 |
+Laptop screen; replacement display; लैपटॉप की स्क्रीन | 3500 | 10000 |
+Laptop keyboard part; replacement laptop keyboard; लैपटॉप का कीबोर्ड | 700 | 2500 |
+Computer memory; RAM; रैम | 2500 | 12000 |
+Processor; CPU; प्रोसेसर | 8000 | 45000 |
+Motherboard; mainboard; मदरबोर्ड | 5000 | 20000 |
+Graphics card; GPU; video card; ग्राफिक्स कार्ड | 15000 | 90000 |
+Computer power supply; PSU; SMPS | 1500 | 8000 |
+Computer case; PC cabinet; सीपीयू कैबिनेट | 1800 | 9000 |
+Processor cooler; CPU fan | 1000 | 5000 |
+Case fan; PC cooling fan | 250 | 1200 |
+Thermal paste; heat sink paste | 150 | 700 |
+Sound card; external audio card | 400 | 3000 |
+Wifi card; wireless network card | 500 | 2500 |
+DVD writer; external DVD drive; optical drive | 1000 | 2500 |
+
+## Drives and memory | electronics | goods | piece | 1,2 | computer_store;electronics_store;mobile_phone_accessory_store | goods
+Pen drive; USB stick; flash drive; पेन ड्राइव | 350 | 1200 |
+Memory card; micro SD card; मेमोरी कार्ड | 350 | 1500 |
+Camera memory card; SD card | 600 | 4000 |
+External hard disk; portable hard drive; एक्सटर्नल हार्ड डिस्क | 4500 | 10000 |
+Portable SSD; external solid state drive | 6000 | 18000 |
+Internal SSD; solid state drive; एसएसडी | 2500 | 12000 |
+Internal hard disk; HDD; हार्ड डिस्क | 4000 | 14000 |
+Hard disk case; drive enclosure | 300 | 1200 |
+Memory card reader; card reader; कार्ड रीडर | 150 | 800 |
+
+## Computer accessories | electronics | goods | piece | 1,2 | computer_store;electronics_store;office_supply_store | goods
+Computer keyboard; wired keyboard; कीबोर्ड | 400 | 1200 |
+Mechanical keyboard; gaming keyboard | 1800 | 8000 |
+Wireless keyboard and mouse; keyboard mouse combo | 1000 | 3500 |
+Computer mouse; wired mouse; माउस | 200 | 700 |
+Wireless mouse; bluetooth mouse; वायरलेस माउस | 450 | 2000 |
+Gaming mouse; गेमिंग माउस | 700 | 4500 |
+Mouse pad; desk mat; माउस पैड | 100 | 700 |
+Webcam; computer camera; वेबकैम | 900 | 5000 |
+Laptop stand; लैपटॉप स्टैंड | 400 | 2000 |
+Laptop cooling pad; laptop cooler; कूलिंग पैड | 500 | 2000 |
+Laptop sleeve; laptop cover; लैपटॉप कवर | 300 | 1200 |
+USB hub; USB splitter; यूएसबी हब | 300 | 1500 |
+Laptop docking station; dock | 3000 | 15000 |
+Monitor arm; screen mount | 1500 | 6000 |
+Presentation clicker; laser presenter; प्रेजेंटर रिमोट | 500 | 2500 |
+Computer headset; call center headphone; माइक वाला हेडफोन | 500 | 3500 |
+Fingerprint reader; biometric scanner; अंगूठे का स्कैनर | 2000 | 4500 |
+Smart card reader; ID card reader | 400 | 1500 |
+Privacy screen filter; privacy guard | 900 | 3500 |
+Keyboard cleaning kit; screen cleaning kit; स्क्रीन साफ करने की किट | 150 | 600 |
+Laptop lock; security cable lock | 400 | 1500 |
+
+## Internet and network goods | electronics | goods | piece | 1 | computer_store;electronics_store;telecommunications_company | goods
+Wifi router; wireless router; वाईफाई राउटर | 1200 | 5000 |
+Mesh wifi system; whole home wifi | 6000 | 25000 |
+Wifi extender; range booster; repeater | 1000 | 3500 |
+SIM card router; 4G 5G router; सिम वाला राउटर | 2500 | 12000 |
+Pocket wifi; mobile hotspot; पॉकेट वाईफाई | 1800 | 4500 |
+Internet dongle; USB modem; डोंगल | 1200 | 2500 |
+Fiber modem; ONT; ONU | 1200 | 3500 |
+Network switch; ethernet switch; LAN switch | 700 | 5000 |
+Wifi adapter; USB wifi receiver | 350 | 1500 |
+Bluetooth adapter; bluetooth dongle | 250 | 900 |
+Outdoor access point; long range wifi | 3000 | 12000 |
+Satellite internet dish; satellite internet kit | - | - |
+Powerline adapter; internet over power socket | 2500 | 6000 | GB,IE,DE,FR,NL,BE,AT,CH
+Mobile signal booster; signal repeater | - | - | US,CA,GB
+Router backup battery; mini UPS for router; राउटर का यूपीएस | 1000 | 2500 |
+Patch panel; network rack; server rack | 1500 | 12000 |
+
+## TV and screens | electronics | goods | piece | 1 | electronics_store;home_theater_systems_stores;appliance_store | goods
+Smart TV; LED TV; television; टीवी | 12000 | 50000 |
+Big screen TV; OLED TV; 65 inch TV; बड़ा टीवी | 55000 | 180000 |
+Computer monitor; desktop screen; मॉनिटर | 7000 | 22000 |
+Gaming monitor; high refresh rate monitor | 12000 | 45000 |
+Portable monitor; travel screen | 9000 | 20000 |
+Projector; home cinema projector; प्रोजेक्टर | 8000 | 60000 |
+Projector screen; projection screen; प्रोजेक्टर का पर्दा | 1500 | 9000 |
+TV streaming stick; streaming box; टीवी स्टिक | 2500 | 7000 |
+Set top box; satellite receiver; decoder; सेट टॉप बॉक्स | 1000 | 2500 |
+TV antenna; aerial; टीवी एंटीना | 300 | 1500 |
+Satellite dish; dish antenna; डिश एंटीना | 500 | 1500 |
+TV remote; remote control; टीवी का रिमोट | 150 | 700 |
+TV wall mount; TV bracket; टीवी वॉल माउंट | 300 | 2500 |
+TV floor stand; rolling TV stand | 4000 | 12000 |
+Digital photo frame; digital picture frame; डिजिटल फोटो फ्रेम | 4000 | 12000 |
+DVD player; Blu-ray player; डीवीडी प्लेयर | 2500 | 9000 |
+Digital display board; advertising screen; digital signage | 25000 | 120000 |
+
+## Sound and music machines | electronics | goods | piece | 1 | electronics_store;audio_visual_equipment_store;home_theater_systems_stores;pro_audio_store | goods
+Wired earphones; earphone; handsfree; ईयरफोन | 150 | 1000 |
+Wireless earbuds; TWS; bluetooth earbuds; ईयरबड्स | 900 | 6000 |
+Neckband earphones; bluetooth neckband; नेकबैंड | 600 | 2000 |
+Headphones; over ear headphones; हेडफोन | 700 | 4000 |
+Noise cancelling headphones | 5000 | 30000 |
+Kids headphones; बच्चों का हेडफोन | 500 | 2000 |
+Bluetooth speaker; portable speaker; ब्लूटूथ स्पीकर | 800 | 6000 |
+Party speaker; trolley speaker; ट्रॉली स्पीकर | 4500 | 25000 |
+Soundbar; TV speaker; साउंडबार | 3500 | 25000 |
+Home theatre system; surround sound; होम थिएटर | 7000 | 50000 |
+Computer speakers; कंप्यूटर स्पीकर | 500 | 3500 |
+Bookshelf speakers; hifi speakers | 8000 | 50000 |
+Subwoofer; bass speaker; वूफर | 3500 | 25000 |
+Audio amplifier; amp; एम्पलीफायर | 2000 | 12000 |
+AV receiver; stereo receiver | 25000 | 90000 |
+Record player; turntable; vinyl player; रिकॉर्ड प्लेयर | 5000 | 30000 |
+FM radio; transistor radio; रेडियो | 500 | 2500 |
+Shortwave radio; world band radio | 1800 | 9000 |
+Digital radio; DAB radio; internet radio | - | - | GB,IE,DE,NL,CH,NO,DK,BE,AU,IT
+CD player; boombox; सीडी प्लेयर | 3000 | 9000 |
+MP3 player; music player; एमपी3 प्लेयर | 700 | 6000 |
+Karaoke machine; karaoke system; कराओके मशीन | 2500 | 20000 |
+Voice recorder; dictaphone; वॉइस रिकॉर्डर | 1500 | 6000 |
+Microphone for recording; condenser mic; podcast mic | 1500 | 10000 |
+Wireless collar mic; lapel microphone; कॉलर माइक | 900 | 5000 |
+Loudspeaker with mic; megaphone; PA speaker; भोंपू | 1000 | 6000 |
+
+## Cameras and photo goods | electronics | goods | piece | 1 | camera_and_photography_store;electronics_store | goods
+Mirrorless camera; मिररलेस कैमरा | 50000 | 200000 |
+DSLR camera; डीएसएलआर कैमरा | 35000 | 110000 |
+Compact camera; digital camera; point and shoot; डिजिटल कैमरा | 6000 | 45000 |
+Instant camera; instant print camera | 5500 | 14000 |
+Film camera; analog camera; रील वाला कैमरा | 3000 | 25000 |
+Action camera; helmet camera; एक्शन कैमरा | 6000 | 45000 |
+360 degree camera | 25000 | 55000 |
+Video camera; camcorder; वीडियो कैमरा | 15000 | 90000 |
+Camera drone; quadcopter; ड्रोन कैमरा | 15000 | 120000 |
+Trail camera; wildlife camera | 5000 | 15000 | US,CA,AU,NZ,GB,ZA,SE,NO,FI
+Camera lens; कैमरे का लेंस | 9000 | 80000 |
+Lens filter; UV filter; polarising filter | 400 | 3500 |
+Camera battery; कैमरे की बैटरी | 700 | 4000 |
+Camera bag; कैमरा बैग | 700 | 5000 |
+Camera flash; speedlight; फ्लैश लाइट | 2500 | 20000 |
+Tripod; camera stand; ट्राइपॉड | 1000 | 5000 |
+Phone gimbal; stabiliser stick; गिंबल | 4000 | 15000 |
+Ring light; रिंग लाइट | 500 | 3000 |
+Studio light; softbox; photo light | 1500 | 9000 |
+Photo backdrop; green screen; फोटो बैकग्राउंड | 500 | 3000 |
+Instant camera film; instant photo paper | 700 | 1800 |
+Camera film roll; 35mm film; कैमरे की रील | 500 | 1500 |
+Photo printer; pocket photo printer; फोटो प्रिंटर | 5000 | 16000 |
+Binoculars; दूरबीन; doorbeen | 1500 | 5000 |
+Telescope; astronomy telescope; टेलिस्कोप | 3500 | 30000 |
+Dash camera; car camera; dashcam; डैश कैम | 2500 | 12000 |
+
+## Gaming | electronics | goods | piece | 1 | video_game_store;electronics_store;computer_store | goods
+Game console; video game console; TV game; वीडियो गेम | 30000 | 60000 |
+Handheld game console; portable gaming console | 18000 | 80000 |
+Retro game console; classic TV game; पुराना टीवी गेम | 900 | 4500 |
+Game controller; gamepad; joystick; गेम कंट्रोलर | 1000 | 4000 |
+Virtual reality headset; VR headset; वीआर हेडसेट | 25000 | 60000 |
+Gaming headset; गेमिंग हेडफोन | 1000 | 7000 |
+Racing wheel; steering wheel controller; गेम स्टीयरिंग | 6000 | 35000 |
+Video game disc; console game; game CD; गेम की सीडी | 1000 | 5000 |
+Arcade machine; home arcade cabinet | 25000 | 90000 |
+
+## Smart home | electronics | goods | piece | 1,2 | electronics_store;electrical_supply_store;lighting_store | goods
+Smart speaker; voice assistant speaker; स्मार्ट स्पीकर | 3000 | 12000 |
+Smart display; smart screen with voice assistant | 7000 | 25000 |
+Smart bulb; wifi bulb; स्मार्ट बल्ब | 400 | 1500 |
+Smart plug; wifi socket; स्मार्ट प्लग | 600 | 1800 |
+Smart switch; wifi light switch; स्मार्ट स्विच | 900 | 4000 |
+Smart door lock; digital lock; fingerprint door lock; डिजिटल ताला | 6000 | 30000 |
+Video doorbell; smart doorbell; कैमरे वाली घंटी | 3000 | 12000 |
+Smart thermostat | 6000 | 25000 | US,CA,GB,IE,DE,FR,NL
+Smart hub; home automation hub | 2500 | 12000 |
+Universal smart remote; infrared remote blaster | 700 | 3500 |
+Motion sensor; PIR sensor; मोशन सेंसर | 250 | 1800 |
+Door and window sensor; दरवाज़े का सेंसर | 300 | 1500 |
+Smart curtain motor; motorised curtain | 5000 | 18000 |
+Water leak sensor; flood alarm | 400 | 2000 |
+Automatic water tank controller; overflow alarm; पानी की टंकी का अलार्म | 400 | 2000 | IN,BD,PK,NP,NG,KE,EG
+
+## Home security electronics | electronics | goods | piece | 1,2 | security_systems;electronics_store;electrical_supply_store | goods
+Indoor wifi camera; home camera; घर का कैमरा | 1500 | 4000 |
+Outdoor CCTV camera; security camera; सीसीटीवी कैमरा | 1500 | 6000 |
+Camera recorder; DVR; NVR; डीवीआर | 3000 | 12000 |
+Solar security camera; SIM camera; सोलर कैमरा | 4000 | 9000 |
+Baby monitor; बच्चे की निगरानी का कैमरा | 2500 | 12000 |
+Burglar alarm; home alarm system; चोर अलार्म | 2000 | 9000 |
+Video door phone; intercom; इंटरकॉम | 4000 | 15000 |
+Doorbell; wireless bell; दरवाज़े की घंटी | 200 | 1200 |
+GPS tracker; vehicle tracker; जीपीएस ट्रैकर | 1200 | 4000 |
+Fingerprint attendance machine; biometric attendance; हाजिरी मशीन | 4000 | 15000 |
+
+## Wearables | electronics | goods | piece | 1 | electronics_store;mobile_phone_store;watch_store | goods
+Smartwatch; स्मार्ट वॉच | 2000 | 9000 |
+Fitness band; activity tracker; फिटनेस बैंड | 1200 | 5000 |
+Kids smartwatch; child GPS watch; बच्चों की स्मार्ट वॉच | 1500 | 8000 |
+GPS sports watch; running watch | 12000 | 60000 |
+Smart ring; स्मार्ट रिंग | 5000 | 30000 |
+Smart glasses; audio glasses; स्मार्ट चश्मा | 4000 | 25000 |
+Smartwatch strap; watch band; स्मार्ट वॉच का पट्टा | 150 | 900 |
+
+## Cables, plugs and adapters | electronics | goods | piece | 1,2,3 | electronics_store;mobile_phone_accessory_store;electrical_supply_store;computer_store | goods
+USB C cable; type C cable; टाइप सी केबल | 100 | 600 |
+Micro USB cable; old phone cable; डेटा केबल | 60 | 300 |
+Lightning cable; phone cable with lightning plug | 300 | 1200 |
+HDMI cable; एचडीएमआई केबल | 200 | 1200 |
+HDMI splitter; HDMI switch | 400 | 2000 |
+DisplayPort cable | 400 | 1500 |
+VGA cable; monitor cable | 120 | 500 |
+Network cable; LAN cable; ethernet cable; इंटरनेट केबल | 100 | 800 |
+Audio cable; aux cable; ऑक्स केबल | 60 | 400 |
+RCA cable; AV cable | 80 | 400 |
+Optical audio cable; toslink | 250 | 900 |
+Coaxial cable; TV cable; dish wire; डिश का तार | 150 | 800 |
+Computer power cable; power cord; पावर केबल | 100 | 400 |
+Printer cable; USB A to B cable | 100 | 400 |
+USB C to headphone adapter; phone audio jack adapter | 100 | 800 |
+USB C to HDMI adapter; laptop display adapter | 600 | 2500 |
+OTG adapter; USB OTG; ओटीजी अडैप्टर | 40 | 250 |
+Travel adapter; universal plug; world adapter; ट्रैवल अडैप्टर | 250 | 1800 |
+Extension board; extension lead; power strip; एक्सटेंशन बोर्ड | 250 | 1200 |
+Surge protector; spike guard; स्पाइक गार्ड | 400 | 1800 |
+Multi plug; plug adapter; मल्टी प्लग | 50 | 300 |
+Extension cable reel; cable drum; तार वाली रील | 1000 | 4000 |
+Cable organiser; cable clips; wire holder; तार की क्लिप | 80 | 400 |
+
+## Batteries and chargers | electronics | goods | piece | 1,2,4 | battery_store;electronics_store;electrical_supply_store;hardware_store | goods
+AA battery; pencil cell; double A battery; पेंसिल सेल | 12 | 45 |
+AAA battery; remote cell; triple A battery; रिमोट का सेल | 12 | 45 |
+D battery; big torch cell; बड़ा सेल | 30 | 150 |
+9 volt battery; 9V battery | 40 | 300 |
+Button cell; coin battery; watch battery; घड़ी का सेल | 20 | 100 |
+Rechargeable battery; AA rechargeable cell; चार्ज होने वाला सेल | 100 | 350 |
+Battery charger; cell charger; सेल चार्जर | 400 | 2000 |
+Lithium ion cell; 18650 battery | 100 | 450 |
+Sealed lead acid battery; UPS battery; यूपीएस की बैटरी | 700 | 1500 |
+Lithium battery pack; LiFePO4 battery | 6000 | 25000 |
+
+## Printers and scanners | electronics | goods | piece | 1 | computer_store;office_supply_store;printing_equipment_supplier | goods
+Inkjet printer; colour printer; प्रिंटर | 3500 | 9000 |
+Ink tank printer; refillable ink printer; इंक टैंक प्रिंटर | 10000 | 20000 |
+Laser printer; black and white printer; लेज़र प्रिंटर | 10000 | 25000 |
+Colour laser printer | 22000 | 60000 |
+All in one printer; printer scanner copier; ऑल इन वन प्रिंटर | 5000 | 22000 |
+Dot matrix printer; bill printer with ribbon | 12000 | 30000 | IN,BD,ID,CN,PK,NG
+Label printer; sticker printer; लेबल प्रिंटर | 4000 | 15000 |
+Receipt printer; thermal printer; बिल प्रिंटर | 2500 | 9000 |
+Large format printer; plotter; बैनर प्रिंटर | 60000 | 300000 |
+ID card printer; PVC card printer; आईडी कार्ड प्रिंटर | 15000 | 60000 |
+3D printer; थ्रीडी प्रिंटर | 18000 | 60000 |
+Document scanner; flatbed scanner; स्कैनर | 4500 | 25000 |
+
+## Printer supplies | electronics | goods | piece | 1,2 | computer_store;office_supply_store;business_office_supplies_and_stationery | goods
+Ink cartridge; printer cartridge; कार्ट्रिज | 600 | 2200 |
+Printer ink bottle; refill ink; प्रिंटर की स्याही | 250 | 800 |
+Toner cartridge; laser toner; टोनर | 500 | 4500 |
+Toner powder; toner refill; टोनर पाउडर | 100 | 400 |
+Printer drum unit; imaging drum | 700 | 4500 |
+Printer ribbon; dot matrix ribbon; प्रिंटर रिबन | 80 | 400 |
+Print head; प्रिंट हेड | 1500 | 7000 |
+3D printer filament; PLA filament | 700 | 2000 |
+3D printer resin; UV resin for printing | 1500 | 4000 |
+
+## Parts and tools for electronics makers | electronics | goods | piece | 1,2 | electronic_parts_supplier;electronics_store;hobby_shop | goods
+Microcontroller board; programmable board; माइक्रोकंट्रोलर बोर्ड | 250 | 1200 |
+Single board computer; mini computer board | 4000 | 12000 |
+Breadboard; solderless board; ब्रेडबोर्ड | 50 | 200 |
+Soldering iron; सोल्डरिंग आयरन; tanka machine | 200 | 900 |
+Solder wire; ranga; रांगा तार | 80 | 500 |
+Multimeter; digital meter; मल्टीमीटर | 350 | 1500 |
+Electronics starter kit; sensor kit; इलेक्ट्रॉनिक्स किट | 700 | 3500 |
+Servo motor; hobby motor | 100 | 600 |
+Relay module; रिले | 50 | 250 |
+Small solar panel; mini solar plate; छोटी सोलर प्लेट | 100 | 900 |
+LED strip controller; dimmer; LED driver | 80 | 600 |
+Electronic translator; pocket translator; language translator device | 4000 | 25000 |
+
+# ---------- Furniture ----------
+
+## Sofas and easy chairs | furniture | goods | piece | 1 | furniture_store;department_store | goods
+Three seater sofa; couch; settee; सोफा | 12000 | 40000 |
+Two seater sofa; loveseat; दो सीट वाला सोफा | 9000 | 28000 |
+Corner sofa; L shape sofa; sectional; एल शेप सोफा | 22000 | 80000 |
+Sofa set; five seater sofa set; सोफा सेट | 20000 | 70000 |
+Wooden sofa; lakdi ka sofa; लकड़ी का सोफा | 14000 | 50000 |
+Sofa bed; sofa cum bed; pull out couch; सोफा कम बेड | 12000 | 40000 |
+Recliner chair; recliner sofa; रिक्लाइनर | 12000 | 40000 |
+Armchair; easy chair; wing chair; आराम कुर्सी | 5000 | 20000 |
+Rocking chair; jhulne wali kursi; झूलने वाली कुर्सी | 5000 | 15000 |
+Bean bag chair; bean bag; बीन बैग | 900 | 3500 |
+Massage chair; मसाज कुर्सी | 45000 | 200000 |
+Pouffe; footstool; mooda; मूढ़ा | 600 | 3000 |
+Chaise longue; day bed; दीवान | 9000 | 30000 |
+
+## Living room tables and units | furniture | goods | piece | 1 | furniture_store;home_goods_store | goods
+Coffee table; centre table; सेंटर टेबल | 2000 | 12000 |
+Side table; end table; साइड टेबल | 800 | 4500 |
+Nest of tables; nesting tables | 2500 | 9000 |
+Console table; entrance table | 3500 | 15000 |
+TV unit; TV stand; TV cabinet; टीवी यूनिट | 3000 | 18000 |
+Folding table; portable table; फोल्डिंग टेबल | 900 | 3500 |
+Bar stool; high stool; ऊँचा स्टूल | 1800 | 6000 |
+Stool; plastic stool; स्टूल | 200 | 900 |
+Room divider; folding screen; partition; पार्टीशन | 3000 | 12000 |
+
+## Beds | furniture | goods | piece | 1 | furniture_store;mattress_store;department_store | goods
+Double bed; queen size bed; पलंग; palang | 10000 | 35000 |
+King size bed; किंग साइज बेड | 14000 | 50000 |
+Single bed; सिंगल बेड | 5000 | 16000 |
+Storage bed; box bed; hydraulic bed; बॉक्स वाला बेड | 15000 | 50000 |
+Metal bed; iron bed; लोहे का पलंग | 4000 | 14000 |
+Folding bed; guest bed; camp bed; फोल्डिंग पलंग | 1500 | 6000 |
+Bunk bed; double decker bed; डबल डेकर बेड | 14000 | 45000 |
+Four poster bed; canopy bed | 25000 | 90000 |
+Adjustable electric bed; motorised bed | 40000 | 150000 |
+Trundle bed; pull out bed | 12000 | 35000 |
+Headboard; bed head | 3000 | 12000 |
+Bed base; slatted base; bed frame | 5000 | 18000 |
+
+## Mattresses | furniture | goods | piece | 1 | mattress_store;bedding_and_bath_store;furniture_store | goods
+Foam mattress; gadda; गद्दा | 3500 | 12000 |
+Memory foam mattress; मेमोरी फोम गद्दा | 8000 | 25000 |
+Spring mattress; pocket spring mattress; स्प्रिंग गद्दा | 8000 | 30000 |
+Latex mattress; लेटेक्स गद्दा | 15000 | 45000 |
+Orthopaedic mattress; firm mattress; ऑर्थो गद्दा | 7000 | 22000 |
+Coir mattress; coconut fibre mattress; नारियल के रेशे का गद्दा | 3500 | 10000 | IN,LK,BD,ID,PH,VN
+Cotton mattress; rui ka gadda; रुई का गद्दा | 1200 | 4000 | IN,PK,BD,NP
+Folding mattress; floor mattress; फोल्डिंग गद्दा | 1500 | 5000 |
+Futon mattress; Japanese futon; 布団 | 4000 | 15000 | JP,US,GB,CA,AU,TW
+Korean floor bedding; yo mattress; 요 | - | - | KR
+Air bed; inflatable mattress; हवा वाला गद्दा | 1200 | 5000 |
+Mattress topper; गद्दे के ऊपर का टॉपर | 2000 | 9000 |
+Mattress protector; waterproof mattress cover; गद्दे का कवर | 500 | 1800 |
+
+## Pillows, quilts and blankets | furniture | goods | piece | 1,2,4 | bedding_and_bath_store;linen_store;home_goods_store;mattress_store | goods
+Pillow; takiya; तकिया | 200 | 900 |
+Memory foam pillow; neck support pillow; मेमोरी फोम तकिया | 700 | 2500 |
+Feather pillow; down pillow | 1200 | 6000 |
+Body pillow; pregnancy pillow; long pillow; प्रेगनेंसी तकिया | 900 | 2500 |
+Bolster; masnad; gol takiya; मसनद | 300 | 1200 |
+Buckwheat pillow; そば枕 | 700 | 2500 | JP,KR,CN,TW
+Travel neck pillow; गर्दन का तकिया | 200 | 1200 |
+Quilt; razai; रज़ाई | 1000 | 4000 |
+Duvet; comforter; doona | 1500 | 7000 |
+Down duvet; feather duvet | 7000 | 40000 |
+Light summer quilt; dohar; दोहर | 600 | 2500 |
+Fleece blanket; mink blanket; कंबल | 400 | 3000 |
+Wool blanket; ooni kambal; ऊनी कंबल | 1200 | 6000 |
+Weighted blanket; भारी कंबल | 2500 | 7000 |
+Throw blanket; sofa blanket; थ्रो | 500 | 2500 |
+Cotton sheet blanket; khes; chadar for cover; खेस | 300 | 1200 | IN,PK
+Kantha quilt; nakshi kantha; gudri; कथरी | 900 | 4000 | IN,BD
+Travel sheet; sleeping bag liner | 500 | 2000 |
+
+## Wardrobes and cupboards | furniture | goods | piece | 1 | furniture_store;department_store;home_goods_store | goods
+Wooden wardrobe; almirah; closet; अलमारी | 9000 | 40000 |
+Steel almirah; metal cupboard; lohe ki almari; लोहे की अलमारी | 7000 | 20000 | IN,BD,PK,NP,LK
+Sliding door wardrobe; स्लाइडिंग अलमारी | 20000 | 70000 |
+Foldable cloth wardrobe; fabric wardrobe; कपड़े की अलमारी | 900 | 3000 |
+Chest of drawers; dresser; दराज वाली अलमारी | 5000 | 22000 |
+Plastic drawer unit; plastic cabinet; प्लास्टिक की दराज | 1000 | 6000 |
+Bedside table; nightstand; बेड साइड टेबल | 1200 | 6000 |
+Dressing table; vanity table; ड्रेसिंग टेबल | 4000 | 18000 |
+Shoe rack; shoe cabinet; जूतों का रैक | 1000 | 4000 |
+Display cabinet; showcase; glass cabinet; शोकेस | 6000 | 30000 |
+Sideboard; buffet cabinet | 9000 | 40000 |
+Storage trunk; steel trunk; sandook; संदूक | 1500 | 7000 |
+Storage bench; ottoman box | 3000 | 12000 |
+Coat stand; clothes stand; hat stand; कपड़े टांगने का स्टैंड | 600 | 3500 |
+Clothes rail; garment rack; कपड़ों का रैक | 700 | 3500 |
+
+## Shelves and racks | furniture | goods | piece | 1,2 | furniture_store;home_goods_store;hardware_store | goods
+Bookshelf; bookcase; kitab ki almari; किताबों की अलमारी | 2500 | 15000 |
+Floating wall shelf; wall rack; दीवार की शेल्फ | 250 | 2000 |
+Metal storage rack; slotted angle rack; लोहे का रैक | 1200 | 6000 |
+Corner shelf; कोने की शेल्फ | 500 | 3000 |
+Ladder shelf | 1800 | 7000 |
+Microwave stand; oven rack; माइक्रोवेव स्टैंड | 900 | 4000 |
+Rolling trolley shelf; kitchen trolley; ट्रॉली रैक | 800 | 3500 |
+Garage shelving; warehouse rack | 3000 | 15000 |
+
+## Dining and kitchen furniture | furniture | goods | piece | 1 | furniture_store;kitchen_and_bath_store | goods
+Dining table; khane ki mez; डाइनिंग टेबल | 7000 | 40000 |
+Dining table set; table with four chairs; डाइनिंग सेट | 14000 | 60000 |
+Folding dining table; wall mounted table; फोल्डिंग डाइनिंग टेबल | 3000 | 15000 |
+Dining chair; wooden chair; खाने की कुर्सी | 1800 | 7000 |
+Dining bench | 3000 | 12000 |
+Kitchen cabinet; modular kitchen unit; किचन कैबिनेट | 4000 | 25000 |
+Pantry cupboard; larder unit | 6000 | 25000 |
+Kitchen island; kitchen counter trolley | 9000 | 40000 |
+Bar cart; serving trolley; सर्विंग ट्रॉली | 2500 | 10000 |
+
+## Children's furniture | furniture | goods | piece | 1 | furniture_store;baby_gear_and_nursery_store;department_store | goods
+Baby cot; crib; baby bed; बच्चे का पालना बेड | 5000 | 20000 |
+Baby cradle; palna; jhula; पालना | 1500 | 7000 |
+Bassinet; bedside crib; moses basket | 3000 | 12000 |
+Toddler bed; बच्चों का बेड | 6000 | 20000 |
+High chair; baby feeding chair; बच्चे की खाने की कुर्सी | 1800 | 8000 |
+Kids study table and chair; बच्चों की टेबल कुर्सी | 1800 | 9000 |
+Kids chair; baby chair; बच्चों की कुर्सी | 250 | 1200 |
+Changing table; baby changing unit | 5000 | 18000 |
+Toy storage unit; toy box; खिलौनों का डिब्बा | 800 | 6000 |
+Kids wardrobe; बच्चों की अलमारी | 2000 | 15000 |
+Baby playpen; play yard; बच्चों का घेरा | 2500 | 9000 |
+Baby safety gate; stair gate; सीढ़ी का गेट | 1500 | 4500 |
+Bed rail; bed guard; बेड की रेलिंग | 900 | 3000 |
+
+## Study and office furniture | furniture | goods | piece | 1,2 | furniture_store;office_supply_store;furniture_wholesaler | goods
+Study table; writing desk; padhai ki mez; पढ़ाई की मेज | 2000 | 12000 |
+Computer desk; computer table; कंप्यूटर टेबल | 2000 | 12000 |
+Standing desk; height adjustable desk; sit stand desk | 12000 | 40000 |
+Office desk; executive table; ऑफिस टेबल | 5000 | 30000 |
+Office chair; revolving chair; ऑफिस की कुर्सी | 2500 | 12000 |
+Ergonomic chair; back support chair | 8000 | 35000 |
+Gaming chair; गेमिंग कुर्सी | 7000 | 25000 |
+Visitor chair; reception chair; विज़िटर कुर्सी | 1500 | 5000 |
+Conference table; meeting table; मीटिंग टेबल | 12000 | 60000 |
+Reception desk; front counter; रिसेप्शन काउंटर | 12000 | 60000 |
+Filing cabinet; file cupboard; फाइल कैबिनेट | 5000 | 15000 |
+Locker cabinet; staff locker; लॉकर | 6000 | 20000 |
+Office workstation; cubicle desk | 7000 | 25000 |
+Laptop bed table; lap desk; लैपटॉप टेबल | 400 | 1800 |
+Footrest; under desk foot stool | 500 | 2500 |
+
+## School, hall and shop furniture | furniture | goods | piece | 1,10,20,50 | furniture_wholesaler;furniture_store;furniture_manufacturer | goods
+Plastic chair; monobloc chair; प्लास्टिक की कुर्सी | 350 | 1000 |
+Folding chair; metal folding chair; फोल्डिंग कुर्सी | 700 | 2200 |
+Stacking banquet chair; party hall chair | 1000 | 3500 |
+School bench; school desk with bench; स्कूल की बेंच | 2500 | 6500 |
+Exam chair with writing pad; student chair; पैड वाली कुर्सी | 1300 | 3500 |
+Waiting room chair; airport chair; three seater steel bench | 5000 | 14000 |
+Folding banquet table; event table | 2500 | 8000 |
+Lectern; podium; भाषण का पोडियम | 3500 | 18000 |
+Restaurant table; cafe table; रेस्टोरेंट टेबल | 2500 | 10000 |
+
+## Garden and balcony furniture | furniture | goods | piece | 1 | outdoor_furniture_store;furniture_store;nursery_and_gardening_store | goods
+Garden chair; patio chair; बगीचे की कुर्सी | 1200 | 6000 |
+Garden table; patio table; बगीचे की मेज | 2500 | 12000 |
+Garden bench; park bench; बगीचे की बेंच | 5000 | 18000 |
+Rattan garden set; outdoor sofa set; wicker set | 14000 | 60000 |
+Balcony table and chair set; bistro set; बालकनी सेट | 4500 | 16000 |
+Picnic table; bench table | 9000 | 30000 |
+Hanging egg chair; swing chair; झूला कुर्सी | 5000 | 16000 |
+Garden swing; porch swing; झूला | 8000 | 35000 |
+Hammock; rede; hamaca; हैमक | 500 | 3000 |
+Deck chair; beach chair; camping chair | 700 | 4000 |
+Sun lounger; pool lounger | 5000 | 25000 |
+Garden umbrella; patio umbrella; parasol; बड़ा छाता | 2000 | 12000 |
+Gazebo; garden canopy; tent shade; गज़ीबो | 6000 | 25000 |
+Garden storage box; deck box | 4000 | 16000 |
+Shade net sail; sun shade sail; छाया का जाल | 500 | 4000 |
+
+## Furniture from many cultures | furniture | goods | piece | 1 | furniture_store;home_goods_store;antique_store;bazaar | goods
+Rope cot; charpai; khatiya; manji; चारपाई | 1500 | 6000 | IN,PK,NP,BD,AF
+Low wooden platform; takht; chowki; तख्त | 2500 | 12000 | IN,PK,BD,NP,IR,AF
+Low stool for sitting; patla; pidha; पीढ़ा | 200 | 1200 | IN,BD,NP
+Indoor wooden swing; hichko; oonjal; लकड़ी का झूला | 12000 | 50000 | IN
+Cane chair; bamboo chair; bent ki kursi; बेंत की कुर्सी | 1800 | 8000 |
+Majlis floor seating; Arabic floor sofa; مجلس | 9000 | 50000 | SA,AE,QA,KW,BH,OM,YE,IQ
+Moroccan leather pouf; leather pouffe; بوف | 2500 | 8000 | MA,FR,ES,US,GB
+Heated low table; kotatsu; こたつ | - | - | JP
+Tatami mat; 畳 | 3000 | 12000 | JP,TW,US,FR
+Floor cushion; zabuton; 座布団 | 500 | 2500 |
+Legless floor chair; zaisu; 座椅子 | 1800 | 7000 | JP,KR,TW,CN
+Low folding table; bapsang; soban; 밥상 | 900 | 5000 | KR,VN,JP
+Papasan chair; round rattan chair | 6000 | 18000 | PH,ID,US,TH
+African carved stool; ashanti stool; dwa | - | - | GH,CI,TG,CM,NG
+Chinese tea table; gongfu tea table; 茶桌 | 9000 | 60000 | CN,TW,HK,MY,SG,VN
+Family altar cabinet; ancestor altar table; butsudan; bàn thờ | - | - | VN,JP,CN,TW,MY,SG
+
+## Furniture parts and covers | furniture | goods | piece | 1,2,4 | hardware_store;furniture_accessory_store;home_goods_store | goods
+Castor wheel; furniture wheel; पहिया | 40 | 300 |
+Drawer slide; telescopic channel; दराज का चैनल | 150 | 700 |
+Furniture leg; sofa leg; मेज का पाया | 60 | 500 |
+Drawer handle; cabinet knob; हैंडल | 60 | 250 |
+Sofa cover; stretch sofa slipcover; सोफा कवर | 600 | 3500 |
+Chair cover; कुर्सी का कवर | 120 | 500 |
+Chair cushion; seat cushion; कुर्सी की गद्दी | 150 | 800 |
+Upholstery foam sheet; sofa foam; सोफे का फोम | 400 | 3500 |
+Table top glass; tempered table glass; टेबल का कांच | 900 | 5000 |
+
+# ---------- Kitchen ----------
+
+## Pots and pans | home | goods | piece | 1,2 | kitchen_supply_store;home_goods_store;department_store | goods
+Frying pan; fry pan; skillet; फ्राई पैन | 500 | 2500 |
+Non stick pan; नॉन स्टिक पैन | 500 | 2500 |
+Cast iron skillet; loha pan; लोहे का पैन | 800 | 3500 |
+Saucepan; milk pan; tea pan; सॉस पैन | 350 | 1800 |
+Stock pot; soup pot; big cooking pot; बड़ा भगोना | 900 | 5000 |
+Casserole pot; dutch oven; cocotte | 2000 | 15000 |
+Grill pan; griddle pan; ग्रिल पैन | 700 | 3000 |
+Pan lid; pot cover; dhakkan; ढक्कन | 80 | 600 |
+Steamer pot; steaming basket; भाप वाला बर्तन | 500 | 3000 |
+Cookware set; pots and pans set; बर्तन सेट | 2000 | 12000 |
+Stove top kettle; whistling kettle; केतली | 400 | 1800 |
+Double boiler; bain marie pot | 700 | 3000 |
+Fondue set; fondue pot | 1500 | 6000 | CH,FR,DE,AT,IT,BE,NL,US,BR
+
+## Cookware of India and South Asia | home | goods | piece | 1,2 | kitchen_supply_store;home_goods_store;market_stall;tableware_supplier | goods
+Pressure cooker; कुकर | 900 | 3500 |
+Kadai; karahi; deep wok; कड़ाही | 400 | 2500 |
+Tawa; roti pan; griddle; तवा | 250 | 1500 |
+Dosa tawa; flat dosa pan; डोसा तवा | 500 | 2000 |
+Patila; bhagona; topia; पतीला | 250 | 1800 |
+Handi; biryani pot; degchi; हांडी | 500 | 4000 |
+Large cooking cauldron; deg; daig; देग | 3500 | 20000 | IN,PK,BD,AF,IR
+Idli steamer; idli cooker; इडली कुकर | 600 | 2200 | IN,LK,SG,MY
+Appam pan; appachatti; अप्पम पैन | 400 | 1500 | IN,LK
+Paniyaram pan; appe pan; aebleskiver pan; अप्पे पैन | 300 | 1200 | IN,DK
+Puttu maker; puttu kutti; पुट्टू मेकर | 350 | 1200 | IN,LK
+Momo steamer; mokto; मोमो स्टीमर | 500 | 2500 | IN,NP,BT,CN
+Brass cooking pot; pital ka bartan; पीतल का बर्तन | 1200 | 6000 | IN,NP,BD,LK
+Clay cooking pot; mitti ki handi; मिट्टी की हांडी | 150 | 800 |
+Clay water pot; matka; ghada; surahi; मटका | 100 | 500 | IN,PK,BD,NP
+Rolling board; chakla; चकला | 150 | 900 | IN,PK,BD,NP,MU,FJ,TT
+Rolling pin; belan; बेलन | 60 | 400 |
+Tongs for roti; chimta; चिमटा | 40 | 200 |
+Dough tray; paraat; परात | 200 | 1000 | IN,PK
+Spice box; masala dani; masala dabba; मसाला दानी | 300 | 1500 |
+Snack press; sev maker; murukku press; chakli maker; सेव मशीन | 200 | 900 | IN,LK,MY,SG
+Coconut scraper; hand coconut grater; नारियल कद्दूकस | 200 | 900 | IN,LK,TH,MY,PH,ID,KE,TZ
+Grinding stone; sil batta; ammikallu; सिलबट्टा | 400 | 2500 | IN,BD,NP,LK
+
+## Cookware of East and Southeast Asia | home | goods | piece | 1 | kitchen_supply_store;home_goods_store;asian_grocery_store | goods
+Wok; carbon steel wok; 炒锅; चाइनीज कड़ाही | 700 | 4000 |
+Bamboo steamer; dim sum basket; 蒸笼 | 400 | 1800 |
+Hot pot pan; divided hot pot; yuanyang pot; 鸳鸯锅 | 900 | 4000 | CN,TW,HK,SG,MY,JP,VN,TH
+Clay pot; sand pot; 砂锅 | 700 | 3500 | CN,TW,HK,MY,SG,VN
+Donabe; Japanese clay pot; 土鍋 | 1800 | 9000 | JP
+Tamagoyaki pan; Japanese omelette pan; 卵焼き器 | 600 | 3000 | JP,KR
+Stone bowl; dolsot; bibimbap bowl; 돌솥 | 900 | 3500 | KR
+Korean barbecue grill pan; 고기 불판 | 900 | 3500 | KR,US,CN,JP
+Onggi jar; kimchi pot; 옹기 | - | - | KR
+Sushi rolling mat; makisu; bamboo mat; まきす | 100 | 400 |
+Wooden rice tub; hangiri; 飯台 | 1500 | 6000 | JP
+Thai mortar for papaya salad; khrok; ครก | 700 | 2500 | TH,LA,KH
+Sticky rice steamer; huad; หวดนึ่งข้าว | 400 | 1500 | TH,LA
+Indonesian stone mortar; cobek; ulekan | 500 | 2000 | ID,MY,SG
+Philippine cooking pot; kaldero; kawali | - | - | PH
+Tea ceremony set; gongfu tea set; 功夫茶具 | 1500 | 9000 | CN,TW,HK,MY,SG
+
+## Cookware of Africa, the Middle East, Europe and America | home | goods | piece | 1 | kitchen_supply_store;home_goods_store;department_store | goods
+Tagine pot; tajine; طاجين | 1200 | 5000 | MA,DZ,TN,FR,ES,GB,BE
+Couscous steamer; couscoussier; كسكاس | 1500 | 6000 | MA,DZ,TN,LY,FR
+Injera griddle; mitad; mogogo; ምጣድ | - | - | ET,ER
+Ethiopian coffee pot; jebena; ጀበና | 500 | 2000 | ET,ER
+Cast iron potjie; three legged pot; potjiekos pot | 3000 | 12000 | ZA,NA,BW,ZW
+Wooden mortar and pestle for yam; odo; pilon | - | - | NG,GH,CI,SN,CM,BJ,TG,ML,CD
+Turkish coffee pot; cezve; ibrik; rakwa | 300 | 1500 | TR,LB,SY,EG,GR,BA,JO,IL,PS,AM,RS
+Turkish double teapot; çaydanlık | 1200 | 4500 | TR,AZ
+Arabic coffee pot; dallah; دلة | 900 | 5000 | SA,AE,QA,KW,BH,OM,JO
+Paella pan; paellera | 900 | 5000 | ES,FR,GB,US,AR,MX
+Moka pot; stovetop coffee maker; caffettiera | 700 | 3500 |
+Pasta machine by hand; sfogliatrice | 1500 | 5000 |
+Raclette grill; raclette maker | 3000 | 9000 | CH,FR,DE,AT,BE,NL
+Tortilla press; tortilladora | 700 | 2500 | MX,US,GT,SV,HN
+Comal; tortilla griddle | 600 | 2500 | MX,GT,US,HN,SV
+Volcanic stone mortar; molcajete | 1500 | 5000 | MX,US
+Feijoada clay pot; panela de barro | - | - | BR
+Mate cup and straw; mate gourd; bombilla; cuia | 500 | 2500 | AR,UY,PY,BR,CL,SY,LB
+Chocolate whisk; molinillo | 200 | 900 | MX,CO
+Tamale steamer; vaporera | 1500 | 5000 | MX,GT,US
+
+## Baking goods | home | goods | piece | 1,2 | kitchen_supply_store;home_goods_store;department_store | goods
+Cake tin; cake mould; केक का साँचा | 150 | 800 |
+Baking tray; cookie sheet; बेकिंग ट्रे | 200 | 1000 |
+Muffin tray; cupcake tin; मफिन ट्रे | 250 | 1000 |
+Bread loaf tin; ब्रेड का साँचा | 200 | 900 |
+Pizza pan; pizza stone; पिज़्ज़ा पैन | 300 | 1200 |
+Bundt pan; ring cake tin | 300 | 1200 |
+Glass baking dish; oven dish; बेकिंग डिश | 400 | 1800 |
+Silicone mould; chocolate mould; सिलिकॉन मोल्ड | 80 | 500 |
+Cookie cutter; biscuit cutter; बिस्किट कटर | 40 | 300 |
+Piping bag; icing nozzle set; केक सजाने की कीप | 100 | 500 |
+Cake turntable; cake stand; केक स्टैंड | 250 | 1500 |
+Baking spatula; silicone spatula; स्पैचुला | 60 | 400 |
+Oven glove; oven mitt; ओवन का दस्ताना | 80 | 500 |
+Cooling rack; wire rack | 200 | 900 |
+Mooncake mould; 月饼模具 | 200 | 900 | CN,TW,HK,MY,SG,VN
+Bread proofing basket; banneton | 400 | 1500 |
+
+## Kitchen knives and cutting things | home | goods | piece | 1,2 | kitchen_supply_store;home_goods_store;department_store | goods
+Kitchen knife; chaku; चाकू | 70 | 350 |
+Chef's knife; cook's knife | 600 | 2500 |
+Japanese kitchen knife; santoku; 包丁 | 1500 | 7000 |
+Cleaver; Chinese chopping knife; 菜刀 | 500 | 3000 |
+Bread knife; ब्रेड का चाकू | 150 | 900 |
+Knife set; knife block | 700 | 6000 |
+Knife sharpener; sharpening stone; चाकू तेज़ करने वाला | 150 | 700 |
+Chopping board; cutting board; चॉपिंग बोर्ड | 150 | 1200 |
+Kitchen scissors; rasoi ki kainchi; रसोई की कैंची | 80 | 500 |
+Vegetable cutting blade on stand; boti; hansiya; बोटी | 200 | 700 | IN,BD,NP
+Peeler; chhilni; छीलनी | 30 | 250 |
+Grater; kaddukas; कद्दूकस | 80 | 500 |
+Mandoline slicer; chips cutter; स्लाइसर | 200 | 1200 |
+Hand vegetable chopper; string chopper; हाथ वाला चॉपर | 200 | 700 |
+French fry cutter; potato chipper; आलू चिप्स कटर | 300 | 1800 |
+Pizza cutter; पिज़्ज़ा कटर | 60 | 300 |
+
+## Kitchen hand tools | home | goods | piece | 1,2 | kitchen_supply_store;home_goods_store;department_store | goods
+Ladle; karchi; kalchhi; करछी | 60 | 350 |
+Turner; palta; cooking spatula; पलटा | 60 | 350 |
+Skimmer; jhara; slotted spoon; झारा | 70 | 400 |
+Wooden spoon; lakdi ka chamach; लकड़ी का चम्मच | 40 | 250 |
+Whisk; egg beater; फेंटनी | 50 | 350 |
+Potato masher; pav bhaji masher; मैशर | 70 | 350 |
+Hand churner; mathani; wooden whisk; मथनी | 60 | 300 | IN,PK,NP,BD
+Strainer; tea strainer; chai chhanni; चाय की छन्नी | 25 | 200 |
+Colander; pasta strainer; छेद वाला बर्तन | 120 | 700 |
+Flour sieve; atta chhanni; छलनी | 80 | 400 |
+Mortar and pestle; khalbatta; okhli; खलबट्टा | 200 | 1200 |
+Garlic press; लहसुन प्रेस | 100 | 500 |
+Lemon squeezer; nimbu nichodne wala; नींबू निचोड़ने वाला | 50 | 350 |
+Manual juicer; hand press juicer; हाथ वाला जूसर | 300 | 1800 |
+Can opener; tin opener; डिब्बा खोलने वाला | 60 | 500 |
+Bottle opener; ओपनर | 30 | 250 |
+Kitchen tongs; pakad; sansi; सांसी | 60 | 300 |
+Measuring cups and spoons; मापने के कप | 80 | 500 |
+Kitchen scale; food scale; रसोई का तराज़ू | 300 | 1500 |
+Kitchen thermometer; food thermometer | 250 | 1500 |
+Kitchen timer; egg timer; किचन टाइमर | 120 | 600 |
+Gas lighter; kitchen lighter; गैस लाइटर | 70 | 250 |
+Funnel; keep; कीप | 20 | 150 |
+Chopsticks; 筷子; चॉपस्टिक | 40 | 200 |
+Pastry brush; oil brush; तेल लगाने का ब्रश | 40 | 250 |
+Fish scaler; मछली साफ करने का ब्रश | 50 | 300 |
+Meat tenderiser; meat hammer | 150 | 700 |
+Skewers; seekh; kebab sticks; सीख | 30 | 120 |
+French press; coffee plunger | 400 | 2000 |
+Pour over coffee dripper; coffee filter cone | 300 | 1800 |
+South Indian coffee filter; filter kaapi maker; कॉफी फिल्टर | 200 | 900 | IN
+Vietnamese coffee filter; phin | 200 | 800 | VN
+Tea infuser; tea ball | 60 | 500 |
+Dumpling maker; gujiya mould; गुजिया मेकर | 40 | 250 |
+Water bottle pump; can dispenser pump; पानी की बोतल का पंप | 200 | 700 |
+Dish rack; plate stand; bartan stand; बर्तन स्टैंड | 400 | 2500 |
+Trivet; pot stand; hot pad; गर्म बर्तन रखने का स्टैंड | 60 | 500 |
+Kitchen organiser; spice rack; मसाला रैक | 300 | 1800 |
+Gas cylinder trolley; cylinder stand; सिलेंडर ट्रॉली | 200 | 600 | IN,PK,BD,NP,LK
+
+## Plates and bowls | home | goods | piece | 1,2,4,6 | home_goods_store;department_store;tableware_supplier | goods
+Dinner plate; ceramic plate; प्लेट | 80 | 600 |
+Steel plate; thali; स्टील की थाली | 100 | 400 | IN,PK,BD,NP,LK
+Compartment plate; bhojan thali; खाने वाली थाली | 150 | 500 |
+Side plate; quarter plate; छोटी प्लेट | 40 | 300 |
+Small bowl; katori; कटोरी | 30 | 200 |
+Soup bowl; cereal bowl; बाउल | 60 | 450 |
+Ramen bowl; noodle bowl; 丼 | 250 | 1200 |
+Rice bowl; 饭碗; 밥그릇 | 80 | 500 | CN,JP,KR,VN,TW,HK
+Serving bowl; donga; डोंगा | 150 | 900 |
+Mixing bowl; बड़ा कटोरा | 120 | 700 |
+Serving platter; large serving plate; सर्विंग प्लेट | 200 | 1500 |
+Dinner set; crockery set; डिनर सेट | 1500 | 9000 |
+Serving tray; trey; ट्रे | 150 | 1200 |
+Hot case; casserole box; roti box; कैसरोल | 300 | 1500 |
+Balti dish; copper serving karahi; बाल्टी डिश | 200 | 900 | IN,GB
+Wooden bowl; calabash bowl; लकड़ी का कटोरा | 150 | 1200 |
+Bento box; 弁当箱 | 400 | 2000 |
+Injera basket table; mesob; መሶብ | - | - | ET,ER
+
+## Cups, glasses and jugs | home | goods | piece | 1,2,6,12 | home_goods_store;department_store;tableware_supplier | goods
+Drinking glass; water glass; paani ka gilas; काँच का गिलास | 40 | 200 |
+Steel tumbler; steel glass; स्टील का गिलास | 40 | 200 | IN,LK,BD,NP,PK
+Copper bottle; tamba bottle; तांबे की बोतल | 500 | 1500 |
+Tea cup; cup and saucer; चाय का कप | 50 | 400 |
+Mug; coffee mug; मग | 80 | 500 |
+Clay tea cup; kulhad; कुल्हड़ | 8 | 35 | IN
+Small tea glass; chai glass; istikan; ince belli | 35 | 150 |
+Espresso cup; small coffee cup; finjan | 60 | 500 |
+Stem glass; goblet; glass with stem | 100 | 800 |
+Teapot; chai ki ketli; चायदानी | 300 | 2000 |
+Water jug; pitcher; जग | 150 | 900 |
+Tea set; चाय का सेट | 700 | 5000 |
+Lota; brass water pot; लोटा | 80 | 600 | IN,NP,BD,PK
+Dabara set; steel coffee tumbler set; डबरा सेट | 80 | 400 | IN
+Travel mug; insulated tumbler; ट्रैवल मग | 300 | 1800 |
+Drinking straw; steel straw; paper straw; स्ट्रॉ | 10 | 80 |
+
+## Spoons, forks and table cutlery | home | goods | set | 1,2 | home_goods_store;department_store;tableware_supplier | goods
+Table spoon set; chammach set; चम्मच सेट | 100 | 600 |
+Tea spoon set; छोटे चम्मच | 60 | 350 |
+Fork set; kaanta; काँटा सेट | 80 | 500 |
+Table knife set; butter knife set | 120 | 700 |
+Cutlery set; flatware; silverware; कटलरी सेट | 500 | 4000 |
+Serving spoon set; परोसने के चम्मच | 150 | 800 |
+Korean spoon and chopstick set; sujeo; 수저 | 200 | 900 | KR
+Steak knife set | 500 | 3000 |
+Kids cutlery set; baby spoon set; बच्चों के चम्मच | 120 | 700 |
+
+## Food boxes, bottles and lunch boxes | home | goods | piece | 1,2,4 | home_goods_store;kitchen_supply_store;department_store | goods
+Plastic food container; storage box with lid; dabba; प्लास्टिक का डिब्बा | 50 | 400 |
+Airtight jar; kitchen jar; barni; एयरटाइट जार | 60 | 500 |
+Glass jar; mason jar; काँच का जार | 60 | 400 |
+Steel container; steel dabba; स्टील का डिब्बा | 100 | 700 |
+Pickle jar; ceramic barni; अचार का मर्तबान | 150 | 900 | IN,PK,BD,CN,KR,VN
+Large grain bin; rice container; atta drum; आटे का ड्रम | 400 | 2500 |
+Rice dispenser; चावल की टंकी | 700 | 3000 |
+Oil dispenser; oil can; tel ki kuppi; तेल का डिब्बा | 100 | 700 |
+Salt and pepper shaker; namakdani; नमकदानी | 60 | 250 |
+Sugar pot; चीनी का डिब्बा | 60 | 500 |
+Butter dish; मक्खन का डिब्बा | 100 | 600 |
+Bread box; ब्रेड बॉक्स | 300 | 1800 |
+Fruit basket; vegetable basket; फल की टोकरी | 150 | 1200 |
+Egg tray; egg holder; अंडे की ट्रे | 50 | 350 |
+Ice cube tray; बर्फ की ट्रे | 40 | 300 |
+Lunch box; tiffin box; टिफिन | 150 | 900 |
+Tiffin carrier; stacked lunch box; rantang; pinto | 350 | 1500 | IN,ID,TH,MY,SG,LK,MM
+Electric lunch box; heated lunch box; गरम करने वाला टिफिन | 500 | 1500 |
+Water bottle; paani ki botal; पानी की बोतल | 80 | 600 |
+Vacuum flask; insulated bottle; steel flask; थरमस | 400 | 2000 |
+Water camper; insulated water jug; पानी का कैंपर | 500 | 2500 |
+Drinking water can; 20 litre jar; jerrycan; पानी का कैन | 100 | 500 |
+Ice box; cooler box; ice chest; आइस बॉक्स | 700 | 5000 |
+Vacuum sealer machine; food sealer | 1500 | 7000 |
+
+## Throw-away tableware and kitchen wraps | home | goods | pack | 1,2,5 | party_supply_store;grocery_store;packing_supply_store;home_goods_store | grocery
+Paper plates; कागज़ की प्लेट | 40 | 200 |
+Leaf plates; pattal; dona; पत्तल | 60 | 250 | IN,NP,BD,LK
+Sugarcane plates; bagasse plates; eco plates | 100 | 400 |
+Paper cups; disposable glass; कागज़ के कप | 40 | 200 |
+Disposable spoons and forks; wooden cutlery; डिस्पोज़ेबल चम्मच | 30 | 200 |
+Takeaway food box; food parcel container; पार्सल डिब्बा | 100 | 500 |
+Paper napkins; tissue napkins; serviettes; पेपर नैपकिन | 40 | 200 |
+Toothpicks; टूथपिक | 10 | 60 |
+Aluminium foil; tin foil; silver foil; एल्युमिनियम फॉयल | 70 | 300 |
+Cling film; plastic wrap; food wrap; क्लिंग फिल्म | 80 | 350 |
+Baking paper; parchment paper; butter paper; बटर पेपर | 80 | 350 |
+Zip lock bags; freezer bags; ज़िप वाली थैली | 80 | 400 |
+Lunch box paper; sandwich paper; खाना लपेटने का कागज़ | 60 | 250 |
+Coffee filter papers | 150 | 500 |
+
+# ---------- Cloth goods for the home ----------
+
+## Bed sheets and covers | home | goods | piece | 1,2,3 | linen_store;bedding_and_bath_store;home_goods_store;department_store | goods
+Double bed sheet; chadar; palang ki chadar; चादर | 400 | 2000 |
+Single bed sheet; सिंगल चादर | 250 | 1000 |
+Fitted sheet; elastic bed sheet; इलास्टिक वाली चादर | 400 | 1800 |
+Bed sheet set with pillow covers; bed linen set; बेडशीट सेट | 600 | 3500 |
+Pillow cover; pillowcase; takiya cover; तकिये का कवर | 60 | 400 |
+Duvet cover; quilt cover; रज़ाई का कवर | 500 | 3000 |
+Bedspread; bed cover; पलंगपोश | 700 | 4000 |
+Cushion cover; throw pillow cover; कुशन कवर | 80 | 500 |
+Cushion; throw pillow; कुशन | 150 | 800 |
+Diwan set; diwan cover; दीवान सेट | 500 | 2500 | IN,PK,NP
+Baby bed sheet; crib sheet; बच्चे की चादर | 200 | 900 |
+Mosquito net; machhardani; मच्छरदानी | 250 | 1500 |
+
+## Towels and table cloths | home | goods | piece | 1,2,4 | linen_store;bedding_and_bath_store;home_goods_store;department_store | goods
+Bath towel; tauliya; तौलिया | 200 | 1000 |
+Hand towel; छोटा तौलिया | 60 | 350 |
+Thin cotton towel; gamcha; gamucha; गमछा | 60 | 300 | IN,BD,NP
+Turkish towel; peshtemal; hammam towel | 400 | 1800 | TR,US,GB,DE,FR,AU
+Checked cloth of Cambodia; krama; ក្រមា | - | - | KH
+Bathrobe; dressing gown; बाथरोब | 700 | 3000 |
+Kitchen towel cloth; tea towel; dish cloth; रसोई का कपड़ा | 30 | 250 |
+Tablecloth; table cover; मेज़पोश | 200 | 1500 |
+Table mat; placemat; टेबल मैट | 40 | 300 |
+Table runner; टेबल रनर | 150 | 900 |
+Cloth napkin; रुमाल नैपकिन | 30 | 200 |
+Kitchen apron; एप्रन | 100 | 600 |
+Fridge cover; fridge top cover; फ्रिज कवर | 100 | 400 | IN,BD,PK,NP,ID
+
+## Curtains and blinds | home | goods | piece | 1,2,4 | window_treatment_store;linen_store;home_decor_store;department_store | goods
+Curtain; drape; parda; पर्दा | 250 | 1500 |
+Blackout curtain; अँधेरा करने वाला पर्दा | 500 | 2500 |
+Net curtain; sheer curtain; जालीदार पर्दा | 250 | 1200 |
+Shower curtain; बाथरूम का पर्दा | 200 | 900 |
+Bead curtain; string curtain; लड़ियों का पर्दा | 200 | 1200 |
+Curtain rod; curtain pole; पर्दे की रॉड | 150 | 1200 |
+Curtain rings; curtain hooks; पर्दे के छल्ले | 5 | 40 |
+Roller blind; window shade; रोलर ब्लाइंड | 700 | 4000 |
+Venetian blind; vertical blind; वेनेशियन ब्लाइंड | 900 | 5000 |
+Bamboo blind; chik; sudare; चिक | 400 | 3000 |
+Window mosquito net; fly screen; insect screen; खिड़की की जाली | 200 | 900 |
+Window film; frosted glass sticker; खिड़की की फिल्म | 150 | 900 |
+
+## Carpets, rugs and mats | home | goods | piece | 1,2 | carpet_store;rug_store;home_goods_store;department_store | goods
+Carpet; kaleen; galicha; कालीन | 2000 | 9000 |
+Hand knotted rug; Persian rug; Kashmiri carpet; हाथ का बुना कालीन | 15000 | 90000 |
+Kilim; flat woven rug; kelim | 3500 | 15000 | TR,IR,AF,AZ,MA,US,DE,GB
+Cotton floor rug; dari; durrie; दरी | 400 | 2000 |
+Berber rug; Moroccan wool rug | 8000 | 60000 | MA,FR,US,GB,DE
+Felt rug; namda; shyrdak; नमदा | 1500 | 12000 | IN,KG,KZ,MN,UZ
+Shaggy rug; fluffy rug | 900 | 7000 |
+Bath mat; बाथ मैट | 120 | 800 |
+Door mat; paydan; पायदान | 80 | 700 |
+Floor mat; chatai; straw mat; चटाई | 150 | 900 |
+Plastic outdoor mat; picnic mat; प्लास्टिक की चटाई | 250 | 1500 |
+Kitchen floor mat; anti fatigue mat | 250 | 1800 |
+Stair runner; corridor carpet | 700 | 3000 |
+Artificial grass mat; astro grass; नकली घास | 300 | 1200 |
+Rubber floor mat; anti slip mat; रबर मैट | 200 | 1500 |
+Rug underlay; anti slip rug pad | 300 | 1500 |
+
+# ---------- Light and decoration ----------
+
+## Lamps and lights | home | goods | piece | 1,2,4 | lighting_store;electrical_supply_store;home_decor_store;hardware_store | goods
+LED bulb; light bulb; एलईडी बल्ब | 60 | 250 |
+Tube light; LED batten; ट्यूब लाइट | 150 | 500 |
+Decorative bulb; filament bulb; candle bulb | 80 | 350 |
+Ceiling light; ceiling lamp; छत की लाइट | 400 | 2000 |
+Recessed downlight; panel light; spotlight; पैनल लाइट | 150 | 900 |
+Chandelier; jhoomar; झूमर | 4000 | 20000 |
+Pendant light; hanging lamp; लटकने वाली लाइट | 700 | 3000 |
+Wall lamp; wall sconce; दीवार की लाइट | 300 | 2500 |
+Table lamp; bedside lamp; टेबल लैंप | 400 | 3000 |
+Study lamp; desk lamp; पढ़ने की लाइट | 300 | 2500 |
+Floor lamp; standing lamp; फ्लोर लैंप | 1200 | 8000 |
+Night light; plug in night lamp; नाइट लैंप | 90 | 350 |
+LED strip light; rope light; एलईडी स्ट्रिप | 150 | 1200 |
+String lights; fairy lights; jhalar; झालर | 80 | 700 |
+Emergency light; rechargeable lamp; इमरजेंसी लाइट | 250 | 1500 |
+Torch; flashlight; टॉर्च | 150 | 700 |
+Head lamp; head torch; हेड लैंप | 200 | 1500 |
+Kerosene lantern; hurricane lamp; laltain; लालटेन | 200 | 800 |
+Solar lantern; सोलर लालटेन | 300 | 1800 |
+Solar garden light; सोलर गार्डन लाइट | 150 | 1200 |
+Outdoor wall light; gate light; गेट की लाइट | 300 | 2500 |
+LED flood light; फ्लड लाइट | 400 | 3500 |
+Motion sensor light; सेंसर वाली लाइट | 200 | 1500 |
+Mosaic lamp; Turkish lamp | 900 | 6000 |
+Paper lantern lamp; rice paper shade | 200 | 900 |
+Lampshade; लैंप शेड | 300 | 1200 |
+Bulb holder; lamp socket; बल्ब होल्डर | 20 | 150 |
+
+## Decoration for the home | home | goods | piece | 1,2 | home_decor_store;gift_shop;home_goods_store;furniture_accessory_store | goods
+Wall clock; deewar ghadi; दीवार घड़ी | 350 | 1500 |
+Alarm clock; अलार्म घड़ी | 150 | 1200 |
+Wall mirror; decorative mirror; aaina; आईना | 400 | 3000 |
+Photo frame; picture frame; फोटो फ्रेम | 150 | 600 |
+Wall painting; canvas art; पेंटिंग | 400 | 3500 |
+Poster; wall print; पोस्टर | 70 | 300 |
+Wall sticker; wall decal; दीवार का स्टिकर | 80 | 600 |
+Wall hanging; macrame; tapestry; वॉल हैंगिंग | 200 | 1500 |
+Vase; flower vase; phooldan; फूलदान | 200 | 1500 |
+Artificial flowers; plastic flowers; नकली फूल | 90 | 500 |
+Artificial plant; plastic plant; नकली पौधा | 150 | 1500 |
+Dried flowers; pampas grass; सूखे फूल | 150 | 1000 |
+Indoor plant pot; planter; gamla; गमला | 120 | 700 |
+Statue; figurine; showpiece; शोपीस | 300 | 3000 |
+Wind chime; विंड चाइम | 150 | 1200 |
+Dream catcher; ड्रीम कैचर | 100 | 700 |
+Indoor water fountain; table fountain; छोटा फव्वारा | 600 | 5000 |
+Name plate for house; house sign; नेम प्लेट | 300 | 2500 |
+Key holder; key rack; चाबी स्टैंड | 80 | 700 |
+Hourglass; sand timer; रेत घड़ी | 100 | 800 |
+World wall map; दुनिया का नक्शा | 150 | 900 |
+Snow globe | 300 | 1800 |
+Wooden African mask; carved mask | - | - |
+Nesting doll; matryoshka; матрёшка | 300 | 2500 | RU,UA,BY,KZ
+Fridge magnet; फ्रिज मैग्नेट | 30 | 200 |
+
+## Candles and home scent | home | goods | piece | 1,2,4 | candle_store;home_decor_store;gift_shop;home_goods_store | goods
+Candle; mombatti; मोमबत्ती | 15 | 90 |
+Scented candle; सुगंधित मोमबत्ती | 150 | 1200 |
+Electric candle; LED candle; flameless candle; एलईडी मोमबत्ती | 30 | 200 |
+Candle holder; candlestick; मोमबत्ती स्टैंड | 120 | 700 |
+Room freshener spray; air freshener; रूम फ्रेशनर | 80 | 350 |
+Reed diffuser; scent sticks | 250 | 1500 |
+Aroma diffuser; essential oil diffuser; अरोमा डिफ्यूज़र | 500 | 2500 |
+Camphor diffuser; kapoor dani; कपूरदानी | 100 | 700 | IN
+Potpourri; scented sachet; सुगंधित पोटली | 50 | 400 |
+
+# ---------- Cleaning, bathroom, safety ----------
+
+## Cleaning tools | home | goods | piece | 1,2 | home_goods_store;cleaning_products_supplier;hardware_store;grocery_store | goods
+Soft broom; phool jhadu; फूल झाड़ू | 80 | 250 | IN,NP,BD,LK,BT
+Stick broom; coconut broom; seenk jhadu; walis tingting; सींक झाड़ू | 40 | 150 | IN,LK,BD,PH,ID,MY,NG,GH
+Floor broom; push broom; brush broom; ब्रश वाली झाड़ू | 100 | 500 |
+Dustpan; कूड़ा उठाने वाला; dust pan | 40 | 250 |
+Mop; pocha; पोछा | 120 | 600 |
+Spin mop with bucket; bucket mop set; स्पिन मॉप | 700 | 2000 |
+Flat mop; spray mop; फ्लैट मॉप | 400 | 1500 |
+Floor wiper; squeegee; वाइपर | 80 | 400 |
+Window squeegee; glass wiper; काँच साफ करने वाला वाइपर | 100 | 600 |
+Bucket; balti; pail; बाल्टी | 100 | 500 |
+Floor scrubbing brush; फर्श का ब्रश | 60 | 350 |
+Toilet brush; टॉयलेट ब्रश | 60 | 500 |
+Cobweb brush; ceiling duster; जाला साफ करने का ब्रश | 100 | 500 |
+Feather duster; microfibre duster; डस्टर | 60 | 500 |
+Microfibre cloth; cleaning cloth; सफाई का कपड़ा | 25 | 150 |
+Dish scrubber; scrub pad; steel wool; जूना | 8 | 60 |
+Dish sponge; स्पंज | 10 | 60 |
+Bottle brush; बोतल का ब्रश | 30 | 200 |
+Rubber cleaning gloves; dish gloves; रबर के दस्ताने | 50 | 250 |
+Lint roller; pet hair roller | 80 | 400 |
+Spray bottle; स्प्रे बोतल | 30 | 200 |
+Plunger; toilet pump; प्लंजर | 60 | 400 |
+Dustbin; waste bin; trash can; कूड़ेदान | 150 | 1200 |
+Large wheelie bin; big garbage bin; बड़ा कूड़ेदान | 1200 | 5000 |
+Kitchen compost bin; compost maker; खाद बनाने का डिब्बा | 600 | 4000 |
+
+## Cleaning liquids | home | goods | litre | 1,2,5 | grocery_store;cleaning_products_supplier;superstore;convenience_store | grocery
+Floor cleaner liquid; फर्श क्लीनर | 90 | 220 |
+Phenyl; white phenyl; फिनाइल | 50 | 130 | IN,PK,BD,NP,LK
+Toilet cleaner; टॉयलेट क्लीनर | 130 | 260 |
+Dishwashing liquid; washing up liquid; dish soap; बर्तन धोने का लिक्विड | 130 | 280 |
+Glass cleaner; window cleaner; काँच क्लीनर | 120 | 260 |
+Bleach; liquid bleach; chlorine water; ब्लीच | 40 | 130 |
+Bathroom cleaner; tile cleaner; बाथरूम क्लीनर | 120 | 280 |
+Kitchen degreaser; oil stain cleaner; किचन क्लीनर | 180 | 400 |
+Multi surface cleaner; all purpose cleaner | 150 | 400 |
+Disinfectant liquid; antiseptic floor liquid; कीटाणुनाशक | 180 | 420 |
+Liquid hand soap; handwash; हैंडवॉश | 100 | 260 |
+Laundry liquid; liquid detergent; कपड़े धोने का लिक्विड | 130 | 300 |
+Fabric softener; fabric conditioner; कपड़ों का कंडीशनर | 180 | 320 |
+Wood floor polish; furniture polish; फर्नीचर पॉलिश | 300 | 900 |
+Steel polish; metal polish; brass cleaner; पीतल साफ करने का लिक्विड | 300 | 900 |
+Carpet shampoo; कालीन शैंपू | 250 | 600 |
+
+## Cleaning powders and washing powders | home | goods | kg | 1,2,5 | grocery_store;superstore;cleaning_products_supplier;convenience_store | grocery
+Washing powder; detergent powder; laundry powder; कपड़े धोने का पाउडर | 70 | 230 |
+Dishwasher detergent; dishwasher powder | 250 | 600 |
+Dishwasher salt | 60 | 180 |
+Dishwash powder; bartan powder; बर्तन धोने का पाउडर | 25 | 80 | IN,BD,PK,NP,NG,ID
+Washing soda; soda ash; कपड़े धोने का सोडा | 40 | 100 |
+Oxygen stain remover; stain powder; दाग हटाने का पाउडर | 300 | 800 |
+Bleaching powder; chlorine powder; ब्लीचिंग पाउडर | 40 | 130 |
+Drain cleaner powder; नाली साफ करने का पाउडर | 400 | 900 |
+Descaling powder; washing machine cleaner; डीस्केलिंग पाउडर | 250 | 700 |
+Fabric starch; kalaf; maand; कलफ | 100 | 400 |
+
+## Household paper and small supplies | home | goods | pack | 1,2,4 | grocery_store;superstore;convenience_store;fmcg_wholesaler | grocery
+Toilet paper; toilet rolls; bathroom tissue; टॉयलेट पेपर | 100 | 450 |
+Kitchen roll; paper towel; किचन रोल | 80 | 350 |
+Facial tissue; tissue box; टिशू पेपर | 50 | 200 |
+Garbage bags; bin liners; trash bags; कूड़े की थैली | 60 | 300 |
+Laundry soap bars; washing soap; कपड़े धोने का साबुन | 30 | 150 |
+Dishwash bars; bartan sabun; बर्तन धोने का साबुन | 30 | 150 |
+Laundry pods; washing capsules | 300 | 1200 |
+Dishwasher tablets | 400 | 1500 |
+Laundry blue; neel; नील | 20 | 80 | IN,BD,PK,NP,LK
+Toilet freshener blocks; टॉयलेट फ्रेशनर | 60 | 250 |
+Disinfectant wipes; surface wipes; सफाई वाले वाइप्स | 80 | 350 |
+Naphthalene balls; mothballs; नेफ्थलीन की गोलियां | 30 | 120 |
+Disposable gloves; plastic gloves; डिस्पोज़ेबल दस्ताने | 80 | 500 |
+Shoe polish; boot polish; जूते की पॉलिश | 40 | 200 |
+
+## Laundry goods | home | goods | piece | 1,2 | home_goods_store;hardware_store;department_store | goods
+Clothes drying stand; clothes horse; airer; कपड़े सुखाने का स्टैंड | 700 | 3000 |
+Ceiling clothes hanger; pulley airer; छत वाला कपड़े सुखाने का हैंगर | 800 | 4000 |
+Clothes line; washing line; कपड़े सुखाने की रस्सी | 40 | 250 |
+Clothes pegs; clothespins; कपड़े की चिमटी | 3 | 15 |
+Laundry basket; hamper; मैले कपड़ों की टोकरी | 250 | 1800 |
+Ironing board; istri ki mez; इस्त्री की मेज | 900 | 4000 |
+Clothes hanger; hanger; हैंगर | 12 | 50 |
+Laundry net bag; washing bag; कपड़े धोने की जाली थैली | 60 | 300 |
+Washboard; scrubbing board; कपड़े रगड़ने का पटरा | 120 | 600 |
+Vacuum storage bag; compression bag; वैक्यूम बैग | 80 | 400 |
+Saree cover; garment bag; suit cover; साड़ी कवर | 40 | 300 |
+
+## Bathroom things | home | goods | piece | 1,2 | home_goods_store;bedding_and_bath_store;bathroom_fixture_store;hardware_store | goods
+Bath mug; dipper; tabo; gayung; नहाने का मग | 25 | 120 | IN,BD,NP,PK,LK,PH,ID,MY
+Large water tub; plastic tub; टब | 150 | 900 |
+Water drum; storage drum; barrel; पानी का ड्रम | 500 | 2500 |
+Soap dish; saabun dani; साबुनदानी | 40 | 250 |
+Soap dispenser; liquid soap bottle; साबुन डिस्पेंसर | 150 | 700 |
+Toothbrush holder; टूथब्रश स्टैंड | 60 | 500 |
+Towel rail; towel rod; तौलिया रॉड | 200 | 1800 |
+Towel hook; wall hook; दीवार का हुक | 30 | 200 |
+Toilet roll holder; tissue paper holder | 150 | 1000 |
+Bathroom shelf; shower caddy; बाथरूम शेल्फ | 200 | 1800 |
+Bathroom mirror cabinet; शीशे वाली अलमारी | 1200 | 8000 |
+Bathroom stool; shower stool; नहाने का स्टूल | 200 | 1200 |
+Toilet seat cover; toilet lid; टॉयलेट सीट | 400 | 3000 |
+Bidet spray; health faucet; jet spray; shattaf; हेल्थ फॉसेट | 250 | 1500 |
+Electronic bidet seat; electric toilet seat; 温水洗浄便座 | 15000 | 60000 | JP,KR,CN,TW,US
+Squatting toilet stool; toilet footstool | 400 | 1500 |
+Plastic ablution kettle; buta; aftabeh; इस्तिंजा लोटा | 50 | 300 | NG,SN,ML,NE,IR,AF,PK,BD
+Shower head; शावर | 300 | 1500 |
+Shower filter; hard water filter for tap; शावर फिल्टर | 500 | 2000 |
+Bathroom scale; weighing machine; वज़न मशीन | 500 | 2000 |
+Baby bath tub; बच्चे का बाथ टब | 400 | 2500 |
+Shower cap; शावर कैप | 15 | 90 |
+
+## Pest and insect goods | home | goods | piece | 1,2 | grocery_store;hardware_store;home_goods_store;superstore | goods
+Mosquito racket; electric bat; machhar maarne ka bat; मच्छर मारने का रैकेट | 250 | 700 |
+Mosquito coil; machhar agarbatti; मच्छर कॉइल | 3 | 15 |
+Mosquito liquid refill; plug in repellent; मच्छर लिक्विड रिफिल | 65 | 110 |
+Mosquito repellent machine; लिक्विड मशीन | 40 | 120 |
+Insect killer lamp; fly catcher machine; bug zapper; मक्खी मारने की मशीन | 600 | 3000 |
+Insect spray; cockroach spray; कॉकरोच स्प्रे | 100 | 300 |
+Cockroach gel; roach bait; कॉकरोच जेल | 100 | 300 |
+Ant powder; ant chalk; चींटी मारने की चॉक | 10 | 80 |
+Rat trap; mouse trap; chuhedani; चूहेदानी | 80 | 600 |
+Rat glue board; sticky mouse trap; चूहा पकड़ने का गोंद | 40 | 200 |
+Fly paper; sticky fly trap; मक्खी पकड़ने का कागज़ | 15 | 100 |
+Fly swatter; मक्खी मारने वाला | 20 | 100 |
+Bird net; pigeon net; कबूतर जाली | 300 | 1500 |
+Bird spikes; pigeon spikes; कबूतर भगाने की कीलें | 50 | 300 |
+
+## Home safety | home | goods | piece | 1,2 | safety_equipment_store;hardware_store;home_goods_store | goods
+Fire extinguisher; अग्निशामक यंत्र; aag bujhane wala cylinder | 900 | 3000 |
+Smoke alarm; smoke detector; धुआँ अलार्म | 500 | 2500 |
+Carbon monoxide alarm; CO detector | 1200 | 4000 |
+Gas leak detector; gas alarm; गैस लीक डिटेक्टर | 700 | 3000 |
+Fire blanket; आग बुझाने का कंबल | 500 | 2000 |
+First aid box; first aid kit; फर्स्ट एड बॉक्स | 200 | 1500 |
+Home safe; locker; tijori; cash box; तिजोरी | 2500 | 20000 |
+Padlock; tala; ताला | 120 | 900 |
+Number lock; combination lock; नंबर वाला ताला | 150 | 600 |
+Door chain; door security latch; दरवाज़े की चेन | 80 | 500 |
+Door stopper; दरवाज़ा स्टॉपर | 40 | 200 |
+Child safety lock; drawer lock; बच्चों के लिए सेफ्टी लॉक | 30 | 250 |
+Corner guard; table edge protector; कोने का गार्ड | 20 | 90 |
+Socket cover; outlet plug cover; सॉकेट कवर | 5 | 40 |
+Grab bar; bathroom handrail; पकड़ने वाली रॉड | 300 | 1800 |
+Escape ladder; rope ladder; रस्सी की सीढ़ी | 1200 | 6000 |
+Emergency kit; earthquake bag; 防災セット | 1500 | 8000 | JP,TR,TW,NZ,US,CL,PH,ID,MX
+Step ladder; folding ladder; seedhi; सीढ़ी | 1200 | 6000 |
+
+## Seasonal things for the home | home | goods | piece | 1,2 | home_goods_store;department_store;hardware_store | goods
+Umbrella; chhata; छाता | 200 | 1000 |
+Umbrella stand; छाता स्टैंड | 400 | 2500 |
+Tarpaulin; tirpal; rain cover sheet; तिरपाल | 400 | 2000 |
+Snow shovel | 600 | 2500 | US,CA,NO,SE,FI,RU,DE,AT,CH,JP,PL,KZ
+Window insulation film; draught excluder; door bottom seal | 100 | 800 |
+Hand fan; bamboo fan; haath pankha; हाथ का पंखा | 30 | 150 |
+Hot water bag; hot water bottle; गरम पानी की थैली | 150 | 600 |
+Fire pit; garden fire bowl | 3000 | 15000 |
+Kangri; winter fire basket; कांगड़ी | 200 | 1000 | IN
+
+# ---------- Festivals and faith ----------
+
+## Festival things of India and neighbours | home | goods | piece | 1,2,5 | market_stall;gift_shop;holiday_decor_store;hindu_goods_store | goods
+Clay lamp; diya; deepak; मिट्टी का दीया | 3 | 15 | IN,NP,LK,MU,FJ,TT,SG,MY,GY,SR
+Rangoli colour powder; kolam powder; रंगोली का रंग | 10 | 80 | IN,NP,LK,MY,SG
+Rangoli stencil; rangoli sticker; रंगोली का साँचा | 30 | 120 | IN,NP
+Door garland; toran; bandanwar; तोरण | 90 | 350 | IN,NP
+Festival sky lantern lamp; akash kandil; कंदील | 80 | 600 | IN,NP
+Holi colour; gulal; abeer; गुलाल | 20 | 150 | IN,NP,BD,MU,FJ,TT,GY,SR
+Rakhi; राखी | 15 | 150 | IN,NP,MU
+Ganesh idol for festival; Ganpati murti; गणेश मूर्ति | 300 | 3000 | IN,NP
+Navratri clay pot; garba matki; गरबा मटकी | 40 | 300 | IN
+Dandiya sticks; डांडिया | 40 | 250 | IN
+
+## Christmas, New Year and other festival things | home | goods | piece | 1,2 | holiday_decor_store;party_supply_store;home_decor_store;department_store | goods
+Christmas tree; artificial Christmas tree; क्रिसमस ट्री | 700 | 5000 |
+Real Christmas tree; cut fir tree | - | - | US,CA,GB,IE,DE,DK,SE,NO,FI,FR,NL,BE,AT,CH,AU,NZ
+Christmas baubles; tree ornaments; क्रिसमस की सजावट | 70 | 350 |
+Christmas star; paper star lantern; parol; क्रिसमस स्टार | 120 | 700 |
+Christmas wreath; door wreath | 300 | 1200 |
+Nativity set; crib set; belén; चरनी | 400 | 3000 |
+Christmas stocking; Santa hat; सांता टोपी | 40 | 250 |
+Advent calendar | 500 | 3000 | DE,AT,CH,GB,IE,US,DK,SE,NO,FI,NL,BE,FR
+Easter basket; Easter egg decoration | 100 | 900 | US,CA,GB,DE,PL,UA,FR,AU
+Halloween pumpkin lantern; Halloween decoration | 150 | 900 | US,CA,GB,IE,AU,MX
+Day of the Dead decoration; papel picado; calavera | 100 | 900 | MX,US,GT
+Chinese red lantern; 灯笼 | 100 | 900 | CN,TW,HK,MY,SG,VN,ID,TH,PH
+Red envelope; ang pao; hongbao; lì xì; 红包 | 5 | 40 | CN,TW,HK,MY,SG,VN,ID,TH,PH
+Lunar New Year door couplet; 春联; câu đối | 40 | 200 | CN,TW,HK,MY,SG,VN
+Mid Autumn lantern; lồng đèn trung thu; 花灯 | 90 | 350 | CN,TW,HK,VN,MY,SG
+Japanese New Year pine decoration; kadomatsu; shimekazari; 門松 | - | - | JP
+Ramadan lantern; fanous; فانوس; रमज़ान की लालटेन | 300 | 1500 | EG,SA,AE,JO,LB,QA,KW,PS,SY,MA,IN,PK,ID,MY,TR
+Eid decoration; Eid banner; ईद की सजावट | 120 | 500 |
+Nowruz table set; haft sin set; هفت سین | - | - | IR,AF,TJ,AZ,US,CA,DE
+Loy Krathong float; krathong; กระทง | - | - | TH,LA
+
+## Hindu, Jain and Sikh faith things | home | goods | piece | 1,2 | hindu_goods_store;religious_and_spiritual_goods_store;market_stall | goods
+Home temple; pooja mandir; घर का मंदिर | 2000 | 15000 | IN,NP,MU,FJ,TT,GB,US,CA,AE,SG,MY,ZA
+God idol; brass murti; भगवान की मूर्ति | 300 | 5000 | IN,NP,LK,MU,FJ,TT,GB,US,CA,ID,MY,SG,ZA
+God photo frame; bhagwan ki photo; भगवान की फोटो | 90 | 700 | IN,NP,MU,FJ,TT
+Incense sticks; agarbatti; joss sticks; अगरबत्ती | 15 | 120 |
+Dhoop cones; dhoop sticks; धूप | 20 | 150 |
+Incense holder; agarbatti stand; अगरबत्ती स्टैंड | 40 | 300 |
+Camphor; kapoor; कपूर | 40 | 250 |
+Cotton wicks; batti; रुई की बाती | 10 | 80 | IN,NP,LK
+Brass oil lamp; samai; nilavilakku; पीतल का दीपक | 200 | 3000 | IN,NP,LK
+Pooja plate; aarti thali; पूजा की थाली | 150 | 900 | IN,NP,MU,FJ,TT
+Temple bell; ghanti; घंटी | 120 | 900 |
+Conch shell; shankh; शंख | 300 | 1500 | IN,NP,LK,BD
+Copper kalash; लोटा कलश; kalash | 150 | 600 | IN,NP
+Red holy thread; mauli; kalawa; कलावा | 8 | 30 | IN,NP
+Kumkum; sindoor; roli; कुमकुम | 10 | 80 | IN,NP,LK
+Sandalwood paste; chandan; चंदन | 40 | 250 | IN,NP,LK
+Sacred fire bowl; havan kund; हवन कुंड | 200 | 1500 | IN,NP
+Havan mixture; havan samagri; हवन सामग्री | 50 | 250 | IN,NP
+Rudraksha beads; rudraksha mala; रुद्राक्ष माला | 150 | 900 | IN,NP,ID
+Tulsi mala; prayer beads of tulsi; तुलसी माला | 40 | 250 | IN,NP
+Idol clothes; bhagwan ke vastra; भगवान के वस्त्र | 40 | 300 | IN,NP
+Book stand for scripture; rehal; vyaspeeth; रेहल | 100 | 900 |
+Sikh scripture cloth; rumala sahib; रुमाला साहिब | 300 | 2000 | IN,CA,GB,US,AU
+Jain worship set; ashtamangal plate; अष्टमंगल | 400 | 2000 | IN
+
+## Muslim faith things | home | goods | piece | 1,2 | islamic_goods_store;religious_and_spiritual_goods_store;market_stall | goods
+Prayer mat; janamaz; sajjada; sajadah; जानमाज़ | 200 | 1200 |
+Quran; mushaf; क़ुरान शरीफ | 200 | 900 |
+Muslim prayer beads; tasbih; misbaha; तस्बीह | 40 | 500 |
+Azan clock; prayer time clock; अज़ान घड़ी | 600 | 4000 |
+Incense burner; bakhoor burner; mabkhara; مبخرة | 300 | 2000 |
+Bakhoor; oud chips; बखूर | 200 | 1500 |
+Islamic wall art; ayat frame; Arabic calligraphy frame; आयत फ्रेम | 200 | 2000 |
+Ihram cloth set; इहराम | 500 | 2500 |
+Zamzam water cup set; zamzam set | 200 | 1500 |
+
+## Christian faith things | home | goods | piece | 1,2 | christian_goods_store;church_supply_store;religious_and_spiritual_goods_store | goods
+Bible; पवित्र बाइबिल | 200 | 900 |
+Hymn book; prayer book; भजन संग्रह | 80 | 600 |
+Rosary; terço; rosario; रोज़री माला | 70 | 500 |
+Wall crucifix; cross; क्रूस | 120 | 900 |
+Statue of Mary; Jesus statue; मरियम की मूर्ति | 200 | 2500 |
+Religious icon; ikona; икона | 300 | 3000 | GR,RU,UA,RO,BG,RS,ET,CY,GE
+Votive candle; church candle; veladora | 20 | 120 |
+Holy water bottle; holy water font | 70 | 500 |
+Communion cups set; communion tray | 600 | 2500 |
+
+## Buddhist, Taoist, Shinto and Jewish faith things | home | goods | piece | 1,2 | buddhist_goods_store;jewish_goods_store;religious_and_spiritual_goods_store | goods
+Buddha statue; बुद्ध मूर्ति | 300 | 5000 |
+Singing bowl; Tibetan bowl; सिंगिंग बाउल | 700 | 3000 |
+Prayer flags; lungta; dar lcog; प्रार्थना झंडे | 60 | 500 | NP,BT,IN,CN,MN
+Prayer wheel; mani wheel; मणि चक्र | 350 | 2500 | NP,BT,IN,CN,MN
+Buddhist prayer beads; juzu; 念珠 | 150 | 1200 |
+Butter lamp; choeme; बटर लैंप | 90 | 700 | NP,BT,IN,CN,MN
+Joss paper; spirit money; hell notes; 纸钱 | - | - | CN,TW,HK,MY,SG,VN,TH,ID
+Censer; incense pot; 香炉 | 350 | 3000 | CN,TW,HK,VN,JP,MY,SG,TH
+Thai spirit house; san phra phum; ศาลพระภูมิ | - | - | TH,LA,KH
+Household shinto altar; kamidana; 神棚 | - | - | JP
+Alms offering set for monks; sangkhathan; สังฆทาน | - | - | TH,LA,KH,MM
+Menorah; hanukkiah; חנוכייה | - | - | IL,US,FR,GB,CA,AR,AU
+Mezuzah; מזוזה | - | - | IL,US,FR,GB,CA,AR,AU
+Shabbat candlesticks; נרות שבת | - | - | IL,US,FR,GB,CA,AR,AU
+Kiddush cup; גביע קידוש | - | - | IL,US,FR,GB,CA,AR,AU
+Prayer shawl; tallit; טלית | - | - | IL,US,FR,GB,CA,AR,AU
+Seder plate; Passover plate | - | - | IL,US,FR,GB,CA,AR,AU
+
+# ---------- School goods ----------
+
+## Pens, pencils and writing things | education | goods | piece | 1,5,10 | cards_and_stationery_store;office_supply_store;pen_store;educational_supply_store | goods
+Ballpoint pen; ball pen; dot pen; पेन | 8 | 30 |
+Gel pen; जेल पेन | 10 | 60 |
+Fountain pen; ink pen; स्याही वाला पेन | 70 | 900 |
+Pen ink bottle; fountain pen ink; पेन की स्याही | 35 | 250 |
+Pencil; lead pencil; पेंसिल | 4 | 20 |
+Mechanical pencil; pen pencil; पेन पेंसिल | 20 | 120 |
+Pencil lead refill; पेंसिल की लीड | 10 | 60 |
+Eraser; rubber; रबर | 3 | 25 |
+Pencil sharpener; sharpener; शार्पनर | 6 | 35 |
+Highlighter pen; हाइलाइटर | 15 | 60 |
+Permanent marker; मार्कर | 15 | 60 |
+Whiteboard marker; व्हाइटबोर्ड मार्कर | 20 | 60 |
+Correction pen; whitener; correction fluid; व्हाइटनर | 20 | 70 |
+Correction tape | 40 | 150 |
+Pencil case; pencil box; pouch; पेंसिल बॉक्स | 60 | 300 |
+Ruler; scale; फुट्टा; foot scale | 8 | 35 |
+Geometry box; compass box; math set; ज्योमेट्री बॉक्स | 60 | 300 |
+Set square and protractor; चाँदा; protractor | 10 | 80 |
+Slate; writing slate; स्लेट | 30 | 200 |
+LCD writing pad; digital slate; राइटिंग पैड | 120 | 700 |
+Slate pencil; slate chalk; स्लेट की बत्ती | 1 | 5 | IN,BD,NP,PK
+Reed pen; qalam; calligraphy pen; क़लम | 15 | 200 |
+
+## Notebooks and paper | education | goods | piece | 1,6,12 | cards_and_stationery_store;office_supply_store;business_office_supplies_and_stationery | goods
+Notebook; exercise book; copy; कॉपी | 25 | 120 |
+Long notebook; register; रजिस्टर | 60 | 250 |
+Spiral notebook; स्पाइरल कॉपी | 50 | 300 |
+Graph paper book; maths copy; ग्राफ कॉपी | 25 | 90 |
+Handwriting practice book; cursive writing book; सुलेख पुस्तिका | 40 | 200 |
+Drawing book; sketchbook; ड्रॉइंग कॉपी | 60 | 250 |
+Practical file; lab record book; प्रैक्टिकल फाइल | 50 | 200 | IN,BD,PK,NP
+Diary; journal; डायरी | 100 | 800 |
+Planner; year organiser; प्लानर | 150 | 900 |
+Pocket notebook; memo pad; छोटी डायरी | 20 | 90 |
+Loose leaf sheets; ring binder paper | 40 | 200 |
+Exam pad; clipboard; writing board; एग्ज़ाम बोर्ड | 40 | 250 |
+Printer paper ream; A4 paper; copy paper; ए4 पेपर | 220 | 400 |
+Chart paper; poster paper; चार्ट पेपर | 6 | 30 |
+Coloured craft paper pack; origami paper; रंगीन कागज़ | 30 | 250 |
+Book cover paper; brown paper roll; किताब का कवर | 30 | 150 |
+School name labels; book labels; नाम की चिट | 15 | 90 |
+
+## School books by level | education | goods | piece | 1 | bookstore;academic_bookstore;educational_supply_store;used_bookstore | goods
+Alphabet book; first ABC book; varnmala; वर्णमाला की किताब | 40 | 250 |
+Nursery and kindergarten workbook; एलकेजी यूकेजी की किताब | 60 | 350 |
+Primary school textbook; class 1 to 5 book; प्राइमरी की किताब | 60 | 400 |
+Middle school textbook; class 6 to 8 book; कक्षा 6 से 8 की किताब | 70 | 450 |
+High school textbook; class 9 and 10 book; कक्षा 9 और 10 की किताब | 80 | 600 |
+Senior secondary textbook; A level book; class 11 and 12 book; कक्षा 11 और 12 की किताब | 100 | 900 |
+Set of school books for one class; स्कूल की किताबों का सेट | 900 | 3500 |
+College textbook; university book; कॉलेज की किताब | 250 | 1500 |
+Medical textbook; डॉक्टरी की किताब | 500 | 3500 |
+Engineering textbook; इंजीनियरिंग की किताब | 300 | 1200 |
+Law book; bare act; क़ानून की किताब | 150 | 900 |
+Exam guide book; solved papers; question bank; गाइड बुक | 150 | 900 |
+Government exam book; competitive exam book; सरकारी नौकरी की किताब | 150 | 900 | IN,PK,BD,NP,NG,PH,CN,KR
+English language test book; IELTS TOEFL practice book | 250 | 1500 |
+Language learning book; phrase book; भाषा सीखने की किताब | 150 | 1200 |
+Dictionary; shabdkosh; शब्दकोश | 100 | 900 |
+Atlas; map book; एटलस | 100 | 700 |
+Used school book; second hand textbook; पुरानी किताब | 40 | 250 |
+Story book for children; कहानी की किताब | 50 | 400 |
+Colouring book; रंग भरने की किताब | 30 | 250 |
+Encyclopedia; general knowledge book; सामान्य ज्ञान की किताब | 150 | 900 |
+
+## School bags and pupil things | education | goods | piece | 1,2 | educational_supply_store;luggage_store;department_store;cards_and_stationery_store | goods
+School bag; school backpack; basta; स्कूल बैग | 350 | 2000 |
+Trolley school bag; पहिए वाला स्कूल बैग | 1000 | 3500 |
+Laptop backpack; college bag; लैपटॉप बैग | 600 | 3500 |
+Japanese school satchel; randoseru; ランドセル | - | - | JP
+Scientific calculator; साइंटिफिक कैलकुलेटर | 400 | 1800 |
+Pocket calculator; desk calculator; कैलकुलेटर | 120 | 900 |
+Graphing calculator | 5000 | 14000 | US,CA,NL,FR,AU,GB
+Abacus; soroban; अबेकस | 100 | 700 |
+Magnifying glass; आवर्धक लेंस | 70 | 300 |
+Student microscope; माइक्रोस्कोप | 1200 | 9000 |
+Science experiment kit; विज्ञान किट | 300 | 2500 |
+Globe; world globe; ग्लोब | 200 | 1800 |
+
+## Things for teachers and classrooms | education | goods | piece | 1,2 | educational_supply_store;office_supply_store;laboratory_equipment_supplier | goods
+Whiteboard; व्हाइटबोर्ड | 600 | 3000 |
+Blackboard; chalkboard; श्यामपट्ट | 600 | 2500 |
+Green glass board; magnetic glass board | 2500 | 12000 |
+Chalk box; chaak; चॉक | 20 | 100 |
+Board duster; whiteboard eraser; बोर्ड का डस्टर | 20 | 150 |
+Notice board; pin board; cork board; नोटिस बोर्ड | 400 | 2000 |
+Interactive flat panel; smart board; स्मार्ट बोर्ड | 60000 | 200000 |
+Educational wall chart; alphabet chart; पढ़ाई का चार्ट | 40 | 250 |
+Flash cards; learning cards; फ्लैश कार्ड | 100 | 500 |
+Human body model; skeleton model; मानव कंकाल मॉडल | 1000 | 5000 |
+Test tube; lab beaker; परखनली | 15 | 150 |
+Bunsen burner; बुन्सन बर्नर | 200 | 900 |
+School bell; स्कूल की घंटी | 300 | 2500 |
+Report card; mark sheet form; रिपोर्ट कार्ड | 5 | 40 |
+
+## Paint, colour and drawing things | education | goods | piece | 1,2 | art_supply_store;cards_and_stationery_store;craft_store | goods
+Wax crayons; मोम वाले रंग | 30 | 120 |
+Colour pencils; रंगीन पेंसिल | 70 | 400 |
+Oil pastels; ऑयल पेस्टल | 60 | 500 |
+Soft pastels; chalk pastels | 200 | 900 |
+Sketch pens; felt tip pens; स्केच पेन | 40 | 200 |
+Water colours; watercolour set; पानी वाले रंग | 60 | 500 |
+Poster colours; tempera paint; पोस्टर कलर | 80 | 500 |
+Acrylic paint set; एक्रेलिक रंग | 200 | 900 |
+Oil paint set; तैलीय रंग | 400 | 2000 |
+Fabric paint; कपड़े पर करने वाले रंग | 100 | 500 |
+Glass painting colours; ग्लास पेंट | 100 | 500 |
+Spray paint for art | 200 | 600 |
+Paint brush set for art; पेंटिंग ब्रश | 90 | 500 |
+Colour palette; mixing plate; रंग की प्लेट | 30 | 150 |
+Painting canvas; canvas board; कैनवास | 90 | 700 |
+Easel; painting stand; चित्रकारी का स्टैंड | 400 | 3500 |
+Charcoal pencil; drawing charcoal; चारकोल पेंसिल | 30 | 150 |
+Watercolour paper pad | 200 | 900 |
+Chinese calligraphy set; ink brush set; 文房四宝; 書道セット | 700 | 3000 | CN,JP,KR,TW,HK,SG,MY
+Art markers; brush pens; ब्रश पेन | 300 | 1200 |
+
+## Craft and glue things | education | goods | piece | 1,2 | craft_store;cards_and_stationery_store;hobby_shop | goods
+White glue; craft glue; gond; गोंद | 15 | 90 |
+Glue stick; गोंद की स्टिक | 15 | 100 |
+Super glue; instant glue; सुपर ग्लू | 15 | 60 |
+Hot glue machine; glue stick melter; ग्लू गन | 200 | 900 |
+Craft scissors; kids scissors; छोटी कैंची | 30 | 120 |
+Modelling clay; play dough; खेलने की मिट्टी | 40 | 250 |
+Pottery clay; air dry clay; मूर्ति बनाने की मिट्टी | 60 | 500 |
+Glitter; glitter tube; चमकी | 15 | 60 |
+Foam craft sheet; glitter sheet; फोम शीट | 10 | 60 |
+Pipe cleaners; craft wire | 30 | 200 |
+Ice cream sticks; craft sticks; आइसक्रीम की डंडी | 20 | 120 |
+Epoxy resin craft kit; रेज़िन आर्ट किट | 400 | 2000 |
+Scrapbook; photo album; फोटो एल्बम | 200 | 900 |
+Rubber stamp set for craft; block print stamp; ठप्पा | 70 | 400 |
+Mandala and dot painting kit | 200 | 900 |
+
+# ---------- Office goods ----------
+
+## Desk and filing things | office | goods | piece | 1,2,10 | office_supply_store;cards_and_stationery_store;business_office_supplies_and_stationery | goods
+Stapler; स्टेपलर | 70 | 300 |
+Staples box; stapler pins; स्टेपलर की पिन | 8 | 50 |
+Paper clips; gem clips; पेपर क्लिप | 15 | 80 |
+Binder clips; fold back clips; बाइंडर क्लिप | 30 | 200 |
+Push pins; drawing pins; thumb tacks; बोर्ड पिन | 15 | 100 |
+Rubber bands; रबर बैंड | 30 | 120 |
+Paper punch; hole punch; पंचिंग मशीन | 70 | 600 |
+Sticky notes; स्टिकी नोट | 30 | 120 |
+Sticky tape; clear tape; चिपकाने वाली टेप | 10 | 80 |
+Tape dispenser; टेप डिस्पेंसर | 70 | 300 |
+Office scissors; paper scissors; कागज़ की कैंची | 40 | 300 |
+Paper cutter knife; box cutter; पेपर कटर | 30 | 150 |
+Letter tray; desk tray; paper tray | 200 | 1200 |
+Pen stand; desk organiser; पेन स्टैंड | 90 | 500 |
+Cardboard file; office file; गत्ते की फाइल | 10 | 60 |
+Ring binder; lever arch file; box file; बॉक्स फाइल | 90 | 350 |
+Display folder; clear book; certificate file; सर्टिफिकेट फाइल | 60 | 400 |
+Plastic folder; L folder; document bag; प्लास्टिक फोल्डर | 9 | 50 |
+Expanding file; document organiser bag; दस्तावेज़ रखने का बैग | 150 | 900 |
+Envelope; lifafa; लिफाफा | 2 | 9 |
+Bubble envelope; padded mailer; बबल लिफाफा | 6 | 40 |
+Desk calendar; wall calendar; कैलेंडर | 70 | 300 |
+Visiting card holder; business card holder; विज़िटिंग कार्ड होल्डर | 90 | 350 |
+Name badge; ID card holder; lanyard; आईडी कार्ड का फीता | 15 | 60 |
+Rubber stamp; self inking stamp; seal; मोहर | 150 | 700 |
+Personal name seal; hanko; dojang; 印鑑 | - | - | JP,KR,CN,TW
+Stamp pad; ink pad; स्टांप पैड | 30 | 150 |
+Sealing wax; lac stick; लाख | 30 | 200 |
+
+## Office machines | office | goods | piece | 1 | office_supply_store;business_office_supplies_and_stationery;printing_equipment_supplier;electronics_store | goods
+Photocopy machine; copier; फोटोकॉपी मशीन | 45000 | 200000 |
+Paper shredder; कागज़ काटने की मशीन | 3000 | 20000 |
+Laminating machine; laminator; लैमिनेशन मशीन | 2000 | 9000 |
+Laminating pouches; lamination film; लैमिनेशन शीट | 200 | 900 |
+Spiral binding machine; book binding machine; बाइंडिंग मशीन | 3500 | 15000 |
+Paper trimmer; guillotine paper cutter; पेपर कटिंग मशीन | 1000 | 7000 |
+Note counting machine; money counter; नोट गिनने की मशीन | 5000 | 20000 |
+Banknote checker; currency detector; नकली नोट पकड़ने की मशीन | 900 | 4000 |
+Fax machine; फैक्स मशीन | 5000 | 15000 |
+Typewriter; टाइपराइटर | 3000 | 15000 |
+Conference speakerphone; meeting room camera | 7000 | 35000 |
+Office telephone system; EPABX; PBX | 4000 | 30000 |
+
+## Bill books and office forms | office | goods | piece | 1,2,5 | office_supply_store;printing_service;cards_and_stationery_store | goods
+Bill book; invoice book; बिल बुक | 40 | 250 |
+Receipt book; raseed book; रसीद बुक | 40 | 250 |
+Account ledger; cash book; khata bahi; बही खाता | 80 | 500 |
+Attendance register; हाजिरी रजिस्टर | 60 | 250 |
+Stock register; स्टॉक रजिस्टर | 80 | 300 |
+Visitor book; guest book; विज़िटर रजिस्टर | 150 | 500 |
+Salary slip and voucher pad; वाउचर पैड | 30 | 150 |
+Carbon paper pack; कार्बन पेपर | 80 | 300 |
+Letterhead pad; लेटर पैड | 80 | 400 |
+Till roll; thermal paper roll; बिल रोल | 15 | 80 |
+
+## Shop equipment | office | goods | piece | 1,2 | business_office_supplies_and_stationery;scale_supplier;furniture_wholesaler;restaurant_equipment_and_supply | goods
+Billing machine; cash register; till; बिलिंग मशीन | 6000 | 25000 |
+Touch screen POS system; point of sale computer | 18000 | 70000 |
+Barcode scanner; बारकोड स्कैनर | 1200 | 8000 |
+Payment sound box; QR payment speaker; पेमेंट साउंड बॉक्स | 300 | 1800 | IN,ID,PH,VN,CN
+Cash drawer; गल्ला; galla | 1500 | 5000 |
+Electronic shop scale; weighing machine for shop; दुकान का तराज़ू | 1500 | 7000 |
+Platform scale; heavy weighing scale; kanta; बड़ा काँटा | 4000 | 18000 |
+Hand balance scale; taraju; तराज़ू | 300 | 2000 |
+Hanging scale; luggage scale; लटकाने वाला काँटा | 250 | 1500 |
+Supermarket shelf; gondola rack; दुकान का रैक | 2500 | 12000 |
+Glass shop counter; display counter; दुकान का काउंटर | 6000 | 35000 |
+Shopping basket for shop; खरीदारी की टोकरी | 150 | 600 |
+Shopping cart; supermarket trolley; शॉपिंग ट्रॉली | 3500 | 12000 |
+Mannequin; dummy; पुतला | 900 | 6000 |
+Pegboard hook; display hook; slatwall hook | 15 | 60 |
+Clothes display stand for shop; कपड़े दिखाने का स्टैंड | 900 | 6000 |
+Jewellery display stand; गहनों का स्टैंड | 200 | 1500 |
+Glass door display fridge; visi cooler; ठंडे पेय का फ्रिज | 18000 | 60000 |
+Food warmer display; hot case for shop; समोसा वार्मर | 3500 | 20000 |
+Commercial ice cream machine; softy machine; सॉफ्टी मशीन | 60000 | 250000 |
+Cotton candy machine; बुढ़िया के बाल की मशीन | 4000 | 18000 |
+Sugarcane juice machine; गन्ने की मशीन | 15000 | 80000 |
+Commercial gas burner; bhatti; भट्टी | 1500 | 9000 |
+Food cart; street food stall; thela; ठेला | 12000 | 90000 |
+Vending machine; वेंडिंग मशीन | 60000 | 250000 |
+Queue barrier post; stanchion; लाइन लगाने का खंभा | 900 | 4000 |
+Tip box; donation box; suggestion box; दान पेटी | 400 | 2000 |
+Hand trolley; sack truck; pallet trolley; सामान ढोने की ट्रॉली | 2000 | 9000 |
+
+## Signs and labels | office | goods | piece | 1,2,5 | sign_making;printing_service;business_office_supplies_and_stationery | goods
+Shop sign board; name board; दुकान का बोर्ड | 2000 | 12000 |
+LED light sign; neon sign; एलईडी साइन बोर्ड | 2000 | 9000 |
+Flex banner; vinyl banner; बैनर | 200 | 1500 |
+Roll up banner stand; standee; स्टैंडी | 700 | 2500 |
+Pavement sign; A board; chalk menu board; मेनू बोर्ड | 900 | 5000 |
+Open and closed sign; खुला बंद बोर्ड | 80 | 700 |
+Toilet sign; door sign; टॉयलेट का साइन | 60 | 250 |
+No parking sign; नो पार्किंग बोर्ड | 100 | 700 |
+Safety warning sign; exit sign; चेतावनी बोर्ड | 90 | 500 |
+Wet floor sign; गीला फर्श बोर्ड | 200 | 700 |
+Desk name plate; मेज की नाम पट्टी | 150 | 1000 |
+Price tag; price label roll; दाम की पर्ची | 30 | 120 |
+Price label machine; price sticker machine; प्राइस टैग मशीन | 300 | 1500 |
+Barcode label roll; sticker label roll; बारकोड स्टिकर | 100 | 600 |
+Table number stand; menu holder | 70 | 300 |
+Flag; national flag; झंडा | 70 | 500 |
+
+# ---------- Packing goods ----------
+
+## Packing material for shops and senders | office | goods | piece | 1,10,50,100 | packing_supply_store;office_supply_store;packaging_contractors_and_service;wholesaler | goods
+Courier bag; poly mailer; कूरियर बैग | 2 | 15 |
+Paper carry bag; kraft paper bag; कागज़ की थैली | 4 | 20 |
+Cloth carry bag; tote bag; कपड़े का थैला | 20 | 90 |
+Plastic carry bag; polythene bag; पॉलिथीन थैली | 1 | 5 |
+Product packing box; small carton; पैकिंग डिब्बा | 6 | 50 |
+Gift box; गिफ्ट बॉक्स | 35 | 200 |
+Gift wrapping paper; gift wrap; गिफ्ट पेपर | 10 | 80 |
+Pizza box; पिज़्ज़ा का डिब्बा | 6 | 25 |
+Cake box; केक का डिब्बा | 10 | 60 |
+Sweet box; mithai box; मिठाई का डिब्बा | 6 | 50 |
+Stand up food pouch; packing pouch; पाउच | 3 | 12 |
+Gunny bag; jute sack; bora; बोरी | 20 | 90 |
+Woven plastic sack; rice sack; प्लास्टिक की बोरी | 8 | 35 |
+Empty glass bottle for packing; खाली बोतल | 8 | 60 |
+Silica gel packet; moisture absorber; सिलिका जेल | 2 | 6 |
+Heat sealing machine; plastic bag sealer; पैकिंग सीलिंग मशीन | 900 | 4000 |
+Shrink wrap machine; shrink film heater | 2000 | 9000 |
+Strapping machine; strapping tool; पट्टी बाँधने की मशीन | 1200 | 9000 |
+
+## Moving boxes and packing goods | courier | goods | piece | 1,5,10,20 | packing_supply_store;shipping_center;self_storage_facility;hardware_store | goods
+Cardboard box; carton; gatte ka dabba; गत्ते का डिब्बा | 25 | 120 |
+Large moving box; house shifting carton; बड़ा कार्टन | 70 | 250 |
+Wardrobe moving box; hanging clothes box | 300 | 900 |
+Book moving box; small strong carton | 40 | 130 |
+Dish pack box; box with dividers; क्रॉकरी का डिब्बा | 100 | 400 |
+TV moving box; टीवी का डिब्बा | 250 | 900 |
+Plastic moving crate; stackable crate; प्लास्टिक का क्रेट | 250 | 900 |
+Wooden packing crate; lakdi ki peti; लकड़ी की पेटी | 700 | 5000 |
+Bubble wrap roll; air bubble roll; बबल रैप | 200 | 1500 |
+Stretch film roll; pallet wrap; स्ट्रेच फिल्म | 200 | 700 |
+Packing tape; brown tape; parcel tape; पैकिंग टेप | 30 | 120 |
+Packing tape dispenser; tape cutter; टेप कटर मशीन | 120 | 500 |
+Fragile sticker; handle with care label; नाज़ुक सामान का स्टिकर | 1 | 6 |
+Packing paper roll; newsprint paper; पैकिंग कागज़ | 150 | 900 |
+Foam sheet roll; EPE foam; फोम रोल | 200 | 1500 |
+Thermocol sheet; polystyrene sheet; थर्मोकोल | 20 | 150 |
+Packing peanuts bag; void fill | 200 | 900 |
+Corrugated roll; cardboard roll; गत्ते का रोल | 300 | 1200 |
+Cardboard corner protector; edge guard; कोना गार्ड | 3 | 25 |
+Moving blanket; furniture pad; सामान लपेटने का कंबल | 250 | 1200 |
+Mattress moving bag; mattress plastic cover; गद्दा पैक करने की थैली | 100 | 500 |
+Sofa plastic cover for moving; furniture dust sheet | 100 | 600 |
+Packing rope; sutli; jute twine; सुतली | 30 | 200 |
+Ratchet strap; tie down belt; lashing belt; सामान बाँधने की पट्टी | 200 | 1200 |
+Furniture sliders; furniture lifting tool; फर्नीचर खिसकाने का औज़ार | 150 | 1000 |
+Big shifting bag; checked plastic bag; Ghana must go bag; सामान का बड़ा थैला | 60 | 300 |

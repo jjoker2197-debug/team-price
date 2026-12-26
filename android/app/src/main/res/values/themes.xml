@@ -2,8 +2,8 @@
 <resources>
     <!-- The window while the page loads. Light and dark follow the phone, and the page follows this theme. -->
     <style name="Theme.TeamPrice" parent="@android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">@color/pink</item>
-        <item name="android:colorAccent">@color/pink</item>
+        <item name="android:windowBackground">@color/green</item>
+        <item name="android:colorAccent">@color/green</item>
     </style>
-    <color name="pink">#FFD3125C</color>
+    <color name="green">#FF0A6B4F</color>
 </resources>

@@ -1,0 +1,2262 @@
+# Services for people, homes and small businesses, A to Z. Written by hand for this app.
+# Prices: usual range in India in rupees, late 2026, for one unit. "-" = no honest estimate.
+
+## Cleaning of homes | home | service | job | 1 | home_cleaning;cleaning_service | service
+Whole home deep cleaning; deep clean; ghar ki safai; घर की गहरी सफाई; grundreinigung | 2500 | 8000 |
+One-time house cleaning; maid for a day; ek din ki safai; एक दिन की सफाई; faxina | 600 | 2000 |
+Move-in cleaning; cleaning before moving in; naye ghar ki safai; नए घर की सफाई | 2500 | 7000 |
+Move-out cleaning; end of tenancy cleaning; bond cleaning; vacate cleaning; endreinigung | 2500 | 7500 |
+Cleaning after building work; post construction cleaning; after builders clean; paint ke baad safai | 4000 | 15000 |
+Spring cleaning; seasonal big clean; nettoyage de printemps | 2500 | 8000 |
+Diwali cleaning; diwali ki safai; दिवाली की सफाई | 2500 | 8000 | IN,NP
+Year-end big clean; osoji; 大掃除 | - | - | JP
+Kitchen deep cleaning; rasoi ki safai; रसोई की सफाई; limpieza de cocina | 1000 | 3000 |
+Bathroom deep cleaning; toilet cleaning; bathroom ki safai; बाथरूम की सफाई | 400 | 900 |
+Oven cleaning; clean my oven; limpeza de forno | 400 | 1200 |
+Kitchen cupboard cleaning; cabinet degreasing; almari ki safai | 500 | 1500 |
+Balcony cleaning; balcony ki safai; बालकनी की सफाई | 300 | 1000 |
+Fan and light cleaning; ceiling fan cleaning; pankha safai; पंखा सफाई | 200 | 700 |
+Chandelier cleaning; jhoomar ki safai; झूमर की सफाई; kronleuchter reinigen | 800 | 4000 |
+Wall washing; wall cleaning; deewar ki safai; दीवार की सफाई | 600 | 2500 |
+Wallpaper cleaning; clean my wallpaper | 500 | 2000 |
+Store room cleaning; attic cleaning; loft cleaning; store room ki safai | 700 | 3000 |
+Basement cleaning; cellar cleaning; kellerreinigung | 1000 | 5000 |
+Hoarder house cleaning; extreme cleaning; very dirty house cleaning; messie wohnung | - | - |
+Mould removal; mold removal; mold remediation; fafoond hatana; फफूंद हटाना | 1500 | 10000 |
+Smoke smell removal; odour removal; odor removal; badbu hatana; बदबू हटाना | 1000 | 5000 |
+Home disinfection; sanitising; sanitization; fumigation against germs; सैनिटाइजेशन | 700 | 2500 |
+Fire damage cleaning; soot removal; cleaning after a fire | - | - |
+Flood damage cleaning; water damage cleaning; cleaning after a flood; baadh ke baad safai | - | - |
+Holiday home changeover cleaning; guest flat cleaning | 700 | 2500 |
+Ironing at home; clothes ironed at home; plancha a domicilio; bügelhilfe | 200 | 600 |
+Home organising; declutter my home; wardrobe organising; ghar jamana | 1500 | 6000 |
+
+## Cleaning of furniture and fabrics | home | service | job | 1 | carpet_cleaning;home_cleaning;cleaning_service | service
+Sofa cleaning at home; couch cleaning; sofa shampoo; sofa ki safai; सोफा की सफाई | 500 | 1800 |
+Leather sofa cleaning; leather couch cleaning; chamde ke sofe ki safai | 700 | 2500 |
+Mattress cleaning; gadde ki safai; गद्दे की सफाई; limpieza de colchones | 500 | 1500 |
+Carpet cleaning at home; carpet shampoo; kaleen ki safai; कालीन की सफाई; teppichreinigung | 500 | 2500 |
+Rug washing; persian rug cleaning; galicha dhulai; गलीचा धुलाई; ghalishuyi | 600 | 4000 |
+Curtain cleaning; curtain steaming; parde ki dhulai; पर्दे की धुलाई | 500 | 2000 |
+Blind cleaning; venetian blind cleaning; blinds ki safai | 300 | 1500 |
+Dining chair cleaning; chair shampoo; kursi ki safai; कुर्सी की सफाई | 300 | 1000 |
+Office chair cleaning; chair cleaning for offices | 500 | 3000 |
+Stain removal from fabric; daag hatana; दाग हटाना; fleckentfernung | 200 | 900 |
+Dust mite treatment; mattress anti-allergy cleaning; anti-mite cleaning | 700 | 2000 |
+Majlis seating cleaning; majlis cleaning; تنظيف مجالس | - | - | AE,SA,KW,QA,OM,BH
+Baby seat and pram cleaning; stroller cleaning; car seat cleaning for babies | 400 | 1200 |
+
+## Cleaning outside the home | home | service | job | 1 | window_washing;pressure_washing;cleaning_service | service
+Window cleaning outside and inside; window washing; khidki ki safai; खिड़की की सफाई; fensterputzer | 500 | 2500 |
+High window cleaning; rope access cleaning; building glass cleaning; facade cleaning | 5000 | 40000 |
+Pressure washing of a driveway; power washing; jet wash; hochdruckreinigung | 800 | 4000 |
+House front washing; exterior wall washing; soft washing; house wash | 1500 | 10000 |
+Roof cleaning; moss removal from roof; chhat ki safai; छत की सफाई; dachreinigung | 800 | 5000 |
+Gutter cleaning out; clean rain gutters; dachrinnenreinigung; limpieza de canaletas | 700 | 3000 |
+Patio cleaning; terrace cleaning; aangan ki safai; आंगन की सफाई | 500 | 2500 |
+Deck cleaning; wooden deck washing | 800 | 4000 | US,CA,AU,NZ,GB,IE
+Garage cleaning; garage clean-out; parking area cleaning | 700 | 3000 |
+Graffiti removal; remove paint from wall; limpieza de grafitis | 1000 | 6000 |
+Overhead water tank cleaning; pani ki tanki ki safai; पानी की टंकी की सफाई; lavado de tinaco | 500 | 1500 |
+Underground water tank cleaning; sump cleaning; hauz ki safai; cistern cleaning; limpieza de cisterna | 1000 | 4000 |
+Rainwater tank cleaning; tank desludging | 800 | 3500 | AU,NZ,KE,ZA,IN,LK
+Solar panel washing; solar panel ki safai; सोलर पैनल की सफाई | 400 | 2000 |
+Outdoor bin cleaning; wheelie bin cleaning; trash can cleaning; dustbin washing | 100 | 400 |
+Grave cleaning; tombstone cleaning; kabr ki safai; grabpflege | 500 | 3000 |
+Bird dropping cleaning; kabootar ki beet ki safai; pigeon mess cleaning | 500 | 2500 |
+Boundary wall and gate washing; compound cleaning; compound ki safai | 500 | 2000 |
+Outdoor furniture cleaning; garden furniture washing | 300 | 1500 |
+
+## Cleaning for shops and offices | office | service | job | 1 | office_cleaning;janitorial_service;cleaning_service | service
+Office deep cleaning; daftar ki safai; दफ्तर की सफाई; büroreinigung | 3000 | 20000 |
+Shop cleaning; store cleaning; dukaan ki safai; दुकान की सफाई | 800 | 4000 |
+Restaurant kitchen cleaning; commercial kitchen deep clean; hotel kitchen ki safai | 4000 | 20000 |
+Kitchen exhaust duct cleaning; grease duct cleaning; hood cleaning; exhaust ki safai | 3000 | 15000 |
+School cleaning; classroom cleaning; school ki safai; स्कूल की सफाई | 3000 | 20000 |
+Clinic cleaning; medical office cleaning | 1500 | 8000 |
+Warehouse cleaning; godown ki safai; गोदाम की सफाई | 4000 | 25000 |
+Factory floor cleaning; industrial cleaning; karkhane ki safai | 5000 | 40000 |
+Stairwell cleaning of a building; common area cleaning; seedhi ki safai; treppenhausreinigung | 500 | 3000 |
+Floor scrubbing and polishing by machine; floor buffing; farsh ki ghisai | 1500 | 8000 |
+Event clean-up; after party cleaning; party ke baad safai; पार्टी के बाद सफाई | 1500 | 8000 |
+Temple, mosque or church cleaning; prayer hall cleaning; mandir ki safai; मंदिर की सफाई | 1500 | 8000 |
+Gym cleaning; fitness studio cleaning | 1500 | 7000 |
+
+## Regular cleaning plans | home | monthly | month | 1 | home_cleaning;office_cleaning;janitorial_service | service
+Weekly house cleaning plan; weekly cleaner; diarista; femme de ménage | 1500 | 5000 |
+Office cleaning plan; monthly office cleaner; daftar safai mahina | 4000 | 20000 |
+Apartment building cleaning plan; society cleaning; building ki safai; बिल्डिंग की सफाई | 5000 | 25000 |
+Window cleaning plan; monthly window cleaner | 600 | 3000 |
+Daily car cleaning plan; car cleaner monthly; gaadi dhone wala; गाड़ी धोने वाला | 500 | 1200 |
+Washroom hygiene plan; toilet supplies and cleaning plan | 1500 | 8000 |
+Door mat rental and washing; floor mat service; mattenservice | 500 | 3000 |
+
+## Repair of kitchen machines | appliance | service | job | 1 | appliance_repair_service | service
+Fridge repair at home; refrigerator repair; fridge ki marammat; फ्रिज की मरम्मत; reparación de nevera | 400 | 3500 |
+Fridge gas refill; refrigerator gas charging; fridge mein gas bharwana; फ्रिज गैस | 1500 | 3500 |
+Double-door fridge repair; side-by-side fridge repair; frost-free fridge repair | 700 | 6000 |
+Deep freezer repair; chest freezer repair; डीप फ्रीजर रिपेयर | 700 | 5000 |
+Ice maker repair; ice machine repair | 1000 | 6000 |
+Microwave repair; microwave oven repair; microwave theek karwana; माइक्रोवेव रिपेयर | 350 | 2500 |
+Oven repair; electric oven repair; stove oven repair; reparación de horno | 400 | 3000 |
+Gas stove repair; gas chulha repair; gas burner cleaning; गैस चूल्हा रिपेयर; kompor gas repair | 200 | 1000 |
+Induction cooktop repair; induction stove repair; induction chulha repair; इंडक्शन रिपेयर | 250 | 1500 |
+Electric cooker repair; range repair; cooker hob repair | 400 | 3000 |
+Kitchen chimney repair; cooker hood repair; range hood repair; किचन चिमनी रिपेयर | 400 | 2500 |
+Kitchen chimney deep cleaning; range hood cleaning; chimney ki safai; किचन चिमनी की सफाई | 500 | 1500 |
+Dishwasher repair; bartan dhone ki machine repair; spülmaschine reparatur | 500 | 3500 |
+Mixer grinder repair; mixie repair; mixer repair; मिक्सर रिपेयर | 150 | 800 | IN,BD,NP,LK,PK
+Wet grinder repair; idli grinder repair; dosa grinder repair | 250 | 1200 | IN,LK,MY,SG
+Juicer repair; juice machine repair; जूसर रिपेयर | 150 | 800 |
+Food processor repair; stand mixer repair; dough mixer repair | 250 | 1500 |
+Blender repair; liquidiser repair; reparación de licuadora | 150 | 700 |
+Coffee machine repair; espresso machine repair; descaling a coffee machine; kaffeemaschine reparatur | 600 | 5000 |
+Electric kettle repair; kettle theek karwana; केतली रिपेयर | 100 | 400 |
+Toaster repair; sandwich maker repair; टोस्टर रिपेयर | 100 | 400 |
+Rice cooker repair; electric rice cooker repair; राइस कुकर रिपेयर | 150 | 600 |
+Pressure cooker repair; cooker gasket change; cooker ki seeti; कुकर रिपेयर | 50 | 300 |
+Air fryer repair; एयर फ्रायर रिपेयर | 250 | 1200 |
+Roti maker repair; tortilla press machine repair; roti machine repair | 200 | 1000 | IN,PK,MX,US
+Water purifier repair; RO repair; RO theek karwana; आरओ रिपेयर | 250 | 2000 |
+Water purifier filter change; RO service; RO filter badalna; आरओ फिल्टर बदलना | 400 | 2500 |
+Water cooler repair; water dispenser repair; bebedero repair | 300 | 2000 |
+Kitchen waste grinder repair; garbage disposal repair; sink grinder repair | 500 | 2500 |
+Tandoor repair; electric tandoor repair; तंदूर रिपेयर | 200 | 1200 | IN,PK,AF
+Restaurant stove repair; commercial stove repair; bhatti repair; भट्टी रिपेयर | 500 | 3000 | IN,LK,BD,NP
+
+## Repair of laundry and home machines | appliance | service | job | 1 | appliance_repair_service;washer_and_dryer_repair_service | service
+Washing machine repair at home; washer repair; washing machine theek karwana; वॉशिंग मशीन ठीक करवाना | 350 | 3000 |
+Washing machine drum cleaning; washing machine service; descaling a washing machine | 350 | 900 |
+Clothes dryer repair; tumble dryer repair; trockner reparatur | 500 | 3000 |
+Dryer vent cleaning; dryer duct cleaning | - | - | US,CA
+Iron repair; press repair; istri repair; इस्त्री रिपेयर; bügeleisen reparatur | 80 | 400 |
+Steam iron repair; garment steamer repair | 150 | 700 |
+Vacuum cleaner repair; वैक्यूम क्लीनर रिपेयर; staubsauger reparatur | 300 | 1500 |
+Robot vacuum repair; robot cleaner repair; roboter staubsauger reparatur | 500 | 3000 |
+Sewing machine repair; silai machine repair; सिलाई मशीन रिपेयर; reparación de máquina de coser | 200 | 1000 |
+Knitting machine repair; bunai machine repair | 300 | 1500 |
+Fan repair; ceiling fan repair; pankha theek karwana; पंखा रिपेयर; electric fan repair | 150 | 600 |
+Fan motor rewinding; coil winding; pankhe ki winding; पंखे की वाइंडिंग | 200 | 500 | IN,PK,BD,NP,LK,NG
+Air cooler repair; desert cooler repair; cooler ki marammat; कूलर रिपेयर | 200 | 1000 | IN,PK,AE,SA,MX,US,AU
+Room heater repair; space heater repair; हीटर रिपेयर; heizlüfter reparatur | 150 | 700 |
+Dehumidifier repair; damp machine repair | 400 | 2000 |
+Air purifier repair and filter change; air purifier service; एयर प्यूरीफायर सर्विस | 400 | 2500 |
+Humidifier repair; mist maker repair | 200 | 1000 |
+Hair dryer repair; hair straightener repair; हेयर ड्रायर रिपेयर | 100 | 500 |
+Treadmill repair; gym machine repair; running machine repair; ट्रेडमिल रिपेयर | 500 | 3500 |
+Exercise bike repair; elliptical repair | 400 | 2000 |
+Massage chair repair; massage machine repair | 700 | 5000 |
+Lawn mower repair; grass cutter repair; घास काटने की मशीन रिपेयर; rasenmäher reparatur | 400 | 2500 |
+Chainsaw repair and sharpening; chain saw service | 300 | 1500 |
+Power tool repair; drill machine repair; grinder repair; ड्रिल मशीन रिपेयर | 200 | 1500 |
+Pressure washer repair; car washer machine repair | 400 | 2500 |
+Water pump repair; pani ki motor repair; पानी की मोटर रिपेयर; reparación de bomba de agua | 300 | 2000 |
+Motor rewinding; pump motor winding; motor ki winding; मोटर वाइंडिंग | 800 | 4000 |
+Electric shaver repair; hair trimmer repair; ट्रिमर रिपेयर | 80 | 400 |
+Baby stroller repair; pram repair | 200 | 1000 |
+Small appliance repair; ghar ka saman repair; bring my appliance for repair | 150 | 800 |
+
+## Air conditioning and cooling | appliance | service | job | 1 | hvac_service;appliance_repair_service | service
+Split AC service; split air conditioner service; AC ki safai; स्प्लिट एसी की सर्विस | 450 | 1000 |
+Window AC service; window air conditioner cleaning; विंडो एसी सर्विस | 400 | 800 |
+AC jet wash; aircon chemical wash; AC foam cleaning; aircon chemical overhaul | 600 | 1500 |
+AC not cooling repair; air conditioner repair; AC thanda nahi karta; एसी ठंडा नहीं करता | 300 | 3000 |
+AC gas refill at home; aircon gas top up; AC gas bharwana; एसी में गैस भरवाना; recarga de gas aire acondicionado | 2200 | 4000 |
+AC water leakage repair; aircon leaking; AC se paani girna; एसी से पानी गिरना | 400 | 1200 |
+AC circuit board repair; AC PCB repair; एसी पीसीबी रिपेयर | 1200 | 4500 |
+AC compressor change; aircon compressor replacement; एसी कंप्रेसर बदलना | 6000 | 14000 |
+AC fitting; split AC installation; AC lagwana; एसी लगवाना; instalación de aire acondicionado | 1200 | 2500 |
+AC removal; AC uninstallation; AC utarwana; एसी उतरवाना | 500 | 1000 |
+AC shifting; move air conditioner to new place; AC shift karwana | 1500 | 3500 |
+Cassette AC service; ceiling AC cleaning; कैसेट एसी सर्विस | 900 | 2000 |
+Central AC service; ducted air conditioning service; central air tune-up | 3000 | 20000 |
+Air duct cleaning; AC duct cleaning; ventilation cleaning; تنظيف مكيفات | 3000 | 15000 |
+Cold room repair; walk-in cooler repair; cold storage repair | 2500 | 20000 |
+Shop fridge repair; display fridge repair; visi cooler repair; commercial fridge repair | 800 | 6000 |
+Ventilation system service; heat recovery ventilation filter change; VMC maintenance; lüftungsanlage wartung | - | - | FR,DE,NL,BE,SE,FI,NO,DK,AT,CH
+Evaporative cooler service; swamp cooler service; cooler service before summer; कूलर सर्विस | 200 | 700 | US,MX,AU,IN,PK,IR
+Thermostat fitting; smart thermostat installation | 500 | 2500 |
+
+## Heating and hot water | home | service | job | 1 | hvac_service;water_heater_installation_repair;plumbing | service
+Boiler yearly service; gas boiler service; boiler check; onderhoud cv ketel; entretien chaudière | - | - | GB,IE,FR,DE,NL,BE,IT,ES,PL,AT,CH,TR,UA,RO
+Gas boiler repair; boiler not working; heizung reparatur; reparación de caldera | - | - | GB,IE,FR,DE,NL,BE,IT,ES,PL,AT,CH,TR,CN,KR
+New boiler fitting; boiler replacement; combi boiler installation | - | - | GB,IE,FR,DE,NL,BE,IT,PL,TR
+Furnace tune-up; furnace yearly service; furnace cleaning | - | - | US,CA
+Furnace repair; heater not working; no heat in house | - | - | US,CA
+Heat pump service; wärmepumpe wartung; varmepumpe service | - | - | NO,SE,FI,DK,DE,FR,US,CA,NZ,AU,JP
+Heat pump installation; air source heat pump fitting; pompe à chaleur installation | 150000 | 500000 |
+Radiator bleeding and repair; radiator not hot; radiator leak; heizkörper entlüften | 500 | 2500 |
+Radiator fitting; new radiator installation | - | - | GB,IE,FR,DE,PL,IT,UA,RU,CA,CN
+Heating system flush; power flush; central heating flush | - | - | GB,IE,FR,DE,NL,PL
+Underfloor heating repair; floor heating repair; ondol repair; 온돌 수리 | - | - | KR,DE,SE,NO,FI,CN,JP
+Oil tank cleaning; heating oil tank cleaning; öltank reinigung | - | - | DE,AT,CH,GB,IE,FR,BE,US,CA
+Geyser repair at home; water heater repair; geyser theek karwana; गीजर ठीक करवाना | 300 | 1500 |
+Geyser cleaning and service; water heater descaling; geyser service; calentador mantenimiento | 350 | 900 |
+Geyser fitting; water heater installation; geyser lagwana; गीजर लगवाना | 350 | 1000 |
+Gas geyser repair; gas water heater repair; gas calefont repair; गैस गीजर रिपेयर | 300 | 1500 |
+Tankless water heater service; instant water heater service | 400 | 1500 |
+Solar water heater repair; solar geyser repair; सोलर वॉटर हीटर रिपेयर | 800 | 4000 |
+Pellet stove service; pellet stove cleaning; manutenzione stufa a pellet | - | - | IT,FR,AT,DE,US,CA,SI,ES
+Kerosene heater cleaning and repair; oil heater repair | - | - | JP,KR,TR,CL
+Heating element change; immersion rod repair; geyser element badalna | 400 | 1200 |
+
+## Chimneys and fireplaces | home | service | job | 1 | chimney_sweep;chimney_service;fireplace_service | service
+Chimney sweeping; chimney sweep for a stove; schornsteinfeger; ramonage; spazzacamino | - | - | GB,IE,DE,AT,FR,IT,SE,NO,FI,PL,US,CA,CZ,SK
+Chimney inspection; chimney safety check | - | - | US,CA,GB,DE,FR,SE
+Chimney repair; chimney brickwork repair; chimney repointing | 3000 | 20000 |
+Chimney lining; flue liner fitting; tubage cheminée | - | - | GB,IE,FR,US,CA,DE,BE
+Chimney cap fitting; chimney cowl fitting; chimney rain cover | 800 | 4000 |
+Wood stove fitting; log burner installation; kaminofen einbau | - | - | GB,IE,FR,DE,AT,NO,SE,FI,US,CA,NZ,AU,CL
+Fireplace cleaning; fireplace repair; angithi repair | 800 | 4000 |
+Gas fireplace service; gas fire service | - | - | GB,IE,US,CA,NL,AU,NZ
+Tiled stove repair; kachelofen repair; masonry heater repair | - | - | AT,DE,CH,PL,SE,FI,RU,UA
+Smoke kitchen stove building; improved cookstove building; smokeless chulha making; धुआं रहित चूल्हा | 500 | 3000 | IN,NP,KE,UG,GT,HN,RW,ET
+
+## Fitting and setting up home machines | appliance | service | job | 1 | appliance_repair_service;handyman;electrician | service
+Washing machine fitting; washer installation; washing machine lagwana; वॉशिंग मशीन लगवाना | 250 | 700 |
+Dishwasher fitting; dishwasher installation; डिशवॉशर लगवाना | 400 | 1200 |
+TV wall mounting; TV fitting on wall; TV deewar par lagwana; टीवी दीवार पर लगवाना; tv aufhängen | 300 | 1000 |
+Kitchen chimney fitting; cooker hood installation; chimney lagwana; चिमनी लगवाना | 600 | 1800 |
+Gas stove fitting; hob installation; cooktop installation; गैस हॉब लगवाना | 300 | 1200 |
+Water purifier fitting; RO installation; RO lagwana; आरओ लगवाना | 300 | 700 |
+Ceiling fan fitting; fan installation; pankha lagwana; पंखा लगवाना | 150 | 400 |
+Exhaust fan fitting; bathroom fan installation; exhaust fan lagwana; एग्जॉस्ट फैन लगवाना | 200 | 500 |
+Built-in oven fitting; oven installation | 500 | 2000 |
+Home gym setup; treadmill assembly; gym machine assembly | 500 | 2500 |
+Projector fitting; home theatre setup; home cinema installation; प्रोजेक्टर लगवाना | 800 | 5000 |
+Dish antenna fitting; satellite dish installation; dish lagwana; डिश एंटीना लगवाना | 250 | 700 |
+Appliance removal and disposal; old fridge removal; old washing machine pick-up | 300 | 1200 |
+Gas conversion of a stove; LPG to pipe gas conversion; stove gas conversion | 250 | 800 |
+Smart home setup; home automation installation; smart lights setup; स्मार्ट होम | 5000 | 40000 |
+
+## Phone and tablet repair | electronics | service | job | 1 | mobile_phone_repair;electronics_repair_shop | parts
+Phone screen repair; mobile display change; cracked screen repair; mobile ka display badalna; मोबाइल स्क्रीन बदलना | 1200 | 9000 |
+Phone battery change; mobile battery replacement; mobile ki battery badalna; मोबाइल बैटरी बदलना | 600 | 3500 |
+Phone charging port repair; mobile not charging; charging jack repair; चार्जिंग पोर्ट रिपेयर | 400 | 2000 |
+Phone camera repair; mobile camera change; मोबाइल कैमरा रिपेयर | 600 | 5000 |
+Phone speaker repair; no sound on phone; मोबाइल स्पीकर रिपेयर | 250 | 1200 |
+Phone microphone repair; people cannot hear me on phone; mic repair | 250 | 1000 |
+Wet phone repair; water damaged phone; paani mein gira mobile; पानी में गिरा मोबाइल | 500 | 3000 |
+Phone back glass change; back panel replacement; बैक ग्लास बदलना | 500 | 4500 |
+Phone button repair; power button repair; volume button repair | 250 | 1000 |
+Phone board repair; mobile motherboard repair; dead phone repair; मदरबोर्ड रिपेयर | 1000 | 7000 |
+Phone software repair; phone hang problem; phone flashing; मोबाइल सॉफ्टवेयर रिपेयर | 200 | 800 |
+Phone data recovery; recover photos from broken phone; डाटा रिकवरी | 800 | 8000 |
+Phone data transfer; move data to new phone; naye phone mein data dalna | 100 | 500 |
+Screen protector fitting; tempered glass fitting; glass lagwana; टेम्पर्ड ग्लास लगवाना | 50 | 400 |
+Tablet screen repair; टैबलेट स्क्रीन रिपेयर | 1500 | 12000 |
+Tablet battery change; tablet not charging repair | 1000 | 5000 |
+Smart watch repair; smart watch screen change; स्मार्ट वॉच रिपेयर | 500 | 5000 |
+E-reader repair; ebook reader screen repair | 1000 | 5000 |
+Earbud repair; wireless earphone repair; ईयरबड रिपेयर | 200 | 1200 |
+Landline and cordless phone repair; intercom phone repair | 200 | 1000 |
+Walkie-talkie repair; two-way radio repair | 400 | 2500 |
+
+## Computer and printer repair | electronics | service | job | 1 | it_service_and_computer_repair;electronics_repair_shop | parts
+Laptop repair; laptop theek karwana; लैपटॉप रिपेयर; notebook reparatur | 500 | 4000 |
+Laptop screen change; laptop display replacement; लैपटॉप स्क्रीन बदलना | 2500 | 9000 |
+Laptop keyboard change; laptop key repair; लैपटॉप कीबोर्ड बदलना | 700 | 3500 |
+Laptop battery change; laptop battery replacement; लैपटॉप बैटरी बदलना | 1500 | 5000 |
+Laptop hinge repair at shop; laptop body repair; लैपटॉप हिंज रिपेयर | 700 | 3000 |
+Laptop heating repair; laptop fan cleaning; thermal paste change; लैपटॉप गरम होना | 400 | 1500 |
+Laptop charging repair; laptop not charging; power jack repair | 600 | 2500 |
+Laptop board repair; laptop dead repair; लैपटॉप मदरबोर्ड रिपेयर | 1800 | 8000 |
+Desktop computer repair; PC repair; computer theek karwana; कंप्यूटर रिपेयर | 300 | 2500 |
+Computer not starting repair; blue screen repair; computer won't turn on | 300 | 1500 |
+Computer upgrade; SSD fitting; RAM fitting; make computer faster | 300 | 1200 |
+Custom PC building; gaming PC assembly; computer assembly; कंप्यूटर असेंबली | 700 | 3000 |
+Operating system installation; format computer; computer formatting; कंप्यूटर फॉर्मेट | 300 | 900 |
+Virus removal; malware removal; virus hatana; वायरस हटाना | 300 | 1200 |
+Computer data recovery; hard disk recovery; recover deleted files; हार्ड डिस्क डाटा रिकवरी | 2000 | 15000 |
+Data backup setup; computer backup; डाटा बैकअप | 400 | 2500 |
+Monitor repair; computer screen repair; मॉनिटर रिपेयर | 500 | 3000 |
+Printer repair; printer theek karwana; प्रिंटर रिपेयर; drucker reparatur | 400 | 2500 |
+Printer cartridge refill; ink refill; toner refill; कार्ट्रिज रिफिल; recarga de tinta | 200 | 700 |
+Photocopier repair; copier repair; फोटोकॉपी मशीन रिपेयर | 700 | 5000 |
+Computer UPS repair; UPS battery change; यूपीएस रिपेयर | 300 | 2500 |
+Projector repair; projector lamp change; प्रोजेक्टर रिपेयर | 800 | 6000 |
+Billing machine repair; POS machine repair; cash register repair; बिलिंग मशीन रिपेयर | 500 | 3000 |
+Barcode scanner repair; label printer repair | 400 | 2500 |
+Weighing scale repair; kaanta repair; weighing machine calibration; तराजू रिपेयर | 200 | 1500 |
+
+## Repair of TV, sound, cameras and games | electronics | service | job | 1 | electronics_repair_shop | parts
+LED TV repair; TV theek karwana; television repair at home; टीवी रिपेयर; reparación de televisores | 500 | 5000 |
+TV screen panel change; broken TV screen; TV ka panel badalna; टीवी पैनल बदलना | 5000 | 30000 |
+TV remote repair; remote control repair; रिमोट रिपेयर | 50 | 250 |
+Set-top box repair; dish box repair; सेट टॉप बॉक्स रिपेयर | 150 | 600 |
+Home theatre repair; soundbar repair; होम थिएटर रिपेयर | 400 | 3000 |
+Speaker repair; bluetooth speaker repair; स्पीकर रिपेयर | 200 | 1500 |
+Amplifier repair; DJ machine repair; एम्पलीफायर रिपेयर | 400 | 3000 |
+Radio repair; old radio repair; रेडियो रिपेयर | 100 | 700 |
+Record player repair; turntable repair; gramophone repair | 700 | 5000 |
+Headphone repair; headset repair; हेडफोन रिपेयर | 100 | 800 |
+Camera repair; DSLR repair; कैमरा रिपेयर; kamera reparatur | 800 | 8000 |
+Camera sensor cleaning; DSLR cleaning; camera ki safai | 500 | 2000 |
+Camera lens repair; lens fungus cleaning; लेंस रिपेयर | 800 | 6000 |
+Drone repair; ड्रोन रिपेयर | 1000 | 10000 |
+Game console repair; video game machine repair; गेम कंसोल रिपेयर | 800 | 5000 |
+Game controller repair; joystick repair; joystick drift repair | 300 | 1200 |
+CCTV camera repair; camera not recording; सीसीटीवी रिपेयर | 300 | 1500 |
+Voltage stabiliser repair; stabilizer repair; स्टेबलाइजर रिपेयर | 250 | 1200 | IN,PK,BD,NP,NG,GH,KE
+Electronic toy repair; remote car repair; खिलौना रिपेयर | 80 | 500 |
+Calculator repair; कैलकुलेटर रिपेयर | 80 | 300 |
+Hearing aid repair and cleaning; kaan ki machine repair; कान की मशीन रिपेयर | 300 | 3000 |
+Electronic circuit board repair; PCB repair; पीसीबी रिपेयर | 400 | 3000 |
+
+## Help with computers and networks | electronics | service | job | 1 | it_service_and_computer_repair;home_network_installation;it_consultant | service
+Wifi setup at home; router setup; wifi lagwana; वाईफाई सेटअप | 300 | 1200 |
+Weak wifi repair; wifi extender setup; mesh wifi setup | 400 | 2500 |
+Network cable laying; LAN cabling; ethernet wiring; नेटवर्क केबल | 1000 | 8000 |
+Office network setup; server and switch setup; ऑफिस नेटवर्क | 5000 | 50000 |
+Email setup; business email setup; ईमेल सेटअप | 300 | 2500 |
+New computer setup; printer setup at home; नया कंप्यूटर सेटअप | 300 | 1000 |
+Remote computer help; online tech support; computer help by phone | 200 | 1000 |
+Computer lessons for seniors at home; phone help for elderly; teach my parents smartphone | 300 | 1000 |
+Accounting software setup; billing software setup; अकाउंटिंग सॉफ्टवेयर सेटअप | 1000 | 6000 |
+Shop billing system setup; POS setup; till setup | 1500 | 10000 |
+Parental control setup; child safe internet setup | 300 | 1500 |
+Hacked account help; recover hacked email; social media account recovery; अकाउंट हैक | 500 | 4000 |
+Smart TV setup; streaming setup; connect TV to internet; स्मार्ट टीवी सेटअप | 200 | 600 |
+Old photos moved to computer; phone photo backup; organise digital photos | 300 | 2000 |
+
+## Plumbing | home | service | job | 1 | plumbing;bathtub_and_sink_repair | service
+Plumber visit; call a plumber; plumber bulana; प्लंबर बुलाना; plomero; encanador | 150 | 500 |
+Tap repair; faucet repair; dripping tap; nal theek karwana; नल ठीक करवाना | 120 | 400 |
+Tap change; new tap fitting; faucet replacement; nal badalna; नल बदलना | 150 | 500 |
+Water pipe leak repair; pipe leakage; burst pipe; pipe ka leak; पाइप लीकेज | 300 | 2000 |
+Hidden leak finding; water leak detection; concealed leak; छुपा लीकेज | 1500 | 7000 |
+Toilet repair; WC repair; commode repair; toilet keeps running; कमोड रिपेयर | 250 | 1200 |
+Flush tank repair at home; cistern repair; flush theek karwana; फ्लश टैंक ठीक करवाना | 200 | 700 |
+Toilet seat fitting; western toilet installation; commode lagwana; कमोड लगवाना | 800 | 3000 |
+Indian toilet to western change; toilet conversion; देसी से वेस्टर्न टॉयलेट | 3500 | 12000 | IN,NP,BD,PK,LK
+Wash basin fitting; sink installation; basin lagwana; वॉश बेसिन लगवाना | 400 | 1500 |
+Kitchen sink fitting; sink lagwana; सिंक लगवाना; instalación de fregadero | 500 | 1800 |
+Shower fitting; shower repair; शावर लगवाना; duschen reparatur | 250 | 1200 |
+Shower cabin fitting; shower enclosure installation; शावर केबिन | 1500 | 6000 |
+Bathtub fitting; bathtub installation; बाथटब लगवाना | 2000 | 8000 |
+Bathtub resurfacing; bathtub re-enamelling; tub reglazing | 3000 | 12000 |
+Bidet spray fitting; health faucet fitting; jet spray lagwana; हेल्थ फॉसेट | 120 | 400 |
+Water tank fitting; overhead tank installation; paani ki tanki lagwana; पानी की टंकी लगवाना | 600 | 2500 |
+Tank float valve change; ball valve repair; ball cock badalna; बॉल वाल्व | 150 | 450 |
+Automatic tank filler fitting; water level controller installation; वॉटर लेवल कंट्रोलर | 400 | 1500 |
+Water pump fitting; motor lagwana; pressure pump installation; पानी की मोटर लगवाना | 500 | 2500 |
+Low water pressure repair; paani ka pressure kam; पानी का प्रेशर कम | 300 | 2000 |
+New bathroom plumbing; bathroom pipe work; बाथरूम प्लंबिंग | 6000 | 25000 |
+Whole house pipe work; house repiping; ghar ki plumbing; पूरे घर की प्लंबिंग | 25000 | 120000 |
+Frozen pipe thawing; pipe frozen; eingefrorene leitung | - | - | US,CA,RU,FI,SE,NO,DE,PL,GB,UA,KZ,JP,KR
+Winterising pipes; close holiday home for winter; cabin winterization | - | - | US,CA,FI,SE,NO,RU
+Water meter fitting; water meter change; पानी का मीटर | 500 | 2500 |
+Water softener fitting; hard water treatment; वॉटर सॉफ्टनर | 800 | 3500 |
+Water softener service; softener resin change | 700 | 3000 |
+Gas pipe fitting; kitchen gas line; गैस पाइपलाइन; gasista | 800 | 5000 |
+Gas leak repair; gas leak check; gas leakage; गैस लीकेज | 300 | 1500 |
+Backflow preventer test; backflow testing | - | - | US,CA,AU
+Water hammer and noisy pipe repair; pipes making noise | 300 | 2000 |
+Garden tap fitting; outdoor tap installation | 300 | 1000 |
+Emergency plumber at night; 24 hour plumber; raat mein plumber | 500 | 2500 |
+Sump pump repair; basement pump repair | 700 | 4000 |
+
+## Drains and septic tanks | home | service | job | 1 | plumbing;septic_service;hydro_jetting | service
+Blocked drain clearing; naali jaam; drain unblocking; नाली जाम; desentupidor | 250 | 1500 |
+Blocked toilet clearing; toilet jaam; clogged toilet; टॉयलेट जाम | 300 | 1500 |
+Blocked kitchen sink clearing; sink jaam; clogged sink; सिंक जाम | 200 | 700 |
+Sewer line jetting; drain jetting; hydro jetting; सीवर जेटिंग | 1500 | 7000 |
+Drain camera inspection; sewer camera check; CCTV drain survey | 2000 | 8000 |
+Sewer line repair; broken sewer pipe; सीवर लाइन रिपेयर | 4000 | 30000 |
+Sewer connection for a house; connect to sewer; सीवर कनेक्शन | 4000 | 25000 |
+Septic tank emptying; septic tank pumping; septic tank khali karwana; सेप्टिक टैंक खाली करवाना; vidange fosse | 1500 | 5000 |
+Septic tank building; new septic tank; सेप्टिक टैंक बनवाना | 25000 | 90000 |
+Septic tank repair; soakaway repair; soak pit repair; सोख्ता गड्ढा | 5000 | 25000 |
+Pit latrine emptying; latrine exhauster; vidange latrine; लैट्रिन गड्ढा खाली | 1000 | 4000 | KE,UG,TZ,RW,NG,GH,SN,ML,BF,ET,MW,ZM,IN,BD
+Pit latrine digging and building; latrine construction; शौचालय बनवाना | 12000 | 40000 | KE,UG,TZ,RW,NG,GH,ET,MW,ZM,IN,NP,BD
+Grease trap cleaning; fat trap cleaning; trampa de grasa | 1000 | 5000 |
+Manhole cleaning; manhole cover change; मैनहोल की सफाई | 800 | 4000 |
+Storm drain cleaning; yard drain cleaning; बरसाती नाली की सफाई | 700 | 4000 |
+French drain digging; yard drainage; water standing in yard | 5000 | 40000 |
+Drain smell repair; bathroom smell repair; naali ki badbu; नाली की बदबू | 300 | 1500 |
+Floor drain fitting; drain cover change; naali ki jaali; नाली की जाली | 150 | 600 |
+Portable toilet emptying; mobile toilet service | 500 | 2500 |
+
+## Electrical work | home | service | job | 1 | electrician | service
+Electrician visit; call an electrician; bijli mistri bulana; बिजली मिस्त्री बुलाना; electricista a domicilio | 150 | 500 |
+Switch or socket repair; switchboard repair; power point repair; switch theek karwana; स्विच ठीक करवाना | 100 | 400 |
+New power socket fitting; add a plug point; naya point lagwana; नया पॉइंट लगवाना | 250 | 800 |
+Light fitting; ceiling light installation; light lagwana; लाइट लगवाना; lampe anschließen | 120 | 500 |
+Chandelier fitting; chandelier installation; jhoomar lagwana; झूमर लगवाना | 500 | 2500 |
+Hidden LED strip fitting; cove lighting; profile light fitting; प्रोफाइल लाइट | 700 | 5000 |
+Outdoor and garden light fitting; garden lighting installation | 800 | 6000 |
+Doorbell fitting; door bell repair; ghanti lagwana; डोर बेल लगवाना | 120 | 500 |
+Video doorbell fitting; video door phone installation; वीडियो डोर फोन | 500 | 2500 |
+Fuse repair; fuse box repair; no power in part of house; फ्यूज ठीक करवाना | 150 | 700 |
+Circuit breaker change; MCB change; MCB badalna; एमसीबी बदलना | 250 | 900 |
+Fuse box change; consumer unit replacement; electrical panel upgrade; डीबी बॉक्स बदलना | 2000 | 9000 |
+Short circuit repair; power trips; short circuit theek karwana; शॉर्ट सर्किट | 250 | 1500 |
+House rewiring; full house wiring; ghar ki wiring; घर की वायरिंग | 20000 | 100000 |
+Earthing work; grounding a house; earth pit; अर्थिंग | 1500 | 6000 |
+Lightning rod fitting; lightning protection; tadit chalak; तड़ित चालक | 6000 | 30000 |
+Electric safety check; electrical inspection of home; EICR; diagnostic électrique | 600 | 3500 |
+Electric meter shifting; electricity meter change; bijli ka meter; बिजली का मीटर | 1000 | 5000 |
+New electricity connection help; naya bijli connection; नया बिजली कनेक्शन | 1500 | 8000 |
+Three-phase wiring; three phase connection; थ्री फेज वायरिंग | 3000 | 15000 |
+Festival light fitting; decoration lights on house; jhalar lagwana; झालर लगवाना; christmas light installation | 800 | 6000 |
+Smoke detector fitting; smoke alarm installation; rauchmelder montage | 300 | 1000 |
+Fire alarm fitting; fire alarm installation; फायर अलार्म | 3000 | 20000 |
+Car charger fitting at home; EV charger installation; wallbox installation; ईवी चार्जर लगवाना | 3000 | 20000 |
+Motor starter and panel repair; control panel repair; स्टार्टर रिपेयर | 400 | 3000 |
+Street and compound light repair; pole light repair; खंभे की लाइट | 300 | 2000 |
+Emergency electrician at night; 24 hour electrician; raat mein bijli mistri | 500 | 2500 |
+
+## Solar power, inverters and generators | build | service | job | 1 | solar_installation;electrician;generator_installation_repair | service
+Rooftop solar fitting; solar panel installation; solar lagwana; सोलर लगवाना; instalación solar | 120000 | 300000 |
+Off-grid solar system fitting; solar home system; battery solar setup; ऑफ ग्रिड सोलर | 60000 | 300000 |
+Solar panel repair; solar system not working; सोलर सिस्टम रिपेयर | 800 | 6000 |
+Solar inverter repair; सोलर इनवर्टर रिपेयर | 1500 | 9000 |
+Solar panel removal and refitting; remove solar panels for roof work | 3000 | 15000 |
+Home battery fitting; solar battery installation; batteriespeicher installation | 2000 | 15000 |
+Solar street light fitting; सोलर स्ट्रीट लाइट | 800 | 3000 |
+Inverter repair at home; home UPS repair; inverter theek karwana; इनवर्टर ठीक करवाना | 400 | 3000 | IN,PK,BD,NP,NG,GH,KE,LB,IQ,ZA
+Inverter battery water refill; battery water service; battery mein paani; बैटरी में पानी | 100 | 300 | IN,PK,BD,NP,NG
+Inverter fitting; home UPS installation; inverter lagwana; इनवर्टर लगवाना | 400 | 1500 | IN,PK,BD,NP,NG,GH,ZA,LB
+Generator repair; genset repair; generator theek karwana; जनरेटर रिपेयर; reparación de generador | 800 | 6000 |
+Generator servicing; genset service; generator oil change; जनरेटर सर्विस | 1000 | 6000 |
+Standby generator fitting; whole house generator installation | 5000 | 40000 |
+Small wind turbine fitting; home wind mill; पवन चक्की | 50000 | 250000 |
+Biogas plant building; gobar gas plant; biogas digester; गोबर गैस प्लांट | 25000 | 70000 | IN,NP,BD,KE,UG,TZ,RW,VN,CN,ET
+Solar pump fitting; solar water pump installation; सोलर पंप लगवाना | 150000 | 400000 |
+
+## Carpentry | home | service | job | 1 | carpenter;handyman | service
+Carpenter visit; call a carpenter; badhai bulana; बढ़ई बुलाना; carpintero a domicilio | 200 | 700 |
+Door repair at home; door not closing; darwaza theek karwana; दरवाजा ठीक करवाना | 200 | 1000 |
+Door fitting; hang a new door; darwaza lagwana; दरवाजा लगवाना | 700 | 2500 |
+Drawer repair; drawer channel change; daraaz theek karwana; दराज ठीक करवाना | 150 | 600 |
+Cupboard door and hinge repair; wardrobe hinge change; almari ka kabza; कब्जा बदलना | 150 | 600 |
+Shelf fitting; wall shelf installation; shelf lagwana; शेल्फ लगवाना | 150 | 600 |
+Wardrobe making; built-in wardrobe; almari banwana; अलमारी बनवाना; placard sur mesure | 25000 | 120000 |
+Modular kitchen making; fitted kitchen; modular kitchen banwana; मॉड्यूलर किचन | 100000 | 350000 |
+Kitchen cabinet making; kitchen cupboards; किचन कैबिनेट; móveis planejados | 30000 | 150000 |
+Kitchen cabinet repair; cupboard repair; किचन कैबिनेट रिपेयर | 400 | 3000 |
+Bed making to order; palang banwana; पलंग बनवाना | 12000 | 50000 |
+TV unit making; TV panel; टीवी यूनिट बनवाना | 10000 | 50000 |
+Study table making; desk made to size; स्टडी टेबल बनवाना | 5000 | 20000 |
+Bookshelf making; bookcase built to size; बुकशेल्फ बनवाना | 5000 | 25000 |
+Loft bed or bunk bed building; bunk bed making; hochbett bauen | 15000 | 45000 |
+Wooden staircase making; stair building; लकड़ी की सीढ़ी; escalera de madera | 40000 | 200000 |
+Wooden partition making; room divider; लकड़ी का पार्टीशन | 8000 | 40000 |
+Wooden ceiling or beam work; exposed beams | 15000 | 100000 |
+Prayer room unit making; home temple making; pooja mandir banwana; मंदिर बनवाना | 8000 | 60000 | IN,NP,LK,MU
+Wood deck building; terrace deck; terrassenbau holz | 30000 | 200000 |
+Garden shed building; wooden shed; gartenhaus bauen | 30000 | 150000 |
+Pergola building; gazebo building; पर्गोला | 30000 | 150000 |
+Cat and dog door fitting; pet flap fitting | 400 | 2000 |
+Skirting and moulding fitting; baseboard installation; crown moulding | 1500 | 10000 |
+Shop counter making; shop furniture; dukaan ka counter; दुकान का काउंटर | 10000 | 80000 |
+Wood carving; carved door work; lakdi ki nakkashi; लकड़ी की नक्काशी | 5000 | 40000 |
+Termite damaged wood repair; deemak lagi lakdi; दीमक लगी लकड़ी | 1000 | 10000 |
+Curtain rod fitting; parde ki rod lagwana; पर्दे की रॉड लगवाना | 100 | 350 |
+Picture and mirror hanging; hang pictures; drill holes in wall; bilder aufhängen | 80 | 300 |
+Handyman for small jobs; odd jobs man; chhote mote kaam; marido de aluguel | 300 | 1500 |
+Childproofing a home; baby proofing; safety gate fitting | 1000 | 5000 |
+Grab rail fitting for elderly; bathroom handrail; बाथरूम हैंडल | 200 | 800 |
+Clothes drying rack fitting; ceiling cloth hanger; pulley cloth dryer lagwana; कपड़े सुखाने का हैंगर | 200 | 600 |
+
+## Furniture repair | furniture | service | job | 1 | furniture_repair;furniture_reupholstery;furniture_assembly | service
+Furniture assembly; put together flat-pack furniture; फर्नीचर असेंबली; möbelmontage | 300 | 2000 |
+Furniture taken apart; bed dismantling; bed kholna; furniture disassembly | 200 | 1000 |
+Sofa repair; sofa theek karwana; सोफा रिपेयर; reparación de sofá | 800 | 6000 |
+Sofa cover change; sofa reupholstery; sofa ka kapda badalna; सोफा का कपड़ा बदलना | 5000 | 25000 |
+Sofa foam change; sofa cushion refill; sofa ki gaddi; सोफा का फोम बदलना | 2500 | 12000 |
+Sofa cover stitching; sofa cover silai; सोफा कवर सिलाई | 1000 | 5000 |
+Dining chair recovering; chair seat change; कुर्सी की गद्दी | 250 | 1000 |
+Office chair repair; chair wheel change; gas lift change; ऑफिस चेयर रिपेयर | 200 | 1200 |
+Chair caning; rattan chair repair; bent ki kursi; बेंत की कुर्सी; rejillas de sillas | 500 | 3000 |
+Recliner repair; recliner sofa mechanism repair; रिक्लाइनर रिपेयर | 800 | 5000 |
+Bed repair; broken bed; palang theek karwana; पलंग रिपेयर | 300 | 2000 |
+Table repair; wobbly table; मेज रिपेयर | 200 | 1500 |
+Furniture polishing; wood polishing; furniture polish karwana; फर्नीचर पॉलिश | 1500 | 10000 |
+Antique furniture restoration; old furniture repair; puraane furniture ki marammat | 3000 | 30000 |
+Furniture painting; paint old furniture; relooking meuble | 1500 | 10000 |
+Table glass cutting; glass for table top; मेज का शीशा | 500 | 4000 |
+Steel cupboard repair; iron almirah painting; लोहे की अलमारी रिपेयर | 400 | 3000 | IN,BD,NP,PK
+Wicker basket and cane work repair; basket mending; टोकरी रिपेयर | 100 | 800 |
+Cotton mattress remaking; quilt carding; razai bharwana; रुई धुनाई; रजाई भरवाना | 300 | 1200 | IN,PK,BD,NP,TR,EG,UZ
+Mattress made to size; custom mattress; gadda banwana; गद्दा बनवाना | 3000 | 20000 |
+
+## Doors, windows and glass | home | service | job | 1 | glass_and_mirror_sales_service;windows_installation;garage_door_service;door_sales_service | service
+Broken window glass change; window pane replacement; glazier; khidki ka sheesha; खिड़की का शीशा बदलना; vitrier | 400 | 2500 |
+Double glazing fitting; double glazed windows; doppelverglasung | 15000 | 100000 |
+Window repair; window not closing; khidki theek karwana; खिड़की रिपेयर | 250 | 1500 |
+Sliding window repair; aluminium window repair; एल्यूमीनियम खिड़की रिपेयर | 300 | 1500 |
+Plastic window fitting; uPVC window installation; यूपीवीसी खिड़की | 8000 | 50000 |
+Window sealing; draught proofing; weather stripping; fenster abdichten | 500 | 3000 |
+Mirror fitting; wall mirror cutting; sheesha lagwana; शीशा लगवाना | 300 | 2500 |
+Glass partition fitting; glass wall; कांच का पार्टीशन | 10000 | 80000 |
+Shop front glass fitting; storefront glass; दुकान का शीशा | 8000 | 60000 |
+Glass door fitting; toughened glass door; कांच का दरवाजा | 7000 | 30000 |
+Door closer fitting; floor spring change; डोर क्लोजर | 200 | 1500 |
+Sliding door repair; patio door repair; स्लाइडिंग डोर रिपेयर | 400 | 2500 |
+Window film fitting; frosted film; sun control film for home; शीशे पर फिल्म | 500 | 4000 |
+Mosquito screen fitting; fly screen installation; machhar jaali lagwana; मच्छर जाली लगवाना; mosquitero | 600 | 5000 |
+Roller shutter repair; shop shutter repair; shutter theek karwana; शटर रिपेयर; reparación de persianas | 500 | 3500 |
+Roller shutter fitting; shop shutter installation; शटर लगवाना; rolladen montage | 8000 | 40000 |
+Garage door repair; garage door spring change; garagentor reparatur | 1500 | 8000 |
+Automatic gate repair; electric gate motor repair; conserto de portão eletrônico | 1000 | 8000 |
+Automatic gate motor fitting; electric gate installation; ऑटोमैटिक गेट | 18000 | 80000 |
+Security door fitting; steel door installation; लोहे का दरवाजा लगवाना | 1500 | 6000 |
+Window blinds fitting; blinds installation; ब्लाइंड लगवाना | 200 | 1200 |
+Awning fitting; shop awning; retractable awning; toldo; ऑनिंग | 5000 | 40000 |
+Awning repair; awning cloth change; reparación de toldos | 1000 | 8000 |
+Window shutter repair; wooden shutters repair; volets roulants repair | - | - | FR,ES,IT,PT,GR,DE,BE
+Skylight fitting; roof window installation; dachfenster einbau | 8000 | 50000 |
+Stained glass repair; leaded window repair | 3000 | 30000 |
+Glass engraving and frosting; etched glass; कांच पर डिजाइन | 1000 | 8000 |
+Aquarium making; fish tank made to size; एक्वेरियम बनवाना | 1500 | 15000 |
+Paper screen door repapering; shoji repair; 障子張り替え | - | - | JP
+Sliding paper door change; fusuma repair; 襖張り替え | - | - | JP
+
+## Metalwork and welding | build | service | job | 1 | welder;blacksmith;ironworker | service
+Welding at home; welder visit; welding karwana; वेल्डिंग करवाना; soldador | 300 | 2000 |
+Gate repair; iron gate repair; gate theek karwana; लोहे का गेट रिपेयर | 400 | 3000 |
+Iron gate making; metal gate; lohe ka gate banwana; लोहे का गेट बनवाना; serralheiro | 10000 | 60000 |
+Window grill making; burglar bars; khidki ki grill; खिड़की की ग्रिल; rejas para ventanas | 2500 | 12000 |
+Balcony grill fitting; balcony safety grill; बालकनी ग्रिल | 6000 | 30000 |
+Balcony safety net fitting; pigeon net installation; kabootar jaali; कबूतर जाली | 1200 | 6000 |
+Steel railing fitting; stair railing; steel railing lagwana; स्टील की रेलिंग | 8000 | 60000 |
+Railing repair; loose railing repair; रेलिंग रिपेयर | 400 | 2500 |
+Metal stairs making; spiral staircase; lohe ki seedhi; लोहे की सीढ़ी | 25000 | 120000 |
+Metal shed building; tin shed; steel shed; टीन शेड बनवाना | 20000 | 150000 |
+Carport building; car parking shed; पार्किंग शेड | 25000 | 120000 |
+Metal fence fitting; chain link fence; taar bandi; तारबंदी | 5000 | 50000 |
+Aluminium fabrication; aluminium partition work; एल्यूमीनियम का काम | 5000 | 50000 |
+Stainless steel tank or counter making; steel fabrication; स्टील फैब्रिकेशन | 5000 | 50000 |
+Pot and vessel repair; bartan ki welding; kalai karwana; कलई करवाना; tin plating of pots | 100 | 600 | IN,PK,BD,TR,IR,MA,EG
+Copper and brass polishing; pital ki polish; पीतल की पॉलिश | 300 | 2500 |
+Lathe work; turning a metal part; kharad ka kaam; खराद का काम; tornero | 200 | 1500 |
+Laser cutting of metal; CNC cutting; लेजर कटिंग | 500 | 4000 |
+Powder coating; metal powder paint; पाउडर कोटिंग; pulverbeschichtung | 800 | 8000 |
+Sandblasting; rust removal by blasting; sandstrahlen | 1000 | 10000 |
+Chrome plating; metal plating; क्रोम प्लेटिंग | 500 | 4000 |
+Water tank stand making; tank tower; टंकी का स्टैंड | 5000 | 30000 |
+Signboard frame making; hoarding frame; बोर्ड फ्रेम | 2500 | 20000 |
+Knife and scissors sharpening; chaku tez karwana; चाकू कैंची तेज करवाना; afilador; messer schleifen | 20 | 150 |
+Farm tool making and sharpening; blacksmith work; lohar; लोहार | 100 | 1000 |
+
+## Locks and keys | home | service | job | 1 | key_and_locksmith | service
+Locked out help; open locked door; taala kholne wala; ताला खोलने वाला; schlüsseldienst; cerrajero | 300 | 1500 |
+Lock change; new door lock fitting; taala badalna; ताला बदलना; changement de serrure | 300 | 1500 |
+Lock repair; door lock stuck; taala theek karwana; ताला रिपेयर | 200 | 800 |
+Key copying; duplicate key making; chaabi banwana; चाबी बनवाना; copia de llaves | 40 | 300 |
+Car key making; lost car key; gaadi ki chaabi; गाड़ी की चाबी बनवाना | 800 | 6000 |
+Bike key making; motorcycle lost key; bike ki chaabi; बाइक की चाबी बनवाना | 150 | 800 |
+Smart lock fitting; digital lock installation; डिजिटल लॉक लगवाना | 500 | 2000 |
+Safe opening; locked safe; tijori kholna; तिजोरी खोलना | 1000 | 6000 |
+Cupboard lock change; almirah lock; almari ka taala; अलमारी का ताला | 150 | 600 |
+Car door opening; keys locked in car; gaadi ka lock kholna | 400 | 2000 |
+Lock change for a whole house; rekey locks; same key for all doors | 1000 | 6000 |
+
+## Painting by area | build | service | sq_ft | 500,1000,2000 | painting | service
+Inside wall painting; interior painting; ghar ke andar paint; अंदर की पुताई; pintura interior | 12 | 35 |
+Outside wall painting; exterior painting; bahar ka paint; बाहर की पुताई; fassadenanstrich | 12 | 40 |
+Repainting with same colour; fresh coat of paint; dobara paint karwana; दोबारा पेंट | 9 | 20 |
+Whitewashing; lime wash; chuna karwana; चूना पुताई; encalado | 3 | 9 |
+Distemper painting; distemper karwana; डिस्टेंपर | 7 | 15 | IN,PK,BD,NP
+Ceiling painting; chhat ki putai; छत की पुताई | 9 | 25 |
+Texture painting; texture wall; टेक्सचर पेंट | 30 | 150 |
+Metallic or designer wall painting; accent wall; feature wall painting | 50 | 200 |
+Wall putty work; wall care putty; putty karwana; दीवार पुट्टी | 10 | 25 |
+Damp proof painting; seepage paint; seelan ka paint; सीलन का पेंट | 20 | 60 |
+Epoxy floor painting; epoxy flooring; एपॉक्सी फ्लोरिंग | 35 | 150 |
+Roof heat-reflecting paint; cool roof paint; छत पर हीट प्रूफ पेंट | 12 | 40 |
+Mural painting; wall art painting; deewar par chitrakari; दीवार पर चित्रकारी | 80 | 500 |
+Spray painting of walls; airless spray painting | 12 | 35 |
+Wood floor painting and staining; floor staining | 30 | 120 | US,CA,GB,AU,NZ,DE,SE
+
+## Painting jobs | build | service | job | 1 | painting;wallpaper_installer;refinishing_service | service
+One room painting; paint a bedroom; ek kamre ka paint; एक कमरे का पेंट | 4000 | 12000 |
+Whole flat painting; full house painting; poore ghar ka paint; पूरे घर का पेंट | 20000 | 90000 |
+Door and window painting; darwaze ka paint; दरवाजे का पेंट | 1500 | 8000 |
+Gate and grill painting; iron gate paint; grill ka paint; ग्रिल का पेंट | 1000 | 6000 |
+Wood polish and varnish; door polishing; melamine polish; मेलामाइन पॉलिश | 2000 | 15000 |
+Kitchen cabinet painting; cupboard respraying; kitchen cabinet refinishing | 5000 | 30000 |
+Fence painting; fence staining; बाड़ का पेंट | 1000 | 8000 |
+Wallpaper hanging; wallpaper fitting; wallpaper lagwana; वॉलपेपर लगवाना; tapezieren | 1000 | 6000 |
+Wallpaper removal; strip wallpaper; वॉलपेपर हटाना | 800 | 5000 |
+Wall sticker fitting; wall decal; दीवार स्टिकर | 300 | 2000 |
+Kids room wall painting; cartoon wall painting; nursery mural | 3000 | 20000 |
+House number and name plate painting; sign painting; पेंटर से नाम लिखवाना | 200 | 2000 |
+Parking line painting; line marking; पार्किंग लाइन | 2000 | 15000 |
+
+## Plaster, walls and ceilings | build | service | sq_ft | 100,500,1000 | plasterer;drywall_service;ceiling_service;stucco_service | service
+Wall plastering; cement plaster; plaster karwana; प्लास्टर करवाना; revoque | 25 | 60 |
+Gypsum plastering; POP punning; जिप्सम प्लास्टर; gipsputz | 25 | 60 |
+False ceiling work; suspended ceiling; false ceiling banwana; फॉल्स सीलिंग; forro de gesso | 65 | 160 |
+Gypsum board partition; drywall partition; stud wall; जिप्सम पार्टीशन; tabiquería | 70 | 160 |
+Plastic ceiling panel fitting; PVC ceiling; पीवीसी सीलिंग; forro de pvc | 45 | 120 |
+Wall panel fitting; PVC wall panels; fluted panels; वॉल पैनल | 60 | 250 |
+Wood wall panelling; wainscoting; लकड़ी की पैनलिंग | 150 | 600 |
+Mud plastering; clay plaster; mitti ki lipai; मिट्टी की लिपाई; lehmputz | 8 | 60 |
+Outside wall stucco; external render; crépi façade; außenputz | 35 | 100 |
+Stone cladding on wall; wall stone fitting; दीवार पर पत्थर; revestimiento de piedra | 80 | 300 |
+Outside siding fitting; house siding; vinyl siding; bardage | 120 | 500 | US,CA,AU,NZ,FR,RU,UA,CL
+Old plaster removal; plaster todna; पुराना प्लास्टर हटाना | 8 | 25 |
+
+## Wall and ceiling repairs | build | service | job | 1 | plasterer;drywall_service;handyman;masonry_contractor | service
+Wall crack repair; deewar ki daraar; दीवार की दरार; reparación de grietas | 500 | 5000 |
+Hole in wall repair; drywall patch; deewar ka chhed bharna; दीवार का छेद भरना | 200 | 1200 |
+Ceiling repair; ceiling plaster falling; chhat ka plaster girna; छत का प्लास्टर गिरना | 1000 | 10000 |
+False ceiling repair; ceiling tile change; फॉल्स सीलिंग रिपेयर | 500 | 4000 |
+Damp wall repair; seepage repair; seelan theek karwana; सीलन ठीक करवाना | 1500 | 15000 |
+Plaster moulding and cornice; POP design; पीओपी डिजाइन; stuckarbeiten | 3000 | 20000 |
+Popcorn ceiling removal; textured ceiling removal | - | - | US,CA,AU
+Column and beam repair; exposed iron bars repair; pillar repair; पिलर रिपेयर | 4000 | 40000 |
+
+## Floors and tiles by area | build | service | sq_ft | 100,200,500 | tiling;flooring_contractor;carpet_installation;marble_and_granite_professional | service
+Floor tile laying; tile fitting; tiles lagwana; टाइल लगवाना; colocación de pisos | 18 | 60 |
+Bathroom wall tile fitting; bathroom tiles lagwana; बाथरूम टाइल | 25 | 70 |
+Marble laying; marble flooring; marble lagwana; मार्बल लगवाना | 45 | 130 |
+Granite laying; granite fitting; granite lagwana; ग्रेनाइट लगवाना | 50 | 150 |
+Marble floor polishing; marble ghisai; मार्बल पॉलिश; marmor polieren | 12 | 45 |
+Granite and stone polishing; pathar ki ghisai; पत्थर की घिसाई | 15 | 50 |
+Mosaic and terrazzo floor polishing; terrazzo restoration; मोजेक पॉलिश | 10 | 35 |
+Mosaic floor making; terrazzo flooring; piso granilite | 60 | 250 |
+Wooden floor laying; laminate flooring installation; wooden flooring lagwana; लकड़ी का फर्श; parkett verlegen | 15 | 50 |
+Wood floor sanding and polishing; hardwood floor refinishing; parkett schleifen; ponçage parquet | 30 | 120 |
+Vinyl floor laying; linoleum flooring; PVC flooring; विनाइल फ्लोरिंग | 8 | 30 |
+Carpet laying; wall-to-wall carpet fitting; carpet lagwana; कारपेट लगवाना | 6 | 25 |
+Artificial grass laying; fake grass fitting; artificial ghaas; नकली घास लगवाना | 8 | 25 |
+Paving stone laying; paver block fitting; paver lagwana; पेवर ब्लॉक | 15 | 45 |
+Concrete floor pouring; PCC floor; cement farsh; सीमेंट का फर्श; contrapiso | 40 | 90 |
+Polished concrete floor; concrete polishing; microcement floor | 40 | 200 |
+Stamped concrete; printed concrete; स्टैम्प्ड कंक्रीट | 70 | 180 |
+Old floor removal; tile removal; puraani tile todna; पुरानी टाइल तोड़ना | 10 | 30 |
+Floor levelling; self-levelling floor; screeding; estrich | 25 | 80 |
+
+## Floor and tile repairs | build | service | job | 1 | tiling;flooring_contractor;grout_service | service
+Broken tile repair; loose tile fixing; tooti tile badalna; टूटी टाइल बदलना | 300 | 2000 |
+Tile grouting; bathroom grouting; tile grout cleaning; टाइल ग्राउटिंग | 1200 | 5000 |
+Bathroom silicone sealing; sealant change; silikonfugen erneuern | 300 | 1500 |
+Squeaky wooden floor repair; parquet repair; लकड़ी का फर्श रिपेयर | 800 | 6000 |
+Carpet repair; carpet burn repair; carpet stretching; कारपेट रिपेयर | 500 | 3000 |
+Kitchen countertop fitting; granite platform; kitchen slab; किचन स्लैब; encimera | 5000 | 35000 |
+Countertop polishing and repair; granite chip repair; किचन स्लैब पॉलिश | 800 | 5000 |
+Stair step fitting; marble steps; seedhi par tile; सीढ़ी पर टाइल | 5000 | 40000 |
+Anti-slip treatment for floors; non-slip bathroom floor | 1500 | 8000 |
+Tatami mat change; tatami re-covering; 畳替え | - | - | JP
+Mud floor laying with cow dung; gobar lipai; गोबर से लिपाई | 200 | 1000 | IN,NP,BD
+
+## Roofs | build | service | job | 1 | roofing;ceiling_and_roofing_repair_and_service;gutter_service | service
+Roof leak repair; chhat tapakna; छत टपकना; dachreparatur; gotera en el techo | 1500 | 15000 |
+Roof tile change; broken roof tiles; khaprail badalna; खपरैल बदलना; dachziegel | 1500 | 12000 |
+New roof laying; roof replacement; dachdecker; toiture neuve; nayi chhat | 80000 | 500000 |
+Metal sheet roof fitting; iron sheet roofing; tin ki chhat; टीन की छत; mabati | 15000 | 150000 |
+Shingle roof repair; asphalt shingle change | - | - | US,CA
+Flat roof repair; bitumen felt roof; flachdach reparatur | 4000 | 30000 |
+Thatched roof making; chhappar banwana; छप्पर बनवाना; reetdach; makuti roofing | 8000 | 50000 | IN,KE,TZ,UG,GH,NG,ZA,GB,DE,NL,DK,ID,FJ
+Green roof making; roof garden; dachbegrünung | 20000 | 200000 |
+Rain gutter fitting; gutter installation; barsaati pipe; बरसाती पाइप; canaletas | 2000 | 15000 |
+Rain gutter repair; leaking gutter; dachrinne reparatur | 500 | 5000 |
+Roof inspection; roof check; chhat ki jaanch | 500 | 3000 |
+Plastic roof sheet fitting; polycarbonate roof; पॉलीकार्बोनेट शीट; fibre sheet lagwana | 4000 | 40000 |
+Roof snow guard fitting; snow stopper on roof; schneefanggitter | - | - | DE,AT,CH,US,CA,NO,SE,FI,JP
+Storm damage roof repair; emergency roof cover; tarp a roof | 2000 | 20000 |
+Roof truss work; roof frame making; techado de madera; dachstuhl | 30000 | 250000 |
+Patio roof building; terrace cover; verandah roof; terrassendach | 25000 | 200000 |
+
+## Waterproofing | build | service | sq_ft | 500,1000,200 | waterproofing | service
+Terrace waterproofing; chhat ki waterproofing; छत की वॉटरप्रूफिंग; impermeabilización de techo | 25 | 90 |
+Bathroom waterproofing; bathroom leakage repair; बाथरूम वॉटरप्रूफिंग | 40 | 120 |
+Basement waterproofing; cellar damp proofing; kellerabdichtung; बेसमेंट वॉटरप्रूफिंग | 45 | 150 |
+Water tank waterproofing; tank leak sealing; टंकी की वॉटरप्रूफिंग | 40 | 100 |
+Outside wall waterproofing; exterior wall sealing; बाहरी दीवार वॉटरप्रूफिंग | 20 | 60 |
+Balcony waterproofing; balkonabdichtung; बालकनी वॉटरप्रूफिंग | 35 | 100 |
+Swimming pool waterproofing; pool leak sealing; स्विमिंग पूल वॉटरप्रूफिंग | 50 | 150 |
+Expansion joint filling; building joint sealing | 30 | 120 |
+
+## Insulation and energy saving | build | service | job | 1 | insulation_installation;home_energy_auditor;contractor | service
+Attic insulation; loft insulation; dachbodendämmung; isolation des combles | - | - | US,CA,GB,IE,FR,DE,NL,BE,SE,NO,PL,NZ,AU
+Wall insulation; cavity wall insulation; external wall insulation; wärmedämmung fassade | 20000 | 200000 |
+Roof insulation; heat proofing of roof; chhat ki heat proofing; छत की हीट प्रूफिंग | 15000 | 100000 |
+Floor insulation; crawl space insulation | - | - | US,CA,GB,NZ,AU,FR,NL,SE
+Spray foam insulation; foam insulation; पीयू फोम | 20000 | 150000 |
+Pipe insulation; hot water pipe lagging | 800 | 6000 |
+Sound proofing of a room; acoustic panels fitting; sound proof kamra; साउंड प्रूफ कमरा | 15000 | 150000 |
+Home energy audit; energy check of house; bilan énergétique; energieberatung | 1500 | 10000 |
+Energy certificate for a house; EPC certificate; energieausweis; diagnostic de performance énergétique | - | - | GB,IE,FR,DE,ES,IT,PT,NL,BE,AT,PL,SE,DK,GR
+Air leak test of a house; blower door test | - | - | US,CA,DE,FR,GB,BE,IE,AT
+Radon test and removal; radon mitigation | - | - | US,CA,CZ,SE,NO,FI,IE,GB,CH
+Asbestos removal; asbestos survey; asbestsanierung; désamiantage | - | - | GB,AU,NZ,FR,DE,IT,US,CA,ZA,NL,PL
+Lead paint removal; lead paint test | - | - | US,CA,FR,GB,AU
+
+## Wells, water and tanks | build | service | job | 1 | well_drilling;water_purification_service;irrigation_service | service
+Borewell drilling; borehole drilling; boring karwana; बोरिंग करवाना; perforación de pozo; forage | 60000 | 250000 |
+Hand pump fitting; hand pump repair; chapakal; हैंडपंप लगवाना; handpomp | 3000 | 18000 | IN,BD,NP,PK,KE,UG,TZ,MW,GH,NG,ET
+Borewell pump repair; submersible pump repair; submersible nikalna; सबमर्सिबल रिपेयर | 1500 | 10000 |
+Submersible pump fitting; borewell motor lagwana; सबमर्सिबल पंप लगवाना | 2000 | 8000 |
+Borewell flushing; borewell cleaning; बोरवेल की सफाई | 5000 | 25000 | IN,KE,NG,ZA,AU,LK
+Open well digging; kuan khodna; कुआं खोदना; pozo excavado | 40000 | 200000 | IN,NP,BD,ET,KE,UG,NG,ML,NE,TZ
+Open well cleaning; well desilting; kuan ki safai; कुएं की सफाई | 2500 | 15000 | IN,LK,BD,NP,KE,UG,NG
+Finding underground water; water point survey; paani ki khoj; भूजल सर्वे; rabdomante | 1500 | 12000 |
+Rainwater harvesting setup; rain water tank system; वर्षा जल संचयन; captación de lluvia | 10000 | 80000 |
+Underground water tank building; sump building; hauz banwana; हौज बनवाना; aljibe | 30000 | 200000 |
+Farm pond digging; pond lining; talab khudwana; तालाब खुदवाना | 30000 | 300000 |
+Water quality test; paani ki jaanch; पानी की जांच; análisis de agua | 500 | 3000 |
+Whole house water filter fitting; iron removal plant; पूरे घर का फिल्टर | 5000 | 40000 |
+Well chlorination; disinfect well water; कुएं में क्लोरीन | 300 | 1500 |
+
+## Swimming pools and saunas | home | service | job | 1 | pool_cleaning;pool_and_hot_tub_service | service
+Pool cleaning; swimming pool ki safai; स्विमिंग पूल की सफाई; limpieza de piscina | 1500 | 6000 |
+Pool building; swimming pool banwana; स्विमिंग पूल बनवाना; construcción de piscina | 600000 | 2500000 |
+Pool pump and filter repair; pool pump repair; पूल पंप रिपेयर | 2000 | 15000 |
+Pool tile repair; pool renovation; rénovation piscine | 10000 | 80000 |
+Pool opening for summer; pool start-up; mise en service piscine | - | - | US,CA,FR,DE,ES,IT
+Pool closing for winter; pool winterizing; hivernage piscine | - | - | US,CA,FR,DE,ES,IT
+Pool fence fitting; pool safety net; pool cover fitting | 10000 | 80000 |
+Hot tub repair; whirlpool bath repair; spa bath service | 1500 | 15000 |
+Sauna building; home sauna installation; saunabau; saunan rakentaminen | 150000 | 600000 |
+Garden pond cleaning; fish pond cleaning; teichreinigung | 1000 | 8000 |
+Fountain repair; fountain cleaning; favvara repair; फव्वारा रिपेयर | 800 | 8000 |
+
+## Lifts and access | build | service | job | 1 | elevator_service;mobility_equipment_service | service
+Lift repair; elevator repair; lift theek karwana; लिफ्ट रिपेयर; aufzug reparatur | 2000 | 15000 |
+Home lift fitting; home elevator installation; ghar mein lift; घर में लिफ्ट | 700000 | 2000000 |
+Building lift fitting; passenger lift installation; लिफ्ट लगवाना | 900000 | 2500000 |
+Stair lift fitting; chair lift for stairs; treppenlift; monte-escalier | 200000 | 500000 |
+Goods lift repair; dumbwaiter repair; माल लिफ्ट रिपेयर | 2000 | 15000 |
+Lift safety inspection; lift certificate; लिफ्ट की जांच | 2000 | 10000 |
+Wheelchair ramp building; ramp banwana; व्हीलचेयर रैंप | 4000 | 40000 |
+
+## Building work by area | build | service | sq_ft | 1000,500,1500 | building_contractor;builder;contractor | service
+House building with materials; full house construction; ghar banwana; घर बनवाना; construcción de casa | 1700 | 3000 |
+House building, labour only; labour contract; ghar banane ki mazdoori; घर बनाने की मजदूरी | 250 | 500 |
+Adding a floor to a house; first floor construction; doosri manzil banwana; दूसरी मंजिल बनवाना | 1400 | 2500 |
+Home extension; room addition; ek kamra badhana; एक कमरा बढ़ाना; ampliación de casa | 1500 | 2800 |
+Roof slab casting; lintel; lenter dalwana; लेंटर डलवाना; losa de concreto | 130 | 280 |
+Shop or warehouse building; godown construction; गोदाम बनवाना | 1000 | 2200 |
+Prefabricated house; prefab home; container house; प्रीफैब घर; fertighaus | 1000 | 2500 |
+Wooden house building; log house; holzhaus; деревянный дом | - | - | RU,FI,SE,NO,EE,LV,LT,US,CA,DE,AT,PL
+Mud or bamboo house building; adobe house; mitti ka ghar; मिट्टी का घर; casa de adobe | 700 | 1800 |
+
+## Building jobs | build | service | job | 1 | building_contractor;masonry_contractor;masonry_concrete;excavation_service | service
+Boundary wall building; compound wall; chaar deewari banwana; चारदीवारी बनवाना | 30000 | 250000 |
+Brick wall building; bricklaying; eent ki deewar; ईंट की दीवार; albañil | 6000 | 45000 |
+Brickwork repointing; mortar repair; wall pointing; rejointoiement | 4000 | 30000 |
+Foundation repair; house sinking; neev ki marammat; नींव की मरम्मत | 30000 | 300000 |
+Foundation digging; neev khudwana; नींव खुदवाना | 5000 | 50000 |
+Digging with a machine; excavator work; khudai machine; खुदाई मशीन | 1500 | 15000 |
+Land levelling and filling; plot filling; mitti bharai; मिट्टी भराई; relleno de terreno | 6000 | 50000 |
+Site clearing; plot cleaning; jungle clearing of plot; प्लॉट की सफाई; limpieza de terreno | 2500 | 18000 |
+Building demolition; house demolition; makan todna; मकान तोड़ना; abrissarbeiten | 20000 | 150000 |
+Wall removal; knock down a wall; deewar todna; दीवार तोड़ना; mauer entfernen | 1500 | 15000 |
+Core cutting; concrete drilling; core drilling; कोर कटिंग | 400 | 3000 |
+Concrete breaking; breaker work; कंक्रीट तोड़ना | 1000 | 10000 |
+Driveway making; driveway paving; einfahrt pflastern | 15000 | 150000 |
+Driveway repair; pothole repair; driveway sealing | 3000 | 30000 |
+Asphalt laying; tar road; private road making; डामर रोड | 30000 | 250000 |
+Retaining wall building; garden wall; pusta banwana; पुश्ता बनवाना | 20000 | 200000 |
+Stone wall building; dry stone wall; pathar ki deewar; पत्थर की दीवार | 10000 | 100000 |
+Concrete stairs making; cement ki seedhi; सीमेंट की सीढ़ी | 15000 | 80000 |
+Outdoor kitchen or barbecue building; grill station; parrilla de ladrillo; churrasqueira | 15000 | 120000 |
+Bread or pizza oven building; clay oven; mitti ka tandoor; मिट्टी का तंदूर; horno de barro | 3000 | 25000 |
+Earthquake strengthening; retrofit a building; भूकंप सुरक्षा; refuerzo sísmico; 耐震補強 | 50000 | 500000 |
+House lifting; raise a house; makan uthana; मकान उठाना | 200000 | 800000 | IN,US,BD,AU,NZ
+Scaffolding setup; paad bandhna; पाड़ बांधना; gerüstbau; andamios | 3000 | 25000 |
+Marble and stone carving; pathar ki nakkashi; पत्थर की नक्काशी | 8000 | 60000 |
+Tombstone making; gravestone; headstone fitting; grabstein | 6000 | 40000 |
+Crane work for a day; crane hire with driver; क्रेन किराए पर | 6000 | 25000 |
+
+## Day workers | build | service | day | 1,5,10 | contractor;building_contractor;handyman | service
+Mason for a day; rajmistri; bricklayer day; राजमिस्त्री; albañil por día; pedreiro | 700 | 1300 |
+Helper or labourer for a day; mazdoor; dihadi mazdoor; दिहाड़ी मजदूर; jornalero | 450 | 800 |
+Painter for a day; painter dihadi; पेंटर दिहाड़ी | 600 | 1100 |
+Carpenter for a day; badhai dihadi; बढ़ई दिहाड़ी | 700 | 1300 |
+Plumber for a day; plumber dihadi; प्लंबर दिहाड़ी | 700 | 1300 |
+Electrician for a day; electrician dihadi; इलेक्ट्रीशियन दिहाड़ी | 700 | 1300 |
+Tile fitter for a day; tile mistri; टाइल मिस्त्री | 800 | 1500 |
+Welder for a day; welder dihadi; वेल्डर दिहाड़ी | 700 | 1400 |
+Bar bender for a day; saria mistri; सरिया मिस्त्री | 650 | 1200 | IN,PK,BD,NP,AE,SA
+Loading and unloading helper for a day; hamal; palledar; पल्लेदार | 500 | 1000 |
+
+## Home renovation | build | service | job | 1 | altering_and_remodeling_contractor;bathroom_remodeling;kitchen_remodeling;contractor | service
+Bathroom renovation; bathroom remodel; naya bathroom; बाथरूम रिनोवेशन; reforma de baño | 60000 | 250000 |
+Kitchen renovation; kitchen remodel; rasoi renovation; रसोई रिनोवेशन; reforma de cocina | 80000 | 400000 |
+Full flat renovation; home remodelling; ghar renovation; घर रिनोवेशन; wohnungssanierung | 300000 | 1500000 |
+Basement finishing; basement conversion; kellerausbau | - | - | US,CA,GB,DE
+Loft conversion; attic conversion; dachausbau; aménagement de combles | - | - | GB,IE,FR,DE,NL,US,CA
+Garage conversion; turn garage into room | - | - | GB,IE,US,AU,CA,NZ
+Balcony covering; close a balcony; balcony glass enclosure; बालकनी कवर करवाना; остекление балкона | 20000 | 120000 |
+Facade renovation; building facade repair; ravalement de façade | 50000 | 500000 |
+Bathroom adapted for wheelchair; walk-in shower conversion; barrierefreies bad | 40000 | 250000 |
+Shop renovation; shop fitting; dukaan ka interior; दुकान का इंटीरियर; ladenbau | 60000 | 600000 |
+Restoring a flat to its original state; before leaving rented flat; 原状回復; 원상복구 | - | - | JP,KR,SG,HK
+Fireproofing and fire extinguisher setup; fire safety work; फायर सेफ्टी | 3000 | 25000 |
+Fire extinguisher refilling; fire cylinder refill; अग्निशामक रिफिल; recarga de extintor | 250 | 1200 |
+
+## Architects, engineers and surveyors | build | service | job | 1 | architect;structural_engineer;land_surveying;civil_engineer | expert
+House plan drawing; ghar ka naksha; घर का नक्शा; plano de casa; bauplan | 5000 | 50000 |
+3D view of a house; elevation design; house front design; घर का एलिवेशन | 3000 | 20000 |
+Building permit drawings; naksha pass karwana; नक्शा पास करवाना; permiso de construcción; bauantrag | 10000 | 80000 |
+Structure design; RCC drawing; column and beam design; स्ट्रक्चर ड्रॉइंग | 8000 | 60000 |
+Structural safety check of a building; building stability certificate; बिल्डिंग की मजबूती जांच | 8000 | 60000 |
+Land survey; plot measurement; zameen ki naap; जमीन की नाप; topógrafo; vermessung | 2500 | 20000 |
+Boundary marking; plot corner marking; seemankan; सीमांकन; deslinde | 2000 | 15000 |
+Soil test for building; mitti ki jaanch for makaan; geotechnical survey; estudio de suelo | 5000 | 25000 |
+Topographic survey; contour survey; drone land survey | 5000 | 40000 |
+Building cost estimate; quantity surveyor; kharcha ka estimate; निर्माण खर्च एस्टीमेट | 2000 | 15000 |
+Building site supervision; site engineer visits; साइट सुपरविजन; bauleitung | 5000 | 50000 |
+Home inspection before buying; house survey before purchase; pre-purchase inspection; घर खरीदने से पहले जांच | 2500 | 12000 |
+Property valuation; home appraisal; sampatti mulyankan; संपत्ति मूल्यांकन; tasación | 2500 | 15000 |
+Damp and leak survey with thermal camera; thermography survey; थर्मल कैमरा जांच | 3000 | 15000 |
+Vastu advice; vastu consultant; वास्तु सलाह | 1500 | 15000 | IN,NP
+Feng shui advice; feng shui master; 风水 | - | - | CN,HK,SG,MY,TW
+
+## Interior design and home styling | home | service | job | 1 | interior_design;home_staging;lighting_fixtures_and_equipment | expert
+Full home interior design; ghar ka interior; घर का इंटीरियर; innenarchitekt | 50000 | 400000 |
+One room design; bedroom design advice; कमरे का डिजाइन | 5000 | 30000 |
+Kitchen design plan; 3D kitchen drawing; किचन डिजाइन | 3000 | 15000 |
+Colour advice for home; wall colour consultant; रंग की सलाह | 1000 | 5000 |
+Home staging for sale; prepare house for sale | 10000 | 80000 |
+Lighting design; lighting plan for home; लाइटिंग डिजाइन | 5000 | 40000 |
+Office interior design; ऑफिस इंटीरियर डिजाइन | 50000 | 400000 |
+Shop and showroom design; cafe interior design; शोरूम डिजाइन | 40000 | 300000 |
+Shop window dressing; window display; schaufenster dekoration | 2000 | 20000 |
+Garden design; landscape design plan; बगीचे का डिजाइन | 5000 | 50000 |
+
+## Garden work | home | service | job | 1 | gardener;landscaping;lawn_service | service
+Gardener visit; mali bulana; माली बुलाना; jardinero a domicilio | 250 | 800 |
+Lawn mowing; grass cutting; ghaas kaatna; घास काटना; corte de pasto; rasen mähen | 250 | 1200 |
+Hedge trimming; hedge cutting; baad ki kataai; हेज कटिंग; hecke schneiden; taille de haie | 300 | 1500 |
+Weeding; weed removal; ghaas-phoos nikalna; खरपतवार निकालना; unkraut jäten | 300 | 1500 |
+Garden clean-up; yard clean-up; bagiche ki safai; बगीचे की सफाई | 500 | 3000 |
+Leaf clearing; leaf raking; fall clean-up; laub entfernen | 300 | 1500 |
+Flower bed planting; planting plants; paudhe lagwana; पौधे लगवाना | 500 | 5000 |
+New lawn laying; turf laying; ghaas lagwana; लॉन लगवाना; rollrasen verlegen; césped | 3000 | 30000 |
+Lawn repair and seeding; overseeding; lawn aeration | 1000 | 8000 |
+Garden making from scratch; landscaping work; bagicha banwana; बगीचा बनवाना | 15000 | 120000 |
+Balcony garden setup; terrace garden setup; बालकनी गार्डन | 2000 | 20000 |
+Vertical garden making; green wall; वर्टिकल गार्डन; jardin vertical | 5000 | 40000 |
+Kitchen garden setup; vegetable garden; raised beds; किचन गार्डन; huerta en casa | 2000 | 20000 |
+Plant repotting; gamla badalna; गमला बदलना | 100 | 800 |
+Lawn sprinkler fitting; garden irrigation system; स्प्रिंकलर लगवाना; riego automático | 5000 | 50000 |
+Sprinkler repair; drip line repair; स्प्रिंकलर रिपेयर | 500 | 4000 |
+Sprinkler winter blowout; irrigation winterizing | - | - | US,CA
+Compost and soil spreading; mulching; khaad dalwana; खाद डलवाना | 500 | 4000 |
+Garden pesticide spraying; plant disease spraying; पौधों पर दवा छिड़काव | 400 | 2000 |
+Wooden garden fence building; privacy fence; fence repair; zaun bauen; बाड़ लगवाना | 8000 | 80000 |
+Bush clearing; brush cutting; jhaadi kaatna; झाड़ी काटना; desmalezado; débroussaillage | 1000 | 10000 |
+Garden path making; stepping stone path; gartenweg | 5000 | 50000 |
+Mist cooling system fitting; misting system; मिस्टिंग सिस्टम | 5000 | 40000 |
+Holiday plant watering; water my plants; plant sitter; paudhon ko paani | 100 | 400 |
+
+## Trees | home | service | job | 1 | tree_service;logging_service | service
+Tree felling; cut down a tree; ped katwana; पेड़ कटवाना; tala de árbol; baumfällung | 1500 | 15000 |
+Tree pruning; tree trimming; ped ki chhatai; पेड़ की छंटाई; poda de árboles; élagage | 700 | 6000 |
+Palm tree cleaning; palm trimming; date palm cleaning; تقليم النخيل | 300 | 2000 | AE,SA,EG,OM,QA,KW,BH,US,ES,AU,IN
+Coconut picking; coconut tree climber; nariyal todna; नारियल तोड़ना; panjat kelapa | 50 | 200 | IN,LK,ID,PH,TH,MY,VN
+Stump removal; stump grinding; ped ki jad nikalna; पेड़ की जड़ निकालना; baumstumpf entfernen | 1000 | 10000 |
+Fallen tree removal; storm tree clearing; gira hua ped; गिरा हुआ पेड़ | 1500 | 12000 |
+Tree planting; ped lagwana; पेड़ लगवाना | 200 | 2000 |
+Fruit tree pruning; orchard pruning; फलदार पेड़ की छंटाई; obstbaumschnitt | 300 | 3000 |
+Tree disease treatment; tree doctor; baumpflege; पेड़ का इलाज | 800 | 6000 |
+Firewood cutting and splitting; log splitting; lakdi chirwana; लकड़ी चिरवाना | 400 | 3000 |
+Bamboo removal; bans katwana; बांस कटवाना | 1000 | 8000 |
+Christmas tree delivery and removal; tree pick-up after christmas | - | - | US,CA,GB,DE,FR,NL,DK
+
+## Snow and ice | home | service | job | 1 | snow_removal_service | service
+Snow shovelling; clear snow from path; schnee schippen; déneigement | - | - | US,CA,RU,NO,SE,FI,DE,AT,CH,JP,PL,IN
+Driveway snow ploughing; snow plowing; snow plow | - | - | US,CA,NO,SE,FI,EE,LV
+Roof snow removal; снег с крыши; takloma; 雪下ろし | - | - | US,CA,RU,NO,SE,FI,JP
+Ice dam removal; icicle removal | - | - | US,CA,RU,SE,FI,NO
+Salt and grit spreading; de-icing; streudienst | - | - | US,CA,GB,IE,DE,AT,CH,SE,FI
+
+## Snow clearing plans | home | monthly | month | 1 | snow_removal_service | service
+Winter snow clearing plan; snow contract; winterdienst; contrat de déneigement | - | - | US,CA,DE,AT,CH,NO,SE,FI
+
+## Garden and pool plans | home | monthly | month | 1 | gardener;lawn_service;pool_cleaning | service
+Gardener monthly plan; mali mahine par; माली महीने पर; monthly gardening service | 800 | 4000 |
+Lawn care plan; lawn treatment plan; lawn mowing monthly | 1000 | 5000 |
+Pool care plan; monthly pool maintenance; mantenimiento de piscina | 4000 | 15000 |
+Rented office plants; indoor plant rental; plant care for offices; ऑफिस प्लांट रेंटल | 1000 | 8000 |
+
+## Pest control | home | service | job | 1 | pest_control_service | service
+Cockroach treatment; cockroach control; cockroach maarna; कॉकरोच की दवा; fumigación de cucarachas; dedetização | 600 | 1800 |
+Termite treatment; deemak ka ilaaj; दीमक का इलाज; control de termitas; cupim | 2000 | 12000 |
+Termite check; termite inspection; दीमक की जांच | 200 | 1000 |
+Pre-construction termite treatment; anti-termite before building; निर्माण से पहले दीमक उपचार | 3000 | 15000 |
+Bed bug treatment; khatmal ki dawa; खटमल का इलाज; chinches; punaises de lit; bettwanzen | 1200 | 5000 |
+Ant control; cheenti ki dawa; चींटी का इलाज; hormigas | 500 | 1800 |
+Rat and mouse catching; chuha pakadna; चूहा पकड़ना; rattenbekämpfung; desratización | 700 | 3000 |
+Mosquito fogging; machhar ki dawa; मच्छर फॉगिंग; fumigación de mosquitos | 800 | 3500 |
+Fly control; makhi ki dawa; मक्खी नियंत्रण | 600 | 2500 |
+Flea and tick treatment for home; pissu ka ilaaj; पिस्सू का इलाज; pulgas | 800 | 3000 |
+Spider treatment; makdi ka jaala; मकड़ी का इलाज; spinnen | 500 | 2000 |
+Wood borer treatment; ghun ka ilaaj; घुन का इलाज; holzwurm; carcoma | 1000 | 6000 |
+Wasp nest removal; wespennest entfernen; barr ka chhatta; बर्रे का छत्ता; nid de guêpes | 700 | 3000 |
+Bee hive removal; honey bee relocation; madhumakkhi ka chhatta; मधुमक्खी का छत्ता | 800 | 3500 |
+Lizard control; chhipkali bhagana; छिपकली भगाना | 500 | 1500 | IN,BD,PK,TH,MY,ID,PH,LK
+Pantry moth and carpet beetle treatment; kleidermotten; clothes moth treatment | 700 | 3000 |
+Silverfish treatment; silberfische; सिल्वरफिश | 500 | 1800 |
+Scorpion control; bichhu ka ilaaj; बिच्छू नियंत्रण; alacranes | 800 | 3000 | MX,US,IN,SA,AE,MA,EG,BR
+Snake catching; saanp pakadna; सांप पकड़ना; snake removal | 500 | 2500 | IN,AU,ZA,TH,LK,NP,KE,MY,US,ID
+Pigeon proofing; bird spikes fitting; bird control; पक्षी स्पाइक; taubenabwehr | 1000 | 8000 |
+Monkey proofing and chasing; bandar bhagana; बंदर भगाना | 1500 | 8000 | IN,LK,MY,NP
+Bat removal; chamgadar bhagana; चमगादड़ भगाना | 1500 | 8000 |
+Raccoon, squirrel and skunk removal; wildlife removal | - | - | US,CA
+Possum removal; possum in roof | - | - | AU,NZ
+Mole and gopher control; maulwurf vertreiben; voles in garden | - | - | US,CA,GB,DE,FR,AT
+Marten removal; marderabwehr; fouine in attic | - | - | DE,AT,CH,FR
+Grain store pest treatment; anaaj ke keede; अनाज के कीड़े; warehouse fumigation | 1500 | 15000 |
+Restaurant pest control; hotel pest control; होटल पेस्ट कंट्रोल | 1500 | 7000 |
+Whole house fumigation; tent fumigation; house gas treatment | 5000 | 40000 |
+
+## Pest control plans | home | monthly | month | 1 | pest_control_service | service
+Home pest control yearly plan; pest control AMC; पेस्ट कंट्रोल सालाना प्लान | 200 | 700 |
+Shop and restaurant pest control plan; monthly pest control contract | 800 | 5000 |
+Mosquito control plan; monthly mosquito spraying | 800 | 4000 |
+
+## Moving house and goods | courier | service | job | 1 | mover;packing_service | service
+House moving in the same city; packers and movers; ghar shifting; घर शिफ्टिंग; mudanza; umzug | 5000 | 20000 |
+House moving to another city; long distance movers; doosre sheher shifting; दूसरे शहर शिफ्टिंग | 15000 | 60000 |
+Moving to another country; international movers; déménagement international; विदेश शिफ्टिंग | 100000 | 600000 |
+Office moving; office shifting; ऑफिस शिफ्टिंग; büroumzug | 12000 | 100000 |
+Shop moving; dukaan shifting; दुकान शिफ्टिंग | 8000 | 50000 |
+Man and van; small move; chhota shifting; tempo with helper; flete chico | 1200 | 6000 |
+Packing help; pack my things; saman packing; सामान पैकिंग | 1500 | 8000 |
+Unpacking help; unpack boxes after move | 1000 | 5000 |
+Heavy furniture moving inside house; move furniture; bhaari saman uthana; भारी सामान उठाना | 500 | 3000 |
+Piano moving; piano transport; klaviertransport; पियानो शिफ्टिंग | 3000 | 15000 |
+Safe moving; heavy safe transport; tijori shifting; तिजोरी शिफ्टिंग | 2000 | 10000 |
+Machine moving; factory machine shifting; machinery movers; मशीन शिफ्टिंग | 5000 | 40000 |
+Student moving; hostel shifting; dorm move; हॉस्टल शिफ्टिंग | 800 | 4000 |
+Fridge or washing machine moving; single item moving; ek saman shifting | 500 | 2500 |
+Bike transport to another city; motorcycle shipping; bike parcel; बाइक ट्रांसपोर्ट | 3000 | 9000 |
+Car transport to another city; car shipping; gaadi transport; कार ट्रांसपोर्ट; autotransport | 7000 | 30000 |
+Fragile goods and art moving; painting transport; kunsttransport | 3000 | 30000 |
+Office paper and file moving; archive moving; files shifting | 2000 | 15000 |
+Furniture lift hire for moving; ladder lift; 사다리차; möbellift; monte-meubles | - | - | KR,DE,FR,BE,NL,CH
+
+## Courier and delivery | courier | service | job | 1 | courier_and_delivery_service;shipping_or_delivery_service | service
+Parcel in the same city; same day delivery; sheher mein parcel; शहर में पार्सल; mensajería | 50 | 250 |
+Parcel to another city; courier to another city; doosre sheher parcel; दूसरे शहर पार्सल | 80 | 500 |
+Parcel to another country; international courier; videsh parcel; विदेश पार्सल; envío internacional | 1500 | 6000 |
+Document courier; send papers; kaagaz bhejna; कागज भेजना | 40 | 250 |
+Express overnight courier; next day delivery; urgent courier; अर्जेंट कूरियर | 150 | 900 |
+Shop goods delivery; cash on delivery service; online shop shipping; कैश ऑन डिलीवरी | 45 | 150 |
+Grocery pick-up and delivery; shopping done for me; saman mangwana; सामान मंगवाना; mandados | 40 | 200 |
+Key, charger or forgotten thing delivery; pick up something for me; errand rider; boda delivery | 50 | 250 |
+Furniture delivery; bed delivery; large item delivery; फर्नीचर डिलीवरी | 500 | 3000 |
+Cake and food delivery for a party; party food pick-up | 80 | 400 |
+Flower delivery service; send flowers; phool bhejna; फूल भेजना | 100 | 400 |
+Luggage sent home; send suitcase; excess baggage courier; student luggage shipping | 1000 | 8000 |
+Airport luggage delivery; hands-free luggage; takuhai; 宅配便 | - | - | JP,KR,TW,SG
+Cold parcel delivery; frozen food courier; chilled delivery | 200 | 1500 |
+Leaflet delivery; pamphlet distribution; parcha baantna; पर्चा बांटना; flyer verteilen | 800 | 5000 |
+Gift packing; gift wrapping; gift pack karwana; गिफ्ट पैकिंग | 30 | 300 |
+Parcel packing in wooden crate; crate making; लकड़ी की पैकिंग | 800 | 8000 |
+Custom clearance; customs broker; कस्टम क्लीयरेंस; despachante aduanero | 3000 | 15000 |
+
+## Trucks and freight | courier | service | trip | 1 | motor_freight_trucking;truck_rental_service;freight_and_cargo_service | service
+Small tempo hire with driver; chhota hathi; mini truck booking; छोटा हाथी; छोटा टेंपो | 500 | 2500 | IN,PK,BD,NP
+Pickup truck with driver; pickup hire; पिकअप गाड़ी; camioneta de flete | 900 | 4000 |
+Three-wheeler goods hire; loading auto; tuk tuk cargo; लोडिंग ऑटो | 250 | 1000 | IN,PK,BD,LK,KE,TZ,UG,EG,NG
+Large truck with driver; full truck load; truck booking; ट्रक बुकिंग; camión de carga | 8000 | 60000 |
+Shared truck load; part load transport; LTL; पार्ट लोड | 1000 | 10000 |
+Tipper truck load; dumper hire; मिट्टी का डंपर; camión volquete | 1500 | 8000 |
+Refrigerated truck hire; reefer truck; रीफर ट्रक | 5000 | 50000 |
+Container shipping by sea; full container freight; कंटेनर शिपिंग | 100000 | 500000 |
+Animal cart or handcart load; thela; bullock cart load; ठेला; carreta | 100 | 600 | IN,PK,BD,NP,EG,ET,SN
+Motorcycle goods taxi; bike parcel in city; boda boda cargo; moto flete | 50 | 250 |
+
+## Storage by month | rent | monthly | month | 1 | self_storage_facility;storage_facility;warehouse | rent
+Household goods storage; furniture storage; ghar ka saman rakhna; घर का सामान रखना; guardamuebles | 2000 | 8000 |
+Small storage room; self storage unit; mini storage; guarda-volumes; स्टोरेज रूम | 1200 | 6000 |
+Warehouse space; godown rent; godown kiraya; गोदाम किराया; bodega en renta | 10000 | 80000 |
+Cold storage space; cold store rent; कोल्ड स्टोरेज; cámara fría | 1500 | 12000 |
+Document storage; file storage for offices; दस्तावेज स्टोरेज; aktenlagerung | 500 | 5000 |
+Vehicle storage; car storage; garage rent for car; गाड़ी पार्किंग किराया | 1000 | 6000 |
+Boat storage; winter boat storage; boat parking; wintereinlagerung boot | - | - | US,CA,DE,SE,NO,FI,NL,GB,AU,NZ,FR
+Tyre storage; winter tyre storage; reifeneinlagerung | - | - | DE,AT,CH,PL,CZ,SE,NO,FI,CA,JP,EE,LV,LT
+Bike or scooter parking by month; stand par gaadi; साइकिल स्टैंड पास | 150 | 700 |
+Post box or mailbox rent; virtual mailbox; पोस्ट बॉक्स | 100 | 1000 |
+Online shop storage and packing; order fulfilment; फुलफिलमेंट सेवा | 3000 | 30000 |
+Luggage locker by month; locker rent | 300 | 1500 |
+
+## Waste and scrap | home | service | job | 1 | junk_removal_and_hauling;recycling_center;dumpster_rental | service
+Junk pick-up; rubbish removal; kabaad hatana; कबाड़ हटाना; entrümpelung; retirada de entulho | 700 | 6000 |
+Building rubble removal; debris removal; malba uthwana; मलबा उठवाना; retiro de escombros | 1500 | 8000 |
+Skip hire; dumpster rental; container for rubble; contenedor de escombros; bauschutt container | 2000 | 9000 |
+Garden waste pick-up; green waste removal; bagiche ka kachra; grünschnitt abholung | 300 | 2000 |
+Old furniture pick-up; sofa disposal; purana furniture hatana; sperrmüll; 粗大ごみ | 400 | 2500 |
+Old mattress disposal; mattress pick-up; purana gadda; पुराना गद्दा | 200 | 1000 |
+Electronic waste pick-up; e-waste recycling; purane computer ka kabaad; ई-कचरा | 100 | 1000 |
+House clearance; estate clearance; empty a house; haushaltsauflösung; débarras maison | 5000 | 40000 |
+Dead animal removal; mara hua jaanwar uthwana; मरा हुआ जानवर | 300 | 2000 |
+Medical waste pick-up; clinic waste disposal; बायोमेडिकल कचरा | 500 | 4000 |
+Paint and chemical waste disposal; hazardous waste pick-up; sonderabfall | 1000 | 10000 |
+Used cooking oil pick-up; old oil collection; पुराना तेल | - | - |
+Secure paper shredding; document destruction; aktenvernichtung; कागज नष्ट करवाना | 300 | 2500 |
+Hard disk destruction; data destruction with certificate | 200 | 2000 |
+
+## Waste plans | utility | monthly | month | 1 | garbage_collection_service;b2b_cleaning_and_waste_management | energy
+Rubbish collection plan; garbage collection; kachra gaadi; कचरा उठाना; recolección de basura | 50 | 300 |
+Shop and restaurant waste plan; commercial waste collection; होटल का कचरा | 500 | 5000 |
+Compost collection plan; food waste pick-up; geela kachra; गीला कचरा | 100 | 600 |
+Portable toilet by month; site toilet hire; mobile toilet; मोबाइल टॉयलेट | 3000 | 9000 |
+
+## Security systems | home | service | job | 1 | security_systems;home_security;security_service | service
+CCTV fitting; security camera installation; CCTV lagwana; सीसीटीवी लगवाना; instalación de cámaras | 1500 | 12000 |
+Wifi camera fitting; indoor camera setup; baby camera setup; वाईफाई कैमरा | 300 | 1200 |
+Burglar alarm fitting; house alarm installation; chor alarm; चोर अलार्म; alarmanlage | 3000 | 25000 |
+Alarm repair; alarm keeps ringing; alarm battery change | 400 | 2500 |
+Fingerprint attendance machine fitting; biometric machine setup; बायोमेट्रिक मशीन | 700 | 3000 |
+Door access system fitting; card door lock for office; access control; एक्सेस कंट्रोल | 5000 | 40000 |
+Intercom fitting; apartment intercom; इंटरकॉम लगवाना; interfone instalação | 1500 | 12000 |
+Electric fence fitting; cerca elétrica; fencing current wali; इलेक्ट्रिक फेंसिंग; cerco eléctrico | 8000 | 80000 | ZA,BR,IN,KE,AR,PE,MX,NG,UY,PY
+Barbed or razor wire fitting; kaante wali taar; कांटेदार तार; concertina | 3000 | 30000 |
+Boom barrier and gate system fitting; parking barrier; बूम बैरियर | 25000 | 90000 |
+GPS tracker fitting in vehicle; gaadi mein GPS; जीपीएस लगवाना; rastreador | 300 | 1500 |
+Hidden camera and bug check; sweep for hidden cameras; छुपा कैमरा जांच | 5000 | 40000 |
+Bodyguard for a day; personal security; बॉडीगार्ड; escolta | 2500 | 10000 |
+Event security guards; bouncers for a party; इवेंट सिक्योरिटी गार्ड | 1200 | 3000 |
+Background check of a tenant or worker; tenant verification; police verification; पुलिस वेरिफिकेशन | 200 | 1500 |
+Private detective; jasoos; जासूस; investigador privado; detektei | 10000 | 80000 |
+
+## Security plans | home | monthly | month | 1 | security_service;home_security | service
+Security guard, one shift; chowkidar; watchman; चौकीदार; सिक्योरिटी गार्ड; vigilante | 12000 | 22000 |
+Night watch patrol for a street; night chowkidar; रात का चौकीदार; velador | 100 | 500 |
+Alarm monitoring; alarm central station; monitoramento de alarme; alarm response | 500 | 3000 |
+CCTV online monitoring; camera cloud storage plan; सीसीटीवी मॉनिटरिंग | 300 | 2500 |
+CCTV yearly maintenance; camera AMC; सीसीटीवी एएमसी | 200 | 1500 |
+
+## Machine care contracts | appliance | monthly | month | 1 | appliance_repair_service;hvac_service;elevator_service | service
+AC yearly maintenance contract; AC AMC; एसी एएमसी; aircon servicing contract | 150 | 500 |
+Water purifier yearly maintenance; RO AMC; आरओ एएमसी | 200 | 500 | IN,BD,PK,LK,NP,MY,KR
+Lift yearly maintenance; elevator AMC; लिफ्ट एएमसी | 2000 | 7000 |
+Generator yearly maintenance; genset AMC; जनरेटर एएमसी | 800 | 5000 |
+Computer maintenance for offices; computer AMC; managed IT support; कंप्यूटर एएमसी | 1500 | 12000 |
+Photocopier rental with service; copier lease; फोटोकॉपी मशीन किराया | 1500 | 6000 |
+Boiler care plan; boiler service plan; monthly boiler care | - | - | GB,IE,FR,NL,BE
+Fire safety yearly maintenance; fire system AMC; फायर एएमसी | 500 | 4000 |
+
+## Laundry by weight | fashion | service | kg | 5,10,3 | laundry_service;laundromat | service
+Wash and fold laundry; kapde dhulwana; कपड़े धुलवाना; lavandería por kilo; laundry kiloan | 50 | 120 |
+Wash and iron laundry; dhobi; धोबी; dhulai aur press; धुलाई और प्रेस; cuci setrika | 80 | 180 |
+Express laundry; same day laundry; urgent dhulai; अर्जेंट धुलाई | 120 | 250 |
+Hotel and guest house linen wash; bulk linen laundry; होटल की चादर धुलाई | 30 | 80 |
+Baby clothes wash; gentle laundry; bachhon ke kapde; बच्चों के कपड़े धुलाई | 90 | 200 |
+
+## Laundry and dry cleaning by piece | fashion | service | piece | 1,5,10 | dry_cleaning;laundry_service | service
+Shirt ironing; press karwana; istri; इस्त्री करवाना; planchado | 8 | 25 |
+Shirt wash and iron; shirt laundry; शर्ट धुलाई | 30 | 90 |
+Suit dry clean; coat pant dry clean; सूट ड्राई क्लीन; anzug reinigung | 250 | 600 |
+Coat and jacket dry clean; blazer dry clean; कोट ड्राई क्लीन | 200 | 500 |
+Winter coat cleaning; down jacket wash; जैकेट ड्राई क्लीन | 250 | 700 |
+Saree dry clean; sari polish; साड़ी ड्राई क्लीन; saree charak | 150 | 500 | IN,BD,NP,LK,PK
+Lehenga or bridal wear cleaning; lehenga dry clean; लहंगा ड्राई क्लीन | 700 | 2500 | IN,PK,BD,NP
+Wedding dress cleaning; bridal gown cleaning; brautkleid reinigung; tintorería vestido de novia | 1500 | 6000 |
+Sherwani dry clean; achkan dry clean; शेरवानी ड्राई क्लीन | 400 | 1200 | IN,PK,BD,NP
+Kimono cleaning; maruarai; 着物クリーニング | - | - | JP
+Kurta pajama dry clean; कुर्ता पजामा ड्राई क्लीन | 100 | 300 | IN,PK,BD,NP
+Abaya or thobe cleaning; dishdasha wash and press; غسيل عباية | 100 | 400 | SA,AE,KW,QA,OM,BH,YE,JO
+Dress dry clean; gown dry clean; ड्रेस ड्राई क्लीन | 200 | 700 |
+Woollen sweater cleaning; sweater dry clean; स्वेटर ड्राई क्लीन | 100 | 300 |
+Shawl cleaning; pashmina wash; शॉल ड्राई क्लीन | 150 | 600 |
+Blanket washing; kambal dhulai; कंबल धुलाई; lavado de cobijas | 200 | 600 |
+Quilt or duvet washing; razai dhulai; रजाई धुलाई; lavagem de edredom | 300 | 800 |
+Bed sheet wash and iron; chadar dhulai; चादर धुलाई | 40 | 120 |
+Curtain dry clean, one panel; parda dry clean; पर्दा ड्राई क्लीन | 120 | 400 |
+Sports shoe washing; sneaker cleaning; joota dhulai; जूता धुलाई; cuci sepatu | 200 | 700 |
+Leather jacket cleaning; leather care; चमड़े की जैकेट की सफाई | 500 | 1800 |
+Handbag cleaning; purse cleaning; बैग की सफाई | 400 | 2000 |
+Soft toy washing; teddy bear cleaning; टेडी बियर धुलाई | 100 | 500 |
+Uniform wash and iron; school dress dhulai; यूनिफॉर्म धुलाई | 30 | 100 |
+Turban starch and tying; pagdi maandna; पगड़ी बंधवाना; dastar | 100 | 800 | IN,PK
+Hat cleaning and shaping; cowboy hat reshaping; hutreinigung | 200 | 1200 |
+
+## Clothes made to measure | fashion | service | piece | 1,2,5 | tailor;sewing_and_alterations | service
+Blouse stitching; blouse silai; ब्लाउज सिलाई; saree blouse stitching | 300 | 1500 | IN,BD,NP,LK
+Salwar suit stitching; suit silwana; सलवार सूट सिलाई; shalwar kameez stitching | 450 | 1500 | IN,PK,BD,NP
+Lehenga stitching; lehenga silai; लहंगा सिलाई | 2000 | 8000 | IN,PK,BD,NP
+Kurta stitching; kurta silwana; कुर्ता सिलाई | 400 | 1000 | IN,PK,BD,NP
+Shirt made to measure; shirt stitching; shirt silwana; शर्ट सिलाई; camisa a medida | 350 | 900 |
+Trousers made to measure; pant silwana; पैंट सिलाई; pantalón a medida | 450 | 1000 |
+Suit made to measure; tailored suit; coat pant silwana; कोट पैंट सिलाई; maßanzug; traje a medida | 4000 | 15000 |
+Sherwani stitching; sherwani silwana; शेरवानी सिलाई | 4000 | 15000 | IN,PK,BD
+Waistcoat stitching; nehru jacket stitching; sadri silwana; सदरी सिलाई | 1000 | 3500 |
+Dress made to order; frock stitching; dress silwana; ड्रेस सिलाई; vestido a medida | 700 | 4000 |
+Wedding dress made to order; bridal gown stitching; दुल्हन की ड्रेस सिलाई; robe de mariée sur mesure | 10000 | 80000 |
+School uniform stitching; school dress silai; स्कूल यूनिफॉर्म सिलाई | 300 | 900 |
+Work uniform stitching; staff uniform; स्टाफ यूनिफॉर्म | 400 | 1200 |
+Burqa and abaya stitching; abaya silwana; बुर्का सिलाई; عباية تفصيل | 500 | 2500 | SA,AE,KW,QA,OM,BH,IN,PK,BD,EG
+Thobe or dishdasha stitching; kandura tailoring; تفصيل ثوب; jubba silwana | - | - | SA,AE,KW,QA,OM,BH,YE
+African dress made to order; ankara dress sewing; kaftan sewing; couture pagne; kitenge dress | - | - | NG,GH,SN,CI,CM,KE,TZ,UG,BJ,TG,CD
+Traditional long dress fitting; ao dai may; cheongsam tailoring; áo dài; 旗袍 | - | - | VN,CN,HK,TW,SG,MY
+Batik shirt or kebaya sewing; jahit kebaya; jahit baju kurung | - | - | ID,MY,SG,BN
+Hanbok made to order; 한복 맞춤 | - | - | KR
+Petticoat and fall-pico work; saree fall pico; साड़ी फॉल पिको | 50 | 250 | IN,BD,NP
+Children's dress stitching; bachhon ke kapde silwana; बच्चों की ड्रेस सिलाई | 300 | 1200 |
+Costume stitching; dance dress making; school play costume; कॉस्ट्यूम सिलाई | 500 | 3000 |
+Curtain stitching; parde silwana; पर्दे सिलवाना; cortinas a medida | 150 | 500 |
+Cushion and pillow cover stitching; cushion cover silai; कुशन कवर सिलाई | 40 | 200 |
+Machine embroidery; kadhai karwana; कढ़ाई करवाना; bordado | 150 | 1500 |
+Hand embroidery; zari work; aari work; जरी का काम; हाथ की कढ़ाई | 800 | 7000 |
+Hand knitting of a sweater; sweater bunwana; स्वेटर बुनवाना | 500 | 2500 |
+Cloth dyeing; kapda rangwana; कपड़ा रंगवाना; tintura de ropa | 100 | 500 |
+Leather jacket made to order; leather jacket banwana; चमड़े की जैकेट बनवाना | 3500 | 12000 |
+
+## Changing and mending clothes | fashion | service | piece | 1,2,5 | sewing_and_alterations;tailor | service
+Trouser shortening; hem trousers; pant ki lambai kam karwana; पैंट छोटी करवाना; hose kürzen | 40 | 150 |
+Clothes made tighter or looser; alteration; fitting karwana; फिटिंग करवाना; arreglos de ropa | 60 | 300 |
+Zip change; zipper replacement; chain badalna; चेन बदलना; cambiar cierre; reißverschluss | 50 | 250 |
+Button fixing; button lagwana; बटन लगवाना | 10 | 50 |
+Torn clothes mending; darning; rafu karwana; रफू करवाना; invisible mending | 50 | 500 |
+Jeans repair; patch jeans; jeans theek karwana; जींस रिपेयर | 60 | 300 |
+Dress alteration; gown fitting; ड्रेस फिटिंग | 150 | 800 |
+Wedding dress alteration; bridal alterations; brautkleid ändern | 800 | 6000 |
+Suit alteration; blazer fitting; कोट फिटिंग | 250 | 1200 |
+Lining change; coat lining repair; अस्तर बदलना | 200 | 1200 |
+Sleeve shortening; aasteen chhoti karwana; आस्तीन छोटी करवाना | 60 | 300 |
+Elastic change; elastic badalna; इलास्टिक बदलना | 30 | 120 |
+Leather jacket repair; चमड़े की जैकेट रिपेयर; lederjacke reparatur | 300 | 2500 |
+Name label stitching; school name tags; नाम का टैग | 10 | 50 |
+
+## Shoes and bags repair | fashion | service | job | 1 | shoe_repair;shoe_shining_service | service
+Shoe sole change; resoling; joote ka sole badalna; जूते का सोल बदलना; cambio de suelas; schuhe besohlen | 200 | 1200 |
+Shoe heel repair; heel tip change; heel badalna; हील बदलना; tacones | 50 | 300 |
+Shoe stitching; joote ki silai; जूते की सिलाई; mochi; मोची | 30 | 200 |
+Shoe polishing; joota polish; जूता पॉलिश; bolero; lustrabotas | 20 | 100 |
+Shoe stretching; tight shoe loosening; joote dheele karwana | 80 | 300 |
+Sandal strap repair; chappal theek karwana; चप्पल ठीक करवाना | 20 | 120 |
+Sports shoe gluing; sneaker repair; sole pasting; जूता चिपकवाना | 80 | 500 |
+Boot zip change; boot repair; बूट की चेन | 150 | 600 |
+Shoe colour change; shoe dyeing; joote ka rang; जूते का रंग | 200 | 1000 |
+Shoes made to measure; custom shoes; joote banwana; जूते बनवाना; zapatos a medida | 2000 | 12000 |
+Bag repair; school bag zip repair; bag ki chain; बैग रिपेयर | 50 | 400 |
+Suitcase repair; trolley wheel change; suitcase lock repair; सूटकेस रिपेयर; kofferreparatur | 200 | 1200 |
+Leather belt shortening and repair; belt mein chhed; बेल्ट रिपेयर | 20 | 200 |
+Leather bag restoration; purse colour repair; पर्स रिपेयर | 500 | 4000 |
+Umbrella repair; chhata theek karwana; छाता रिपेयर; reparación de paraguas | 20 | 150 |
+Raincoat and tent repair; tarpaulin repair; तिरपाल रिपेयर | 100 | 800 |
+Glasses frame repair; chashma theek karwana; चश्मा रिपेयर | 50 | 500 |
+
+## Watch and clock repair | fashion | service | job | 1 | watch_repair_service;clock_repair_service | service
+Watch battery change; ghadi ka cell badalna; घड़ी का सेल बदलना; cambio de pila de reloj | 60 | 300 |
+Watch repair; ghadi theek karwana; घड़ी रिपेयर; uhrmacher; relojero | 250 | 2000 |
+Automatic watch servicing; watch overhaul; mechanical watch service; ऑटोमैटिक घड़ी सर्विस | 1000 | 8000 |
+Watch glass change; watch crystal replacement; घड़ी का शीशा बदलना | 150 | 1500 |
+Watch strap change; watch band shortening; घड़ी का पट्टा बदलना | 50 | 500 |
+Watch polishing; scratch removal from watch; घड़ी पॉलिश | 300 | 2500 |
+Wall clock repair; deewar ghadi repair; दीवार घड़ी रिपेयर | 80 | 400 |
+Grandfather clock repair; antique clock repair; standuhr reparatur | 1500 | 12000 |
+
+## Jewellery repair and making | jewellery | service | job | 1 | jewelry_repair_service;jewelry_store | service
+Ring resizing; anguthi chhoti badi karwana; अंगूठी का साइज; ring ändern; ajuste de anillo | 300 | 1500 |
+Gold chain repair; chain soldering; sone ki chain jodna; सोने की चेन रिपेयर | 200 | 1200 |
+Jewellery cleaning; jewellery polishing; gehne saaf karwana; गहनों की पॉलिश | 100 | 800 |
+Stone setting; stone lagwana; nag jadwana; नग जड़वाना; engaste | 200 | 2000 |
+Pearl restringing; moti pirona; मोती पिरोना; perlen neu auffädeln | 200 | 1200 |
+Gold plating; sone ka paani chadhana; सोने का पानी; baño de oro; rhodium plating | 250 | 2500 |
+Silver polishing; chandi ki safai; चांदी की सफाई; silber polieren | 100 | 800 |
+Earring repair; bali theek karwana; बाली रिपेयर; clasp repair | 100 | 700 |
+Ring engraving; name on ring; अंगूठी पर नाम; ringgravur | 200 | 1000 |
+Gold purity test; sone ki jaanch; सोने की जांच; karat test | 50 | 300 |
+Gold hallmarking; hallmark lagwana; हॉलमार्क | 50 | 250 | IN,GB,IE
+Jewellery valuation; gehno ki keemat; गहनों का मूल्यांकन; tasación de joyas | 300 | 2500 |
+Old gold made into new jewellery; gold remaking; purane sone se naya; पुराने सोने से नया | 1500 | 15000 |
+Jewellery made to order; custom ring making; gehne banwana; गहने बनवाना | 1500 | 12000 |
+Gemstone testing certificate; diamond certificate; ratna jaanch; रत्न जांच | 500 | 3000 |
+
+## Help at home by month | home | monthly | month | 1 | home_cleaning;personal_assistant;employment_agency | service
+Part-time maid; jhadu pocha wali; kaam wali bai; काम वाली बाई; झाड़ू पोछा | 1500 | 5000 |
+Full-time maid; live-in housekeeper; 24 ghante ki maid; empleada doméstica; घरेलू सहायिका | 12000 | 25000 |
+Dishwashing help; bartan dhone wali; बर्तन धोने वाली | 800 | 2500 | IN,PK,BD,NP
+Cook for home, part-time; khana banane wali; खाना बनाने वाली; cocinera por mes | 3000 | 9000 |
+Full-time cook; live-in cook; rasoiya; रसोइया | 12000 | 28000 |
+Personal driver, full-time; driver mahine par; ड्राइवर महीने पर; chofer | 13000 | 25000 |
+House helper for village home; house help; gharelu sahayak; घरेलू सहायक | 8000 | 16000 |
+Couple for house and garden; caretaker couple; caseiros; कपल केयरटेकर | 20000 | 40000 |
+Caretaker for an empty house; house watching; ghar ki dekhbhaal; घर की देखभाल | 3000 | 12000 |
+Ironing by month; istri wala mahina; इस्त्री वाला | 500 | 2000 |
+
+## Child and elderly care by month | home | monthly | month | 1 | nanny_service;home_health_care;day_care_preschool;elder_care_planning | service
+Nanny, full-time; aaya; babysitter by month; आया; niñera; nounou | 12000 | 28000 |
+Newborn baby nurse; japa maid; confinement nanny; जापा मेड; 月嫂; 산후도우미 | 18000 | 45000 |
+Day care for children; creche; bachhon ka creche; क्रेच; guardería; kita | 3500 | 15000 |
+After-school care; school ke baad daycare; estancia infantil | 2500 | 9000 |
+Elderly care attendant, day shift; buzurgon ki dekhbhaal; बुजुर्गों की देखभाल; cuidador de ancianos; badante | 13000 | 25000 |
+Elderly care attendant, day and night; live-in carer; 24 ghante attendant; 24 घंटे अटेंडेंट | 20000 | 40000 |
+Home nurse, 12 hour shift; ghar par nurse; घर पर नर्स; krankenpflege zuhause | 25000 | 55000 |
+Day centre for elderly; senior day care; tagespflege | 6000 | 20000 |
+Old age home; retirement home; vriddhashram; वृद्धाश्रम; asilo de ancianos | 10000 | 50000 |
+Meals for elderly at home; meals on wheels; essen auf rädern | 3000 | 8000 |
+Emergency button plan for elderly; hausnotruf; téléassistance; medical alert plan | 300 | 1500 |
+
+## Help at home by the hour | home | service | hour | 2,3,4 | nanny_service;home_cleaning;personal_assistant;home_health_care | service
+Babysitting; babysitter; bachha sambhalna; बच्चा संभालना; niñera por horas | 150 | 400 |
+Hourly house cleaning; cleaner by the hour; putzhilfe; ghante ke hisaab se maid | 100 | 300 |
+Elderly companion; sit with my parents; buzurg ke saath samay; बुजुर्गों का साथी | 150 | 400 |
+Personal assistant by the hour; run errands; queue standing for me; kaam karwane wala | 150 | 500 |
+Kitchen helper for a party; bartan dhone wala party; party helper | 150 | 400 |
+Waiter for a home party; server for party; वेटर | 150 | 400 |
+Sign language interpreter; sanket bhasha; सांकेतिक भाषा दुभाषिया | 500 | 2000 |
+
+## Cooks and food made for you | food | service | job | 1 | personal_chef;caterer;food_delivery_service | service
+Cook for one day; party cook at home; ek din ka cook; एक दिन का रसोइया; chef a domicilio | 800 | 5000 |
+Halwai for a function; sweet maker for wedding; हलवाई | 5000 | 30000 | IN,PK,BD,NP
+Barbecue cook at your place; asador a domicilio; churrasqueiro; braai master | 2000 | 12000 |
+Private chef dinner at home; chef for dinner; घर पर शेफ | 4000 | 20000 |
+Cake baked to order at home baker; homemade cake order; घर का बना केक | 600 | 3000 |
+Pickle and papad made to order; ghar ka achaar banwana; अचार बनवाना | 300 | 1500 | IN,PK,BD,NP
+
+## Milling and food making for you | food | service | kg | 5,10,20 | flour_mill;rice_mill;mill | service
+Flour grinding; wheat grinding; aata pisai; आटा चक्की; molienda; posho mill | 3 | 12 |
+Spice grinding; masala pisai; मसाला पिसाई | 30 | 100 |
+Oil pressing from my seeds; tel nikalwana; कोल्हू; तेल निकलवाना | 10 | 35 | IN,PK,BD,NP,TR,NG,ET,MM
+Rice milling; dhaan kutai; धान कुटाई; giling padi | 2 | 6 |
+Nixtamal corn grinding; molino de nixtamal; molino de maíz | - | - | MX,GT,HN,SV,NI
+Fruit pressing for juice; apple pressing; mosten; pressage de pommes | - | - | DE,AT,CH,FR,GB,SE,PL
+Olive pressing; frantoio; عصر الزيتون; almazara | - | - | IT,ES,GR,TR,TN,MA,PS,JO,SY,LB,PT
+Coffee roasting for me; coffee pulping and roasting; tostado de café | 50 | 250 |
+
+## Meal plans | food | monthly | month | 1 | caterer;food_delivery_service | dining
+Tiffin service, two meals a day; dabba service; टिफिन सर्विस; vianda mensual; rantangan | 2500 | 6500 |
+Tiffin service, one meal a day; lunch dabba; एक समय का टिफिन; marmita mensal | 1500 | 3800 |
+Office lunch plan; lunch delivery for staff; ऑफिस लंच | 1800 | 5000 |
+Diet meal plan; weight loss meals; healthy meal box; डाइट टिफिन | 5000 | 14000 |
+Mess membership for students; hostel mess; मेस; student canteen plan | 2200 | 5000 | IN,PK,BD,NP
+
+## Hair | beauty | service | job | 1 | hair_salon;hair_stylist;beauty_salon | service
+Women's haircut; ladies hair cut; baal katwana; महिला हेयर कट; corte de mujer | 200 | 1200 |
+Children's haircut; bachhon ka haircut; बच्चों का हेयर कट | 80 | 400 |
+Baby first haircut; mundan; head shaving; मुंडन; aqiqah haircut | 100 | 1000 |
+Hair wash and blow dry; blowout; hair styling; ब्लो ड्राई; brushing coiffure | 250 | 1000 |
+Hair colouring; hair colour full; baal rangwana; बाल रंगवाना; tinte de pelo | 800 | 5000 |
+Hair highlights; balayage; streaks; mechas; हाइलाइट्स | 1500 | 8000 |
+Root touch-up; grey hair cover; सफेद बाल कलर | 400 | 1500 |
+Hair henna application; mehndi for hair; baalon mein mehndi; बालों में मेहंदी | 200 | 800 |
+Hair spa treatment; hair spa; deep conditioning; हेयर स्पा | 500 | 2000 |
+Hair straightening; hair smoothening; rebonding; हेयर स्ट्रेटनिंग; alisado | 2500 | 9000 |
+Keratin treatment; keratin; केराटिन; escova progressiva | 2500 | 9000 |
+Hair perm; curling hair; permanente; baal ghunghrale karwana | 2000 | 7000 |
+Hair braiding; cornrows; box braids; tresses africaines; trenzas | 400 | 3500 |
+Hair weave fitting; sew-in weave; wig installation | - | - | NG,GH,ZA,KE,US,GB,FR,CI,CM,JM,TZ,UG
+Dreadlocks making; loc retwist; dreadlocks | 1500 | 8000 |
+Hair extension fitting; hair extension lagwana; हेयर एक्सटेंशन | 4000 | 25000 |
+Hair patch fitting; hair system for men; wig fitting; हेयर पैच | 5000 | 20000 |
+Hair patch servicing; hair patch cleaning; हेयर पैच सर्विस | 400 | 1000 |
+Bridal hair styling; juda; wedding hairdo; जूड़ा; brautfrisur | 1500 | 8000 |
+Head lice treatment; joo ka ilaaj; जूं का इलाज; piojos | 200 | 1500 |
+
+## Barber and men's care | beauty | service | job | 1 | barber;mens_grooming_salon | service
+Men's haircut; gents hair cut; baal katwana gents; पुरुषों का हेयर कट; herrenschnitt | 80 | 400 |
+Shave at a barber; daadhi banwana; दाढ़ी बनवाना; hot towel shave; afeitado | 40 | 200 |
+Beard trimming and shaping; beard set karwana; दाढ़ी सेट; barba | 60 | 300 |
+Haircut and shave; baal aur daadhi; बाल और दाढ़ी; corte y barba | 120 | 500 |
+Beard colouring; moustache colour; दाढ़ी कलर | 100 | 400 |
+Head massage; champi; चंपी; sir ki maalish; indian head massage | 80 | 400 |
+Men's facial; gents facial; पुरुषों का फेशियल | 400 | 1800 |
+Groom make-up and styling; dulha make-up; दूल्हा मेकअप | 2000 | 12000 |
+Barber at home; haircut at home; ghar par nai; घर पर नाई; barbero a domicilio | 150 | 600 |
+
+## Face, skin and hair removal | beauty | service | job | 1 | beauty_salon;esthetician;waxing;threading_service | service
+Facial; facial karwana; फेशियल; limpieza facial; gesichtsbehandlung | 500 | 2500 |
+Clean-up facial; face clean-up; क्लीनअप | 300 | 900 |
+Bleach and tan removal; face bleach; detan; डीटैन | 250 | 900 |
+Eyebrow threading; threading; bhauh banwana; आइब्रो थ्रेडिंग; diseño de cejas | 30 | 150 |
+Eyebrow tinting and lamination; brow lamination; henna brows | 500 | 2500 |
+Full arms and legs waxing; waxing; वैक्सिंग; depilación con cera | 400 | 1500 |
+Full body waxing; फुल बॉडी वैक्सिंग | 1200 | 4000 |
+Sugaring hair removal; ağda; halawa; حلاوة | 500 | 2500 | EG,TR,LB,SY,JO,MA,DE,GB,US,RU,UA
+Laser hair removal, one session; laser se baal hatana; लेजर हेयर रिमूवल; depilación láser | 1500 | 8000 |
+Eyelash extensions; lash lift; pestañas; आईलैश एक्सटेंशन; wimpernverlängerung | 1000 | 5000 |
+Ear and nose piercing; kaan chhidwana; कान छिदवाना; naak chhidwana; piercing | 150 | 1200 |
+Skin peel; chemical peel; केमिकल पील | 1500 | 5000 |
+Microblading; permanent eyebrow make-up; माइक्रोब्लेडिंग | 6000 | 25000 |
+Spray tan; tanning; solarium | - | - | US,CA,GB,IE,AU,NZ,DE,SE,NO
+Tattoo making; tattoo banwana; टैटू बनवाना; tatuaje | 1000 | 8000 |
+Tattoo removal, one session; tattoo hatwana; टैटू हटवाना | 1500 | 7000 |
+Body scrub and polishing; body polish; बॉडी पॉलिश; ubtan | 1500 | 5000 |
+Teeth whitening at a salon or clinic; daant safed karwana; दांत सफेद करवाना | 3000 | 12000 |
+
+## Nails, hands and feet | beauty | service | job | 1 | nail_salon;foot_care;beauty_salon | service
+Manicure; मैनीक्योर; manicura; maniküre | 250 | 900 |
+Pedicure; पेडीक्योर; pedicura; foot spa | 350 | 1200 |
+Gel nail polish; gel polish; semipermanente; जेल नेल पॉलिश | 500 | 1800 |
+Nail extensions; acrylic nails; uñas acrílicas; alongamento de unhas; नेल एक्सटेंशन | 1000 | 4000 |
+Nail art; नेल आर्ट; nageldesign | 300 | 2500 |
+Corn and hard skin removal; medical pedicure; gokhru; कॉर्न हटाना; podólogo | 300 | 1800 |
+
+## Make-up, henna and dressing | beauty | service | job | 1 | makeup_artist;mehndi_henna;henna_artist | service
+Bridal make-up; dulhan make-up; दुल्हन मेकअप; maquillaje de novia; brautmakeup | 8000 | 40000 |
+Party make-up; मेकअप आर्टिस्ट; maquillaje para fiesta | 1500 | 6000 |
+Bridal henna; dulhan mehndi; दुल्हन मेहंदी; نقش حناء | 2500 | 15000 | IN,PK,BD,NP,AE,SA,OM,MA,SD,TR,GB,MY
+Henna for guests, both hands; mehndi lagwana; मेहंदी लगवाना | 100 | 600 |
+Saree draping; saree pehnana; साड़ी पहनाना | 500 | 2500 | IN,BD,LK,NP
+Kimono dressing help; kitsuke; 着付け | - | - | JP
+Head tie tying; gele tying; gele artist | - | - | NG,GH,BJ,GB,US
+Make-up lesson; self make-up class; मेकअप क्लास | 1500 | 8000 |
+Style advice; personal shopper; wardrobe consultant; asesoría de imagen | 2000 | 15000 |
+
+## Massage and spa | beauty | service | job | 1 | massage_therapy;spa;public_bath_house | service
+Body massage at a spa; full body massage; maalish; मालिश; masaje | 1200 | 3500 |
+Massage at home; ghar par maalish; घर पर मालिश; masaje a domicilio | 900 | 2500 |
+Foot massage; foot reflexology; pair ki maalish; पैर की मालिश; 足浴; pijat kaki | 500 | 1500 |
+Ayurvedic oil massage; abhyanga; आयुर्वेदिक मालिश; shirodhara | 1200 | 4000 |
+Thai massage; nuad thai; थाई मसाज; นวดแผนไทย | 1500 | 4000 |
+Hot stone massage; masaje con piedras calientes | 2000 | 5000 |
+Sports massage; sportmassage; स्पोर्ट्स मसाज | 1200 | 3500 |
+Baby massage at home; bachhe ki maalish; बच्चे की मालिश | 200 | 600 |
+Mother massage after birth; jaccha maalish; जच्चा मालिश; postnatal massage; urut selepas bersalin | 500 | 1500 |
+Traditional massage; pijat; urut; tradisyonal na hilot; hilot | - | - | ID,MY,PH,SG
+Steam bath; steam room; भाप स्नान; temazcal; baño de vapor | 300 | 1200 |
+Hammam bath with scrub; turkish bath; hamam; حمام مغربي; kese | 1500 | 5000 |
+Sauna visit; sauna; banya; баня; 찜질방; saunagang | 400 | 2000 |
+Hot spring bath visit; onsen; 温泉; thermal bath; therme | - | - | JP,IS,HU,DE,AT,CZ,NZ,TW,CN,TR,CH
+Spa day for two; couple spa; कपल स्पा; day spa | 3000 | 10000 |
+
+## Beauty and wellness plans | beauty | monthly | month | 1 | beauty_salon;spa;nutrition_service;weight_loss_center | service
+Salon monthly package; beauty parlour package; पार्लर पैकेज | 800 | 4000 |
+Barber monthly plan; haircut plan for men | 200 | 800 |
+Diet plan with a dietitian; diet chart; डाइट प्लान; nutricionista | 1500 | 6000 |
+Weight loss programme; vajan ghatana; वजन घटाना; programa para bajar de peso | 3000 | 12000 |
+
+## Car service and check | car | service | job | 1 | automotive_repair;automotive_service;oil_change_station;car_inspection | service
+Car full servicing; gaadi ki servicing; गाड़ी की सर्विसिंग; mantenimiento del auto; inspektion auto; revisão do carro | 3000 | 12000 |
+Car oil and filter change; oil change; engine oil badalna; इंजन ऑयल बदलना; cambio de aceite; ölwechsel | 1800 | 5000 |
+Car general check-up; vehicle health check; gaadi ki jaanch; गाड़ी की जांच | 300 | 1500 |
+Used car inspection before buying; purani gaadi jaanch; पुरानी गाड़ी की जांच; gebrauchtwagencheck | 700 | 3000 |
+Yearly roadworthy test; vehicle fitness test; MOT test; गाड़ी फिटनेस; contrôle technique; 車検 | 600 | 3000 |
+Pollution certificate; smog check; emission test; PUC; प्रदूषण जांच | 80 | 200 |
+Car fault code scan; car computer check; engine light check; गाड़ी स्कैनिंग | 300 | 1500 |
+Car coolant change; radiator flush; कूलेंट बदलना | 500 | 1800 |
+Car brake fluid change; brake oil badalna; ब्रेक ऑयल बदलना | 400 | 1200 |
+Car gearbox oil change; gear oil change; गियर ऑयल बदलना | 900 | 7000 |
+Mechanic at home; mobile car mechanic; ghar par mechanic; घर पर मैकेनिक; mecánico a domicilio | 400 | 2500 |
+Winter check for car; car winterizing; wintercheck auto | - | - | DE,AT,CH,US,CA,SE,NO,FI,PL,CZ,NL
+Car AC gas refill; car AC service; car aircon regas; गाड़ी का एसी गैस; recarga de aire de auto | 1500 | 4000 |
+
+## Car repair | car | service | job | 1 | automotive_repair;brake_service_and_repair;transmission_repair;engine_repair_service | parts
+Car brake repair; brake pad change; gaadi ke brake; गाड़ी के ब्रेक; cambio de frenos; bremsen wechseln | 1200 | 8000 |
+Car clutch change; clutch plate badalna; क्लच प्लेट बदलना; cambio de clutch; embrague | 5000 | 18000 |
+Car engine repair; engine ka kaam; इंजन रिपेयर; motorreparatur | 5000 | 50000 |
+Car engine overhaul; engine rebuild; half engine; इंजन ओवरहॉल | 25000 | 90000 |
+Car gearbox repair; transmission repair; gear box ka kaam; गियरबॉक्स रिपेयर | 8000 | 60000 |
+Car suspension repair; shock absorber change; शॉकर बदलना; stoßdämpfer wechseln | 3000 | 20000 |
+Car steering repair; power steering repair; स्टीयरिंग रिपेयर | 2000 | 18000 |
+Car timing belt change; timing belt; टाइमिंग बेल्ट; zahnriemen wechseln; correa de distribución | 3500 | 14000 |
+Car exhaust repair; silencer repair; muffler repair; साइलेंसर रिपेयर; auspuff reparatur | 700 | 7000 |
+Car radiator repair; car overheating; गाड़ी गरम होना; रेडिएटर रिपेयर | 800 | 7000 |
+Car fuel pump and injector repair; injector cleaning; इंजेक्टर सफाई | 1200 | 12000 |
+Car AC repair; car AC cooling problem; गाड़ी का एसी रिपेयर; reparación de aire de auto | 1000 | 10000 |
+Car power window repair; car window not closing; पावर विंडो रिपेयर | 600 | 4000 |
+Car door lock repair; car central lock repair; गाड़ी का लॉक रिपेयर | 500 | 3500 |
+Car noise finding; strange noise from car; gaadi se awaaz; गाड़ी से आवाज | 300 | 2000 |
+CNG kit fitting; gas kit for car; LPG conversion; सीएनजी किट लगवाना; gas natural vehicular | 30000 | 65000 |
+CNG cylinder test; gas kit service; सीएनजी सिलेंडर टेस्ट | 1000 | 3000 | IN,PK,BD,IT,AR,EG,IR,PE,BO,TH
+Hybrid and electric car battery repair; EV battery service; ईवी बैटरी रिपेयर | 5000 | 60000 |
+Old car restoration; vintage car restoration; oldtimer restaurierung | - | - |
+
+## Car electrics and extras | car | service | job | 1 | auto_electrical_repair;car_stereo_installation;auto_customization | service
+Car battery change; car battery fitting; gaadi ki battery; गाड़ी की बैटरी बदलना | 100 | 500 |
+Car starter motor repair; car self repair; सेल्फ रिपेयर; anlasser reparatur | 800 | 5000 |
+Car alternator repair; car battery not charging; डायनेमो रिपेयर | 1000 | 6000 |
+Car wiring repair; car electrician; gaadi ki wiring; गाड़ी की वायरिंग; electricista automotriz | 500 | 5000 |
+Car headlight repair; headlight polishing; headlight restoration; हेडलाइट पॉलिश | 400 | 2500 |
+Car stereo fitting; car music system lagwana; म्यूजिक सिस्टम लगवाना | 400 | 2000 |
+Reverse camera and sensor fitting; parking sensor lagwana; रिवर्स कैमरा | 400 | 2000 |
+Dash camera fitting; dashcam lagwana; डैशकैम लगवाना | 300 | 1200 |
+Car alarm and central lock fitting; सेंट्रल लॉक लगवाना | 600 | 3000 |
+Tow bar fitting; trailer hitch installation; anhängerkupplung montage; enganche | 1000 | 6000 |
+Roof box and rack fitting; car roof carrier fitting; कैरियर लगवाना | 300 | 2000 |
+
+## Car body, glass and seats | car | service | job | 1 | auto_body_shop;auto_glass_service;auto_upholstery;mobile_dent_repair | service
+Car dent and paint, one panel; denting painting; डेंटिंग पेंटिंग; hojalatería y pintura; funilaria | 1800 | 5000 |
+Full car painting; gaadi ka poora paint; पूरी गाड़ी का पेंट; pintura completa de auto | 20000 | 60000 |
+Dent removal without paint; paintless dent repair; डेंट निकलवाना; ausbeulen | 700 | 4000 |
+Hail damage repair for car; hagelschaden; ole se dent | - | - | US,CA,DE,AT,CH,AU,ZA,IT,FR
+Car scratch removal; scratch hatana; गाड़ी का स्क्रैच | 500 | 4000 |
+Car bumper repair; bumper welding; बंपर रिपेयर; stoßstange reparatur | 700 | 5000 |
+Accident car repair; crash repair; panel beating; एक्सीडेंट गाड़ी रिपेयर; panel beater | 10000 | 100000 |
+Car rust treatment; underbody coating; anti-rust; जंग से बचाव; unterbodenschutz | 1500 | 6000 |
+Car windscreen change; windshield replacement; आगे का शीशा बदलना; parabrisas; frontscheibe | 4000 | 20000 |
+Windscreen chip repair; windshield crack repair; steinschlag reparatur; शीशे का क्रैक | 500 | 2500 |
+Car window tinting; car sun film; गाड़ी के शीशे की फिल्म; polarizado de autos | 1500 | 12000 |
+Car seat cover stitching; car seat repair; sofa work for car; सीट कवर; tapicería de autos | 2500 | 15000 |
+Car roof lining repair; car headliner repair; गाड़ी की छत का कपड़ा | 1200 | 6000 |
+Car paint protection film; PPF coating; पेंट प्रोटेक्शन फिल्म | 40000 | 180000 |
+Ceramic coating; सिरेमिक कोटिंग; keramikversiegelung; vitrificação | 10000 | 40000 |
+Car wrapping; vehicle wrap; colour change wrap; car sticker; folierung | 15000 | 100000 |
+
+## Car washing | car | service | job | 1 | car_wash;auto_detailing | service
+Outside car wash; exterior wash; gaadi dhulwana; गाड़ी धुलवाना; lavado de auto | 150 | 500 |
+Car wash inside and outside; foam wash and vacuum; गाड़ी अंदर बाहर सफाई; lavado completo | 350 | 900 |
+Car interior deep cleaning; car dry cleaning; गाड़ी की ड्राई क्लीनिंग; innenraumreinigung | 1000 | 3500 |
+Car polishing and waxing; rubbing polishing; गाड़ी की पॉलिश; pulido de auto | 1000 | 5000 |
+Engine bay cleaning; engine wash; इंजन की सफाई; motorwäsche | 300 | 1500 |
+Car wash at your home; waterless car wash; ghar par car wash; घर पर कार वॉश | 250 | 800 |
+Car smell removal; car AC disinfection; गाड़ी की बदबू | 400 | 1800 |
+
+## Tyres and wheels | car | service | job | 1 | tire_dealer_and_repair;tire_shop;wheel_and_rim_repair | service
+Car puncture repair; flat tyre repair; gaadi ka puncture; गाड़ी का पंचर; vulcanizadora; borracharia | 100 | 400 |
+Tyre fitting; tyre mounting; tyre badalna; टायर फिटिंग; montaje de llantas | 60 | 300 |
+Wheel alignment; wheel tracking; व्हील एलाइनमेंट; alineación; achsvermessung | 400 | 1200 |
+Wheel balancing; व्हील बैलेंसिंग; balanceo; auswuchten | 300 | 1200 |
+Tyre rotation; tyre swap front and back; टायर रोटेशन; rotación de llantas | 150 | 500 |
+Summer and winter tyre change; reifenwechsel; däckbyte; vulkanizace pneu | - | - | DE,AT,CH,SE,NO,FI,PL,CZ,CA,US,JP,EE,LV,LT,RU
+Alloy wheel repair; rim straightening; alloy bend repair; अलॉय व्हील रिपेयर; felgenreparatur | 800 | 4000 |
+Nitrogen air filling; tyre air; nitrogen hawa; नाइट्रोजन हवा | 50 | 200 |
+Tyre retreading; tyre resoling; टायर रीट्रेडिंग; recauchutado; recapagem | 2500 | 9000 |
+
+## Breakdown help and drivers | car | service | job | 1 | towing_service;roadside_assistance;emergency_roadside_service;delegated_driver_service | service
+Car towing; tow truck; gaadi uthwana; गाड़ी टो करवाना; grúa; abschleppdienst | 1200 | 5000 |
+Motorcycle towing; bike tow; बाइक टो करवाना | 500 | 2000 |
+Jump start; car battery dead help; jumpstart; धक्का स्टार्ट; starthilfe; paso de corriente | 300 | 1000 |
+Fuel brought to the car; ran out of petrol; petrol khatam; पेट्रोल खत्म | 300 | 1000 |
+Tyre change on the road; stepney change; रास्ते में पंचर; pannenhilfe | 300 | 1000 |
+Driver for a few hours; driver on call; ड्राइवर कुछ घंटे के लिए; chofer por horas | 400 | 1200 |
+Driver to bring me and my car home; designated driver; 대리운전; 代驾; 運転代行 | 500 | 2000 |
+Outstation driver; driver for long trip; बाहर जाने के लिए ड्राइवर | 1200 | 3000 |
+Car pulled out of mud, sand or ditch; recovery service; फंसी गाड़ी निकालना | 1000 | 8000 |
+
+## Car plans | car | monthly | month | 1 | roadside_assistance;automotive_service;parking | service
+Roadside help plan; breakdown help plan; रोडसाइड असिस्टेंस प्लान | 60 | 300 |
+Car yearly maintenance plan; car service plan; गाड़ी मेंटेनेंस प्लान | 700 | 3000 |
+Unlimited car wash plan; car wash membership | 600 | 2500 |
+GPS tracking plan; vehicle tracking subscription; जीपीएस प्लान; rastreo satelital | 100 | 400 |
+Car pool to work; shared ride monthly; ऑफिस कारपूल; van service monthly | 2000 | 7000 |
+School van or auto; school bus fee; स्कूल वैन; transporte escolar; ojek langganan | 1000 | 4000 |
+
+## Motorcycle and scooter service | bike | service | job | 1 | motorcycle_repair;motorcycle_service | service
+Motorcycle full servicing; bike servicing; scooty ki servicing; बाइक की सर्विसिंग; mantenimiento de moto; servis motor | 500 | 2000 |
+Motorcycle oil change; bike ka oil badalna; बाइक का ऑयल बदलना; cambio de aceite moto; ganti oli | 350 | 1000 |
+Motorcycle puncture repair; bike ka puncture; बाइक का पंचर; tambal ban | 60 | 200 |
+Motorcycle engine repair; bike engine ka kaam; बाइक इंजन रिपेयर | 2000 | 12000 |
+Motorcycle engine overhaul; engine boring; बाइक इंजन बोर; rectificación de moto | 4000 | 15000 |
+Motorcycle brake repair; brake shoe change; बाइक के ब्रेक | 200 | 1500 |
+Motorcycle clutch repair; clutch plate change for bike; बाइक की क्लच प्लेट | 500 | 3000 |
+Motorcycle chain change; chain sprocket badalna; चेन स्प्रॉकेट बदलना; kit de arrastre | 200 | 600 |
+Motorcycle carburettor cleaning; bike ka carburettor; कार्बोरेटर की सफाई; carburador moto | 150 | 500 |
+Motorcycle electrical repair; bike wiring; self start repair; बाइक वायरिंग | 200 | 1500 |
+Motorcycle shock absorber repair; fork oil change; बाइक शॉकर रिपेयर | 400 | 2500 |
+Motorcycle wash; bike wash; scooty dhulwana; बाइक धुलवाना; lavado de moto; cuci motor | 50 | 200 |
+Motorcycle painting; bike ka paint; बाइक पेंट; tank painting | 1500 | 8000 |
+Motorcycle seat repair; seat cover change; बाइक की सीट रिपेयर; tapizado de moto | 250 | 1200 |
+Motorcycle accident repair; bike dent repair; बाइक एक्सीडेंट रिपेयर | 1500 | 15000 |
+Motorcycle wheel truing; spoke tightening; बाइक का रिम सीधा | 150 | 600 |
+Electric scooter repair; EV scooter service; इलेक्ट्रिक स्कूटी रिपेयर | 300 | 2500 |
+Electric scooter battery repair; battery pack repair; स्कूटी बैटरी रिपेयर | 1500 | 15000 |
+Motorcycle modification; bike modify karwana; बाइक मॉडिफाई | 3000 | 25000 |
+Bike mechanic at home; ghar par bike service; घर पर बाइक सर्विस | 250 | 800 |
+Auto rickshaw repair; tuk tuk repair; keke repair; ऑटो रिक्शा रिपेयर | 500 | 5000 | IN,PK,BD,LK,NP,NG,KE,TZ,UG,EG,TH,PH,PE,GT
+E-rickshaw repair; toto repair; ई-रिक्शा रिपेयर | 300 | 2500 | IN,BD,NP
+
+## Bicycle service | bike | service | job | 1 | bike_repair_maintenance | service
+Bicycle full service; cycle ki service; bike tune-up; साइकिल सर्विसिंग; fahrrad inspektion | 250 | 1500 |
+Bicycle puncture repair; cycle ka puncture; साइकिल का पंचर; fahrrad platten; punga | 20 | 100 |
+Bicycle brake and gear repair; cycle gear theek karwana; साइकिल गियर रिपेयर | 80 | 500 |
+Bicycle chain change; cycle ki chain; साइकिल की चेन | 50 | 250 |
+Bicycle wheel truing; rim seedha karwana; साइकिल का रिम; laufrad zentrieren | 80 | 500 |
+Bicycle assembly; new cycle fitting; साइकिल फिटिंग; montaje de bicicleta | 200 | 800 |
+Electric bicycle repair; e-bike repair; ई-साइकिल रिपेयर; e-bike reparatur | 400 | 3500 |
+Kick scooter and electric kick scooter repair; trottinette réparation; patinete eléctrico reparación | 300 | 3000 |
+Bicycle painting; cycle ka paint; साइकिल पेंट | 500 | 2500 |
+Wheelchair repair; व्हीलचेयर रिपेयर; rollstuhl reparatur | 200 | 2000 |
+Cycle rickshaw repair; रिक्शा रिपेयर; triciclo reparación | 200 | 1500 | IN,BD,NP,PH,PE,MX,CU
+
+## Truck, bus and big vehicle service | car | service | job | 1 | truck_repair;trailer_repair;recreation_vehicle_repair | service
+Truck servicing; lorry service; truck ki service; ट्रक सर्विस; mantenimiento de camión | 5000 | 25000 |
+Truck engine repair; ट्रक इंजन रिपेयर; motor diésel reparación | 15000 | 150000 |
+Truck brake repair; air brake repair; ट्रक ब्रेक रिपेयर | 2500 | 20000 |
+Truck tyre repair; truck puncture; ट्रक का पंचर | 250 | 1000 |
+Truck body building; truck body banwana; ट्रक बॉडी बनवाना; carrocería | 150000 | 700000 |
+Truck art painting; ट्रक पेंटिंग; ٹرک آرٹ | 10000 | 100000 | IN,PK,AF
+Bus repair; minibus repair; matatu repair; बस रिपेयर | 3000 | 30000 |
+Diesel pump repair; diesel injector repair; डीजल पंप रिपेयर; bomba de inyección | 2500 | 20000 |
+Leaf spring repair; kamani repair; कमानी रिपेयर; muelles de camión | 1000 | 8000 |
+Trailer repair; trolley repair; ट्रेलर रिपेयर; anhänger reparatur | 1500 | 10000 |
+Camper van and caravan repair; RV repair; wohnmobil reparatur | - | - | US,CA,GB,DE,FR,NL,AU,NZ,IT,ES
+Van turned into a camper; camper van conversion; wohnmobilausbau | 200000 | 1000000 |
+Food truck making; food cart banwana; फूड ट्रक बनवाना; armado de food truck | 100000 | 700000 |
+Truck and bus wash; lorry wash; ट्रक धुलाई; lavado de camiones | 400 | 1500 |
+
+## Boat service | car | service | job | 1 | boat_service;mooring_service | service
+Boat engine repair; outboard motor service; naav ka engine; नाव का इंजन; reparación de motor fuera de borda | 2500 | 20000 |
+Boat hull repair; fibreglass boat repair; नाव की मरम्मत; gelcoat repair | 5000 | 40000 |
+Boat bottom cleaning and painting; antifouling; antifouling streichen | - | - | US,CA,GB,DE,NL,SE,NO,FI,DK,FR,IT,ES,GR,HR,TR,AU,NZ
+Boat winterizing; boot winterfest machen; hivernage bateau | - | - | US,CA,DE,SE,NO,FI,NL,FR,DK
+Sail repair; sailmaker; segelmacher; voilerie | - | - | US,GB,FR,DE,NL,ES,IT,AU,NZ,GR,HR
+Fishing net mending; jaal theek karwana; जाल की मरम्मत; reparación de redes | 300 | 2500 |
+Wooden boat building; naav banwana; नाव बनवाना; bangka building | 20000 | 150000 |
+Boat washing; yacht cleaning; bootsreinigung | - | - |
+
+## Vehicle papers | car | service | job | 1 | automobile_registration_service;legal_service;driving_school | service
+Vehicle name transfer; gaadi ka naam transfer; आरसी ट्रांसफर; transferencia de vehículo; auto ummelden | 1000 | 5000 |
+New vehicle registration help; number plate registration; गाड़ी का रजिस्ट्रेशन; kfz zulassung; despachante veicular; emplacamento | 800 | 4000 |
+Driving licence help; licence banwana; ड्राइविंग लाइसेंस बनवाना; licencia de conducir | 800 | 4000 |
+Driving licence renewal; licence renew karwana; लाइसेंस रिन्यू; renovación de licencia | 500 | 2000 |
+International driving permit; इंटरनेशनल ड्राइविंग परमिट; permiso internacional de conducir | 1000 | 3000 |
+Number plate making; number plate badalna; नंबर प्लेट बनवाना; kennzeichen prägen | 150 | 900 |
+Traffic fine help; challan bharna; चालान भरना; multa de tránsito; recurso de multa | 100 | 800 |
+Vehicle scrapping; old car scrap; गाड़ी स्क्रैप; autoverschrottung; desguace | - | - |
+
+## Health check packages | health | service | person | 1,2,4 | laboratory_testing;hospital;primary_care_or_general_clinic | lab
+Full body check-up; master health check; poore sharir ki jaanch; फुल बॉडी चेकअप; chequeo médico completo | 1000 | 4000 |
+Heart check-up package; cardiac check-up; dil ki jaanch; दिल की जांच; chequeo cardiológico | 1500 | 6000 |
+Diabetes check-up package; sugar check package; शुगर चेकअप पैकेज | 500 | 2000 |
+Women's health check-up; mahila health check-up; महिला स्वास्थ्य जांच; chequeo de la mujer | 1500 | 5000 |
+Senior citizen health check-up; buzurgon ka health check-up; बुजुर्ग स्वास्थ्य जांच | 1500 | 5000 |
+Child health check-up; bachhe ka check-up; बच्चे का चेकअप; control de niño sano | 500 | 2000 |
+Pre-marriage health check; shaadi se pehle jaanch; शादी से पहले जांच; examen prenupcial | 2000 | 8000 |
+Pre-job medical test; employment medical; fitness certificate; मेडिकल फिटनेस सर्टिफिकेट; examen ocupacional | 400 | 2500 |
+Visa medical test; visa ke liye medical; वीजा मेडिकल | 2500 | 9000 |
+School health camp; health camp for a group; swasthya shivir; स्वास्थ्य शिविर | 100 | 500 |
+
+## Blood and lab tests | health | service | job | 1 | laboratory_testing;b2b_clinical_lab;pathology | lab
+Complete blood count; CBC test; khoon ki jaanch; खून की जांच; hemograma; blutbild | 200 | 450 |
+Blood sugar test; fasting sugar; शुगर टेस्ट; prueba de glucosa | 50 | 150 |
+Three-month sugar test; HbA1c; एचबीए1सी टेस्ट; hemoglobina glicosilada | 300 | 650 |
+Cholesterol test; lipid profile; कोलेस्ट्रॉल टेस्ट; perfil lipídico | 300 | 800 |
+Thyroid test; TSH; थायराइड टेस्ट; prueba de tiroides | 250 | 700 |
+Liver function test; LFT; लिवर टेस्ट; perfil hepático | 350 | 900 |
+Kidney function test; KFT; किडनी टेस्ट; prueba renal; creatinine test | 350 | 900 |
+Vitamin D test; विटामिन डी टेस्ट; vitamina d examen | 700 | 1600 |
+Vitamin B12 test; विटामिन बी12 टेस्ट | 500 | 1200 |
+Iron test; ferritin; आयरन टेस्ट; prueba de hierro | 500 | 1200 |
+Urine test; peshab ki jaanch; पेशाब की जांच; examen de orina | 80 | 250 |
+Stool test; mal ki jaanch; मल की जांच; examen de heces | 100 | 350 |
+Pregnancy blood test; beta hCG; प्रेगनेंसी ब्लड टेस्ट; prueba de embarazo en sangre | 400 | 900 |
+Pregnancy test package; antenatal profile; गर्भावस्था जांच | 1000 | 3000 |
+Dengue test; डेंगू टेस्ट; prueba de dengue | 500 | 1500 |
+Malaria test; मलेरिया टेस्ट; test du paludisme; malaria rapid test | 100 | 500 |
+Typhoid test; widal test; टाइफाइड टेस्ट | 100 | 500 |
+Tuberculosis test; TB test; टीबी टेस्ट | 200 | 2000 |
+HIV test; एचआईवी टेस्ट; prueba de VIH | 200 | 700 |
+Hepatitis test; हेपेटाइटिस टेस्ट | 250 | 1000 |
+Covid and flu test; कोविड टेस्ट; prueba covid | 200 | 1200 |
+Allergy test; एलर्जी टेस्ट; prueba de alergia; allergietest | 1500 | 7000 |
+Food intolerance test; gluten test; celiac test | 800 | 8000 |
+Uric acid test; यूरिक एसिड टेस्ट; ácido úrico | 100 | 300 |
+Hormone test; हार्मोन टेस्ट; perfil hormonal | 800 | 3000 |
+Semen test; sperm test; वीर्य जांच; espermograma | 300 | 1500 |
+Prostate blood test; PSA test; पीएसए टेस्ट | 400 | 1000 |
+Cervix screening; pap smear; पैप स्मीयर; papanicolau | 400 | 1500 |
+Cancer marker blood test; ट्यूमर मार्कर टेस्ट; marcadores tumorales | 600 | 4000 |
+Blood group test; ब्लड ग्रुप टेस्ट; grupo sanguíneo | 50 | 200 |
+DNA paternity test; डीएनए टेस्ट; prueba de paternidad | 8000 | 20000 |
+Genetic test; gene test; जेनेटिक टेस्ट | 5000 | 30000 |
+Drug test for a job; dope test; डोप टेस्ट; examen toxicológico | 700 | 2500 |
+Blood sample taken at home; ghar se blood sample; घर से सैंपल; toma de muestras a domicilio | 100 | 300 |
+
+## Scans and heart tests | health | service | job | 1 | diagnostic_imaging;radiology;ultrasound_imaging | lab
+X-ray; एक्स रे; radiografía; röntgen | 250 | 800 |
+Ultrasound scan; sonography; सोनोग्राफी; ecografía; USG | 700 | 2500 |
+Pregnancy ultrasound; baby scan; प्रेगनेंसी अल्ट्रासाउंड; ecografía de embarazo | 900 | 4000 |
+CT scan; सीटी स्कैन; tomografía; scanner médical | 2000 | 8000 |
+MRI scan; एमआरआई; resonancia magnética; IRM | 4000 | 12000 |
+ECG; heart tracing; ईसीजी; electrocardiograma; EKG | 150 | 500 |
+Heart ultrasound; heart echo test; echocardiography; इको टेस्ट; ecocardiograma | 1200 | 3000 |
+Treadmill heart test; TMT test; heart stress test; टीएमटी; prueba de esfuerzo | 1200 | 2800 |
+Breast scan; mammography; मैमोग्राफी; mamografía | 1500 | 4000 |
+Bone density scan; DEXA scan; हड्डी की जांच; densitometría | 1500 | 4500 |
+PET scan; पीईटी स्कैन | 10000 | 28000 |
+Stomach endoscopy; एंडोस्कोपी; endoscopia; gastroscopy | 2000 | 7000 |
+Colonoscopy; कोलोनोस्कोपी; colonoscopia; darmspiegelung | 4000 | 12000 |
+Lung test; spirometry; PFT; फेफड़े की जांच; espirometría | 500 | 1800 |
+Sleep test; sleep study; नींद की जांच; estudio del sueño | 6000 | 18000 |
+Brain wave test; EEG; ईईजी; electroencefalograma | 1000 | 3000 |
+Nerve test; EMG and NCV; नस की जांच; electromiografía | 1800 | 5000 |
+
+## Doctor visits | health | service | job | 1 | doctors_office;primary_care_or_general_clinic;hospital | expert
+Family doctor visit; general physician; doctor ko dikhana; डॉक्टर को दिखाना; médico general; hausarzt | 200 | 800 |
+Doctor visit at home; ghar par doctor; घर पर डॉक्टर; médico a domicilio | 600 | 2500 |
+Online doctor consultation; video doctor; ऑनलाइन डॉक्टर; teleconsulta | 200 | 800 |
+Child doctor visit; paediatrician; bachhon ka doctor; बच्चों का डॉक्टर; pediatra; kinderarzt | 400 | 1200 |
+Women's doctor visit; gynaecologist; mahila doctor; महिला डॉक्टर; ginecólogo; frauenarzt | 500 | 1500 |
+Skin doctor visit; dermatologist; chamdi ka doctor; त्वचा का डॉक्टर; dermatólogo; hautarzt | 500 | 1500 |
+Heart doctor visit; cardiologist; dil ka doctor; दिल का डॉक्टर; cardiólogo | 700 | 2000 |
+Bone doctor visit; orthopaedic doctor; haddi ka doctor; हड्डी का डॉक्टर; traumatólogo | 500 | 1500 |
+Ear, nose and throat doctor visit; ENT; kaan naak gala doctor; कान नाक गला डॉक्टर; otorrino | 500 | 1500 |
+Stomach doctor visit; gastroenterologist; pet ka doctor; पेट का डॉक्टर | 700 | 2000 |
+Nerve and brain doctor visit; neurologist; dimag ka doctor; दिमाग का डॉक्टर; neurólogo | 800 | 2500 |
+Diabetes and hormone doctor visit; endocrinologist; sugar ka doctor; शुगर का डॉक्टर | 700 | 2000 |
+Kidney and urine doctor visit; urologist; nephrologist; peshab ka doctor; यूरोलॉजिस्ट | 700 | 2000 |
+Lung doctor visit; pulmonologist; saans ka doctor; सांस का डॉक्टर; neumólogo | 600 | 1800 |
+Second opinion on treatment; doosri rai; दूसरी राय; segunda opinión médica | 800 | 5000 |
+Hair loss doctor visit; baal jhadna; trichologist; बाल झड़ने का डॉक्टर | 500 | 1500 |
+Hair transplant; बाल ट्रांसप्लांट; trasplante capilar; saç ekimi | 40000 | 150000 |
+Ayurvedic doctor visit; vaidya; वैद्य; ayurveda consultation | 200 | 1000 |
+Homeopathy doctor visit; होम्योपैथी डॉक्टर; homeópata; heilpraktiker | 150 | 800 |
+Chinese medicine doctor visit; 中医; tcm doctor | - | - | CN,HK,TW,SG,MY,KR,VN,US,CA,AU
+
+## Dental care | health | service | job | 1 | dental_clinic;general_dentistry;orthodontics;cosmetic_dentistry | expert
+Dentist check-up; daant ki jaanch; दांत की जांच; revisión dental; zahnarzt kontrolle | 200 | 700 |
+Teeth cleaning; scaling and polishing; daanton ki safai; दांतों की सफाई; limpieza dental | 700 | 2500 |
+Tooth filling; cavity filling; daant mein filling; दांत की फिलिंग; empaste; plombe | 700 | 3000 |
+Root canal treatment; RCT; रूट कैनाल; endodoncia; wurzelbehandlung | 3000 | 9000 |
+Tooth removal; tooth extraction; daant nikalwana; दांत निकलवाना; extracción de muela | 500 | 3000 |
+Wisdom tooth removal; akal daadh; अक्ल दाढ़; muela del juicio; weisheitszahn | 3000 | 12000 |
+Dental crown; tooth cap; daant ki cap; दांत की कैप; corona dental; zahnkrone | 3000 | 15000 |
+Dental bridge; दांत का ब्रिज; puente dental | 8000 | 35000 |
+Dental implant; दांत का इम्प्लांट; implante dental; zahnimplantat | 20000 | 60000 |
+Dentures; false teeth; nakli daant; नकली दांत; dentadura postiza; zahnprothese | 8000 | 50000 |
+Metal braces; teeth straightening; daanton ke taar; दांतों के तार; ortodoncia; zahnspange | 25000 | 60000 |
+Clear aligners; invisible braces; alineadores invisibles; अलाइनर | 60000 | 250000 |
+Child dentist visit; bachhon ke daant; बच्चों के दांत; odontopediatra | 300 | 1000 |
+Tooth veneers; smile makeover; carillas dentales; विनियर | 8000 | 20000 |
+Dental X-ray; दांत का एक्स रे; radiografía dental; OPG | 150 | 800 |
+Gum treatment; masoode ka ilaaj; मसूड़ों का इलाज; tratamiento de encías | 2000 | 12000 |
+Denture repair; broken dentures; नकली दांत रिपेयर | 500 | 3000 |
+
+## Eyes and ears | health | service | job | 1 | optometry;ophthalmology;audiology | expert
+Eye test for glasses; aankhon ki jaanch; आंखों की जांच; examen de la vista; sehtest | 100 | 600 |
+Eye doctor visit; ophthalmologist; aankhon ka doctor; आंखों का डॉक्टर; oftalmólogo; augenarzt | 400 | 1500 |
+Cataract surgery, one eye; motiyabind ka operation; मोतियाबिंद ऑपरेशन; cirugía de cataratas | 12000 | 70000 |
+Laser eye surgery, both eyes; LASIK; chashma hatana; चश्मा हटाना; cirugía láser ocular | 30000 | 120000 |
+Contact lens fitting; कॉन्टैक्ट लेंस जांच; adaptación de lentes de contacto | 200 | 1200 |
+Eye pressure and retina check; kala motia check; glaucoma check; काला मोतिया जांच; fondo de ojo | 500 | 3000 |
+Child eye test; bachhe ki aankh check; बच्चे की आंख की जांच | 200 | 1000 |
+Hearing test; sunne ki jaanch; सुनने की जांच; audiometría; hörtest | 300 | 1200 |
+Hearing aid fitting; kaan ki machine lagwana; कान की मशीन लगवाना | 300 | 2000 |
+Ear wax cleaning; kaan ki safai; कान की सफाई; limpieza de oídos | 300 | 1200 |
+
+## Physiotherapy and body care | health | service | job | 1 | physical_therapy;chiropractic;rehabilitation_center;acupuncture | expert
+Physiotherapy session; physio; फिजियोथेरेपी; fisioterapia; krankengymnastik | 300 | 1000 |
+Physiotherapy at home; ghar par physiotherapy; घर पर फिजियोथेरेपी; fisioterapia a domicilio | 500 | 1500 |
+Back pain treatment; kamar dard; कमर दर्द; dolor de espalda | 400 | 1800 |
+Neck and shoulder pain treatment; gardan dard; गर्दन दर्द; frozen shoulder | 400 | 1800 |
+Knee pain treatment; ghutne ka dard; घुटने का दर्द; dolor de rodilla | 400 | 1800 |
+Sports injury treatment; khel ki chot; खेल की चोट; lesión deportiva | 500 | 2500 |
+Stroke recovery exercise; paralysis physiotherapy; lakwa ka ilaaj; लकवा फिजियो; rehabilitación | 500 | 2000 |
+Chiropractor session; spine adjustment; काइरोप्रैक्टर; quiropráctico; osteopath | 800 | 3000 |
+Acupuncture session; एक्यूपंक्चर; acupuntura; 针灸 | 500 | 2000 |
+Cupping therapy; hijama; हिजामा; حجامة; ventosas; 拔罐 | 500 | 2000 |
+Traditional bone setting; haddi baithana; हड्डी बैठाना; sobador; bonesetter; 접골 | 100 | 800 |
+Speech therapy session; bolne ki therapy; स्पीच थेरेपी; logopedia; logopädie | 500 | 1500 |
+Occupational therapy for children; autism therapy; ऑक्यूपेशनल थेरेपी; terapia ocupacional | 500 | 1800 |
+Shoe insoles made to measure; foot scan; orthopädische einlagen; plantillas ortopédicas | 1500 | 7000 |
+Artificial limb fitting; prosthetic leg; nakli pair; नकली पैर; prótesis de pierna | 20000 | 150000 |
+Pregnancy exercise class; prenatal yoga; गर्भावस्था योग; geburtsvorbereitungskurs | 300 | 1200 |
+
+## Mind and family counselling | health | service | hour | 1 | counseling;psychology;psychotherapy;family_counseling | expert
+Counselling session; talk to a counsellor; psychologist; काउंसलिंग; psicólogo; psychotherapie | 800 | 2500 |
+Couple counselling; marriage counselling; शादी काउंसलिंग; terapia de pareja; paartherapie | 1200 | 4000 |
+Child counselling; child psychologist; बच्चों की काउंसलिंग; psicólogo infantil | 800 | 2500 |
+Online counselling; video therapy; ऑनलाइन काउंसलिंग; terapia en línea | 500 | 2000 |
+Psychiatrist visit; mansik rog doctor; मानसिक रोग डॉक्टर; psiquiatra | 800 | 2500 |
+Grief counselling; support after a loss; acompañamiento en el duelo | 800 | 2500 |
+Help to stop smoking or drinking; nasha mukti counselling; नशा मुक्ति; dejar de fumar | 500 | 2000 |
+Learning difficulty test for a child; dyslexia test; ADHD test; डिस्लेक्सिया टेस्ट | 2000 | 10000 |
+
+## Nursing and care at home | health | service | job | 1 | home_health_care;nursing;ambulance_or_ems_service;lactation_service | service
+Nurse visit at home; ghar par nurse bulana; घर पर नर्स बुलाना; enfermera a domicilio | 400 | 1500 |
+Wound dressing at home; patti karwana; पट्टी करवाना; curación de heridas; verbandswechsel | 250 | 800 |
+Blood pressure and sugar check at home; घर पर बीपी चेक | 100 | 400 |
+Ambulance booking; patient transport; एम्बुलेंस; traslado en ambulancia; krankentransport | 800 | 5000 |
+Hospital visit with a helper; aspatal saath jaana; अस्पताल साथ जाना; acompañante de hospital; 陪诊 | 500 | 2000 |
+Birth helper; doula; दाई; dai maa; partera; hebamme | 5000 | 40000 |
+Breastfeeding help; lactation consultant; स्तनपान सलाह; asesora de lactancia | 800 | 2500 |
+Newborn massage and bath at home; navjaat ki maalish; नवजात मालिश; baby bath help | 200 | 600 |
+Patient bath and grooming at home; bistar par mareez; मरीज की देखभाल | 300 | 900 |
+Palliative care at home; hospice care at home; cuidados paliativos a domicilio; घर पर उपशामक देखभाल | 1500 | 6000 |
+
+## Hospital care | health | service | job | 1 | hospital;general_hospital;maternity_center;dialysis_clinic | expert
+Emergency room visit; casualty; aapatkaal; आपातकालीन इलाज; urgencias; notaufnahme | 500 | 3000 |
+Normal childbirth package; baby delivery; नॉर्मल डिलीवरी; parto normal; entbindung | 25000 | 80000 |
+Caesarean birth package; C-section; सिजेरियन डिलीवरी; cesárea; kaiserschnitt | 45000 | 150000 |
+Kidney dialysis session; dialysis; डायलिसिस; hemodiálisis; dialyse | 1500 | 4000 |
+Kidney stone treatment; pathri ka ilaaj; पथरी का इलाज; tratamiento de cálculos renales | 25000 | 90000 |
+Fertility treatment, one cycle; IVF; आईवीएफ; fertilización in vitro; kinderwunschbehandlung | 100000 | 250000 |
+
+## Dogs, cats and other pets | pets | service | job | 1 | veterinarian;pet_groomer;pet_care_service;pet_training | service
+Vet visit; pet doctor; jaanwar ka doctor; जानवर का डॉक्टर; veterinario; tierarzt | 300 | 1200 |
+Vet visit at home; ghar par vet; घर पर पशु चिकित्सक; veterinario a domicilio | 600 | 2500 |
+Dog grooming; dog haircut; kutte ki grooming; डॉग ग्रूमिंग; peluquería canina; hundesalon | 600 | 2500 |
+Dog bath; kutte ko nehlana; डॉग बाथ; baño para perros; banho e tosa | 400 | 1200 |
+Cat grooming; cat bath; कैट ग्रूमिंग; peluquería felina | 600 | 2200 |
+Pet nail clipping; dog nail cutting; कुत्ते के नाखून काटना; corte de uñas perro | 150 | 500 |
+Pet grooming at home; mobile pet grooming; घर पर पालतू ग्रूमिंग | 900 | 3000 |
+Dog teeth cleaning; pet dental cleaning; डॉग डेंटल; limpieza dental canina | 2000 | 9000 |
+Pet blood test; pet health check; पालतू का ब्लड टेस्ट | 700 | 3000 |
+Pet X-ray and ultrasound; कुत्ते का एक्स रे; ecografía veterinaria | 700 | 3000 |
+Pet sterilisation; spaying and neutering; kutte ki nasbandi; कुत्ते की नसबंदी; esterilización; castration chien | 2500 | 12000 |
+Pet microchip fitting; dog chip; माइक्रोचिप; microchip perro | 600 | 2000 |
+Dog training course; kutte ki training; डॉग ट्रेनिंग; adiestramiento canino; hundeschule | 5000 | 20000 |
+Dog walking; dog walker; kutta ghumana; डॉग वॉकर; paseador de perros; gassi gehen | 100 | 400 |
+Pet sitting at home; cat sitter; पालतू की देखभाल; cuidador de mascotas; katzensitter | 300 | 1200 |
+Pet taxi; pet transport; पालतू टैक्सी; transporte de mascotas | 300 | 2500 |
+Pet relocation to another country; pet travel papers; पालतू को विदेश ले जाना | 40000 | 250000 |
+Pet passport and health certificate; पालतू पासपोर्ट; heimtierausweis; certificado zoosanitario | 500 | 5000 |
+Pet cremation; pet burial; पालतू अंतिम संस्कार; cremación de mascotas; tierbestattung | 2000 | 10000 |
+Pet photo session; डॉग फोटोशूट | 2000 | 10000 |
+Dog waste removal from yard; poop scooping | - | - | US,CA,GB,AU
+Aquarium cleaning; fish tank ki safai; मछली टैंक की सफाई; limpieza de acuario | 300 | 1500 |
+Bird wing and beak trimming; parrot nail trim; तोता नाखून | 100 | 500 |
+Horse shoeing; farrier; naal lagwana; नाल लगवाना; herrador; maréchal-ferrant | 400 | 3000 |
+
+## Pet stays | pets | service | day | 1,3,7 | pet_boarding;pet_sitting | service
+Dog boarding; dog hotel; kutte ka hostel; डॉग बोर्डिंग; guardería canina; hundepension | 500 | 1500 |
+Cat boarding; cat hotel; कैट बोर्डिंग; hotel para gatos; katzenpension | 400 | 1200 |
+Dog day care; डॉग डे केयर; hundetagesstätte | 400 | 1200 |
+Bird and small pet boarding; rabbit boarding; parrot boarding | 100 | 400 |
+
+## Horse and pet care by month | pets | monthly | month | 1 | horse_boarding;dog_walker;pet_care_service | service
+Horse boarding; horse stable rent; घोड़ा अस्तबल; pensión de caballos; pferdepension | 12000 | 40000 |
+Daily dog walking plan; dog walker by month; डॉग वॉकर महीना | 2500 | 7000 |
+Aquarium care plan; aquarium maintenance monthly | 500 | 3000 |
+
+## Farm work by the acre | farm | service | acre | 1,2,5 | farming_service;agricultural_service;b2b_agriculture_service | service
+Ploughing with a tractor; khet ki jutaai; खेत की जुताई; arado con tractor; labourage | 700 | 2000 |
+Rotavator tilling; rotavator chalana; रोटावेटर; labranza | 1000 | 2200 |
+Laser land levelling; खेत लेवलिंग; nivelación láser | 1200 | 3500 | IN,PK,BD,EG,US,NP,MX
+Seed drill sowing; machine se buaai; मशीन से बुआई; siembra mecánica; aussaat | 600 | 1800 |
+Rice transplanting; dhaan ki ropai; धान की रोपाई; tandur padi; trasplante de arroz | 3500 | 7000 | IN,BD,PK,NP,LK,VN,TH,ID,PH,MM,KH,CN,JP,MG,NG
+Combine harvesting; harvester se kataai; हार्वेस्टर से कटाई; cosechadora; mähdrescher | 1500 | 3500 |
+Hand harvesting; wheat cutting by labour; fasal kataai; फसल कटाई; cosecha manual | 3000 | 7000 |
+Threshing; thresher se gahai; थ्रेसर; trilla | 1000 | 3000 |
+Straw baling; hay baling; parali baler; पराली बेलर; enfardado; strohballen pressen | 700 | 2500 |
+Crop spraying by drone; drone spray; ड्रोन से छिड़काव; fumigación con dron | 300 | 800 |
+Crop spraying by hand; dawai chhidkaav; खेत में छिड़काव; fumigación manual | 200 | 600 |
+Weeding by labour; nirai gudai; निराई गुड़ाई; deshierbe; kupalilia | 2000 | 6000 |
+Sugarcane cutting; ganna kataai; गन्ना कटाई; corte de caña | 10000 | 25000 | IN,PK,BR,MX,TH,PH,CU,ZA,KE,GT,CO,AU
+Drip irrigation setup; tapak sinchai; ड्रिप सिंचाई; टपक सिंचाई; riego por goteo | 40000 | 80000 |
+Sprinkler irrigation setup; khet mein sprinkler; खेत में स्प्रिंकलर; riego por aspersión | 15000 | 40000 |
+Farm fencing; khet ki taar bandi; खेत की तारबंदी; cercado de campo; alambrado | 25000 | 100000 |
+Field watering; khet mein paani dena; खेत की सिंचाई; riego de parcela | 500 | 2000 |
+
+## Other farm help | farm | service | job | 1 | agricultural_service;farm_equipment_repair_service;irrigation_service;b2b_agriculture_service | service
+Tractor servicing; tractor ki service; ट्रैक्टर सर्विस; mantenimiento de tractor; traktor wartung | 2500 | 12000 |
+Tractor engine and hydraulic repair; tractor theek karwana; ट्रैक्टर रिपेयर; reparación de tractor | 4000 | 40000 |
+Harvester and thresher repair; हार्वेस्टर रिपेयर; reparación de cosechadora | 4000 | 40000 |
+Power tiller and small engine repair; पावर टिलर रिपेयर; motocultor reparación | 700 | 7000 |
+Diesel pump set repair; engine pump repair; डीजल इंजन पंप रिपेयर; reparación de motobomba | 500 | 5000 |
+Farm sprayer repair; spray pump repair; स्प्रे पंप रिपेयर | 80 | 800 |
+Irrigation pipe repair; drip pipe repair; सिंचाई पाइप रिपेयर | 500 | 5000 |
+Soil test for farming; mitti ki jaanch; खेत की मिट्टी की जांच; análisis de suelo; bodenprobe | 100 | 800 |
+Farm advice visit; agronomist; krishi salah; कृषि सलाह; agrónomo | 500 | 4000 |
+Livestock vet visit; cow doctor; pashu doctor; पशु डॉक्टर; veterinario de ganado | 200 | 1000 |
+Artificial insemination for cattle; gaay ka AI; कृत्रिम गर्भाधान; inseminación artificial bovina | 100 | 800 |
+Hoof trimming for cattle; khur kaatna; खुर काटना; recorte de pezuñas; klauenpflege | 200 | 800 |
+Sheep shearing; bhed ki oon katna; भेड़ की ऊन काटना; esquila de ovejas; schafschur | 30 | 300 |
+Milking machine repair; दूध निकालने की मशीन रिपेयर; reparación de ordeñadora | 500 | 5000 |
+Greenhouse building; polyhouse banwana; पॉलीहाउस बनवाना; invernadero | 50000 | 500000 |
+Cattle shed building; gaushala banwana; पशु शेड बनवाना; establo; kuhstall | 40000 | 300000 |
+Chicken house building; poultry shed; murgi shed; मुर्गी शेड; gallinero | 15000 | 120000 |
+Beehive pollination service; bee boxes in the field; परागण के लिए मधुमक्खी; polinización con abejas | 1500 | 4000 |
+Grain drying and cleaning; anaaj sukhana; अनाज सुखाना; secado de granos | 500 | 5000 |
+Grain transport to market; mandi tak dhulai; मंडी तक ढुलाई; flete de cosecha | 800 | 6000 |
+Organic farm certificate; जैविक प्रमाणपत्र; certificación orgánica | 3000 | 30000 |
+Fish pond care; pond netting and water check; machhli talab; मछली तालाब; cuidado de estanque | 1000 | 8000 |
+Tractor tyre puncture repair; tractor ka puncture; ट्रैक्टर का पंचर; reparación de llanta de tractor | 150 | 700 |
+
+## Schools and care by month | education | monthly | month | 1 | private_school;preschool;kindergarten;school | service
+Playgroup; nursery school; pre-school fee; प्ले स्कूल; prekínder; kindergarten beitrag | 1500 | 8000 |
+Private school fee, primary; school ki fees; स्कूल की फीस; colegiatura primaria | 1500 | 10000 |
+Private school fee, secondary; high school fee; हाई स्कूल फीस; colegiatura secundaria | 2500 | 15000 |
+Boarding school; residential school; बोर्डिंग स्कूल; internado; internat | 12000 | 60000 |
+Student hostel; hostel fees; छात्रावास; residencia estudiantil; studentenwohnheim | 5000 | 15000 |
+Religious school for children; madrasa; quran class; gurukul; मदरसा; catequesis | 200 | 2000 |
+Special needs school; vishesh school; विशेष स्कूल; educación especial | 3000 | 20000 |
+Homework help; homework class; होमवर्क क्लास; apoyo escolar; hausaufgabenhilfe | 800 | 4000 |
+
+## Tuition for school subjects | education | monthly | month | 1 | tutoring_service;private_tutor;educational_service | service
+Home tutor, all subjects; ghar par tuition; घर पर ट्यूशन; profesor particular; nachhilfe | 2500 | 9000 |
+Maths tuition; ganit ki tuition; गणित ट्यूशन; clases de matemáticas; mathe nachhilfe | 800 | 5000 |
+Science tuition; vigyan tuition; विज्ञान ट्यूशन; clases de ciencias | 800 | 4500 |
+Physics tuition; भौतिकी ट्यूशन; clases de física; physik nachhilfe | 1000 | 5500 |
+Chemistry tuition; रसायन विज्ञान ट्यूशन; clases de química | 1000 | 5000 |
+Biology tuition; जीव विज्ञान ट्यूशन; clases de biología | 1000 | 5000 |
+English school tuition; अंग्रेजी ट्यूशन स्कूल; english homework tuition | 700 | 4000 |
+Hindi tuition; हिंदी ट्यूशन; sanskrit tuition | 600 | 3000 | IN,NP,FJ,MU
+Social studies tuition; history and geography tuition; सामाजिक विज्ञान ट्यूशन | 600 | 3500 |
+Accounts and commerce tuition; अकाउंट्स ट्यूशन; clases de contabilidad | 1000 | 5000 |
+Economics tuition; अर्थशास्त्र ट्यूशन; clases de economía | 1000 | 5000 |
+Computer science tuition; कंप्यूटर साइंस ट्यूशन; informatik nachhilfe | 800 | 5000 |
+Statistics tuition; सांख्यिकी ट्यूशन; clases de estadística | 1500 | 7000 |
+College engineering subject tuition; btech tuition; इंजीनियरिंग ट्यूशन | 1500 | 7000 |
+Primary class group tuition; tuition centre; ट्यूशन सेंटर; coaching for class 1 to 5 | 500 | 2000 |
+Online tuition; online tutor; ऑनलाइन ट्यूशन; clases particulares en línea | 800 | 5000 |
+Cram school; juku; hagwon; buxiban; 塾; 학원 | - | - | JP,KR,TW,CN,HK,VN
+Handwriting improvement class; likhawat sudharna; लिखावट सुधार; caligrafía infantil | 500 | 2000 |
+Abacus and mental maths class; अबेकस क्लास; vedic maths; soroban | 700 | 2500 |
+Business studies tuition; बिजनेस स्टडीज ट्यूशन; clases de administración | 1000 | 4500 |
+Political science and law tuition; राजनीति विज्ञान ट्यूशन; clases de derecho | 1000 | 6000 |
+Psychology tuition; मनोविज्ञान ट्यूशन; clases de psicología | 1000 | 6000 |
+Literature and essay writing tuition; creative writing class; निबंध लेखन क्लास; clases de literatura | 800 | 5000 |
+Nursing and medical subject tuition; anatomy tuition; नर्सिंग ट्यूशन; clases de anatomía | 2000 | 10000 |
+
+## Exam coaching | education | service | job | 1 | test_preparation;tutoring_service;educational_service | service
+Engineering entrance coaching; JEE coaching; इंजीनियरिंग कोचिंग | 60000 | 200000 | IN
+Medical entrance coaching; NEET coaching; मेडिकल कोचिंग | 60000 | 180000 | IN
+Civil service exam coaching; UPSC coaching; IAS coaching; सिविल सेवा कोचिंग; oposiciones | 60000 | 220000 |
+Bank exam coaching; bank PO coaching; बैंक परीक्षा कोचिंग | 8000 | 35000 | IN,BD,NP,PK
+Government job exam coaching; SSC coaching; railway exam coaching; सरकारी नौकरी कोचिंग; curso para concurso público | 6000 | 30000 |
+Police and army exam training; sena bharti training; पुलिस भर्ती ट्रेनिंग | 5000 | 30000 |
+Teacher exam coaching; TET coaching; शिक्षक परीक्षा कोचिंग | 5000 | 25000 |
+Law entrance coaching; CLAT coaching; लॉ एंट्रेंस कोचिंग | 30000 | 120000 | IN
+Business school entrance coaching; CAT coaching; GMAT coaching; एमबीए कोचिंग | 25000 | 80000 |
+Study abroad exam coaching; GRE coaching; SAT coaching; विदेश पढ़ाई परीक्षा कोचिंग | 15000 | 60000 |
+English test coaching; IELTS coaching; TOEFL coaching; PTE coaching; आईईएलटीएस कोचिंग | 7000 | 25000 |
+Chartered accountant exam coaching; CA coaching; ACCA course; सीए कोचिंग | 20000 | 100000 |
+School board exam crash course; board exam coaching; बोर्ड परीक्षा कोचिंग; WAEC lesson; KCSE revision; matric revision | 5000 | 30000 |
+University entrance exam course; cursinho vestibular; preuniversitario; gaokao class; CUET coaching | 6000 | 45000 |
+School entrance test coaching; navodaya coaching; 11 plus tuition; sainik school coaching; नवोदय कोचिंग | 4000 | 25000 |
+Practice test series; mock tests; मॉक टेस्ट; simulacros de examen | 300 | 2500 |
+Officer entrance exam coaching; NDA coaching; CDS coaching; एनडीए कोचिंग | 15000 | 70000 | IN
+Nursing exam coaching; nursing licence exam course; नर्सिंग परीक्षा कोचिंग; NCLEX course | 8000 | 40000 |
+Engineering postgraduate exam coaching; GATE coaching; गेट कोचिंग | 20000 | 70000 | IN
+
+## Language classes | education | monthly | month | 1 | language_school;private_tutor | service
+Spoken English class; english bolna; इंग्लिश स्पीकिंग; curso de inglés; cours d'anglais | 1000 | 5000 |
+Hindi class for foreigners; learn hindi; हिंदी सीखें | 1500 | 7000 |
+German class; जर्मन क्लास; deutschkurs; curso de alemán | 2500 | 9000 |
+French class; फ्रेंच क्लास; cours de français; curso de francés | 2500 | 8000 |
+Spanish class; स्पेनिश क्लास; curso de español; cours d'espagnol | 2500 | 8000 |
+Japanese class; जापानी क्लास; 日本語教室; kursus bahasa jepang | 2500 | 8000 |
+Korean class; कोरियाई क्लास; 한국어 수업; kursus bahasa korea | 2500 | 8000 |
+Chinese class; mandarin class; चीनी भाषा क्लास; 中文课 | 2500 | 8000 |
+Arabic class; अरबी क्लास; دروس العربية; learn arabic | 1200 | 6000 |
+Portuguese class; curso de português; cours de portugais | - | - |
+Italian class; corso di italiano; इटालियन क्लास | 2500 | 8000 |
+Russian class; русский язык курс; रूसी क्लास | 2000 | 7000 |
+Turkish class; türkçe kursu | - | - |
+Swahili class; kiswahili lessons | - | - | KE,TZ,UG,RW,US,GB,DE
+Sanskrit or Urdu class; urdu class; उर्दू क्लास; संस्कृत क्लास | 500 | 3000 | IN,PK,NP,GB,US
+Dutch integration course; inburgeringscursus; integration language course; integrationskurs | - | - | NL,BE,DE,AT,SE,DK,NO
+Sign language class; sanket bhasha class; सांकेतिक भाषा क्लास; curso de lengua de señas | 1000 | 6000 |
+Regional Indian language class; tamil class; kannada class; telugu class; तमिल क्लास | 1000 | 5000 | IN,LK,SG,MY,US,GB
+Bengali class; bangla class; বাংলা শেখা; बंगाली क्लास | 1000 | 5000 | IN,BD,GB,US
+Persian class; farsi class; آموزش فارسی | - | - |
+Hebrew class; ulpan; אולפן עברית | - | - |
+Vietnamese class; học tiếng việt | - | - |
+Thai class; เรียนภาษาไทย | - | - |
+Indonesian or Malay class; kursus bahasa indonesia; bahasa melayu class | - | - |
+Polish class; kurs polskiego | - | - |
+Greek class; μαθήματα ελληνικών | - | - |
+
+## Computer and job courses | education | service | job | 1 | computer_coaching;vocational_and_technical_school;adult_education_center;cosmetology_school | service
+Basic computer course; computer seekhna; बेसिक कंप्यूटर कोर्स; curso de computación | 2500 | 9000 |
+Typing course; typing class; टाइपिंग क्लास; mecanografía | 1500 | 5000 |
+Accounting software course; computer accounting course; अकाउंटिंग सॉफ्टवेयर कोर्स | 4000 | 14000 |
+Spreadsheet course; computer sheet course; स्प्रेडशीट कोर्स; curso de hojas de cálculo | 2000 | 10000 |
+Programming course; coding class; python course; कोडिंग कोर्स; curso de programación | 8000 | 80000 |
+Coding class for children; बच्चों की कोडिंग क्लास; robotics class for kids; programación para niños | 4000 | 25000 |
+Web design course; website banana seekhna; वेब डिजाइन कोर्स; curso de diseño web | 10000 | 50000 |
+Graphic design course; ग्राफिक डिजाइन कोर्स; curso de diseño gráfico | 10000 | 50000 |
+Digital marketing course; डिजिटल मार्केटिंग कोर्स; curso de marketing digital | 10000 | 60000 |
+Data analysis course; data science course; डाटा साइंस कोर्स | 15000 | 150000 |
+Artificial intelligence course; AI tools class; एआई कोर्स; curso de inteligencia artificial | 4000 | 40000 |
+Video editing course; वीडियो एडिटिंग कोर्स; curso de edición de video | 8000 | 40000 |
+Mobile repair course; मोबाइल रिपेयरिंग कोर्स; curso de reparación de celulares | 8000 | 30000 |
+Electrician course; electrician ka kaam seekhna; इलेक्ट्रीशियन कोर्स; curso de electricista | 6000 | 40000 |
+Plumbing course; प्लंबर कोर्स; curso de plomería | 5000 | 30000 |
+Welding course; वेल्डिंग कोर्स; curso de soldadura | 5000 | 40000 |
+AC and fridge repair course; एसी फ्रिज रिपेयर कोर्स; curso de refrigeración | 8000 | 35000 |
+Motorcycle and car mechanic course; मैकेनिक कोर्स; curso de mecánica | 8000 | 50000 |
+Solar installer course; सोलर टेक्नीशियन कोर्स | 5000 | 25000 |
+Sewing course; silai seekhna; सिलाई कोर्स; curso de costura; nähkurs | 2000 | 12000 |
+Fashion design course; फैशन डिजाइन कोर्स; diseño de modas | 15000 | 120000 |
+Beauty parlour course; पार्लर कोर्स; cosmetology course; curso de belleza | 8000 | 60000 |
+Hairdressing and barber course; barber ka kaam seekhna; बार्बर कोर्स; curso de barbería | 8000 | 50000 |
+Make-up artist course; मेकअप कोर्स; curso de maquillaje | 15000 | 100000 |
+Mehndi course; henna class; मेहंदी कोर्स | 1500 | 8000 |
+Nail technician course; नेल आर्ट कोर्स; curso de uñas acrílicas | 5000 | 30000 |
+Massage course; मसाज कोर्स; curso de masajes | 5000 | 40000 |
+Baking course; cake banana seekhna; बेकिंग क्लास; curso de repostería | 2500 | 20000 |
+Cooking class; khana banana seekhna; कुकिंग क्लास; clase de cocina; kochkurs | 1500 | 12000 |
+Barista course; coffee making course; बरिस्ता कोर्स; curso de barista | 5000 | 25000 |
+Photography course; फोटोग्राफी कोर्स; curso de fotografía | 5000 | 40000 |
+Interior design course; इंटीरियर डिजाइन कोर्स | 15000 | 120000 |
+Caregiver and nursing assistant course; caregiver training; नर्सिंग असिस्टेंट कोर्स | 10000 | 60000 |
+Teacher training course; NTT course; टीचर ट्रेनिंग कोर्स | 8000 | 40000 |
+Hotel and waiter training; hotel management course; होटल मैनेजमेंट कोर्स | 10000 | 80000 |
+Security guard training; सिक्योरिटी गार्ड ट्रेनिंग; curso de vigilante | 3000 | 12000 |
+Farming and beekeeping course; खेती ट्रेनिंग; curso de apicultura; mushroom farming course | 500 | 4000 |
+First aid course; first aid training; प्राथमिक चिकित्सा कोर्स; erste-hilfe-kurs; primeros auxilios | 500 | 4000 |
+Food safety course; food handler card; फूड सेफ्टी कोर्स; curso de manipulación de alimentos | 600 | 3000 |
+Adult reading and writing class; padhna likhna seekhna; प्रौढ़ शिक्षा; alfabetización; alphabetisierungskurs | 200 | 2000 |
+
+## Driving and vehicle lessons | education | service | job | 1 | driving_school;traffic_school;flight_school | service
+Car driving course; gaadi chalana seekhna; ड्राइविंग स्कूल; autoescuela; fahrschule; auto-école | 4000 | 10000 |
+Motorcycle or scooter driving course; scooty seekhna; स्कूटी सीखना; curso de moto; motorradführerschein | 2500 | 6000 |
+Truck and bus driving course; heavy vehicle training; हेवी ड्राइविंग कोर्स; licencia de camión; lkw führerschein | 8000 | 25000 |
+Refresher driving lesson; one driving lesson; ड्राइविंग की एक क्लास; fahrstunde | 300 | 900 |
+Theory test preparation for driving licence; learner licence test help; theorieprüfung; code de la route | 200 | 1500 |
+Forklift driver course; excavator operator course; खुदाई मशीन ऑपरेटर कोर्स; staplerschein; curso de montacargas | 6000 | 30000 |
+Bicycle riding lesson; cycle chalana seekhna; साइकिल सीखना; aprender a andar en bici | 500 | 4000 |
+Boat licence course; bootsführerschein; permis bateau | - | - | DE,FR,GB,NL,IT,ES,HR,AU,NZ,US,CA,SE,NO
+Drone pilot course; ड्रोन पायलट कोर्स; curso de piloto de drones; drohnenführerschein | 20000 | 70000 |
+
+## Music, dance, art and sport lessons | education | monthly | month | 1 | music_school;dance_studio;art_school;sports_school | service
+Guitar lessons; guitar class; गिटार क्लास; clases de guitarra; gitarrenunterricht | 1200 | 5000 |
+Piano or keyboard lessons; piano class; पियानो क्लास; clases de piano; klavierunterricht | 1500 | 6000 |
+Violin lessons; वायलिन क्लास; clases de violín; geigenunterricht | 1500 | 6000 |
+Drum lessons; ड्रम क्लास; clases de batería; schlagzeugunterricht | 1500 | 5000 |
+Singing lessons; gaana seekhna; गायन क्लास; clases de canto; gesangsunterricht | 1000 | 5000 |
+Tabla or harmonium lessons; तबला क्लास; हारमोनियम क्लास; sitar class | 800 | 4000 | IN,PK,BD,NP,GB,US,CA
+Oud, saz or qanun lessons; bağlama kursu; دروس عود | - | - | TR,EG,LB,SY,JO,IQ,MA,TN,DE
+Dance class; naach seekhna; डांस क्लास; clases de baile; tanzkurs; salsa class | 1000 | 4500 |
+Classical dance class; bharatanatyam; kathak; शास्त्रीय नृत्य; ballet class | 1000 | 5000 |
+Drawing and painting class; art class; ड्राइंग क्लास; clases de dibujo; malkurs | 700 | 3500 |
+Pottery class; clay class; मिट्टी के बर्तन क्लास; clase de cerámica; töpferkurs | 1500 | 6000 |
+Acting class; theatre class; एक्टिंग क्लास; clases de teatro | 2000 | 12000 |
+Yoga class; yoga sikhna; योग क्लास; clases de yoga | 800 | 3500 |
+Swimming lessons; tairna seekhna; तैराकी क्लास; clases de natación; schwimmkurs | 1500 | 5000 |
+Karate and martial arts class; judo; taekwondo; कराटे क्लास; kung fu; capoeira | 800 | 3000 |
+Self-defence class; आत्मरक्षा क्लास; clase de defensa personal | 800 | 3500 |
+Cricket coaching; क्रिकेट कोचिंग; cricket academy | 1500 | 6000 | IN,PK,BD,LK,NP,AF,GB,AU,NZ,ZA,ZW,AE,JM
+Football coaching; football academy; फुटबॉल कोचिंग; escuela de fútbol; escolinha de futebol | 1000 | 5000 |
+Badminton or tennis coaching; बैडमिंटन कोचिंग; clases de tenis; tennisunterricht | 1500 | 7000 |
+Chess class; शतरंज क्लास; clases de ajedrez; schachkurs | 800 | 4000 |
+Skating class; स्केटिंग क्लास; clases de patinaje | 1000 | 3500 |
+Gymnastics class for children; जिमनास्टिक क्लास; gimnasia infantil; kinderturnen | 1500 | 5000 |
+Horse riding lessons; ghudsawari; घुड़सवारी क्लास; clases de equitación; reitunterricht | 3000 | 12000 |
+Personal trainer; gym trainer at home; पर्सनल ट्रेनर; entrenador personal | 5000 | 18000 |
+Gym membership; gym ki fees; जिम मेंबरशिप; gimnasio mensualidad; fitnessstudio | 600 | 3000 |
+Public speaking class; personality development; पर्सनालिटी डेवलपमेंट; oratoria | 1500 | 8000 |
+Parenting and new mother class; माता पिता क्लास; escuela para padres | 500 | 4000 |
+Flute lessons; bansuri class; बांसुरी क्लास; clases de flauta; flötenunterricht | 1000 | 4500 |
+Saxophone and trumpet lessons; brass and wind lessons; clases de saxofón; सैक्सोफोन क्लास | 1500 | 6000 |
+Accordion lessons; clases de acordeón; akkordeonunterricht | - | - |
+Ukulele lessons; यूकुलेले क्लास; clases de ukelele | 1000 | 4000 |
+
+## Help for students | education | service | job | 1 | college_counseling;career_counseling;writing_service;library | service
+College admission help; college counselling; एडमिशन काउंसलिंग; orientación universitaria | 3000 | 25000 |
+Study abroad help; student visa and admission; विदेश में पढ़ाई; estudiar en el extranjero | 10000 | 80000 |
+Career advice; career counselling; करियर काउंसलिंग; orientación vocacional; berufsberatung | 1000 | 6000 |
+Scholarship form help; छात्रवृत्ति फॉर्म; beca solicitud ayuda | 100 | 800 |
+School and college form filling; online form bharna; फॉर्म भरवाना | 50 | 300 |
+Thesis proofreading and formatting; thesis correction; थीसिस प्रूफरीडिंग; corrección de tesis; lektorat | 2000 | 15000 |
+Thesis printing and binding; project binding; थीसिस बाइंडिंग; encuadernación de tesis | 300 | 2500 |
+Science project model making; school project banwana; स्कूल प्रोजेक्ट; maqueta escolar | 200 | 1500 |
+School trip arrangement; educational tour; स्कूल टूर; excursión escolar; klassenfahrt | - | - |
+Summer camp for children; समर कैंप; campamento de verano; ferienlager; colonie de vacances | 2000 | 20000 |
+
+## Student spaces | education | monthly | month | 1 | library;educational_facility | rent
+Reading room seat; study library membership; लाइब्रेरी सीट; sala de estudio; 독서실 | 500 | 1800 |
+Book lending library membership; किताब लाइब्रेरी; biblioteca de préstamo | 100 | 600 |
+
+## Tax and accounts | office | service | job | 1 | accountant;tax_service;bookkeeper | expert
+Income tax return filing; ITR bharna; आयकर रिटर्न; declaración de impuestos; steuererklärung; déclaration d'impôts | 500 | 4000 |
+Business tax return; company tax filing; कंपनी टैक्स रिटर्न; impuesto de sociedades | 4000 | 30000 |
+Sales tax or VAT registration; GST registration; जीएसटी रजिस्ट्रेशन; alta de IVA | 1000 | 4000 |
+Yearly accounts and audit; balance sheet banwana; बैलेंस शीट; audit karwana; auditoría | 5000 | 50000 |
+Tax notice help; income tax notice; टैक्स नोटिस; requerimiento de hacienda | 1500 | 15000 |
+Tax advice; tax consultant; टैक्स सलाह; asesor fiscal; steuerberater | 1000 | 8000 |
+Tax refund claim; tax back; devolución de impuestos; टैक्स रिफंड | 500 | 4000 |
+Business plan and project report; प्रोजेक्ट रिपोर्ट; plan de negocios; businessplan | 2500 | 20000 |
+Stock counting; inventory count; स्टॉक गिनती; inventario | 1500 | 15000 |
+
+## Lawyers and legal papers | office | service | job | 1 | attorney_or_law_firm;legal_service;notary_public | expert
+Lawyer consultation; vakil se salah; वकील से सलाह; consulta con abogado; anwalt beratung | 500 | 3000 |
+Legal notice; kanooni notice; कानूनी नोटिस; carta documento; anwaltsschreiben | 1000 | 6000 |
+Rent agreement; kiraya nama; किरायानामा; contrato de arrendamiento; mietvertrag | 400 | 2500 |
+House sale papers; property registry; sale deed; रजिस्ट्री; escritura; conveyancing | 3000 | 30000 |
+Property paper check; title search; property ke kaagaz ki jaanch; संपत्ति कागज जांच; estudio de títulos | 3000 | 20000 |
+Land record copy; khatauni; jamabandi; खतौनी; nota simple; grundbuchauszug | 50 | 400 |
+Will writing; vasiyat banwana; वसीयत बनवाना; testamento; testament schreiben | 1500 | 15000 |
+Inheritance and succession help; varisana; वारिस प्रमाणपत्र; sucesión; probate; erbschaft anwalt | 6000 | 45000 |
+Power of attorney; mukhtarnama; मुख्तारनामा; poder notarial; vollmacht | 700 | 5000 |
+Affidavit; halafnama; हलफनामा; declaración jurada; statutory declaration | 100 | 500 |
+Notary stamp; notarisation; notary karwana; नोटरी; notario; notariell beglaubigung | 50 | 500 |
+Divorce lawyer; talaq ka vakil; तलाक वकील; abogado de divorcio; scheidungsanwalt | 15000 | 100000 |
+Marriage registration; court marriage; विवाह पंजीकरण; matrimonio civil trámite | 1500 | 12000 |
+Child adoption and custody help; गोद लेना कानूनी मदद; adopción trámite | 10000 | 80000 |
+Contract writing and check; agreement banwana; एग्रीमेंट बनवाना; revisión de contrato | 2000 | 20000 |
+Consumer complaint help; consumer court; उपभोक्ता शिकायत; reclamo al consumidor | 1000 | 10000 |
+Labour dispute lawyer; naukri ka case; श्रम विवाद वकील; abogado laboral; arbeitsrecht anwalt | 4000 | 30000 |
+Tenant and landlord dispute help; makan malik jhagda; किरायेदार विवाद; desalojo abogado; mietrecht anwalt | 4000 | 30000 |
+Accident claim lawyer; motor accident claim; दुर्घटना मुआवजा वकील; abogado de accidentes | 5000 | 50000 |
+Police case lawyer; bail lawyer; जमानत वकील; abogado penalista; strafverteidiger | 7000 | 60000 |
+Mediation of a dispute; samjhauta; मध्यस्थता; mediación familiar; schlichtung | 2500 | 20000 |
+Trademark registration; brand name registration; ट्रेडमार्क रजिस्ट्रेशन; registro de marca | 6000 | 12000 |
+Patent filing; पेटेंट फाइलिंग; patente registro; patentanmeldung | 25000 | 90000 |
+Copyright registration; कॉपीराइट रजिस्ट्रेशन; derechos de autor registro | 2000 | 10000 |
+
+## Papers, visas and government help | office | service | job | 1 | immigration_assistance_service;translation_service;typing_service;professional_service | service
+Passport application help; passport banwana; पासपोर्ट बनवाना; trámite de pasaporte | 200 | 1200 |
+Passport photo; ID photo; passport size photo; पासपोर्ट फोटो; foto carnet; passbild | 40 | 200 |
+Visa application help; visa lagwana; वीजा लगवाना; trámite de visa; visumantrag hilfe | 1000 | 8000 |
+Work visa help; kaam ka visa; काम का वीजा; visa de trabajo | 8000 | 60000 |
+Residence permit help; iqama renewal; residencia trámite; aufenthaltstitel; titre de séjour | - | - |
+Citizenship application help; नागरिकता आवेदन; trámite de ciudadanía; einbürgerung hilfe | - | - |
+Document attestation and apostille; kaagaz attest karwana; अपोस्टिल; legalización de documentos; تصديق وثائق | 1500 | 9000 |
+Certified document translation; kaagaz ka anuvad; दस्तावेज अनुवाद; traducción jurada; beglaubigte übersetzung | 300 | 1500 |
+Website and book translation; अनुवाद सेवा; traducción de textos | 2000 | 20000 |
+Interpreter for a meeting; dubhashiya; दुभाषिया; intérprete; dolmetscher | 3000 | 20000 |
+Identity card update help; aadhaar update; आधार अपडेट; renovación de DNI; national ID application | 50 | 300 |
+Tax card application help; PAN card banwana; पैन कार्ड बनवाना; RFC trámite; TIN registration | 110 | 400 |
+Voter card and ration card help; राशन कार्ड; वोटर कार्ड | 50 | 500 | IN
+Birth certificate help; janm praman patra; जन्म प्रमाण पत्र; acta de nacimiento; geburtsurkunde | 100 | 800 |
+Death certificate help; mrityu praman patra; मृत्यु प्रमाण पत्र; acta de defunción | 100 | 800 |
+Income, caste or domicile certificate help; आय प्रमाण पत्र; निवास प्रमाण पत्र | 50 | 500 | IN,NP
+Police clearance certificate; पुलिस क्लीयरेंस; antecedentes penales; führungszeugnis | 500 | 2500 |
+Pension papers help; pension ka form; पेंशन फॉर्म; trámite de jubilación; rentenantrag | 200 | 1500 |
+Benefits and government scheme form help; sarkari yojana form; सरकारी योजना फॉर्म; ayuda para trámites | 50 | 500 |
+Typing work; document typing; टाइपिंग करवाना; typist; transcripción | 100 | 800 |
+Letter and application writing; arzi likhwana; अर्जी लिखवाना; escribano público; ecrivain public | 50 | 500 |
+CV writing; resume banwana; रिज्यूमे बनवाना; hoja de vida; lebenslauf schreiben | 300 | 3000 |
+Job finding help; placement agency; naukri lagwana; नौकरी एजेंसी; agencia de empleo; zeitarbeit | - | - |
+Family tree research; vanshavali; वंशावली; genealogía; ahnenforschung | 3000 | 25000 |
+
+## Starting and running a small business | office | service | job | 1 | business_consulting;professional_service;employment_agency;legal_service | expert
+Company registration; company banwana; कंपनी रजिस्ट्रेशन; constitución de empresa; firmengründung; CAC registration | 5000 | 18000 |
+Small business registration; udyam registration; shop licence; दुकान लाइसेंस; licencia comercial; gewerbeanmeldung | 500 | 5000 |
+Food business licence; FSSAI licence; फूड लाइसेंस; permiso sanitario; registro sanitario | 1500 | 8000 |
+Import export code; IEC code; आयात निर्यात कोड; registro de importador | 1000 | 3500 |
+Quality certificate; ISO certificate; आईएसओ सर्टिफिकेट; certificación iso; halal certification | 5000 | 40000 |
+Business advice; business consultant; बिजनेस सलाह; asesoría de negocios; unternehmensberatung | 2000 | 15000 |
+Staff hiring; find a worker; staff dhundhna; स्टाफ भर्ती; contratación de personal | 3000 | 25000 |
+Temporary staff for shops and events; दिहाड़ी स्टाफ; personal eventual; promoter girls and boys | 600 | 2500 |
+Safety training for staff; fire drill training; सेफ्टी ट्रेनिंग; capacitación de seguridad | 5000 | 40000 |
+
+## Websites, apps and online selling | office | service | job | 1 | web_designer;software_development;e_commerce_service;web_hosting_service | service
+Website making; website banwana; वेबसाइट बनवाना; creación de página web; webseite erstellen | 5000 | 50000 |
+Online shop making; ecommerce website; ऑनलाइन दुकान बनवाना; tienda en línea; webshop erstellen | 12000 | 100000 |
+Mobile app making; app banwana; मोबाइल ऐप बनवाना; desarrollo de app | 50000 | 500000 |
+Software made for my business; custom software; सॉफ्टवेयर बनवाना; desarrollo de software | 50000 | 400000 |
+Website repair; hacked website cleaning; वेबसाइट ठीक करवाना | 1500 | 15000 |
+Website redesign; rediseño web; वेबसाइट रीडिजाइन | 5000 | 40000 |
+Selling online setup; online seller account; ऑनलाइन बेचना शुरू; alta en marketplace | 1000 | 10000 |
+Product listing work; catalogue upload; प्रोडक्ट लिस्टिंग; carga de productos | 500 | 4000 |
+Online payment setup for a shop; QR code setup; पेमेंट गेटवे; cobros en línea | 500 | 5000 |
+Chat bot setup; automatic replies for business; चैटबॉट; chatbot para negocio | 4000 | 30000 |
+Data entry work; data entry karwana; डाटा एंट्री; captura de datos | 500 | 5000 |
+
+## Design, photos and video | office | service | job | 1 | graphic_designer;photography_service;videographer;design_service | service
+Logo design; logo banwana; लोगो बनवाना; diseño de logo | 700 | 6000 |
+Poster and flyer design; pamphlet design; पोस्टर डिजाइन; diseño de folletos | 250 | 2000 |
+Menu card design; मेन्यू डिजाइन; diseño de menú; speisekarte gestalten | 400 | 3000 |
+Invitation card design; digital invite; nimantran patra; निमंत्रण पत्र डिजाइन; invitación digital | 250 | 2000 |
+Packaging and label design; पैकेजिंग डिजाइन; diseño de empaque; etikettendesign | 2000 | 15000 |
+Social media post design; सोशल मीडिया पोस्ट डिजाइन | 100 | 600 |
+Presentation making; slides banwana; प्रेजेंटेशन बनवाना; presentación diseño | 700 | 5000 |
+Product photography; product photo shoot; प्रोडक्ट फोटोग्राफी; fotografía de producto | 1500 | 15000 |
+House and property photography; real estate photos; प्रॉपर्टी फोटो; foto inmobiliaria | 1500 | 10000 |
+Portrait photo session; photoshoot; फोटोशूट; sesión de fotos; fotoshooting | 1500 | 12000 |
+Family or baby photo session; baby photoshoot; बेबी फोटोशूट; newborn shoot | 3000 | 18000 |
+Drone photo and video; ड्रोन शूट; toma aérea; drohnenaufnahmen | 3000 | 15000 |
+Promotional video making; ad film; reel banwana; प्रचार वीडियो; video publicitario | 4000 | 35000 |
+Video editing; video edit karwana; वीडियो एडिटिंग; edición de video | 600 | 6000 |
+Photo editing and background removal; photo saaf karwana; फोटो एडिटिंग; retoque fotográfico | 30 | 250 |
+Old photo restoration; purani photo theek karwana; पुरानी फोटो ठीक करवाना; restauración de fotos | 200 | 2000 |
+Video tape to digital; VHS and film digitising; कैसेट से डिजिटल; digitalización de casetes | 200 | 1500 |
+Voice recording; dubbing; voice over; वॉइस ओवर; locución | 700 | 6000 |
+Song recording in a studio; gaana record karwana; गाना रिकॉर्डिंग; estudio de grabación | 1500 | 15000 |
+Portrait drawing; sketch banwana; स्केच बनवाना; retrato por encargo | 700 | 5000 |
+3D modelling; technical drawing work; CAD drawing; ऑटोकैड ड्राइंग | 800 | 8000 |
+
+## Advertising | office | service | job | 1 | advertising_agency;marketing_agency;internet_marketing_service;sign_making | service
+Newspaper advertisement; akhbaar mein vigyapan; अखबार में विज्ञापन; aviso en el periódico | 1000 | 10000 |
+Radio or local TV advertisement; रेडियो विज्ञापन; anuncio de radio | 4000 | 35000 |
+Billboard advertisement; hoarding; होर्डिंग विज्ञापन; anuncio espectacular; plakatwerbung | 12000 | 100000 |
+Online ad campaign setup; search ads setup; ऑनलाइन विज्ञापन; publicidad en internet | 3000 | 25000 |
+Bulk text message sending; bulk SMS; थोक एसएमएस; envío masivo de SMS | 600 | 5000 |
+Announcement vehicle; loudspeaker auto; mike se prachar; माइक से प्रचार; perifoneo; carro de som | 1000 | 4000 |
+Shop sign board making; dukaan ka board; दुकान का बोर्ड; letrero; leuchtreklame | 2500 | 20000 |
+LED and neon sign making; एलईडी बोर्ड; letrero de neón | 3000 | 25000 |
+Content writing; article likhwana; कंटेंट राइटिंग; redacción de textos; texter | 300 | 2500 |
+Customer survey; market survey; मार्केट सर्वे; encuesta de mercado | 6000 | 50000 |
+
+## Printing and copying | office | service | piece | 100,50,500 | printing_service;commercial_printer;duplication_service;screen_printing_service | service
+Black and white photocopy; photo copy; फोटोकॉपी; fotocopia; kopie | 1 | 4 |
+Colour print; rangeen print; कलर प्रिंट; impresión a color; farbdruck | 5 | 20 |
+Document scanning; scan karwana; स्कैन करवाना; escaneo de documentos | 2 | 10 |
+Visiting card printing; business cards; विजिटिंग कार्ड; tarjetas de presentación; visitenkarten | 1 | 6 |
+Flyer printing; pamphlet chhapwana; पर्चा छपाई; impresión de volantes; flyer drucken | 1 | 5 |
+Wedding card printing; shaadi ka card; शादी का कार्ड छपाई; invitaciones de boda impresas | 10 | 100 |
+Bill book printing; receipt book; बिल बुक छपाई; talonarios de facturas | 40 | 150 |
+Sticker and label printing; स्टिकर छपाई; impresión de etiquetas; aufkleber drucken | 1 | 8 |
+Letterhead and envelope printing; लेटरहेड छपाई; hojas membretadas | 2 | 12 |
+Photo printing; photo dhulwana; फोटो प्रिंट; revelado de fotos; fotos drucken | 5 | 25 |
+Poster printing; पोस्टर छपाई; impresión de afiches; plakat drucken | 25 | 200 |
+T-shirt printing; टी-शर्ट छपाई; estampado de playeras; t-shirt druck; sablon kaos | 80 | 350 |
+Mug printing; photo mug; मग प्रिंटिंग; tazas personalizadas | 120 | 350 |
+Book printing; kitaab chhapwana; किताब छपवाना; impresión de libros; buchdruck | 60 | 400 |
+Menu card printing and laminating; मेन्यू कार्ड छपाई; impresión de menús | 30 | 300 |
+ID card printing; staff ID card; आईडी कार्ड छपाई; impresión de credenciales | 25 | 150 |
+Calendar and diary printing; कैलेंडर छपाई; impresión de calendarios | 25 | 200 |
+Cloth bag printing; carry bag printing; थैला छपाई; bolsas impresas | 8 | 60 |
+
+## Binding, framing, stamps and single prints | office | service | piece | 1,2,5 | printing_service;bookbinding;engraving;3d_printing_service | service
+Large banner printing; flex banner; फ्लेक्स बैनर; impresión de lona; banner drucken | 150 | 1500 |
+Lamination; लेमिनेशन; laminado; laminieren | 10 | 50 |
+Spiral binding; स्पाइरल बाइंडिंग; engargolado; anillado | 25 | 100 |
+Old book rebinding; kitaab ki jild; किताब की जिल्द; encuadernación; buchbinder | 80 | 800 |
+Photo album making; photo book; फोटो एल्बम; álbum de fotos; fotobuch | 800 | 6000 |
+Photo on canvas; canvas print; कैनवास प्रिंट; foto en lienzo | 400 | 3000 |
+Rubber stamp making; mohar banwana; मोहर बनवाना; sello de goma; stempel | 120 | 600 |
+Name seal carving; hanko; 印鑑; 도장; 印章 | - | - | JP,KR,CN,TW
+Trophy and plaque engraving; ट्रॉफी पर नाम; grabado de placas; gravur | 50 | 500 |
+3D printing of a part; 3डी प्रिंटिंग; impresión 3D; 3d druck | 200 | 2000 |
+Picture framing; photo frame karwana; फोटो फ्रेम करवाना; enmarcado de cuadros; einrahmung | 250 | 1800 |
+
+## Office services by month | office | monthly | month | 1 | bookkeeper;marketing_agency;social_media_agency;it_service_and_computer_repair | service
+Bookkeeping; monthly accountant; hisaab kitaab; हिसाब किताब; contador mensual; buchhaltung | 1500 | 12000 |
+Sales tax monthly filing; GST return filing; जीएसटी रिटर्न; declaración mensual de IVA | 500 | 3000 |
+Payroll service; staff salary slips; वेतन पर्ची; nómina; lohnabrechnung | 1000 | 10000 |
+Social media handling; page management; सोशल मीडिया मैनेजमेंट; community manager | 5000 | 30000 |
+Search engine optimisation; SEO; एसईओ; posicionamiento web | 5000 | 35000 |
+Web hosting; website hosting; वेब होस्टिंग; hosting; alojamiento web | 100 | 1000 |
+Website care plan; website maintenance; वेबसाइट मेंटेनेंस; mantenimiento web | 1000 | 8000 |
+Business email plan; company email; बिजनेस ईमेल; correo corporativo | 50 | 500 |
+Shop billing software plan; POS subscription; बिलिंग सॉफ्टवेयर; sistema de punto de venta | 200 | 1500 |
+Online storage plan; cloud storage; क्लाउड स्टोरेज; almacenamiento en la nube | 80 | 700 |
+Phone answering service; call centre for small business; कॉल आंसरिंग; recepcionista virtual | 3000 | 25000 |
+Virtual assistant; online assistant; वर्चुअल असिस्टेंट; asistente virtual | 8000 | 40000 |
+Virtual office address; registered address service; वर्चुअल ऑफिस; oficina virtual | 700 | 3500 |
+Legal advice plan; lawyer on call; वकील मासिक; iguala jurídica | 2500 | 18000 |
+
+## Internet, phone and TV plans | utility | monthly | month | 1 | internet_service_provider;telecommunications_service;television_service_provider;telephone_service | energy
+Home fibre internet; broadband plan; wifi plan; ब्रॉडबैंड; internet de fibra; glasfaser internet | 400 | 1500 |
+Mobile broadband plan; wifi box plan; home 5G internet; डोंगल प्लान; internet móvil para casa | 300 | 1200 |
+Satellite internet plan; dish internet; सैटेलाइट इंटरनेट; internet satelital | 2500 | 9000 |
+Village wifi pass; hotspot internet pass; गांव का वाईफाई; internet comunitario | 50 | 300 |
+Business internet line; leased line; ऑफिस इंटरनेट; internet empresarial | 1500 | 15000 |
+Prepaid mobile plan; mobile recharge; मोबाइल रिचार्ज; recarga de celular; prepago | 150 | 500 |
+Postpaid mobile plan; phone contract; पोस्टपेड प्लान; plan de celular; handyvertrag | 350 | 1200 |
+Family mobile plan; shared phone plan; फैमिली मोबाइल प्लान; plan familiar celular | 600 | 2000 |
+Data-only SIM plan; tablet SIM; data pack; डाटा प्लान; sim solo datos | 100 | 600 |
+International calling pack; videsh call pack; विदेश कॉल पैक; llamadas internacionales | 100 | 700 |
+Landline phone plan; ghar ka phone; लैंडलाइन; teléfono fijo; festnetz | 150 | 600 |
+Cable TV plan; cable connection; केबल टीवी; televisión por cable; kabelfernsehen | 200 | 500 |
+Satellite TV plan; DTH recharge; डीटीएच रिचार्ज; televisión satelital | 200 | 700 |
+Internet, TV and phone bundle; triple play; कॉम्बो प्लान; paquete internet y tv | 600 | 2000 |
+Business phone system; toll-free number; office phone lines; टोल फ्री नंबर; centralita virtual | 800 | 6000 |
+
+## Power, water and gas plans | utility | monthly | month | 1 | electric_utility_provider;natural_gas_utility_provider;water_utility_provider;public_utility | energy
+Home electricity; electricity bill; bijli ka bill; बिजली का बिल; recibo de luz; stromvertrag | 500 | 4000 |
+Green electricity plan; solar power plan; ग्रीन बिजली; ökostrom; energía renovable plan | - | - |
+Shop electricity; commercial electricity; दुकान की बिजली; luz comercial; gewerbestrom | 1500 | 15000 |
+Village solar power plan; mini-grid power; pay-as-you-go solar; गांव सोलर बिजली | 100 | 600 | KE,TZ,UG,NG,RW,ET,SN,ML,IN,BD,ZM,MZ,MM,NP
+Generator power share; neighbourhood generator subscription; اشتراك مولد; जनरेटर कनेक्शन | 500 | 3000 | LB,IQ,SY,YE,NG,IN
+Piped cooking gas; PNG gas bill; पाइप गैस; gas natural domiciliario; gasvertrag | 400 | 1200 |
+Piped water; water bill; paani ka bill; पानी का बिल; recibo de agua; wasserversorgung | 100 | 800 |
+Sewer service; sewage charge; सीवर शुल्क; alcantarillado | 50 | 300 |
+District heating; fernwärme; fjernvarme; центральное отопление; chauffage urbain | - | - | DE,AT,DK,SE,FI,PL,RU,UA,CZ,SK,EE,LV,LT,RO,CN,KR,KZ
+Drinking water jar plan; 20 litre water delivery; water can delivery; पानी का जार; garrafón a domicilio; galon air | 500 | 1800 |
+Electric car charging plan; EV charging membership; ईवी चार्जिंग प्लान; ladekarte | 500 | 4000 |
+
+## Water and fuel brought to you | utility | service | trip | 1 | water_delivery;water_utility_provider;natural_gas_utility_provider | energy
+Water tanker; paani ka tanker; पानी का टैंकर; pipa de agua; water bowser; صهريج مياه | 500 | 2500 |
+Drinking water tanker for an event; peene ke paani ka tanker; पीने के पानी का टैंकर | 700 | 3500 |
+Pool filling by tanker; poolbefüllung; llenado de alberca | 1500 | 10000 |
+Diesel delivery for generators; diesel tanker at site; डीजल डिलीवरी; diésel a domicilio | 200 | 1500 |
+
+## Shared work and shop space | rent | monthly | month | 1 | shared_office_space;coworking_space;commercial_real_estate;real_estate_agent | rent
+Coworking desk; shared office seat; को-वर्किंग सीट; escritorio coworking | 4000 | 12000 |
+Small private office; office kiraye par; ऑफिस किराया; oficina en renta; büro mieten | 8000 | 50000 |
+Shop space; dukaan kiraye par; दुकान किराया; local comercial en renta; ladenlokal | 6000 | 60000 |
+Market stall; bazaar ki dukaan; ठेला जगह; puesto de mercado; marktstand | 1000 | 10000 |
+Shared kitchen for food business; cloud kitchen space; क्लाउड किचन; cocina compartida; ghost kitchen | 10000 | 50000 |
+Salon chair rental; beauty chair rent; पार्लर कुर्सी किराया; renta de silla barbería | 3000 | 15000 |
+Workshop space; garage workshop rent; वर्कशॉप किराया; taller en renta; werkstatt mieten | 6000 | 40000 |
+Farm land lease; khet lease par; खेत किराया; arriendo de tierra; ackerland pacht | 1000 | 6000 |
+Garden plot; allotment; huerto urbano; kleingarten; jardin partagé | - | - |
+Parking space by month; car parking kiraya; पार्किंग किराया; pensión de auto; stellplatz | 1000 | 6000 |
+Property care for owners living away; property management; NRI property care; संपत्ति देखभाल; administración de inmuebles | 1000 | 8000 |
+
+## Finding, letting and selling a home | rent | service | job | 1 | real_estate_agent;apartment_agent;property_management | service
+Flat finding through an agent; house hunting; makan dhundhna; मकान ढूंढना; wohnungssuche; buscar departamento | 8000 | 30000 |
+Finding a tenant for my house; letting agent; kirayedar dhundhna; किरायेदार ढूंढना; mieter finden | 8000 | 30000 |
+House selling through an agent; property dealer; makan bechna; मकान बेचना; vender casa inmobiliaria | - | - |
+Flatmate or shared room finding; roommate; पीजी ढूंढना; buscar roomie; mitbewohner gesucht | 500 | 3000 |
+
+## Halls and rooms for a day | rent | service | day | 1,2 | event_venue;auditorium;art_space_rental;shared_office_space | rent
+Community hall hire; samudayik bhavan; सामुदायिक भवन; salón comunal; dorfgemeinschaftshaus | 3000 | 25000 |
+Party hall hire; banquet hall; बैंक्वेट हॉल; salón de fiestas; partyraum mieten | 10000 | 80000 |
+Meeting room hire; conference room; मीटिंग रूम; sala de reuniones; besprechungsraum | 1500 | 10000 |
+Auditorium hire; theatre hall hire; ऑडिटोरियम; teatro alquiler | 10000 | 100000 |
+Classroom or training room hire; ट्रेनिंग रूम; aula en alquiler; seminarraum | 1500 | 8000 |
+Exhibition stall hire; trade fair booth; प्रदर्शनी स्टॉल; stand de feria; messestand | 3000 | 30000 |
+Photo studio hire; फोटो स्टूडियो किराया; estudio fotográfico alquiler; fotostudio mieten | 2500 | 15000 |
+Dance or rehearsal room hire; रिहर्सल रूम; sala de ensayo; proberaum | 1000 | 6000 |
+Farmhouse for a day; farmhouse booking; फार्महाउस बुकिंग; quinta por día | 5000 | 40000 |
+Lawn or open ground hire; shaadi lawn; मैदान किराया; jardín para eventos | 10000 | 100000 |
+Temple or church hall hire; mandir hall; dharamshala hall; धर्मशाला हॉल | 1000 | 10000 |
+
+## Hire of tools and machines | rent | service | day | 1,2,3 | machine_and_tool_rental;crane_service;rental_service | service
+Drill machine hire; ड्रिल मशीन किराया; alquiler de taladro; bohrmaschine mieten | 150 | 500 |
+Hammer drill or breaker hire; demolition hammer hire; ब्रेकर मशीन किराया; alquiler de martillo demoledor | 500 | 1500 |
+Tile cutter and grinder hire; कटर मशीन किराया; alquiler de amoladora | 200 | 800 |
+Floor sanding machine hire; parkettschleifmaschine mieten; lijadora de pisos | 500 | 2000 |
+Pressure washer hire; प्रेशर वॉशर किराया; hidrolavadora alquiler | 400 | 1500 |
+Carpet cleaning machine hire; teppichreiniger mieten; alquiler lavadora de alfombras | 400 | 1500 |
+Concrete mixer hire; मिक्सर मशीन किराया; mezcladora de concreto renta; betonmischer mieten | 700 | 2500 |
+Concrete vibrator and compactor hire; वाइब्रेटर मशीन किराया; vibrador de concreto; rüttelplatte mieten | 400 | 1800 |
+Scaffolding hire; paad kiraya; पाड़ किराया; andamios alquiler; gerüst mieten | 300 | 3000 |
+Ladder hire; seedhi kiraye par; सीढ़ी किराया; escalera alquiler | 80 | 400 |
+Welding machine hire; वेल्डिंग मशीन किराया; soldadora alquiler | 300 | 1000 |
+Generator hire; जनरेटर किराया; planta de luz renta; stromerzeuger mieten | 1000 | 6000 |
+Water pump hire; पंप किराया; motobomba alquiler; pumpe mieten | 300 | 1500 |
+Mini excavator hire; खुदाई मशीन किराया; minibagger mieten; retroexcavadora renta | 5000 | 12000 |
+Forklift hire; फोर्कलिफ्ट किराया; montacargas renta; gabelstapler mieten | 2500 | 8000 |
+Boom lift hire; cherry picker; scissor lift; plataforma elevadora; hebebühne mieten | 3000 | 12000 |
+Chainsaw hire; चेनसॉ किराया; motosierra alquiler; kettensäge mieten | 400 | 1200 |
+Lawn mower or brush cutter hire; घास मशीन किराया; desbrozadora alquiler | 300 | 1200 |
+Sewing machine hire; सिलाई मशीन किराया; máquina de coser alquiler | 50 | 300 |
+Dehumidifier hire; drying machine hire after a leak; bautrockner mieten | 300 | 2000 |
+Heater hire for events; patio heater hire; हीटर किराया; heizpilz mieten | 400 | 2000 |
+
+## Hire of farm machines | farm | service | hour | 1,2,5 | machine_and_tool_rental;farm_equipment_and_supply;farming_service | service
+Tractor hire with driver; tractor kiraye par; ट्रैक्टर किराया; renta de tractor; traktor mieten | 700 | 1500 |
+Rotavator hire; रोटावेटर किराया; rotocultivator hire | 900 | 1800 |
+Power tiller hire; पावर टिलर किराया; motocultor alquiler; hand tractor | 300 | 800 |
+Harvester hire; हार्वेस्टर किराया; renta de cosechadora | 1800 | 4000 |
+Thresher hire; थ्रेसर किराया; trilladora alquiler | 800 | 2000 |
+Trolley and trailer hire for farm; ट्रॉली किराया; remolque agrícola | 200 | 800 |
+Irrigation engine hire; सिंचाई इंजन किराया; motobomba para riego | 100 | 400 |
+Bullock pair for ploughing; bail se jutaai; बैल से जुताई; yunta de bueyes | 100 | 400 | IN,NP,BD,PK,ET,PE,BO,MG,ML,BF,MM
+
+## Hire of things for home and work by month | rent | monthly | month | 1 | furniture_rental_service;rental_service;mobility_equipment_service | rent
+Furniture on rent, full flat; फर्नीचर किराया; renta de muebles; möbel mieten | 2500 | 8000 |
+Bed on rent; palang kiraye par; पलंग किराया; cama en renta | 400 | 1200 |
+Sofa on rent; सोफा किराया; sofá en renta | 500 | 1500 |
+Fridge on rent; फ्रिज किराया; refrigerador en renta | 500 | 1400 |
+Washing machine on rent; वॉशिंग मशीन किराया; aluguel de máquina de lavar; lavadora en renta | 500 | 1400 |
+Air conditioner on rent; AC kiraye par; एसी किराया; aire acondicionado en renta | 1000 | 2500 |
+Air cooler on rent; कूलर किराया; cooler kiraye par | 300 | 900 | IN,PK
+TV on rent; टीवी किराया; televisor en renta | 500 | 1800 |
+Water purifier on rent; RO on rent; आरओ किराया; purificador en renta; 정수기 렌탈 | 300 | 700 |
+Laptop on rent; लैपटॉप किराया; laptop en renta; laptop mieten | 800 | 3000 |
+Office chairs and desks on rent; ऑफिस फर्नीचर किराया; büromöbel mieten | 300 | 2000 |
+Treadmill on rent; ट्रेडमिल किराया; caminadora en renta; laufband mieten | 1500 | 4000 |
+Hospital bed on rent; अस्पताल का बेड किराया; cama hospitalaria renta; pflegebett mieten | 1500 | 5000 |
+Wheelchair on rent; व्हीलचेयर किराया; silla de ruedas renta; rollstuhl mieten | 400 | 1500 |
+Oxygen machine on rent; oxygen concentrator; ऑक्सीजन मशीन किराया; concentrador de oxígeno renta | 3000 | 9000 |
+Baby cot and pram on rent; बेबी कॉट किराया; cuna en renta; kinderbett mieten | 400 | 1800 |
+Piano or keyboard on rent; पियानो किराया; piano en renta; klavier mieten | 1000 | 6000 |
+Site office container on rent; portable cabin; पोर्टा केबिन किराया; bürocontainer mieten | 5000 | 15000 |
+Baby toys on rent; toy library; खिलौने किराये पर; ludoteca | 300 | 1500 |
+Motorcycle or scooter on rent by month; बाइक किराया महीना; renta de moto mensual | 2500 | 7000 |
+Car on rent by month; गाड़ी किराया महीना; renta de auto mensual; auto abo | 15000 | 45000 |
+
+## Hire of clothes, sound and small things | rent | service | day | 1,2,3 | rental_service;clothing_rental;audiovisual_equipment_rental;party_equipment_rental | rent
+Wedding dress on rent; lehenga kiraye par; लहंगा किराया; vestido de novia en renta; brautkleid leihen | 2500 | 20000 |
+Men's wedding suit on rent; sherwani kiraye par; tuxedo hire; शेरवानी किराया; renta de smoking | 1500 | 8000 |
+Costume on rent; fancy dress kiraye par; फैंसी ड्रेस किराया; renta de disfraces; kostümverleih | 200 | 1500 |
+Kimono on rent; 着物レンタル; hanbok rental; 한복 대여 | - | - | JP,KR
+Jewellery set on rent; bridal jewellery kiraye par; आर्टिफिशियल गहने किराया | 800 | 5000 | IN,PK,BD,NP,AE,GB
+Camera on rent; DSLR kiraye par; कैमरा किराया; alquiler de cámara; kamera mieten | 500 | 3000 |
+Projector and screen hire; प्रोजेक्टर किराया; alquiler de proyector; beamer mieten | 600 | 2500 |
+Loudspeaker and microphone hire; sound system kiraye par; साउंड सिस्टम किराया; alquiler de sonido | 1000 | 8000 |
+Chairs and tables hire; kursi mez kiraya; कुर्सी मेज किराया; alquiler de sillas y mesas | 500 | 5000 |
+Tent hire; shamiyana; tambu; टेंट किराया; alquiler de carpas; zelt mieten | 2000 | 15000 |
+Cooking pots and plates hire; bartan kiraye par; बर्तन किराया; alquiler de vajilla; geschirrverleih | 600 | 5000 |
+Portable toilet hire for a day; मोबाइल टॉयलेट किराया; baño portátil renta; mobile toilette mieten | 1500 | 5000 |
+Air cooler and fan hire for events; पंखा कूलर किराया; ventilador industrial renta | 200 | 1200 |
+Trailer hire; cargo trailer rental; anhänger mieten; renta de remolque | 500 | 2500 |
+Camping tent and gear hire; कैंपिंग टेंट किराया; alquiler de equipo de camping | 300 | 1500 |
+
+## Music instrument care | home | service | job | 1 | musical_instrument_service;piano_service | service
+Piano tuning; पियानो ट्यूनिंग; afinación de piano; klavier stimmen | 1500 | 5000 |
+Guitar repair; guitar string change; गिटार रिपेयर; reparación de guitarra; luthier | 250 | 2000 |
+Harmonium and tabla repair; tabla ki marammat; तबला रिपेयर; हारमोनियम रिपेयर | 400 | 3000 | IN,PK,BD,NP,GB
+Violin repair and bow rehairing; वायलिन रिपेयर; geigenbauer; laudero | 600 | 4500 |
+Wind instrument repair; saxophone and trumpet repair; reparación de saxofón; blasinstrument reparatur | 600 | 4500 |
+Keyboard and synthesiser repair; कीबोर्ड रिपेयर म्यूजिक; reparación de teclado musical | 500 | 5000 |
+
+## Funeral and last rites | home | service | job | 1 | funeral_service;cremation_service;mortuary_service | service
+Funeral arrangement; antim sanskar; अंतिम संस्कार; servicio funerario; bestattung | 8000 | 60000 |
+Cremation; dah sanskar; दाह संस्कार; cremación; feuerbestattung | 3000 | 20000 |
+Hearse van; shav vahan; शव वाहन; carroza fúnebre; leichenwagen | 1000 | 6000 |
+Body brought home from another city or country; repatriation; शव ट्रांसपोर्ट; repatriación de cuerpo | 15000 | 120000 |
+Freezer box for the body; mortuary box hire; डेड बॉडी फ्रीजर | 1500 | 5000 | IN,LK,BD,NP,PK
+Grave digging; kabr khodna; कब्र खोदना; excavación de tumba | 1500 | 10000 |

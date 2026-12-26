@@ -62,7 +62,8 @@ def test_page_and_manifest_point_to_real_files():
 
 def test_list_of_things_is_fresh():
     from make_things import make
-    assert text("data/things.json") == make()
+    small, big = make()
+    assert text("data/things.json") == small and text("data/needs.json") == big
     things = json.loads(text("data/things.json"))
     assert len(things["things"]) >= 180 and all(t["names"].get("hi") for t in things["things"])
 
@@ -70,10 +71,9 @@ def test_list_of_things_is_fresh():
 def test_every_kind_has_its_pictures_and_every_picture_its_credit():
     credit, themes = json.loads(text("media/credits.json")), json.loads(text("data/things.json"))["themes"]
     for theme in {*themes, "any"}:
-        for f in (f"media/{theme}.webp", f"media/{theme}.mp4", f"media/c/{theme}.webp", f"media/s/{theme}.webp"):
+        for f in (f"media/{theme}.webp", f"media/s/{theme}.webp"):
             assert (WEB / f).stat().st_size > 1000, f
-        assert any(k.startswith("cut") for k in credit[theme]), theme
-    for f in WEB.glob("media/*.mp4"):
+    for f in {*WEB.glob("media/*.mp4"), *WEB.glob("media/s/*.webp")}:
         assert credit[f.stem], f.name
     for theme, all_of in credit.items():
         for what in all_of.values():

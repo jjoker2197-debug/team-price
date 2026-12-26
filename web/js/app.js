@@ -1,10 +1,13 @@
 // Starts the app and shows the right screen for the address after "#".
 import { get, link, loadConfig, signedIn, store, tidy } from "./api.js";
-import { ago, t, useLang } from "./i18n.js";
+import { ago, LANGS, loadLangs, t, useLang } from "./i18n.js";
 import { S, setMe } from "./state.js";
 import { tellPhone } from "./speech.js";
 import { $, html, icon, patch, sheet, toast } from "./ui.js";
+import { guide, guideDraw } from "./screens/guide.js";
 import { home, list, nearby } from "./screens/home.js";
+import { item } from "./screens/item.js";
+import { stores } from "./screens/stores.js";
 import { ask } from "./screens/ask.js";
 import { askShops, team } from "./screens/team.js";
 import { editShop, offer, shop, shopPage } from "./screens/shop.js";
@@ -12,7 +15,7 @@ import { alerts, newsScreen, newsText, savings, teams } from "./screens/mine.js"
 import { bill, bulk, pack, price, tools, trip } from "./screens/tools.js";
 import { admin, credits, how, me, recover, rules } from "./screens/me.js";
 
-const ROUTES = { "": home, near: nearby, list, ask, new: ask, again: ask, teams, saved: savings, news: newsScreen, alerts, tools, shop, s: shopPage, me, how, rules, credits, admin, t: team };
+const ROUTES = { "": home, near: nearby, list, item, shops: stores, guide, ask, new: ask, again: ask, teams, saved: savings, news: newsScreen, alerts, tools, shop, s: shopPage, me, how, rules, credits, admin, t: team };
 const SUB = { "t/offer": offer, "t/shops": askShops, "shop/edit": editShop, "shop/usual": offer, "me/recover": recover, "tools/price": price, "tools/pack": pack, "tools/split": bill, "tools/bulk": bulk, "tools/trip": trip };
 let screen = null, shown = "", steps = 0, with_ = [];
 
@@ -22,14 +25,15 @@ function find() {
   if (SUB[`${name}/${p[0]}`]) return [SUB[`${name}/${p[0]}`], p, p[0]];
   return [ROUTES[name] || home, p, name];
 }
-const NAV = () => [["", "home", t("Home"), icon.home], ["teams", "teams", t("My teams"), icon.teams], ["tools", "tools", t("Tools"), icon.tools], ["shop", "shop", t("My shop"), icon.shop], ["me", "me", t("Me"), icon.me]];
+const NAV = () => [["", "home", t("Home"), icon.home], ["shops", "shops", t("Shops"), icon.shop], ["teams", "teams", t("Teams"), icon.teams], ["tools", "tools", t("Tools"), icon.tools], ["me", "me", t("Me"), icon.me]];
 function draw() {
   $("#old").hidden = !link.old;
   if (link.old) patch($("#old"), html`${t("No answer from the server. Last answer: {time}.", { time: ago(Date.now() / 1000 - link.old) })} <button data-do="retry">${t("Try again")}</button>`);
   patch($("#view"), screen.render());
-  patch($("#nav"), html`<a class="logo" href="#">Team Price</a>${NAV().map(([to, k, label, pic]) => html`<a href="#${to}" ${screen.nav === k ? html`aria-current="page"` : ""}>${pic}<span>${label}</span></a>`)}`);
+  patch($("#nav"), html`<a class="logo" href="#">${icon.logo}Team Price</a>${NAV().map(([to, k, label, pic]) => html`<a href="#${to}" ${screen.nav === k ? html`aria-current="page"` : ""}>${pic}<span>${label}</span></a>`)}`);
 }
 S.draw = () => { if (screen) { draw(); bars(); } };
+guideDraw(() => S.draw());
 /** In the Android app the clock and the battery stand on the page: dark signs on light screens, white ones on dark. */
 let told = null;
 function bars() {
@@ -81,8 +85,8 @@ async function news() {
 }
 
 async function start() {
-  document.documentElement.dataset.theme = store.get("look") || ""; tidy();
-  const like = store.get("lang") || (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2)).find((l) => l === "hi" || l === "en");
+  document.documentElement.dataset.theme = store.get("look") || ""; document.documentElement.dataset.tint = store.get("tint") || ""; tidy(); await loadLangs();
+  const like = LANGS[store.get("lang")] ? store.get("lang") : "en";  // English until the person chooses
   const [, , list] = await Promise.all([loadConfig(), useLang(like), fetch("data/things.json").then((r) => r.json()).catch(() => null)]);
   if (list) S.things = list;
   const shared = new URLSearchParams(location.search), said = [shared.get("title"), shared.get("say")].filter(Boolean).join(" ").replace(/https?:\/\/\S+/g, "").trim();

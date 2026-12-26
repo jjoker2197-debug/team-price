@@ -106,7 +106,7 @@ object News {
             val tag = "${row.optString("kind")}-$team"
             val tap = Intent(context, MainActivity::class.java).putExtra(MainActivity.OPEN, if (team != null) "t/$team" else "news")
             shelf.notify(tag, 1, NotificationCompat.Builder(context, "news")
-                .setSmallIcon(R.drawable.ic_note).setColor(context.getColor(R.color.pink))
+                .setSmallIcon(R.drawable.ic_note).setColor(context.getColor(R.color.green))
                 .setContentTitle(title).setContentText(text).setStyle(NotificationCompat.BigTextStyle().bigText(text))
                 .setContentIntent(PendingIntent.getActivity(context, tag.hashCode(), tap, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE))
                 .setAutoCancel(true).build())

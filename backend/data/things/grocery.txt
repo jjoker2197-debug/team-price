@@ -1,0 +1,1954 @@
+# Everything bought as groceries. Prices: usual range in India in rupees, late 2026, for one unit of the group.
+
+## Everyday vegetables | grocery | goods | kg | 5,1,2,10 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Tomato; tamatar; टमाटर; tomate | 20 | 80 |
+Cherry tomato; grape tomato; baby tomato | 120 | 350 |
+Plum tomato; roma tomato; hybrid tomato | 25 | 90 |
+Cucumber; kheera; खीरा; pepino | 25 | 65 |
+Pickling cucumber; gherkin; small cucumber | 40 | 100 |
+Armenian cucumber; snake cucumber; kakdi; ककड़ी | 30 | 80 |
+Aubergine; eggplant; brinjal; baingan; बैंगन | 30 | 80 |
+Large round aubergine; bharta baingan; भरता बैंगन | 35 | 90 |
+Thai eggplant; round green eggplant; makhuea | - | - | TH,LA,KH,VN,MM,US
+African eggplant; garden egg; scarlet eggplant; jilo | - | - | GH,NG,CI,UG,TZ,BR,KE
+Bell pepper; capsicum; shimla mirch; शिमला मिर्च; sweet pepper | 50 | 140 |
+Red and yellow bell pepper; coloured capsicum; लाल पीली शिमला मिर्च | 120 | 320 |
+Cauliflower; phool gobhi; फूलगोभी; coliflor | 25 | 70 |
+Romanesco broccoli; romanesco cauliflower | - | - | IT,FR,DE,GB,US
+Broccoli; hari gobhi; ब्रोकली; brocoli | 80 | 250 |
+Broccolini; tenderstem broccoli; baby broccoli | - | - | US,GB,AU,NZ,CA
+Cabbage; patta gobhi; पत्ता गोभी; white cabbage; repollo | 18 | 50 |
+Red cabbage; purple cabbage; लाल पत्ता गोभी | 60 | 160 |
+Savoy cabbage; wirsing; col rizada | - | - | DE,FR,IT,GB,PL
+Pointed cabbage; sweetheart cabbage; hispi cabbage; spitzkohl | - | - | GB,DE,NL,TR
+Brussels sprouts; rosenkohl; choux de Bruxelles | 200 | 500 |
+Kohlrabi; knol khol; ganth gobhi; गांठ गोभी | 40 | 100 |
+Okra; lady finger; bhindi; भिंडी; quiabo | 40 | 100 |
+Sweet corn on the cob; corn cob; bhutta; भुट्टा; elote | 30 | 80 |
+Baby corn; बेबी कॉर्न | 100 | 220 |
+Globe artichoke; artichoke; alcachofa; carciofo | - | - | IT,ES,FR,EG,PE,US
+Asparagus; spargel; esparrago | 350 | 900 |
+Celery stalks; celery; अजमोद डंठल; apio | 90 | 250 |
+Fennel bulb; finocchio; florence fennel | 100 | 300 |
+Rhubarb; rhabarber; रूबार्ब | - | - | GB,DE,US,CA,SE,NO,PL
+
+## Gourds, pumpkins and squashes | grocery | goods | kg | 2,5,1,10 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Bottle gourd; lauki; लौकी; ghiya; opo squash | 20 | 60 |
+Bitter gourd; karela; करेला; bitter melon; ampalaya | 35 | 90 |
+Ridge gourd; turai; तोरई; luffa; beerakaya | 30 | 80 |
+Sponge gourd; gilki; nenua; गिलकी; smooth loofah | 30 | 75 |
+Snake gourd; chichinda; चिचिंडा; padwal | 30 | 70 |
+Pointed gourd; parwal; परवल; potol | 40 | 120 | IN,BD,NP
+Ivy gourd; tindora; kundru; कुंदरू; tendli | 35 | 90 |
+Apple gourd; tinda; टिंडा; round gourd | 40 | 100 | IN,PK
+Spiny gourd; kantola; kakoda; ककोड़ा; teasel gourd | 100 | 260 | IN,BD,LK
+Ash gourd; petha; पेठा कद्दू; winter melon; dong gua | 20 | 50 |
+Pumpkin; kaddu; कद्दू; calabaza | 20 | 50 |
+Yellow pumpkin for carving; Halloween pumpkin; jack o lantern | - | - | US,CA,GB,IE,DE
+Butternut squash; butternut | 60 | 180 |
+Kabocha squash; Japanese pumpkin; danhobak | - | - | JP,KR,TH,AU,NZ,US
+Hokkaido pumpkin; red kuri squash; potimarron | - | - | DE,FR,AT,CH,JP
+Spaghetti squash | - | - | US,CA,GB
+Zucchini; courgette; ज़ुकीनी; calabacin | 50 | 160 |
+Yellow squash; summer squash; yellow zucchini | 60 | 180 |
+Chayote; chow chow; chuchu; christophine; sayote | 25 | 60 |
+Fluted pumpkin; ugu fruit; ugu pods | - | - | NG,CM
+
+## Fresh beans, peas and pods | grocery | goods | kg | 1,2,5 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Green peas in pod; matar; मटर; fresh peas | 40 | 160 |
+French beans; green beans; haricots verts; फ्रेंच बीन्स; farasbi | 50 | 140 |
+Broad beans; fava beans; bakla; बाकला; habas | 50 | 130 |
+Hyacinth beans; sem; सेम; valor papdi; avarakkai | 40 | 120 |
+Cluster beans; gavar; guar phali; ग्वार फली | 40 | 110 | IN,PK
+Yard long beans; lobia phali; barbati; बरबटी; snake beans | 40 | 100 |
+Flat beans; romano beans; runner beans | 50 | 130 |
+Winged beans; sigarilyas; chaudhari phali; चौधरी फली | - | - | PH,TH,MY,ID,LK,PG
+Sugar snap peas; snap peas | 200 | 500 |
+Snow peas; mangetout; chinese pea pods | 180 | 450 |
+Edamame pods; green soybeans; eda mame | 250 | 600 |
+Drumstick pods; moringa pods; sahjan; सहजन; munakkai | 50 | 180 |
+Fresh pigeon peas; tuvar lilva; gandules; तुवर लीलवा | 80 | 200 | IN,PR,DO,TT,JM,KE
+Fresh green chickpeas; hara chana; हरा चना; choliya; hola | 60 | 180 | IN,PK
+Stink beans; petai; sator; parkia | - | - | MY,ID,TH,SG,MM
+Fresh borlotti beans; cranberry beans; porotos granados | - | - | IT,CL,AR,TR
+Jackfruit raw; kathal; कटहल; green jackfruit; nangka muda | 35 | 100 |
+
+## Fresh chillies and hot peppers | grocery | goods | kg | 0.5,1,2 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Green chilli; hari mirch; हरी मिर्च; green chili | 40 | 140 |
+Fresh red chilli; lal mirch taza; ताज़ी लाल मिर्च | 60 | 180 |
+Bhavnagri chilli; big mild chilli; bajji mirchi; भावनगरी मिर्च | 50 | 140 | IN
+Bird's eye chilli; thai chilli; kanthari; siling labuyo; cabai rawit | 150 | 450 |
+Ghost pepper; bhut jolokia; naga mirch; raja mirchi; भूत जोलोकिया | 300 | 900 | IN,BD,US,GB
+Jalapeno; jalapeño; हालापेनो | 80 | 250 |
+Serrano pepper; chile serrano | - | - | MX,US
+Habanero pepper; chile habanero | - | - | MX,US,BZ
+Scotch bonnet pepper; ata rodo; caribbean hot pepper; piment antillais | - | - | JM,TT,NG,GH,GB,CM,CI
+Poblano pepper; chile poblano | - | - | MX,US
+Padron peppers; shishito peppers; pimientos de padron | - | - | ES,JP,PT,US
+Aji amarillo; yellow peruvian chilli | - | - | PE,BO
+Korean green chilli; cheongyang pepper; gochu | - | - | KR
+Turkish green pepper; charleston pepper; sivri biber | - | - | TR,DE
+
+## Leaf vegetables of South Asia | grocery | goods | kg | 1,2,0.5 | greengrocer;produce_store;farmers_market | grocery
+Spinach; palak; पालक; espinaca | 25 | 80 |
+Fenugreek leaves; methi; मेथी; fresh methi | 40 | 120 |
+Mustard greens; sarson saag; सरसों का साग; mustard leaves | 30 | 80 |
+Bathua leaves; bathua; बथुआ; lamb's quarters | 30 | 90 | IN,NP,PK
+Amaranth leaves; chaulai; चौलाई; callaloo; thotakura; bayam | 30 | 80 |
+Malabar spinach; poi saag; पोई साग; pui shak; basale | 30 | 80 |
+Dill leaves; soya bhaji; suva; सोया भाजी; aneto | 40 | 140 |
+Sorrel leaves; ambadi; gongura; अंबाडी; kenaf leaves | 40 | 120 |
+Drumstick leaves; moringa leaves; munga saag; malunggay; मुनगा भाजी | 40 | 150 |
+Colocasia leaves; arbi ke patte; patra leaves; अरबी के पत्ते; taro leaves | 50 | 150 |
+Radish leaves; mooli ke patte; मूली के पत्ते | 20 | 60 |
+Chickpea leaves; chana saag; चना साग | 50 | 150 | IN,BD
+Red amaranth; lal saag; lal math; लाल साग | 30 | 80 | IN,BD
+Purslane; kulfa; luni bhaji; कुल्फा; verdolagas; pourpier | 40 | 120 |
+Water spinach; kangkong; kalmi saag; करमी साग; ong choy; morning glory | 30 | 90 |
+Pumpkin leaves; kaddu saag; ugu leaves; कद्दू साग | 30 | 80 |
+Sweet potato leaves; camote tops; matembele | - | - | PH,TZ,KE,TW,SL,LR
+Jute leaves; molokhia; ewedu; saluyot; patsun; नालिता साग | 40 | 120 | EG,NG,PH,BD,IN,JO,LB
+Banana leaf; kele ka patta; केले का पत्ता; daun pisang | - | - | IN,LK,ID,MY,TH,PH,MX
+Betel leaf for puja; paan patta; पान का पत्ता; sireh | - | - | IN,BD,NP,LK
+
+## Salad leaves and western greens | grocery | goods | kg | 0.5,1,2 | greengrocer;produce_store;organic_grocery_store;grocery_store | grocery
+Iceberg lettuce; lettuce; सलाद पत्ता; lechuga | 80 | 220 |
+Romaine lettuce; cos lettuce; lechuga romana | 120 | 320 |
+Butterhead lettuce; bibb lettuce; kopfsalat | 120 | 320 |
+Lollo rosso; oak leaf lettuce; loose leaf lettuce; red lettuce | 120 | 350 |
+Rocket leaves; arugula; rucola; roquette | 250 | 700 |
+Watercress; berro; cresson; जलकुंभी साग | - | - | GB,FR,US,CN,BR,JM
+Lamb's lettuce; corn salad; mache; feldsalat | - | - | DE,FR,CH,AT,NL
+Endive; chicory; witloof; chicon | - | - | BE,FR,NL,IT,DE
+Radicchio; red chicory | - | - | IT,US,DE
+Kale; curly kale; केल; grunkohl; couve | 150 | 400 |
+Collard greens; haak saag; sukuma wiki; couve manteiga; हाक साग | 40 | 120 | IN,KE,TZ,UG,BR,US,PT
+Swiss chard; chard; mangold; acelga | 80 | 250 |
+Baby spinach; baby leaf spinach | 200 | 500 |
+Mixed salad leaves; spring mix; mesclun | 300 | 800 |
+Cut vegetables ready to cook; kati hui sabzi; कटी हुई सब्ज़ी; soup vegetables pack | 100 | 260 |
+Microgreens; micro greens; माइक्रोग्रीन्स | 800 | 2500 |
+Dandelion greens; hindbeh; pissenlit | - | - | LB,GR,IT,FR,US
+Turnip greens; grelos; cime di rapa; rapini; broccoli rabe | - | - | IT,PT,ES,US
+
+## Leaf vegetables of East Asia and Africa | grocery | goods | kg | 1,2,0.5 | asian_grocery_store;produce_store;farmers_market;greengrocer | grocery
+Pak choi; bok choy; पाक चोई; pechay; baby bok choy | 80 | 220 |
+Napa cabbage; Chinese cabbage; baechu; hakusai; wombok | 50 | 140 |
+Choy sum; yu choy; flowering cabbage; sawi | - | - | CN,HK,SG,MY,ID,VN
+Chinese broccoli; gai lan; kailan | - | - | CN,HK,SG,MY,TH
+Garland chrysanthemum; tong ho; shungiku; ssukgat | - | - | CN,JP,KR,TW,VN
+Mizuna; Japanese mustard greens | - | - | JP,US
+Tatsoi; rosette pak choi | - | - | JP,CN
+Komatsuna; Japanese mustard spinach | - | - | JP
+Perilla leaves; shiso; kkaennip; oba | - | - | JP,KR,VN
+Pea shoots; dou miao | - | - | CN,HK,TW,SG,GB
+Cassava leaves; pondu; saka saka; feuilles de manioc | - | - | CD,CG,SL,LR,TZ,MG,ID
+Bitter leaf; ndole leaves; onugbu; mululuza | - | - | NG,CM,GH,UG
+African nightshade; managu; osuga | - | - | KE,TZ,UG
+Spider plant leaves; saga; chinsaga; cleome leaves | - | - | KE,ZW,BW
+Okazi leaves; ukazi; afang leaves; eru; fumbwa | - | - | NG,CM,CD,GA
+Baobab leaves; kuka leaves; lalo | - | - | ML,SN,NG,BF
+Waterleaf; gbure; efo gbure | - | - | NG,CM,GH
+
+## Roots and tubers | grocery | goods | kg | 5,10,2,1 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Potato; aloo; आलू; papa; patata | 18 | 45 |
+New potatoes; baby potatoes; chhota aloo; छोटे आलू | 25 | 60 |
+Sweet potato; shakarkandi; शकरकंद; camote; batata | 30 | 80 |
+Purple sweet potato; ube kamote; beni imo | 60 | 160 |
+Carrot; gajar; गाजर; zanahoria | 25 | 80 |
+Beetroot; chukandar; चुकंदर; beet | 30 | 80 |
+White radish; mooli; मूली; daikon; mullangi | 20 | 60 |
+Red radish; small round radish; लाल मूली; rabanito | 60 | 160 |
+Turnip; shalgam; शलगम; navet | 25 | 70 |
+Swede; rutabaga; neeps; kohlrube | - | - | GB,SE,NO,FI,DE,US,CA
+Parsnip; pastinaca; pastinake | - | - | GB,IE,US,DE,NL
+Celeriac; celery root; knollensellerie | - | - | DE,FR,PL,NL,GB
+Taro root; colocasia; arbi; अरबी; eddoe; malanga | 40 | 110 |
+Elephant foot yam; suran; jimikand; सूरन | 40 | 100 | IN,BD,LK,ID
+Yam; puna yam; ñame; igname | 60 | 160 | NG,GH,CI,BJ,TG,JM,IN
+Purple yam; ube; ratalu; रतालू; kand | 60 | 160 | PH,IN
+Chinese yam; nagaimo; shan yao | - | - | CN,JP,KR,TW
+Cassava; tapioca root; yuca; manioc; kappa; कसावा | 25 | 70 |
+Yam bean; jicama; mishrikand; मिश्रीकंद; singkamas; bengkuang | 40 | 100 | MX,PH,ID,IN,BD
+Lotus root; kamal kakdi; कमल ककड़ी; nadru; renkon | 100 | 260 |
+Water chestnut; singhara; सिंघाड़ा; biqi | 40 | 120 | IN,CN,TW,TH,BD
+Burdock root; gobo; ueong | - | - | JP,KR,TW
+Jerusalem artichoke; sunchoke; topinambur | - | - | FR,DE,US,IT
+Oca; New Zealand yam; ibia | - | - | PE,BO,EC,NZ
+Ulluco; olluco; papa lisa; melloco | - | - | PE,BO,EC,CO
+Arracacha; mandioquinha; apio criollo; virraca | - | - | BR,CO,VE,PE,EC
+Konjac yam; konnyaku imo | - | - | JP,CN
+Chinese potato; koorka; cheruku kizhangu; livingstone potato | 60 | 150 | IN,LK,BF,GH
+Salsify; schwarzwurzel; scorzonera | - | - | BE,DE,NL,FR
+Fresh turmeric root; kachi haldi; कच्ची हल्दी; kunyit | 60 | 180 |
+
+## Onion, garlic and ginger | grocery | goods | kg | 5,2,1,10 | greengrocer;produce_store;grocery_store;farmers_market | grocery
+Onion; pyaz; प्याज; red onion; kanda; cebolla | 20 | 65 |
+White onion; safed pyaz; सफेद प्याज; cebolla blanca | 30 | 80 |
+Yellow onion; brown onion; cooking onion | - | - | US,CA,GB,DE,FR,AU,JP,PL
+Shallots; small onion; sambar onion; chinna vengayam; छोटी प्याज; bawang merah | 50 | 160 |
+Pearl onions; pickling onions; cocktail onions | 60 | 180 |
+Spring onion; scallion; green onion; hara pyaz; हरा प्याज | 40 | 120 |
+Leek; लीक; poireau; puerro; porree | 90 | 260 |
+Garlic; lahsun; लहसुन; ajo | 100 | 350 |
+Peeled garlic; chila hua lahsun; छिला लहसुन | 160 | 420 |
+Single clove garlic; solo garlic; ek kali lahsun; एक कली लहसुन; kashmiri garlic | 350 | 900 |
+Green garlic; hara lahsun; हरा लहसुन; lasun paat | 100 | 300 | IN,CN,TW
+Garlic scapes; garlic stems; suan tai; maneuljjong | - | - | CN,KR,US
+Black garlic; fermented black garlic | - | - | KR,JP,US,GB
+Ginger; adrak; अदरक; jengibre; tangawizi | 60 | 200 |
+Galangal; thai ginger; lengkuas; कुलंजन | 250 | 700 | TH,ID,MY,VN,KH,LA
+Mango ginger; amba haldi; aam ada; आमा हल्दी | 80 | 220 | IN
+Fingerroot; krachai; temu kunci | - | - | TH,ID,KH
+Horseradish root; meerrettich; chren | - | - | DE,PL,RU,AT,GB,UA
+Wild leeks; ramps; wild garlic; barlauch | - | - | DE,AT,US,CA,CH
+
+## Fresh herbs | grocery | goods | kg | 0.5,1,0.25 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Coriander leaves; cilantro; hara dhania; हरा धनिया; kothmir | 50 | 200 |
+Mint leaves; pudina; पुदीना; hierbabuena; nana mint | 60 | 200 |
+Curry leaves; kadi patta; करी पत्ता; karivepaku | 80 | 220 | IN,LK,MY,SG
+Parsley; flat leaf parsley; अजमोद; perejil; petersilie | 200 | 600 |
+Basil; sweet basil; Italian basil; albahaca; basilico | 250 | 700 |
+Thai basil; horapha; hung que | - | - | TH,VN,TW,KH,LA
+Holy basil leaves; tulsi patta; तुलसी पत्ता; krapow | 100 | 300 | IN,TH,NP
+Rosemary; romero; रोज़मेरी; rosmarin | 400 | 1200 |
+Thyme; tomillo; थाइम; thym | 500 | 1400 |
+Fresh oregano; oregano leaves; ऑरिगेनो पत्ते | 400 | 1200 |
+Sage leaves; salvia; salbei | - | - | IT,DE,US,GB,FR
+Tarragon; estragon; tarkhun | - | - | FR,GE,AM,IR,US
+Chives; schnittlauch; cebollino; चाइव्स | 400 | 1200 |
+Garlic chives; nira; buchu; ku chai; kuchay | - | - | CN,JP,KR,VN,TH,PH
+Lemongrass; hari chai patti; हरी चाय पत्ती; sereh; serai; tanglad | 80 | 220 |
+Kaffir lime leaves; makrut lime leaves; bai makrut; daun jeruk | 500 | 1500 | TH,ID,MY,LA,KH
+Pandan leaves; daun pandan; bai toey; rampe | - | - | MY,ID,SG,TH,LK,PH,VN
+Bay leaves fresh; laurel leaves; daun salam | - | - | TR,IT,ID,GR
+Culantro; sawtooth herb; shado beni; recao; ngo gai | - | - | TT,PR,VN,TH,DO
+Vietnamese coriander; laksa leaves; daun kesum; rau ram | - | - | VN,MY,SG
+Epazote; Mexican tea herb | - | - | MX,GT
+Chervil; cerfeuil; kerbel | - | - | FR,DE,NL
+Marjoram; mejorana; majoran | - | - | DE,PL,AT,HU
+Fresh za'atar leaves; wild thyme; zaatar akhdar | - | - | PS,LB,JO,SY,IL
+Aloe vera leaf; gwarpatha; ग्वारपाठा; sabila | 40 | 120 |
+
+## Shoots, stems and edible flowers | grocery | goods | kg | 1,0.5,2 | greengrocer;produce_store;asian_grocery_store;farmers_market | grocery
+Banana flower; kele ka phool; केले का फूल; mocha; jantung pisang | 60 | 160 |
+Banana stem; kele ka tana; केले का तना; vazhaithandu; thor | 30 | 90 | IN,BD,MM,LK
+Fresh bamboo shoots; karil; bans ke ankur; बांस की कोपल; rebung; takenoko | 100 | 300 |
+Mung bean sprouts; moong sprouts; अंकुरित मूंग; tauge; togue | 60 | 160 |
+Soybean sprouts; kongnamul | - | - | KR,CN
+Mixed sprouts; ankurit anaj; अंकुरित अनाज | 80 | 200 | IN
+Alfalfa sprouts | - | - | US,CA,AU,MX
+Cactus pads; nopales; nopalitos | - | - | MX,US
+Hearts of palm; palmito; ubod | - | - | BR,CR,EC,PH,FR
+Fern shoots; fiddleheads; lingri; लिंगड़ी; pako; gosari | 80 | 250 | IN,CA,US,PH,KR,MY,NP
+Squash blossoms; pumpkin flowers; kaddu ke phool; कद्दू के फूल; flor de calabaza | - | - | MX,IT,IN,BD
+Sesbania flowers; agati flowers; dok khae; agasthi | - | - | TH,IN,ID,LK
+Wheatgrass; gehu ka jawara; गेहूं का जवारा | 200 | 500 |
+Sugarcane sticks; ganna; गन्ना; caña de azucar | 15 | 40 |
+
+## Fresh mushrooms | grocery | goods | kg | 1,0.5,2 | greengrocer;produce_store;grocery_store;asian_grocery_store | grocery
+Button mushroom; champignon; white mushroom; बटन मशरूम; khumbi | 160 | 320 |
+Brown mushroom; cremini mushroom; chestnut mushroom | 250 | 550 |
+Portobello mushroom | 400 | 900 |
+Oyster mushroom; dhingri; ढींगरी; pleurotus | 180 | 400 |
+King oyster mushroom; eryngii; king trumpet mushroom | 500 | 1200 |
+Shiitake mushroom fresh; शिटाके मशरूम | 700 | 1600 |
+Enoki mushroom; golden needle mushroom; enokitake | 500 | 1200 |
+Milky mushroom; dudhiya mushroom; दूधिया मशरूम | 200 | 450 | IN
+Paddy straw mushroom; straw mushroom; phool chhatu; पुआल मशरूम | 250 | 600 | IN,CN,TH,VN,PH,ID
+Beech mushroom; shimeji; bunashimeji | - | - | JP,KR,CN,SG
+Maitake mushroom; hen of the woods | - | - | JP,US
+Lion's mane mushroom; hericium | - | - | US,CN,JP,GB
+Chanterelle mushroom; girolle; pfifferling; lisichki | - | - | DE,FR,SE,PL,LT,RU
+Porcini mushroom fresh; cep; steinpilz; borovik | - | - | IT,FR,DE,PL,RO,RU
+Huitlacoche; corn mushroom; cuitlacoche | - | - | MX
+
+## Dried mushrooms and seaweed | grocery | goods | kg | 0.25,0.5,1 | asian_grocery_store;specialty_foods_store;imported_food_store;grocery_store | grocery
+Dried shiitake mushroom; dong gu; सूखा मशरूम | 1500 | 3500 |
+Wood ear mushroom; black fungus; mu er; cloud ear | 1000 | 2500 |
+White fungus; snow fungus; tremella; yin er | - | - | CN,TW,HK,VN,SG
+Dried porcini mushroom; funghi porcini secchi | - | - | IT,DE,PL,US
+Morel mushroom; gucchi; गुच्छी; morille | 12000 | 30000 |
+Fresh truffle; black truffle; tartufo; trufa | - | - | IT,FR,ES,HR
+Nori sheets; sushi seaweed; gim; laver | 2000 | 5000 |
+Kombu; dried kelp; dashima; haidai | - | - | JP,KR,CN,TW
+Wakame; miyeok; sea mustard | - | - | JP,KR,CN
+Hijiki seaweed | - | - | JP
+Sea moss; irish moss; gracilaria; समुद्री शैवाल | 800 | 2500 | JM,TT,US,GB,LC,IE
+Sea grapes; lato; umibudo | - | - | PH,JP,ID,FJ
+
+## Everyday fruit | grocery | goods | kg | 5,2,1,10 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Apple; seb; सेब; manzana | 100 | 260 |
+Green apple; Granny Smith apple; hara seb; हरा सेब | 180 | 320 |
+Kashmiri apple; Delicious apple; कश्मीरी सेब | 90 | 200 | IN
+Gala apple; Royal Gala apple | 160 | 280 |
+Fuji apple; फूजी सेब | 150 | 280 |
+Cooking apple; Bramley apple | - | - | GB,IE
+Mango; aam; आम; manga | 60 | 250 |
+Raw mango; kachha aam; kairi; कच्चा आम; green mango | 40 | 130 |
+Grapes; angoor; अंगूर; green grapes; uvas | 60 | 200 |
+Black grapes; kale angoor; काले अंगूर; purple grapes | 90 | 260 |
+Red globe grapes; imported red grapes; लाल अंगूर | 180 | 450 |
+Papaya; papita; पपीता; mamao; pawpaw | 25 | 70 |
+Green papaya; raw papaya; kachha papita; कच्चा पपीता | 25 | 60 |
+Pineapple; ananas; अनानास; abacaxi; piña | 40 | 100 |
+Pomegranate; anar; अनार; granada; ruman | 110 | 280 |
+Guava; amrood; अमरूद; goiaba; guayaba | 40 | 120 |
+Pear; nashpati; नाशपाती; pera; babugosha | 90 | 260 |
+Asian pear; nashi pear; bae; Korean pear | - | - | KR,JP,CN,AU,NZ,US
+Quince; safarjal; membrillo; quitte; बिही | - | - | TR,IR,ES,GR,AR,UY,UZ
+Fresh figs; taza anjeer; ताज़ा अंजीर; higos | 120 | 350 |
+Persimmon; kaki; sharon fruit; japani phal; जापानी फल | 150 | 350 |
+Avocado; makhanphal; एवोकाडो; palta; aguacate; abacate | 200 | 500 |
+Fresh dates; taza khajur; ताज़ा खजूर; rutab; barhi dates | 120 | 350 |
+
+## Bananas | grocery | goods | dozen | 2,1,5 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Banana; kela; केला; cavendish banana; platano | 40 | 90 |
+Small sweet banana; elaichi kela; yelakki; lady finger banana; इलायची केला | 50 | 110 |
+Red banana; lal kela; लाल केला; chenkadali | 90 | 220 |
+Nendran banana; ethakka; नेंद्रन केला | 80 | 180 | IN,LK
+Raw banana; kachha kela; कच्चा केला; green cooking banana; guineo verde; matoke | 40 | 90 |
+Plantain; platano macho; ogede; saba banana; plantain vert | 80 | 180 | NG,GH,CM,CO,EC,DO,PR,CU,PH,CI,VE
+
+## Kinds of mango | grocery | goods | kg | 5,10,2 | greengrocer;produce_store;orchard;farmers_market | grocery
+Alphonso mango; hapus; hafoos; हापुस आम | 200 | 600 | IN,AE,GB,US,SG
+Kesar mango; केसर आम; gir kesar | 100 | 260 | IN,AE,GB,US
+Dasheri mango; दशहरी आम | 50 | 120 | IN
+Langra mango; लंगड़ा आम; banarasi langra | 50 | 130 | IN,BD,PK
+Chaunsa mango; चौसा आम; chausa | 60 | 150 | IN,PK,AE,GB
+Totapuri mango; तोतापुरी आम; bangalora | 40 | 90 | IN
+Banganapalli mango; safeda; benishan; बंगनपल्ली आम | 50 | 130 | IN
+Himsagar mango; khirsapati; हिमसागर आम | 60 | 160 | IN,BD
+Amrapali mango; आम्रपाली आम | 60 | 140 | IN,BD
+Sindhri mango; सिंधड़ी आम | 70 | 160 | PK,IN,AE
+Ataulfo mango; honey mango; champagne mango; manila mango | - | - | MX,US,CA
+Carabao mango; Philippine mango | - | - | PH,HK
+Nam Dok Mai mango; mamuang nam dok mai | - | - | TH,KR,JP,HK
+Kent mango; Keitt mango; Tommy Atkins mango | - | - | US,BR,PE,ML,SN,CI,GB,DE,FR
+
+## Peaches, plums and cherries | grocery | goods | kg | 2,5,1 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Peach; aadoo; आड़ू; durazno; melocoton | 80 | 250 |
+Nectarine; shaftalu; नेक्टरिन | 120 | 320 |
+Flat peach; donut peach; paraguayo | - | - | ES,FR,IT,CN,DE,US
+Apricot; khubani; खुबानी; damasco; aprikose | 120 | 350 |
+Plum; aloo bukhara; आलूबुखारा; ciruela; pflaume | 90 | 280 |
+Damson plum; zwetschge; prune plum | - | - | DE,AT,GB,RS,PL,CZ
+Mirabelle plum; mirabelle | - | - | FR,DE
+Green plum; ume; maesil; erik; greengage | - | - | TR,JP,KR,IR,CN
+Sweet cherry; cherry; चेरी; cereza; gilas | 250 | 800 |
+Sour cherry; vishna; griotte; visne | - | - | PL,TR,IR,HU,UA,RU,US
+
+## Oranges, lemons and other citrus | grocery | goods | kg | 5,2,1,10 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Orange; santra; संतरा; naranja; laranja | 50 | 130 |
+Nagpur orange; नागपुरी संतरा | 50 | 120 | IN
+Navel orange; imported orange; malta orange; माल्टा | 90 | 220 |
+Valencia orange; juice orange; naranja de jugo | - | - | US,BR,ES,MA,EG,ZA,MX
+Blood orange; arancia rossa; sanguina | - | - | IT,ES,US,MA
+Kinnow; kinu; किन्नू | 40 | 100 | IN,PK
+Mandarin; tangerine; clementine; mikan; clementina | 70 | 200 |
+Sweet lime; mosambi; मौसंबी; musambi | 40 | 110 | IN,BD,PK,IR
+Lemon; eureka lemon; बड़ा नींबू; limone; zitrone | 90 | 250 |
+Lime; nimbu; नींबू; limon verde; kagzi nimbu; limau | 60 | 200 |
+Grapefruit; toronja; pamplemousse | 90 | 260 |
+Pomelo; chakotra; चकोतरा; jambura; buah limau bali; suha | 40 | 130 | IN,TH,VN,MY,ID,CN,PH,BD
+Calamansi; calamondin; limau kasturi | - | - | PH,MY,ID,SG
+Citron; bijora nimbu; बिजौरा नींबू; etrog; cedro | 60 | 200 |
+Sweet lemon; meetha nimbu; मीठा नींबू; limu shirin | 60 | 150 | IN,IR,PK
+Yuzu; yuja | - | - | JP,KR
+Kumquat; kinkan; quat | - | - | CN,VN,JP,GR,US
+Bitter orange; Seville orange; khatta; naranja agria; narthangai; खट्टा | 40 | 120 | ES,GB,IR,CU,IN
+
+## Berries | grocery | goods | kg | 1,0.5,2 | greengrocer;produce_store;grocery_store;farmers_market | grocery
+Strawberry; स्ट्रॉबेरी; fresa; morango; frutilla | 150 | 500 |
+Blueberry; ब्लूबेरी; arandano; heidelbeere | 900 | 2200 |
+Raspberry; hisalu; frambuesa; himbeere | 800 | 2000 |
+Blackberry; mora; ब्लैकबेरी; brombeere | 800 | 2000 |
+Mulberry; shahtoot; शहतूत; dut; tut | 100 | 350 |
+Cape gooseberry; rasbhari; रसभरी; physalis; uchuva; aguaymanto | 200 | 600 |
+Indian gooseberry; amla; आंवला; nellikai | 40 | 120 | IN,NP,BD,LK
+Star gooseberry; harfarauri; chalmeri; हरफारेवड़ी; cermai | 60 | 200 | IN,TH,ID,MY
+Gooseberry; stachelbeere; krusbar | - | - | GB,DE,SE,PL,RU
+Redcurrant; johannisbeere; groseille | - | - | DE,PL,FR,NL,AT
+Blackcurrant; cassis; काला करंट | - | - | GB,FR,PL,DE,RU,NZ
+Cranberry; क्रैनबेरी; arandano rojo; klyukva | 700 | 1800 |
+Lingonberry; lingon; puolukka; brusnika | - | - | SE,FI,NO,RU,EE
+Cloudberry; hjortron; lakka; multebaer | - | - | SE,FI,NO
+Bilberry; blabar; chernika; mustikka | - | - | FI,SE,NO,PL,RU
+Sea buckthorn berries; leh berry; chharma; सीबकथॉर्न; oblepikha | - | - | RU,MN,IN,FI,CN
+Phalsa berries; falsa; फालसा | 100 | 300 | IN,PK
+Karonda; carissa fruit; करौंदा | 60 | 180 | IN,BD,LK
+Black jamun; jamun; जामुन; java plum; duhat | 80 | 250 | IN,PH,BD,LK
+Elderberry; holunder | - | - | DE,AT,GB,US,PL
+Acai pulp; açaí; acai berry pulp | - | - | BR,US,PT,AU
+
+## Melons | grocery | goods | kg | 5,10,3 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Watermelon; tarbooj; तरबूज; sandia; melancia | 15 | 40 |
+Yellow watermelon; पीला तरबूज | 30 | 80 |
+Muskmelon; kharbooja; खरबूजा; cantaloupe; melon | 25 | 70 |
+Honeydew melon; safed kharbooja; सफेद खरबूजा | 40 | 110 |
+Galia melon; charentais melon | - | - | ES,FR,IL,GB,NL,MA
+Korean melon; chamoe; oriental melon | - | - | KR,CN,JP
+Hami melon; Uzbek melon; qovun | - | - | CN,UZ,KZ,TM,SG
+Horned melon; kiwano; jelly melon | - | - | ZA,ZW,BW,NZ
+Ice apple; tadgola; nungu; ताड़गोला; palmyra fruit; thati munjalu | 100 | 300 | IN,LK,KH,TH
+
+## Tropical fruit | grocery | goods | kg | 2,1,5 | greengrocer;produce_store;farmers_market;grocery_store | grocery
+Lychee; litchi; लीची; lici | 100 | 280 |
+Longan; ashphal; लोंगन; mata kucing; lam yai; nhan | - | - | TH,VN,CN,MY,TW,HK
+Rambutan; रामबुतान; chom chom | 200 | 450 | TH,ID,MY,PH,VN,LK,IN,CR
+Mangosteen; मंगुस्तान; manggis; mangkhut | 250 | 600 | TH,ID,MY,VN,PH,IN
+Durian; musang king; durio; sau rieng | 400 | 1200 | TH,MY,ID,SG,VN,PH,CN,HK
+Ripe jackfruit; pakka kathal; पका कटहल; nangka; yaca | 40 | 120 |
+Dragon fruit; pitaya; kamalam; ड्रैगन फ्रूट | 100 | 250 |
+Kiwi fruit; कीवी; kiwifruit | 200 | 450 |
+Star fruit; carambola; kamrakh; कमरख; belimbing | 60 | 200 |
+Passion fruit; maracuya; krishna phal; कृष्णा फल; maracuja; lilikoi | 150 | 400 |
+Custard apple; sitaphal; sharifa; सीताफल; sugar apple | 80 | 220 |
+Bullock's heart fruit; ramphal; रामफल; anona colorada | 80 | 220 | IN,MX,GT
+Soursop; guanabana; graviola; laxman phal; लक्ष्मण फल; sirsak | 200 | 600 | BR,CO,MX,ID,PH,JM,NG,IN
+Cherimoya; chirimoya | - | - | PE,EC,ES,CL,BO
+Sapodilla; chikoo; चीकू; sapota; sawo; chico | 40 | 120 |
+Wood apple; kaitha; कैथा; bel kaith; divul | 40 | 120 | IN,LK,BD
+Bael fruit; bel; बेल फल; matum | 40 | 120 | IN,BD,TH,LK,NP
+Jujube; ber; बेर; indian plum; boroi; hongzao fresh | 40 | 120 | IN,BD,CN,PK
+Rose apple; water apple; jamrul; जमरूल; jambu air; wax apple | 60 | 200 | ID,TH,MY,TW,BD,IN,VN
+Langsat; lanzones; longkong; duku | - | - | PH,ID,TH,MY
+Snake fruit; salak | - | - | ID,TH,MY
+Breadfruit; sukun; ulu; fruta de pan; nirphanas; नीरफणस | 60 | 180 | WS,TO,FJ,JM,LC,LK,ID,PF,IN
+Fresh tamarind; green tamarind; kachhi imli; कच्ची इमली | 60 | 160 |
+Manila tamarind; jungle jalebi; जंगल जलेबी; guamuchil; camachile | 100 | 300 | IN,MX,PH,TH
+Bilimbi; bilimbi fruit; kamias; belimbing wuluh; irumban puli | - | - | PH,ID,LK,IN,MY
+Ambarella; amra; hog plum; june plum; buah kedondong; अमड़ा | 60 | 160 | BD,IN,LK,JM,ID,VN,TT
+Santol; cotton fruit; kechapi | - | - | PH,TH,ID
+Olives fresh; raw olives; zeitoun | - | - | TR,SY,JO,TN,ES,IT,GR
+
+## Fruit of Africa and Latin America | grocery | goods | kg | 2,1,5 | produce_store;greengrocer;farmers_market;international_grocery_store | grocery
+Prickly pear; cactus fruit; tuna fruit; figue de barbarie; nopal fruit | - | - | MX,MA,DZ,TN,IT,ZA,EG
+African star apple; agbalumo; udara; alasa | - | - | NG,GH,BJ
+African pear; safou; ube fruit; atanga | - | - | CM,NG,GA,CD,CG
+Marula fruit; morula | - | - | ZA,BW,NA,ZW,MZ
+Tamarillo; tree tomato; tomate de arbol; matunda damu | - | - | EC,CO,NZ,KE,RW,PE
+Lulo; naranjilla | - | - | CO,EC
+Lucuma; lucuma fruit | - | - | PE,CL
+Mamey; mamey sapote; zapote rojo | - | - | MX,CU,DO,US
+Black sapote; zapote negro | - | - | MX,GT,AU
+Mexican hawthorn; tejocote; manzanita | - | - | MX,GT
+Sweet granadilla; granadilla | - | - | CO,EC,PE
+Feijoa; pineapple guava | - | - | NZ,GE,UY,CO,BR
+Cupuacu; cupuaçu pulp | - | - | BR
+Jabuticaba; Brazilian grape | - | - | BR
+Acerola cherry; barbados cherry; acerola | - | - | BR,PR,VE
+Cashew apple; kaju phal; caju; काजू फल; marañon | - | - | BR,IN,VN,GH,NG
+Peach palm fruit; pejibaye; chontaduro; pupunha | - | - | CR,CO,BR,PA,EC
+Ackee; akee | - | - | JM,GH,CI
+Quenepa; mamoncillo; spanish lime; guinep; limoncillo | - | - | PR,DO,CO,JM,CU
+Baobab fruit; bouye; mabuyu; monkey bread | - | - | SN,ML,KE,TZ,ZW,ZA
+Desert date; aduwa; soump | - | - | SN,NG,TD,SD
+
+## Coconuts | grocery | goods | piece | 5,10,2,20 | greengrocer;grocery_store;street_vendor;farmers_market | grocery
+Coconut; nariyal; नारियल; coco; mature coconut | 30 | 70 |
+Tender coconut; nariyal pani; नारियल पानी; green coconut; daab; agua de coco | 40 | 90 |
+
+## Dried fruit | grocery | goods | kg | 1,0.5,2,5 | grocery_store;specialty_foods_store;health_food_store;wholesale_grocer | grocery
+Raisins; kishmish; किशमिश; pasas; rosinen | 250 | 600 |
+Black raisins; kali kishmish; काली किशमिश | 350 | 800 |
+Golden raisins; sultanas | 300 | 650 |
+Raisins with seeds; munakka; मुनक्का; abjosh | 500 | 1100 | IN,PK,AF
+Currants; zante currants; corinth raisins | - | - | GB,GR,IE,AU
+Dates; khajur; खजूर; tamr; datiles | 150 | 500 |
+Medjool dates; मेडजूल खजूर; mejhoul | 900 | 1900 |
+Ajwa dates; ajwa khajur; अजवा खजूर | 900 | 2200 | SA,IN,PK,AE,ID,BD,GB,MY
+Dry dates; chuara; kharek; छुहारा | 180 | 450 | IN,PK
+Dried figs; anjeer; अंजीर; higos secos | 900 | 1900 |
+Dried apricots; sukhi khubani; jardalu; सूखी खुबानी; orejones | 450 | 1100 |
+Prunes; dried plums; sukha aloo bukhara; सूखा आलूबुखारा; ciruelas pasas | 450 | 1000 |
+Dried cranberries; सूखी क्रैनबेरी | 600 | 1300 |
+Dried blueberries; सूखी ब्लूबेरी | 1300 | 2800 |
+Dried mango; sukha aam; aam papad slices; mangga kering | 500 | 1300 |
+Mango leather; aam papad; आम पापड़; amawat; mamidi tandra | 250 | 600 | IN,BD,PK
+Dried mulberries; sukha shahtoot; dut kurusu; toot khushk | 700 | 1600 | TR,IR,AF,TJ,IN
+Dried pineapple; सूखा अनानास | 600 | 1300 |
+Dried papaya cubes; tutti frutti; टूटी फ्रूटी | 100 | 250 |
+Dried red dates; Chinese jujube; hongzao; unnab; उन्नाब | 500 | 1300 | CN,KR,TW,IN,SG,MY
+Goji berries; wolfberries; gouqi; गोजी बेरी | 1200 | 2600 |
+Dried persimmon; gotgam; hoshigaki | - | - | KR,JP,CN,VN
+Dried coconut; copra; khopra; सूखा नारियल; gola | 250 | 450 |
+Desiccated coconut; coconut powder; nariyal bura; नारियल बूरा; coco rallado | 250 | 480 |
+Dried barberries; zereshk; zirishk | - | - | IR,DE,US
+Dried sour cherries; albaloo khoshk; getrocknete kirschen | - | - | IR,TR,US
+Trail mix; mixed dry fruit; mewa mix; मिक्स मेवा; studentenfutter | 700 | 1400 |
+
+## Nuts | grocery | goods | kg | 1,0.5,2,5 | grocery_store;specialty_foods_store;health_food_store;wholesale_grocer | grocery
+Almonds; badam; बादाम; almendras; mandeln | 750 | 1200 |
+Mamra almonds; mamra badam; ममरा बादाम | 2000 | 4000 | IN
+Gurbandi almonds; giri badam; गुरबंदी बादाम | 700 | 1300 | IN
+Cashew nuts; kaju; काजू; castanha de caju; anacardos | 850 | 1400 |
+Broken cashews; kaju tukda; काजू टुकड़ा | 650 | 950 | IN
+Pistachios in shell; pista; पिस्ता; pistachos; roasted pistachios | 1000 | 1700 |
+Pistachio kernels; pista giri; पिस्ता गिरी | 1800 | 3200 |
+Walnuts in shell; sabut akhrot; साबुत अखरोट; nueces | 500 | 1000 |
+Walnut kernels; akhrot giri; अखरोट गिरी | 1000 | 2000 |
+Hazelnuts; filberts; हेज़लनट; findik; avellanas | 1200 | 2400 |
+Pecan nuts; pecans; nuez pecana | 2000 | 3800 |
+Brazil nuts; castanha do para | 2200 | 4000 |
+Macadamia nuts; मैकाडामिया | 2200 | 4200 |
+Pine nuts; chilgoza; चिलगोज़ा; pignoli; pinhao | 4000 | 9000 |
+Raw peanuts; groundnuts; moongfali; मूंगफली दाना; mani; cacahuetes | 110 | 200 |
+Peanuts in shell; chhilke wali moongfali; छिलके वाली मूंगफली | 80 | 170 |
+Bambara groundnuts; okpa beans; nyimo; jugo beans | - | - | NG,ZW,ZM,GH,ML
+Chestnuts; castañas; maroni; pangar; चेस्टनट | - | - | IT,CN,KR,JP,TR,FR,PT,ES
+Tiger nuts; chufa; ofio; aya nuts | - | - | NG,GH,ES,ML,BF
+Kola nuts; cola nut; oji; goro | - | - | NG,GH,CI,CM,SN,BF
+Candlenuts; kemiri; buah keras | - | - | ID,MY,SG
+Pili nuts | - | - | PH
+Ginkgo nuts; ginnan; baiguo | - | - | JP,CN,KR
+Charoli nuts; chironji; चिरौंजी; charoli | 1500 | 2800 | IN
+
+## Seeds for eating | grocery | goods | kg | 0.5,1,0.25,2 | grocery_store;health_food_store;organic_grocery_store;wholesale_grocer | grocery
+Sunflower seeds; surajmukhi beej; सूरजमुखी के बीज; pipas; semechki | 250 | 550 |
+Pumpkin seeds; kaddu ke beej; कद्दू के बीज; pepitas | 500 | 1000 |
+Watermelon seeds; magaz; tarbooj ke beej; मगज | 500 | 950 |
+Egusi seeds; ground egusi; agushi | - | - | NG,GH,CM,BJ,TG
+Four seeds mix; char magaz; चार मगज | 500 | 950 | IN,PK
+Flax seeds; alsi; अलसी; linseed; linaza | 100 | 250 |
+Chia seeds; चिया बीज | 280 | 650 |
+Sweet basil seeds; sabja; सब्जा; tukmaria; falooda seeds | 300 | 650 |
+Sesame seeds white; safed til; सफेद तिल; ajonjoli; gergelim | 180 | 350 |
+Black sesame seeds; kala til; काला तिल | 200 | 380 |
+Hemp hearts; hulled hemp seeds | 700 | 1700 |
+Garden cress seeds; halim; aliv; हलीम; asario | 250 | 500 | IN,PK,ET,SA
+Psyllium husk; isabgol; इसबगोल | 600 | 1200 |
+Lotus seeds; kamal gatta; कमल गट्टा; lian zi; sen seeds | 400 | 900 | CN,IN,VN,TH,TW
+Fox nuts; makhana; phool makhana; मखाना; gorgon nut | 900 | 1700 | IN,US,GB,AE,CN
+Dried corn kernels for popcorn; popcorn maize; makka dana; मक्का दाना | 90 | 200 |
+Tamarind seeds; imli ke beej; इमली के बीज | 60 | 180 | IN
+Locust beans fermented; dawadawa; iru; soumbala; netetu | - | - | NG,GH,ML,BF,SN,TG
+Ogbono seeds; wild mango seeds; dika nut; apon | - | - | NG,CM,GA
+
+## Rice | grocery | goods | kg | 25,10,5,50,1 | rice_store;grocery_store;wholesale_grocer;rice_mill | grocery
+Rice; chawal; चावल; arroz; white rice; raw rice | 40 | 80 |
+Basmati rice; basmati chawal; बासमती चावल | 90 | 220 |
+Aged basmati rice; purana basmati; पुराना बासमती | 150 | 280 |
+Broken basmati rice; basmati tukda; बासमती टुकड़ा; dubar | 55 | 100 | IN,PK
+Golden sella basmati rice; sella chawal; सेला चावल; mazza rice; parboiled basmati | 85 | 170 |
+Sona masoori rice; सोना मसूरी चावल; sona masuri | 50 | 85 | IN,US,SG,AE
+Kolam rice; कोलम चावल; wada kolam | 55 | 95 | IN
+Ponni rice; ponni boiled rice; ponni arisi | 48 | 80 | IN,LK,SG,MY
+Boiled rice; parboiled rice; usna chawal; उसना चावल; ukda chawal | 38 | 70 |
+Idli rice; idli arisi; इडली चावल | 40 | 65 | IN,LK
+Matta rice; Kerala red rice; rosematta; मट्टा चावल; palakkadan matta | 50 | 85 | IN
+Gobindobhog rice; गोबिंदभोग चावल; kalijeera rice; chinigura | 90 | 170 | IN,BD
+Ambemohar rice; आंबेमोहोर चावल | 80 | 140 | IN
+Miniket rice; minikit chawal; nazirshail | 45 | 75 | BD,IN
+Brown rice; ब्राउन राइस; arroz integral | 80 | 180 |
+Red rice; lal chawal; लाल चावल; rakthashali; samba rice | 70 | 170 |
+Black rice; forbidden rice; kala chawal; काला चावल; chak hao | 130 | 320 |
+Broken rice; chawal tukda; टुकड़ा चावल; com tam; brisures de riz | 28 | 48 |
+Jasmine rice; Thai hom mali rice; thai fragrant rice; जैस्मिन राइस | 160 | 350 |
+Sushi rice; Japanese rice; koshihikari; short grain rice; japonica | 220 | 500 |
+Glutinous rice; sticky rice; sweet rice; malagkit; bora saul; mochigome | 120 | 300 | TH,LA,VN,PH,JP,KR,CN,IN,ID
+Risotto rice; arborio rice; carnaroli; रिसोट्टो राइस | 280 | 600 |
+Paella rice; bomba rice; arroz bomba | - | - | ES,PT,FR
+Calrose rice; medium grain rice; egyptian rice; roz masri | - | - | US,AU,TR,EG,JO,SY,LB
+Long grain white rice; american rice; arroz agulhinha; easy cook rice | - | - | US,BR,GB,NG,GH,ZA,MX
+Ofada rice; local brown rice; ayamase rice | - | - | NG
+Wild rice; manoomin; zizania | - | - | US,CA
+Fonio; acha; findi | - | - | SN,ML,GN,NG,BF
+
+## Wheat and wheat flours | grocery | goods | kg | 10,5,25,1 | grocery_store;flour_mill;wholesale_grocer | grocery
+Whole wheat grain; gehu; गेहूं; wheat berries; trigo | 28 | 45 |
+Sharbati wheat; sharbati gehu; शरबती गेहूं; sehore wheat | 38 | 65 | IN
+Khapli wheat; emmer wheat; खपली गेहूं; farro; samba godhumai | 70 | 150 | IN,IT,ET
+Durum wheat; bansi gehu; बंसी गेहूं; hard wheat | 34 | 60 |
+Wheat flour; atta; आटा; chakki atta; harina integral | 36 | 65 |
+Multigrain flour; multigrain atta; मल्टीग्रेन आटा | 55 | 100 |
+Refined flour; maida; मैदा; plain flour; all purpose flour; harina | 36 | 65 |
+Bread flour; strong flour; manitoba flour | 60 | 160 |
+Cake flour; soft flour; pastry flour | 80 | 220 |
+Self raising flour; self rising flour | 90 | 250 | GB,AU,NZ,US,IE,ZA
+Tipo 00 flour; pizza flour; farina doppio zero | 150 | 400 |
+Semolina; suji; rava; सूजी; sooji; semola | 40 | 75 |
+Bansi rava; durum semolina; lapsi rava; बंसी रवा | 45 | 85 | IN
+Broken wheat; dalia; दलिया; lapsi; cracked wheat | 42 | 85 |
+Bulgur wheat; burghul; bulgur | 150 | 350 | TR,LB,SY,JO,IQ,GR,AM
+Freekeh; frikeh; green wheat | - | - | EG,JO,PS,LB,SY
+Couscous; seksu; kuskus | 300 | 650 | MA,DZ,TN,FR,SN,ML
+Pearl couscous; ptitim; maftoul; moghrabieh | - | - | IL,PS,LB,JO,US
+Wheat bran; chokar; चोकर; salvado de trigo | 30 | 70 |
+Wheat germ; gehu ankur; germen de trigo | - | - |
+Spelt flour; dinkelmehl; spelt | - | - | DE,AT,CH,GB
+Rye flour; roggenmehl; rzhanaya muka | 120 | 300 | DE,PL,RU,FI,SE,DK,LT,LV
+Vital wheat gluten; gluten flour; seitan flour | 300 | 700 |
+
+## Flours of other grains and roots | grocery | goods | kg | 2,5,1,10 | grocery_store;flour_mill;health_food_store;organic_grocery_store | grocery
+Gram flour; besan; बेसन; chickpea flour | 85 | 145 |
+Roasted gram flour; sattu; सत्तू; chana sattu | 110 | 200 | IN,NP,BD,PK
+Rice flour; chawal ka atta; चावल का आटा; harina de arroz | 45 | 90 |
+Glutinous rice flour; mochiko; shiratamako; tepung ketan | 200 | 500 | JP,PH,TH,VN,CN,ID,KR
+Maize flour; makki ka atta; मक्की का आटा; corn flour yellow | 35 | 75 |
+White maize meal; ugali flour; unga; mealie meal; nshima flour; sadza meal | - | - | KE,ZA,ZM,ZW,TZ,MW,UG,LS
+Polenta; corn meal; farinha de fuba; mamaliga flour | 110 | 280 |
+Masa harina; tortilla flour; nixtamal flour | - | - | MX,US,GT,SV,HN
+Arepa flour; precooked corn flour; masarepa | - | - | VE,CO,US,ES
+Finger millet flour; ragi flour; ragi atta; रागी आटा; nachni atta | 55 | 110 |
+Pearl millet flour; bajra atta; बाजरा आटा | 40 | 80 | IN,NE,NG,SN,ML
+Sorghum flour; jowar atta; ज्वार आटा | 45 | 90 |
+Buckwheat flour; kuttu ka atta; कुट्टू का आटा; sarrasin; sobako | 120 | 260 |
+Water chestnut flour; singhara atta; सिंघाड़ा आटा | 180 | 380 | IN
+Amaranth flour; rajgira atta; राजगिरा आटा | 140 | 280 | IN,MX,PE
+Barley flour; jau ka atta; जौ का आटा; tsampa | 60 | 130 |
+Soy flour; soya atta; सोया आटा; kinako | 80 | 180 |
+Oat flour; oats ka atta; ओट्स का आटा | 180 | 380 |
+Teff flour; teff grain; injera flour | - | - | ET,ER,US
+Almond flour; badam powder; बादाम आटा; almond meal | 1000 | 1900 |
+Coconut flour; नारियल आटा | 350 | 750 |
+Cassava flour; tapioca flour; farinha de mandioca; kokonte; lafun | 70 | 180 | BR,NG,GH,CD,ID,MZ,AO
+Garri; gari; eba flour; cassava flakes | - | - | NG,GH,BJ,TG,CM
+Attieke; attiéké; cassava couscous; acheke | - | - | CI,BF,ML,SN,TG
+Bean flour; moi moi flour; akara flour; koose flour | - | - | NG,GH
+Fermented corn dough; kenkey; banku dough; koko dough | - | - | GH,TG,BJ
+Toasted cassava flour; farofa | - | - | BR
+Yam flour; elubo; amala flour; poundo yam flour | - | - | NG,BJ,GH
+Fufu flour; plantain fufu flour; foufou | - | - | NG,GH,CM,CI,CD
+Potato flour; aloo powder; आलू पाउडर | 150 | 350 |
+Instant mashed potato; potato flakes; pure de papas instantaneo; kartoffelpuree | 350 | 750 |
+Freeze dried potato; chuño; tunta; moraya | - | - | PE,BO
+Corn starch; corn flour white; कॉर्न फ्लोर; makai starch | 70 | 160 |
+Potato starch; katakuriko; fecula de patata; aloo starch | 120 | 280 |
+Arrowroot powder; ararot; अरारोट; paniphal starch | 120 | 280 |
+Tapioca starch; tepung kanji; polvilho; bot nang | 90 | 220 |
+
+## Grains and millets | grocery | goods | kg | 5,2,1,10 | grocery_store;health_food_store;organic_grocery_store;wholesale_grocer | grocery
+Maize grain; sabut makka; मक्का दाना साबुत; dry corn; maiz; mahindi | 24 | 45 |
+Hominy; pozole corn; maiz pozolero; canjica; samp; mote | - | - | MX,US,BR,ZA,PE,EC,LS
+Purple corn; maiz morado | - | - | PE,BO
+Sorghum; jowar; ज्वार; mtama; sorgo | 32 | 65 |
+Pearl millet; bajra; बाजरा; mahangu | 26 | 50 |
+Finger millet; ragi; रागी; nachni; mandua; wimbi | 38 | 75 |
+Foxtail millet; kangni; कंगनी; thinai; korra; xiao mi | 60 | 130 |
+Little millet; kutki; कुटकी; samai; sama | 75 | 150 | IN
+Kodo millet; kodo; कोदो; varagu; arikelu | 70 | 140 | IN
+Barnyard millet; sanwa; सांवा; vrat ke chawal; samak chawal; kuthiraivali | 85 | 170 | IN,JP,KR
+Proso millet; cheena; चीना; pshono; panivaragu | 70 | 150 | IN,RU,UA,CN,KZ
+Browntop millet; hari kangni; हरी कंगनी; korale | 90 | 190 | IN
+Barley; jau; जौ; cebada; shaeer; orge | 32 | 65 |
+Pearl barley; perlovka; jau moti; graupen | 90 | 220 |
+Rolled oats; oats; ओट्स; avena; haferflocken | 130 | 280 |
+Steel cut oats; irish oats; pinhead oatmeal | 180 | 400 |
+Quinoa; क्विनोआ; quinua | 180 | 450 |
+Amaranth grain; rajgira; राजगिरा; kiwicha; ramdana | 120 | 240 |
+Buckwheat; kuttu; कुट्टू; grechka; kasha | 110 | 260 | RU,UA,PL,IN,JP,NP,KZ
+Rye grain; rye berries; roggen | - | - | DE,PL,RU,FI,EE,LV
+Job's tears; coix seed; hato mugi; yi yi ren; yulmu | - | - | CN,JP,KR,TW,VN,TH
+Tapioca pearls; sabudana; साबूदाना; sago; bobo | 60 | 120 |
+
+## Flattened, puffed and roasted grains | grocery | goods | kg | 1,2,5,0.5 | grocery_store;indian_grocery_store;wholesale_grocer | grocery
+Flattened rice; poha; पोहा; chiura; aval; chira | 48 | 90 | IN,BD,NP,LK
+Thin poha; patla poha; पतला पोहा; nylon poha | 55 | 100 | IN
+Red rice poha; lal poha; लाल पोहा; matta aval | 90 | 180 | IN,LK
+Puffed rice; murmura; मुरमुरा; muri; kurmura; pori | 60 | 130 | IN,BD,NP
+Popped rice; kheel; laai; खील; khoi | 90 | 180 | IN,BD,NP
+Puffed amaranth; rajgira lahi; राजगिरा लाही; ramdana phool | 200 | 400 | IN,MX
+Puffed millet; jowar dhani; ज्वार धानी; bajra puffs | 150 | 350 | IN
+Corn flakes for frying; makai poha; मक्का पोहा | 90 | 180 | IN
+Roasted chickpeas; bhuna chana; भुना चना; leblebi | 120 | 220 | IN,TR,PK,IR,TN
+Roasted split gram; dalia dal; pottukadalai; daria dal; भुनी चना दाल | 110 | 190 | IN
+
+## Split pulses and dals | grocery | goods | kg | 5,2,1,10 | grocery_store;wholesale_grocer;indian_grocery_store | grocery
+Toor dal; arhar dal; tuvar dal; तूर दाल; अरहर दाल; split pigeon peas | 115 | 190 |
+Moong dal; split mung beans; मूंग दाल; dhuli moong | 100 | 165 |
+Split green moong; chilka moong dal; छिलका मूंग दाल | 100 | 160 | IN,PK,BD,NP
+Chana dal; split chickpeas; चना दाल; bengal gram split | 75 | 125 |
+Urad dal; split black gram; उड़द दाल; dhuli urad; ulundu | 105 | 180 |
+Whole white urad; urad gota; उड़द गोटा; urad sabut dhuli | 120 | 200 | IN,LK
+Red lentils; masoor dal; मसूर दाल; lal masoor; mercimek; lentejas rojas | 78 | 135 |
+Mixed dal; panchmel dal; पंचमेल दाल; panchratna dal | 115 | 190 | IN
+Matar dal; split yellow peas; मटर दाल; chana matar | 50 | 95 | IN,BD,GY,TT,SE,GB
+Split green peas; pois casses; hari matar dal; हरी मटर दाल | 80 | 170 |
+Lobia dal; split black eyed peas; chola dal; लोबिया दाल | 110 | 190 | IN
+Val dal; split field beans; वाल दाल; dalimbi | 140 | 240 | IN
+Kulthi dal; split horse gram; कुलथी दाल | 90 | 160 | IN,NP
+
+## Whole beans, peas and lentils | grocery | goods | kg | 5,1,2,10 | grocery_store;wholesale_grocer;international_grocery_store;health_food_store | grocery
+Whole moong; green gram; sabut moong; साबुत मूंग; mung beans; ndengu | 100 | 165 |
+Whole masoor; brown lentils; sabut masoor; साबुत मसूर; lentejas | 78 | 135 |
+Whole black gram; sabut urad; साबुत उड़द; kali dal | 100 | 170 |
+Black chickpeas; kala chana; काला चना; desi chana | 70 | 120 | IN,PK,BD,NP
+White chickpeas; kabuli chana; काबुली चना; garbanzos; chole; nohut | 100 | 190 |
+Kidney beans; rajma; राजमा; red beans; frijol rojo; habichuelas rojas | 110 | 210 |
+Chitra rajma; speckled kidney beans; चित्रा राजमा; pinto rajma | 120 | 220 | IN
+Black eyed peas; lobia; लोबिया; chawli; cowpeas; niebe | 90 | 170 |
+Honey beans; oloyin beans; brown beans | - | - | NG,GH,BJ
+Black beans; frijoles negros; feijao preto; caraotas negras | 160 | 350 | BR,MX,CU,VE,US,GT,CR
+Pinto beans; frijol pinto; feijao carioca | - | - | MX,US,BR
+Canary beans; mayocoba; frijol peruano | - | - | PE,MX,US
+Navy beans; haricot beans; white pea beans; boston beans | 130 | 280 |
+Cannellini beans; white kidney beans; fagioli bianchi; kuru fasulye | - | - | IT,TR,GR,US,IR
+Butter beans; lima beans; pallares; gigantes | 200 | 420 |
+Borlotti beans; roman beans; cranberry beans dry; barbunya | - | - | IT,TR,CO,PT
+Dried fava beans; ful; foul medames; habas secas; बाकला सूखा | 100 | 220 | EG,SD,SY,PE,MA,ET
+Lupini beans; tremocos; altramuces; tarwi; termes | - | - | PT,IT,EG,PE,EC,ES
+Adzuki beans; red mung beans; azuki; hong dou; chori | 160 | 350 | JP,CN,KR,TW
+Moth beans; matki; मटकी; moth dal | 95 | 175 | IN
+Horse gram; kulthi; कुलथी; gahat; kollu; ulavalu | 60 | 120 | IN,NP,LK,MM
+Hyacinth bean seeds; val; वाल; surti papdi seeds; njahi | 130 | 240 | IN,KE
+Dried green peas; sukha matar; सूखा हरा मटर; hara vatana | 80 | 150 |
+Dried white peas; safed matar; सफेद मटर; ghugni matar; safed vatana | 48 | 90 | IN,BD
+Whole pigeon peas; sabut arhar; साबुत अरहर; mbaazi; gungo peas | 95 | 170 | IN,KE,TZ,MW,JM,TT
+Soybeans; soya bean; सोयाबीन दाना; soja | 60 | 120 |
+Black soybeans; bhatt; भट्ट दाल; kuromame; seoritae | 130 | 270 | IN,JP,KR,NP
+Rice beans; red rice bean; masyang | 110 | 220 | NP,IN
+Green lentils; puy lentils; lentilles vertes | 220 | 550 |
+
+## Whole spices | grocery | goods | kg | 0.5,1,0.25,2 | herb_and_spice_store;grocery_store;spices_wholesaler;indian_grocery_store | grocery
+Cumin seeds; jeera; जीरा; comino; kammun | 280 | 520 |
+Coriander seeds; sabut dhania; साबुत धनिया; ketumbar | 110 | 240 |
+Mustard seeds; rai; राई; black mustard seeds; mostaza en grano | 90 | 180 |
+Yellow mustard seeds; peeli sarson; पीली सरसों; white mustard seeds | 100 | 220 |
+Fenugreek seeds; methi dana; मेथी दाना; hulba | 90 | 180 |
+Fennel seeds; saunf; सौंफ; hinojo en grano | 180 | 420 |
+Carom seeds; ajwain; अजवाइन; bishops weed | 220 | 420 | IN,PK,NP,ET,AF
+Nigella seeds; kalonji; कलौंजी; black seed; habbat al barakah; mangrela | 250 | 500 |
+Caraway seeds; shahi jeera; शाही जीरा; kummel; karwiya | 600 | 1300 |
+Dill seeds; suva dana; सुवा दाना | 180 | 380 |
+Celery seeds; ajmod dana; अजमोद दाना; radhuni | 250 | 550 |
+Aniseed; anise seeds; vilayati saunf; विलायती सौंफ; yansoon | 350 | 800 |
+Poppy seeds; khas khas; खसखस; posto; mohn | 1100 | 2000 | IN,BD,DE,PL,CZ,TR,HU,US
+Black peppercorns; kali mirch; काली मिर्च; pimienta negra | 800 | 1400 |
+White peppercorns; safed mirch; सफेद मिर्च साबुत | 1100 | 2000 |
+Long pepper; pippali; पिप्पली; peepal spice; thippili | 900 | 1800 | IN,ID,NP
+Sichuan peppercorns; huajiao; timur; टिमूर; sansho | 1200 | 2800 | CN,NP,JP,IN,TW
+Allspice berries; pimento; kababchini; कबाबचीनी; pimienta gorda | 900 | 2000 | JM,MX,US,GT
+Grains of paradise; guinea pepper; alligator pepper; atare | - | - | GH,NG,CM,CI
+Ethiopian pepper; uda; hwentia; grains of selim; djar | - | - | NG,GH,SN,CM
+Green cardamom; chhoti elaichi; छोटी इलायची; hel | 2600 | 4500 |
+Black cardamom; badi elaichi; बड़ी इलायची | 1600 | 2800 | IN,NP,PK,BD,CN
+Cloves; laung; लौंग; clavo de olor; cengkeh | 900 | 1600 |
+Cinnamon sticks; ceylon cinnamon; canela en rama; असली दालचीनी | 900 | 2200 |
+Cassia bark; dalchini; दालचीनी; taj; chinese cinnamon | 320 | 700 |
+Nutmeg; jaiphal; जायफल; nuez moscada; pala | 700 | 1400 |
+Mace; javitri; जावित्री; macis | 2200 | 3800 |
+Star anise; chakra phool; चक्र फूल; badian; anis estrellado | 700 | 1500 |
+Indian bay leaf; tej patta; तेज पत्ता | 90 | 220 | IN,NP,PK,BD
+
+## Dried chillies, dried roots and sour spices | grocery | goods | kg | 0.5,1,0.25,2 | herb_and_spice_store;grocery_store;spices_wholesaler;indian_grocery_store | grocery
+Dried red chillies; sukhi lal mirch; सूखी लाल मिर्च; chile seco | 200 | 420 |
+Kashmiri red chillies; कश्मीरी लाल मिर्च साबुत; bedgi mirch | 380 | 800 | IN
+Mexican dried chillies; ancho; guajillo; chipotle; pasilla | - | - | MX,US,GB
+Dry ginger; sonth; सोंठ; saunth whole | 320 | 650 |
+Whole dried turmeric; sabut haldi; साबुत हल्दी; haldi gaanth | 160 | 320 | IN,BD
+Stone flower; dagad phool; patthar ke phool; पत्थर फूल; kalpasi | 700 | 1500 | IN
+Cobra saffron; nagkesar; नागकेसर | 1200 | 2800 | IN
+Cocum; kokum; कोकम; amsul; garcinia rind | 280 | 600 | IN
+Malabar tamarind; kudampuli; कुडमपुली; gamboge; goraka; asam gelugur | 300 | 700 | IN,LK,MY,TH,ID
+Tamarind; imli; इमली; pulpy tamarind block; asam jawa; tamarindo | 110 | 260 |
+Dried pomegranate seeds; anardana; अनारदाना | 320 | 750 | IN,PK,IR,AZ
+Mahlab; mahleb; cherry kernel spice | - | - | GR,TR,SY,LB,EG,AM
+Mastic gum; mastiha; mistaka; रूमी मस्तगी | - | - | GR,TR,EG,LB,SA
+Juniper berries; wacholder; hauber | - | - | DE,SE,NO,AT,PL
+Annatto seeds; achiote; atsuete; urucum; bixa | - | - | MX,PE,PH,BR,EC,PR
+
+## Saffron and vanilla | grocery | goods | g | 1,2,5,10 | herb_and_spice_store;specialty_foods_store;grocery_store | grocery
+Saffron; kesar; केसर; zafran; azafran; kumkumapoo | 220 | 550 |
+Vanilla beans; vanilla pods; vainilla; वनीला फली | 25 | 70 |
+
+## Ground spices | grocery | goods | kg | 0.5,1,0.25,2 | herb_and_spice_store;grocery_store;spices_wholesaler;indian_grocery_store | grocery
+Turmeric powder; haldi; हल्दी पाउडर; curcuma | 200 | 400 |
+Red chilli powder; lal mirch powder; लाल मिर्च पाउडर | 280 | 600 |
+Kashmiri chilli powder; कश्मीरी मिर्च पाउडर; degi mirch | 450 | 900 | IN,PK,GB,AE
+Coriander powder; dhania powder; धनिया पाउडर | 180 | 380 |
+Cumin powder; jeera powder; जीरा पाउडर; comino molido | 350 | 650 |
+Black pepper powder; kali mirch powder; काली मिर्च पाउडर | 900 | 1600 |
+Dry ginger powder; sonth powder; सोंठ पाउडर; ground ginger | 380 | 750 |
+Dry mango powder; amchur; अमचूर | 280 | 600 | IN,PK,NP
+Asafoetida; hing; हींग; perungayam | 1500 | 6000 | IN,NP,IR,AF
+Cinnamon powder; dalchini powder; दालचीनी पाउडर; canela molida | 450 | 1000 |
+Cardamom powder; elaichi powder; इलायची पाउडर | 2800 | 4800 |
+Paprika; sweet paprika; pimenton dulce; papryka; पैपरिका | 500 | 1100 |
+Smoked paprika; pimenton de la vera | 900 | 2200 |
+Cayenne pepper; pimienta de cayena | - | - | US,GB,NG,GH
+Red chilli flakes; crushed chilli; चिली फ्लेक्स; pul biber; aleppo pepper | 400 | 850 |
+Korean chilli powder; gochugaru | 900 | 2000 | KR,US,JP,CN
+Garlic powder; lahsun powder; लहसुन पाउडर; granulated garlic | 350 | 750 |
+Onion powder; pyaz powder; प्याज पाउडर | 280 | 600 |
+Sumac; sumaq; सुमाक | 900 | 2200 | TR,LB,SY,IR,JO,PS
+Mustard powder; rai powder; english mustard powder; सरसों पाउडर | 180 | 450 |
+Fenugreek powder; abish; methi powder; मेथी पाउडर | 180 | 380 |
+Tamarind powder; imli powder; इमली पाउडर; sinigang powder | 250 | 550 |
+
+## Dried herbs | grocery | goods | kg | 0.25,0.5,1 | herb_and_spice_store;grocery_store;specialty_foods_store | grocery
+Dried fenugreek leaves; kasuri methi; कसूरी मेथी | 350 | 800 |
+Dried oregano; origano; ऑरिगेनो | 450 | 1000 |
+Dried basil; basilico secco | 500 | 1100 |
+Dried thyme; thym seche | 600 | 1300 |
+Dried rosemary; rosmarino secco | 500 | 1100 |
+Dried parsley; parsley flakes; perejil seco | 500 | 1200 |
+Dried mint; sukha pudina; सूखा पुदीना; nana yabis | 300 | 700 |
+Dried bay leaves; laurel; defne; hojas de laurel | 400 | 1000 | TR,GR,ES,IT,US,MX,PH
+Mixed Italian herbs; Italian seasoning; pizza seasoning; herbes de provence | 500 | 1100 |
+Dried hibiscus flowers; karkade; bissap; flor de jamaica; zobo leaves; sorrel | 500 | 1300 | EG,SN,NG,MX,SD,JM,TH
+Dried rose petals; gulab patti; गुलाब पंखुड़ी; gol mohammadi | 500 | 1200 |
+Dried curry leaves; sukha kadi patta; सूखा करी पत्ता | 300 | 700 | IN,LK
+
+## Spice mixes of South Asia | grocery | goods | kg | 0.5,1,0.25,2 | herb_and_spice_store;grocery_store;indian_grocery_store;spices_wholesaler | grocery
+Garam masala; गरम मसाला | 550 | 1100 |
+Curry powder; curry masala; करी पाउडर; kari toz | 350 | 800 |
+Biryani masala; बिरयानी मसाला | 600 | 1200 |
+Chicken masala; murgh masala; चिकन मसाला | 550 | 1100 |
+Meat masala; mutton masala; मीट मसाला; gosht masala | 550 | 1100 |
+Fish curry masala; fish masala; मछली मसाला | 550 | 1100 |
+Kitchen king masala; sabzi masala; सब्जी मसाला; किचन किंग मसाला | 550 | 1000 | IN
+Chole masala; chana masala powder; छोले मसाला | 550 | 1050 |
+Rajma masala; राजमा मसाला | 550 | 1050 | IN
+Pav bhaji masala; पाव भाजी मसाला | 550 | 1050 | IN
+Sambar powder; sambar masala; सांभर मसाला | 420 | 850 | IN,LK,SG,MY
+Rasam powder; रसम मसाला; chaaru podi | 420 | 850 | IN,LK
+Chaat masala; चाट मसाला | 480 | 950 |
+Tandoori masala; tikka masala powder; तंदूरी मसाला | 500 | 1000 |
+Tea masala; chai masala; चाय मसाला | 900 | 1800 |
+Panch phoron; paanch phoran; पंच फोरन; five spice seeds | 220 | 450 | IN,BD,NP
+Goda masala; kala masala; गोडा मसाला | 550 | 1000 | IN
+Pani puri masala; golgappa masala; पानी पूरी मसाला; puchka masala | 450 | 900 | IN,PK,BD,NP
+Jaljeera powder; jaljeera; जलजीरा पाउडर | 400 | 800 | IN,PK,NP
+Idli podi; milagai podi; gunpowder chutney; इडली पोडी | 350 | 700 | IN,LK,SG
+Nihari masala; निहारी मसाला; nihari spice mix | 600 | 1300 | PK,IN,BD,GB
+Sri Lankan roasted curry powder; thuna paha; jaffna curry powder | - | - | LK
+
+## Spice mixes of the world | grocery | goods | kg | 0.25,0.5,1 | herb_and_spice_store;international_grocery_store;specialty_foods_store;grocery_store | grocery
+Baharat; seven spices; sabaa baharat; bzar | - | - | LB,JO,SY,IQ,KW,SA,AE
+Za'atar mix; zaatar; manakish spice; ज़ातर | 900 | 2200 | LB,JO,PS,SY,EG,IL
+Ras el hanout; couscous spice | 900 | 2200 | MA,DZ,TN,FR
+Berbere; Ethiopian chilli spice; awaze powder | - | - | ET,ER,US
+Suya pepper; yaji spice; chichinga powder | - | - | NG,GH,NE,CM
+Kebsa spice; mandi spice; machboos spice | - | - | SA,YE,AE,OM,QA,KW,BH
+Shawarma spice; doner spice | 700 | 1500 |
+Peri peri seasoning; piri piri powder; पेरी पेरी मसाला | 500 | 1000 |
+Taco seasoning; fajita seasoning; टैको मसाला | 700 | 1500 |
+Cajun seasoning; creole seasoning | 800 | 1800 | US,GB,AU
+Jerk seasoning dry; jamaican jerk powder | - | - | JM,GB,US,CA
+Barbecue rub; bbq seasoning; braai spice; steak seasoning | 700 | 1600 |
+Chinese five spice powder; wu xiang fen; ngo hiong | 700 | 1600 | CN,TW,HK,SG,VN,MY
+Shichimi togarashi; japanese seven spice | - | - | JP
+Khmeli suneli; georgian spice mix | - | - | GE,RU,AM
+Adobo seasoning; sazon; all purpose seasoning | - | - | PR,DO,US,MX,CO,JM
+Lemon pepper seasoning | 600 | 1300 |
+Pumpkin spice; gingerbread spice; lebkuchengewurz; mixed spice | - | - | US,GB,DE,CA,NL
+Stock cubes; bouillon cubes; seasoning cubes; caldo en cubos | 500 | 1100 |
+Stock powder; chicken powder; vegetable bouillon powder; soup stock powder | 500 | 1200 |
+Dashi stock powder; dashi; katsuo dashi; anchovy stock powder | - | - | JP,KR,US,TW
+Liquid stock; bone broth; chicken stock carton; caldo de pollo liquido | - | - | US,GB,CA,AU,ES
+Rice seasoning flakes; furikake; gomasio | - | - | JP,US,KR,TW
+Monosodium glutamate; MSG; gourmet powder; vetsin | 160 | 320 |
+
+## Salt | grocery | goods | kg | 1,2,5,25 | grocery_store;convenience_store;wholesale_grocer | grocery
+Salt; namak; नमक; table salt; iodised salt; sal | 18 | 35 |
+Rock salt; sendha namak; सेंधा नमक; vrat ka namak | 45 | 120 |
+Himalayan pink salt; pink salt; गुलाबी नमक | 70 | 200 |
+Black salt; kala namak; काला नमक | 45 | 130 | IN,PK,NP,BD
+Sea salt; samudri namak; समुद्री नमक; coarse salt; sal gruesa | 25 | 90 |
+Sea salt flakes; finishing salt; fleur de sel | 900 | 2500 |
+Kosher salt; coarse cooking salt | - | - | US,CA,IL
+Low sodium salt; kam sodium namak; कम सोडियम नमक; potassium salt | 45 | 110 |
+
+## Sugar, jaggery and sweeteners | grocery | goods | kg | 5,1,2,10 | grocery_store;wholesale_grocer;health_food_store | grocery
+Sugar; chini; चीनी; shakkar; azucar; white sugar | 42 | 60 |
+Brown sugar; demerara sugar; ब्राउन शुगर; muscovado | 90 | 220 |
+Unrefined cane sugar; khandsari; desi khand; खांड; bura | 65 | 130 | IN,PK
+Icing sugar; powdered sugar; pisi chini; पिसी चीनी; confectioners sugar | 60 | 130 |
+Caster sugar; superfine sugar; breakfast sugar | 60 | 130 |
+Sugar cubes; chini ke cube; चीनी क्यूब | 110 | 250 |
+Rock sugar; mishri; मिश्री; bing tang; candy sugar | 70 | 180 |
+Dhaga mishri; thread sugar crystals; धागा मिश्री | 110 | 240 | IN
+Jaggery; gur; गुड़; panela; piloncillo; bellam | 50 | 110 |
+Jaggery powder; gur powder; गुड़ पाउडर; shakkar powder | 65 | 140 | IN,PK
+Date palm jaggery; khejur gur; nolen gur; खजूर गुड़; patali | 180 | 450 | IN,BD
+Palm jaggery; karupatti; ताड़ गुड़; gula melaka; gula jawa; jaggery kithul | 180 | 420 | IN,LK,ID,MY,TH,KH
+Coconut sugar; नारियल चीनी; gula kelapa | 350 | 750 |
+Honey; shahad; शहद; miel; asal; asali | 280 | 650 |
+Raw forest honey; jungle honey; जंगली शहद; sidr honey; honeycomb | 550 | 1400 |
+Maple syrup; sirop d'erable | 900 | 2200 |
+Date syrup; silan; dibs; khajur syrup; खजूर सिरप | 400 | 900 |
+Sugarcane molasses; kakvi; blackstrap molasses; treacle; काकवी; melaza | 110 | 280 |
+Golden syrup; light treacle | - | - | GB,AU,NZ,ZA,IE
+Corn syrup; liquid glucose; glucose syrup; लिक्विड ग्लूकोज | 90 | 220 |
+Agave syrup; agave nectar; miel de agave | 900 | 2000 |
+Pomegranate molasses; dibs rumman; nar eksisi; rob-e anar | - | - | TR,LB,SY,IR,JO,AZ
+Stevia powder; stevia; मीठी तुलसी पाउडर; sugar free powder | 1200 | 3500 |
+Erythritol; keto sugar; एरिथ्रिटोल | 600 | 1300 |
+Monk fruit sweetener; luo han guo | - | - | US,CN,GB,CA
+
+## Cooking oils | grocery | goods | litre | 5,1,15,2 | grocery_store;wholesale_grocer;olive_oil_store | grocery
+Sunflower oil; surajmukhi tel; सूरजमुखी तेल; aceite de girasol | 130 | 190 |
+Mustard oil; sarson ka tel; सरसों का तेल; kachi ghani | 155 | 225 |
+Soybean oil; soya tel; सोयाबीन तेल; oleo de soja | 120 | 170 |
+Groundnut oil; peanut oil; moongfali tel; मूंगफली तेल; singtel | 165 | 270 |
+Wood pressed groundnut oil; cold pressed oil; ghani tel; घानी तेल; chekku ennai | 280 | 450 | IN
+Palm oil; palmolein; पाम तेल; pamolein; minyak goreng | 105 | 150 |
+Red palm oil; zomi; dende oil; huile rouge; mawese | - | - | NG,GH,CI,CM,BR,SL,CD,TZ
+Rice bran oil; chawal bhusi tel; राइस ब्रान तेल | 140 | 200 |
+Coconut oil; nariyal tel; नारियल तेल; velichenna | 280 | 500 |
+Virgin coconut oil; cold pressed coconut oil; वर्जिन नारियल तेल | 550 | 1100 |
+Sesame oil; gingelly oil; til ka tel; तिल का तेल; nallennai | 260 | 480 |
+Toasted sesame oil; asian sesame oil; chamgireum; goma abura | 700 | 1600 | KR,CN,JP,US,TW
+Olive oil; pure olive oil; जैतून का तेल; aceite de oliva | 650 | 1200 |
+Extra virgin olive oil; EVOO; zeit zeitoun; olio extravergine | 900 | 1800 |
+Olive pomace oil; पोमेस जैतून तेल | 450 | 800 |
+Canola oil; rapeseed oil; rapsol; कैनोला तेल | 180 | 350 |
+Corn oil; maize oil; मक्का तेल; aceite de maiz | 180 | 330 |
+Cottonseed oil; kapasia tel; कपासिया तेल; binola tel | 120 | 170 | IN,PK,UZ,TR,EG,TD
+Safflower oil; kardi tel; करडी तेल; kusum tel | 180 | 320 |
+Avocado oil; एवोकाडो तेल | 1800 | 3500 |
+Flaxseed oil; alsi ka tel; अलसी का तेल; linseed oil for food | 450 | 1000 |
+Grapeseed oil; अंगूर बीज तेल | 900 | 1900 |
+Argan oil for cooking; huile d'argan alimentaire | - | - | MA,FR
+Pumpkin seed oil; kurbiskernol | - | - | AT,SI,DE,HR
+Perilla oil; deulgireum | - | - | KR
+Cooking oil spray; कुकिंग स्प्रे | 700 | 1500 |
+Blended vegetable oil; refined oil; रिफाइंड तेल; khane ka tel; vegetable oil | 115 | 170 |
+
+## Ghee, butter and cooking fats | grocery | goods | kg | 1,0.5,5,15 | grocery_store;dairy_store;wholesale_grocer | grocery
+Ghee; desi ghee; घी; clarified butter; samneh | 560 | 850 |
+Cow ghee; gaay ka ghee; गाय का घी | 600 | 950 | IN,NP,PK,AE,US,GB
+Buffalo ghee; bhains ka ghee; भैंस का घी | 560 | 850 | IN,PK
+A2 cow ghee; bilona ghee; बिलोना घी; gir cow ghee | 1300 | 2800 | IN
+Spiced clarified butter; niter kibbeh; smen | - | - | ET,ER,MA
+Butter; makkhan; मक्खन; mantequilla; salted butter | 500 | 660 |
+Unsalted butter; white butter; safed makkhan; सफेद मक्खन | 520 | 750 |
+Margarine; मार्जरीन; bakery margarine | 150 | 350 |
+Vegetable ghee; vanaspati; वनस्पति घी | 125 | 180 | IN,PK,BD,EG
+Vegetable shortening; baking shortening | 160 | 350 |
+Lard; manteca de cerdo; schmalz; banha | - | - | MX,US,PL,DE,HU,CN,BR,RO
+Duck fat; goose fat | - | - | FR,GB,HU
+Beef tallow; suet; dripping | - | - | GB,US,AU
+
+## Milk | grocery | goods | litre | 1,2,5,10 | dairy_store;grocery_store;convenience_store;dairy_farm | grocery
+Milk; doodh; दूध; leche; haleeb; maziwa | 52 | 75 |
+Full cream milk; whole milk; फुल क्रीम दूध; leche entera | 64 | 80 |
+Toned milk; semi skimmed milk; टोन्ड दूध; low fat milk | 52 | 65 |
+Skimmed milk; double toned milk; fat free milk; डबल टोन्ड दूध | 46 | 60 |
+Cow milk; gaay ka doodh; गाय का दूध | 54 | 80 | IN,PK,BD,NP
+Buffalo milk; bhains ka doodh; भैंस का दूध | 65 | 100 | IN,PK,NP,EG,IT
+A2 milk; desi cow milk; A2 दूध | 85 | 150 | IN,AU,NZ,US
+Goat milk; bakri ka doodh; बकरी का दूध | 80 | 250 |
+Camel milk; oontni ka doodh; ऊंटनी का दूध; haleeb al ibil | 250 | 600 | AE,SA,KE,SO,IN,KZ,MR
+Long life milk; UHT milk; tetra pack milk; टेट्रा पैक दूध | 68 | 95 |
+Lactose free milk; लैक्टोज़ फ्री दूध | 90 | 200 |
+Flavoured milk; badam milk; chocolate milk; फ्लेवर्ड दूध; kesar doodh | 130 | 260 |
+Soy milk; soya milk; सोया दूध; doujiang; susu kedelai | 100 | 220 |
+Almond milk; badam doodh; बादाम दूध बिना डेयरी | 200 | 400 |
+Oat milk; ओट मिल्क; havremjolk | 200 | 400 |
+Coconut milk; nariyal doodh; नारियल दूध; santan; gata; leche de coco | 200 | 420 |
+Buttermilk; chaas; छाछ; mattha; laban; ayran | 30 | 70 |
+Fresh cream; cream; malai; ताज़ी क्रीम; crema de leche | 220 | 380 |
+Whipping cream; heavy cream; double cream; व्हिपिंग क्रीम; nata para montar | 260 | 600 |
+Coffee creamer; liquid whitener; non dairy creamer liquid | - | - | US,CA,PH,TH
+
+## Curd, paneer and other dairy | grocery | goods | kg | 1,0.5,2,5 | dairy_store;grocery_store;convenience_store | grocery
+Curd; dahi; दही; plain yoghurt; yogurt; thayir | 60 | 130 |
+Greek yoghurt; hung curd; strained yogurt; ग्रीक योगर्ट; chakka | 200 | 480 |
+Sweet curd; mishti doi; मिष्टी दोई; meetha dahi | 180 | 400 | IN,BD
+Fruit yoghurt; flavoured yogurt; फ्लेवर्ड दही | 200 | 450 |
+Labneh; strained yogurt cheese | 450 | 900 | LB,SY,JO,PS,SA,AE,IL
+Skyr; icelandic yoghurt | - | - | IS,DK,SE,GB,DE,NO
+Quark; tvorog; topfen; twarog | - | - | DE,RU,PL,AT,UA,KZ
+Kefir; milk kefir; केफिर | 200 | 500 |
+Sour cream; crema agria; smetana; schmand | 400 | 800 |
+Creme fraiche; crème fraîche | - | - | FR,GB,BE
+Paneer; cottage cheese block; पनीर; Indian cheese | 340 | 500 |
+Low fat paneer; high protein paneer; लो फैट पनीर | 420 | 750 | IN
+Fresh milk solids; khoya; mawa; खोया; मावा | 360 | 560 | IN,PK,NP,BD
+Fresh chhena; chenna; छेना; छैना | 280 | 450 | IN,BD
+Condensed milk; कंडेंस्ड मिल्क; leche condensada | 300 | 420 |
+Evaporated milk; leche evaporada | - | - | PH,US,PE,HK,NG,MX,SA
+Milk powder; doodh powder; दूध पाउडर; leche en polvo | 420 | 700 |
+Skimmed milk powder; SMP; स्किम्ड मिल्क पाउडर | 320 | 520 |
+Dairy whitener; tea whitener; डेयरी व्हाइटनर | 380 | 600 | IN,PK,NP,NG
+Dulce de leche; caramel milk spread; arequipe; doce de leite; cajeta | - | - | AR,UY,CO,BR,MX,CL
+Clotted cream; cornish cream; devon cream | - | - | GB,IE
+Kaymak; kajmak; qashta; gaimar; ashta | - | - | TR,RS,IQ,LB,BA,ME
+Dried sour yoghurt; kashk; kurut; jameed; chhurpi | - | - | IR,KZ,KG,JO,MN,AF,NP
+
+## Cheese | grocery | goods | kg | 0.5,1,0.25,2 | cheese_shop;dairy_store;grocery_store;specialty_foods_store | grocery
+Processed cheese block; cheese; चीज़; queso | 450 | 700 |
+Cheese slices; processed cheese slices; चीज़ स्लाइस | 560 | 850 |
+Cheese spread; cream cheese spread; चीज़ स्प्रेड | 480 | 800 |
+Mozzarella for pizza; pizza cheese; मोज़ेरेला चीज़ | 420 | 700 |
+Fresh mozzarella; buffalo mozzarella; bocconcini; mozzarella di bufala | 700 | 1500 |
+Burrata cheese; burrata; stracciatella cheese | 900 | 2000 |
+Cheddar cheese; चेडर चीज़ | 550 | 1200 |
+Parmesan cheese; parmigiano reggiano; grana padano; पार्मेज़ान | 1400 | 3200 |
+Cream cheese; क्रीम चीज़ | 700 | 1300 |
+Cottage cheese; granular cottage cheese | - | - | US,GB,CA,AU,DE
+Ricotta cheese | 500 | 1100 |
+Mascarpone cheese | 900 | 1800 |
+Feta cheese; फेटा चीज़; beyaz peynir; white brined cheese; sirene | 700 | 1600 |
+Akkawi cheese; nabulsi cheese; jibneh baida | - | - | LB,PS,JO,SY,AE,SA
+Halloumi cheese; hellim; grilling cheese | 1000 | 2000 | CY,GB,LB,TR,SE
+Gouda cheese; goudse kaas | 900 | 1900 |
+Edam cheese; queso de bola | - | - | NL,PH,DE
+Emmental cheese; Swiss cheese; emmentaler | 1300 | 2800 |
+Gruyere cheese; gruyère; comte cheese | - | - | CH,FR,DE,US
+Brie cheese; brie de meaux; ब्री चीज़ | 1200 | 2800 |
+Camembert cheese; camembert | 1200 | 2800 |
+Blue cheese; roquefort; gorgonzola; stilton | 1400 | 3200 |
+Goat cheese; chevre; queso de cabra | - | - | FR,ES,US,GB,NL
+Provolone cheese; provoleta | - | - | IT,AR,US
+Manchego cheese; queso manchego | - | - | ES,US,MX
+Pecorino cheese; pecorino romano | - | - | IT,US,FR
+Mexican fresh cheese; queso fresco; panela cheese | - | - | MX,US,SV,GT
+Oaxaca cheese; quesillo; queso oaxaca | - | - | MX,US
+Cheese curds; poutine cheese; fromage en grains | - | - | CA,US
+Costeno cheese; queso costeño; queso blanco; queso llanero | - | - | CO,VE,EC,PA
+Minas cheese; queijo minas; queijo minas frescal | - | - | BR
+Grilling cheese of Brazil; queijo coalho; coalho cheese | - | - | BR
+Kashkaval; kasseri; kasar peyniri; cascaval | - | - | BG,TR,RO,MK,GR,RS
+Brown cheese; brunost | - | - | NO,SE
+Cheese cubes; चीज़ क्यूब; string cheese sticks; cheese sticks | 550 | 1000 |
+Raclette cheese; fondue cheese mix | - | - | CH,FR,DE
+Smoked cheese; oscypek; rauchkase; scamorza | - | - | PL,DE,IT,SK
+Georgian cheese; suluguni; imeruli cheese | - | - | GE,RU,AM
+Himalayan yak cheese; churpi; छुर्पी; chhurpi hard cheese | 700 | 1500 | NP,IN,BT
+Kalari cheese; kaladi; कलाड़ी | 400 | 800 | IN
+
+## Eggs | grocery | goods | dozen | 2,1,5,10 | grocery_store;poultry_farm;convenience_store;dairy_store | grocery
+Eggs; anda; अंडे; huevos; mayai; chicken eggs | 75 | 120 |
+Brown eggs; भूरे अंडे | 110 | 200 |
+Country chicken eggs; desi ande; देसी अंडे; free range eggs; kampung eggs | 150 | 300 |
+Organic eggs; cage free eggs | 160 | 320 |
+Duck eggs; batakh ke ande; बतख के अंडे; itlog ng itik; hans er dim | 130 | 220 |
+Quail eggs; bater ke ande; बटेर के अंडे; kwek kwek eggs | 40 | 90 |
+Salted duck eggs; itlog na maalat; telur asin; xian ya dan | - | - | CN,PH,ID,MY,SG,TH,VN,TW
+Century eggs; preserved eggs; pidan | - | - | CN,HK,TW,SG,TH
+Balut eggs; balut; hot vit lon | - | - | PH,VN,KH
+Boiled eggs; ready boiled eggs; उबले अंडे; uble ande | 110 | 200 |
+Liquid egg whites; egg white carton | - | - | US,GB,CA,AU,DE
+
+## Red meat | grocery | goods | kg | 1,2,5,0.5 | butcher_shop;meat_wholesaler;grocery_store;market_stall | grocery
+Goat meat; mutton; bakre ka gosht; बकरे का मीट; मटन; chevon | 700 | 950 |
+Goat curry cut; mutton curry cut; मटन करी कट | 720 | 980 | IN,PK,BD,NP
+Mutton chops; lamb chops; chaap; मटन चाप | 780 | 1200 |
+Minced mutton; mutton keema; मटन कीमा; lamb mince | 750 | 1100 |
+Lamb leg; leg of lamb; raan; रान; gigot d'agneau | 800 | 1400 |
+Sheep meat; lamb; bhed ka gosht; भेड़ का मीट; cordero; lahm ghanam | 650 | 950 |
+Lamb shank; nalli; नल्ली | 800 | 1400 |
+Whole goat for a feast; whole lamb; zabiha lamb; पूरा बकरा कटा हुआ | 650 | 900 |
+Goat liver; kaleji; कलेजी; mutton liver | 650 | 950 | IN,PK,BD
+Goat trotters; paya; पाया; lamb feet | 400 | 800 | IN,PK,BD,TR
+Goat brain; bheja; भेजा; maghaz | 600 | 1200 | IN,PK,BD
+Goat head; siri; बकरे की सिरी; mundi; sheep head | 200 | 450 | IN,PK,BD,MA,TR
+Buffalo meat; buff; carabeef; भैंस का मांस; bade ka | 280 | 420 | IN,NP,PH,PK,BD
+Beef; carne de res; carne bovina; lahm baqar; rindfleisch | 320 | 480 | US,BR,AR,UY,PY,MX,CO,CL,AU,NZ,ZA,NG,KE,PK,BD,ID,MY,TR,SA,AE,EG,GB,IE,FR,DE,IT,ES,JP,KR,CN
+Beef mince; ground beef; carne molida; hackfleisch; daging giling | - | - | US,GB,AU,MX,DE,BR,AR,ZA,PK,BD,FR,NL,TR
+Beef steak; sirloin; ribeye; bife de chorizo; entrecote | - | - | US,AR,AU,BR,GB,FR,UY,DE,JP,ZA
+Beef brisket; pecho de res; brisket cut | - | - | US,BR,AR,KR,HK,GB
+Beef roast; roasting joint; picanha; rump cap; asado cut | - | - | US,BR,AR,AU,UY,GB
+Beef ribs; short ribs; galbi; costilla de res | - | - | KR,US,MX,AR,BR
+Beef stew meat; diced beef; rendang beef; goulash meat | - | - | ID,MY,HU,DE,GB,US,NG,KE
+Oxtail; rabo de res; buntut; sopa de rabo | - | - | JM,ID,US,KR,GB,ZA,ES
+Tripe; mondongo; shaki; ojhri; ओझड़ी; menudo meat | 250 | 500 | NG,MX,CO,PK,ZA,IT,VN,ZW
+Beef liver; ox liver; higado de res | - | - | US,BR,MX,KE,NG,EG,GB
+Cow foot; cow heel; kikil; nkwobi foot | - | - | NG,JM,ID,TT,GH
+Cow skin; ponmo; kpomo; welle; krecek | - | - | NG,GH,ID,CM
+Veal; kalbfleisch; vitello; ternera | - | - | IT,FR,DE,AT,CH,ES,TR
+Camel meat; lahm jamal; hashi | - | - | SA,SO,AE,EG,KE,MR,MA,SD
+Venison; deer meat; reindeer meat; hirsch | - | - | NZ,FI,SE,NO,DE,US,GB,AT
+Kangaroo meat; roo mince | - | - | AU
+Horse meat; basashi; qazy; cavallo | - | - | KZ,KG,JP,IT,MN,FR,BE
+Rabbit meat; khargosh meat; conejo; lapin; खरगोश का मीट | 400 | 900 | IT,FR,ES,MT,CN,EG,PT
+Soup bones; bone broth bones; haddi; सूप की हड्डी; marrow bones | 150 | 450 |
+
+## Pork | grocery | goods | kg | 1,2,5,0.5 | butcher_shop;meat_wholesaler;grocery_store;market_stall | grocery
+Pork; carne de cerdo; schweinefleisch; पोर्क; wieprzowina | 280 | 450 | CN,VN,PH,TH,KR,JP,US,MX,BR,DE,PL,ES,IT,FR,GB,RU,UA,IN,NP,HU,RO,CU
+Pork belly; samgyeopsal; liempo; panceta fresca; wu hua rou | 350 | 700 | KR,CN,PH,VN,TW,US,GB,TH,HK
+Pork chops; chuleta de cerdo; tonkatsu cut; schnitzel meat | 350 | 750 | US,MX,PH,DE,AT,JP,PL,PR,GB,CO
+Pork mince; ground pork; giniling na baboy | 320 | 600 | CN,PH,TH,VN,US,DE,SE,DK,TW
+Pork shoulder; pulled pork cut; pernil; boston butt; kasim | - | - | US,PR,DO,MX,PH,BR,CO
+Pork ribs; spare ribs; baby back ribs; costillas de cerdo | 350 | 750 | US,CN,KR,MX,PL,VN,TH,GB
+Pork knuckle; pata; schweinshaxe; crispy pata cut; pig trotters | - | - | DE,PH,CZ,PL,AT,CN,KR,TH
+Pork rind; chicharron; pork crackling; khaep mu | - | - | MX,PH,TH,CO,US,PE
+Whole pig for roasting; lechon baboy; suckling pig; cochinillo; babi guling pig | - | - | PH,ES,PR,CU,DO,DE,VN,ID
+
+## Chicken, duck and other birds | grocery | goods | kg | 1,2,5,10 | butcher_shop;poultry_farm;grocery_store;market_stall | grocery
+Chicken; murga; चिकन; broiler chicken; pollo; kuku | 180 | 300 |
+Chicken curry cut; चिकन करी कट | 200 | 330 | IN,PK,BD,NP,LK,AE
+Boneless chicken; chicken breast; बोनलेस चिकन; pechuga de pollo; chicken fillet | 300 | 480 |
+Chicken thighs; chicken leg quarters; contramuslo | 230 | 420 |
+Chicken drumsticks; chicken leg piece; tangdi; चिकन लेग पीस | 230 | 400 |
+Chicken wings; चिकन विंग्स; alitas | 200 | 360 |
+Minced chicken; chicken keema; चिकन कीमा; ground chicken | 320 | 500 |
+Chicken liver and gizzard; kaleji pota; पोटा कलेजी; gesier | 130 | 260 |
+Chicken feet; feng zhua; ceker | - | - | CN,HK,PH,ID,ZA,JM,KR
+Country chicken; desi murga; देसी मुर्गा; naatu kozhi; road runner chicken; ayam kampung | 400 | 750 |
+Black chicken; kadaknath; कड़कनाथ; silkie chicken | 800 | 1500 | IN,CN,TW,SG
+Old layer hen; soup chicken; spent hen; लेयर मुर्गी; suppenhuhn | 140 | 230 |
+Turkey; whole turkey; टर्की; pavo; truthahn | 450 | 1000 | US,CA,GB,DE,BR,MX,IL,FR
+Duck meat; batakh; बतख; bebek; vit; canard | 350 | 650 | CN,VN,FR,ID,BD,IN,TH,TW,KH
+Goose meat; gans; oie | - | - | DE,HU,PL,CN,HK,AT
+Quail meat; bater; बटेर; codorniz | 500 | 1000 |
+Guinea fowl meat; pintade; pintada | - | - | FR,BF,GH,IT,ML
+Ostrich meat; volstruis | - | - | ZA,NA
+
+## Sausages, ham and cured meat | grocery | goods | kg | 0.5,1,2 | delicatessen;butcher_shop;grocery_store;smokehouse | grocery
+Chicken sausages; चिकन सॉसेज; frankfurters | 320 | 600 |
+Hot dog sausages; wieners; salchichas; hotdog pula | 350 | 700 |
+Fresh pork sausages; bangers; bratwurst; linguica | 450 | 900 | DE,GB,US,PL,BR,AU,IE
+Beef sausage; boerewors; merguez; sujuk; sucuk | - | - | ZA,NA,TR,MA,DZ,LB,EG,FR
+Chorizo; longaniza; spanish sausage | - | - | ES,MX,AR,CO,PH,US,UY
+Smoked sausage; kielbasa; kolbasa; andouille | - | - | PL,RU,UA,US,HU,LT
+Blood sausage; black pudding; morcilla; blutwurst; soondae | - | - | GB,IE,ES,AR,DE,KR,CO,PL
+Chinese sausage; lap cheong; lap xuong; kun chiang | - | - | CN,HK,VN,SG,TH,TW,MY
+Salami; सलामी; salame | 550 | 1200 |
+Pepperoni; पेपरोनी; pepperoni slices | 600 | 1400 |
+Ham; cooked ham; jamon york; schinken; हैम | 600 | 1300 | US,GB,DE,ES,IT,FR,PH,PL,MX
+Dry cured ham; prosciutto; jamon serrano; jamon iberico | - | - | IT,ES,PT,FR,DE,US
+Bacon; streaky bacon; tocino ahumado; बेकन | 700 | 1500 | US,GB,CA,IE,AU,DE,PL,DK
+Mortadella; bologna; polony; lyoner; luncheon sausage | - | - | IT,BR,SA,ZA,AE,EG,DE,US
+Turkey slices; roast beef slices; cold cuts; deli meat; aufschnitt | 700 | 1600 | US,DE,GB,CA,FR,NL
+Liver pate; leberwurst; leverpostej; liver spread | - | - | DE,DK,FR,PL,NO,PH,HU
+Dried beef; biltong; jerky; charque; kilishi; bakkwa | - | - | ZA,US,NA,BW,NG,BR,PE,SG,MY
+Pastrami; beef pastrami; salt beef | - | - | US,IL,GB,RO
+Basturma; pastirma; air dried spiced beef | - | - | TR,AM,EG,LB,GR
+Sweet cured pork; tocino; tapa; longganisa | - | - | PH
+Halal cold cuts; halal beef bacon; halal turkey ham | - | - | AE,SA,GB,FR,DE,MY,US
+
+## Sea fish | grocery | goods | kg | 1,2,5 | fishmonger;seafood_market;grocery_store;market_stall | grocery
+Pomfret; paplet; पापलेट; chandi machli; zubaidi; bawal putih | 700 | 1500 | IN,KW,BD,PK,ID,MY,TH,AE
+Black pomfret; halwa fish; हलवा मछली; karuvavval | 450 | 900 | IN,MY,ID
+Kingfish; seer fish; surmai; सुरमई; neymeen; tenggiri | 700 | 1500 | IN,AE,OM,LK,MY,ID
+Indian mackerel; bangda; बांगड़ा; ayala; kembung; hasa hasa | 180 | 400 | IN,ID,MY,LK,PH,TH
+Atlantic mackerel; titus fish; makrele; saba; maquereau | - | - | NG,GH,JP,KR,NO,GB,DE,FR,EG
+Sardines; mathi; pedvey; तारली; sardinha; tamban | 130 | 320 |
+Anchovies; nethili; mandeli; boquerones; hamsi; dilis fresh | 200 | 450 |
+Tuna; choora; टूना; atun; tuna steak; tulingan | 250 | 600 |
+Salmon; सैल्मन; salmon fillet; lachs; salmao | 1500 | 3000 |
+Trout; rainbow trout; ट्राउट; truite; forelle; alabalik | 500 | 1200 |
+Sea bass; barramundi; bhetki; भेटकी; kakap putih; branzino | 500 | 950 |
+Red snapper; rane; chempalli; huachinango; pargo; kakap merah | 400 | 900 |
+Grouper; hamour; reef cod; kerapu; mero; lapu lapu | 400 | 900 | AE,SA,KW,IN,ID,MY,PH,HK,US
+Hilsa; ilish; इलिश; hilsa shad; pulasa; palla | 900 | 2200 | BD,IN,PK,MM
+Indian salmon; rawas; रावस; threadfin | 600 | 1200 | IN,PK
+Bombay duck; bombil; बोंबिल; loitta; loitya | 180 | 400 | IN,BD
+Ribbon fish; belt fish; galchi; hairtail; peixe espada | 150 | 350 | IN,CN,KR,PT,TH
+Sole fish; lepo; flounder; lenguado; flatfish; manthal | 250 | 600 |
+Lady fish; kane; nogli; muddoshi; sillago; asohos | 350 | 700 | IN,PH,TH
+Milkfish; bangus; poomeen; bandeng | - | - | PH,ID,TW,IN,KI
+Mullet; bhangon; parshe; grey mullet; bouri; liza | 250 | 550 | EG,BD,IN,TN,MX,TR
+Sea bream; dorade; dorada; cipura; tai fish; denis fish | - | - | GR,TR,ES,IT,FR,JP,EG,TN
+Cod; cod fillet; torsk; kabeljau; bacalhau fresco; cabillaud | - | - | GB,NO,IS,PT,US,DE,FR,ES,DK
+Haddock; kolja; hyse | - | - | GB,IS,NO,US,IE
+Hake; merluza; pescada; merlu | - | - | ES,PT,AR,ZA,PE,FR,NA
+Pollock; alaska pollock; myeongtae; mintai; seelachs | - | - | KR,RU,US,DE,JP
+Herring; matjes; sild; seld | - | - | NL,DE,SE,NO,DK,RU,PL,FI
+Horse mackerel; round scad; galunggong; jurel; chinchard; aji fish | - | - | PH,ID,JP,NA,AO,CM,CL,PT,MZ
+Yellow croaker; jogi; huang yu; ghol; घोल मछली; corvina | - | - | CN,KR,IN,TW,PE,EC
+Mahi mahi; dolphinfish; dorado fish | - | - | US,EC,PE,CR,ID,MV
+Swordfish; pez espada; pesce spada | - | - | ES,IT,US,MU,LK
+Marlin; merlin; blue marlin | - | - | PH,MU,CL,LK,MV,FJ
+Halibut; heilbutt; kveite | - | - | US,CA,NO,GB,DE
+Plaice; scholle; rodspaette | - | - | DK,NL,DE,GB,BE
+Turbot; rodaballo; kalkan | - | - | ES,TR,FR,BG,PT
+Monkfish; lotte; seeteufel | - | - | FR,ES,PT,GB,KR
+Parrotfish; reef fish; poisson perroquet | - | - | FJ,MV,PF,JM,SC,KI
+Fish roe; caviar; ikura; machli ke ande; मछली के अंडे | - | - |
+Fish head for curry; machli ka sir; मछली का सिर | 100 | 300 | IN,BD,SG,MY
+
+## Freshwater fish | grocery | goods | kg | 2,1,5 | fishmonger;seafood_market;fish_farm;market_stall | grocery
+Rohu fish; rohu; रोहू मछली; rui; labeo | 170 | 320 | IN,BD,PK,NP,MM
+Catla fish; katla; कतला मछली | 180 | 340 | IN,BD,NP,PK
+Mrigal fish; mrigal carp; naini; नैनी मछली | 160 | 300 | IN,BD,NP
+Tilapia; तिलापिया; mojarra; bolti; ngege; nila | 130 | 280 |
+Catfish; magur; मांगुर; singhi; lele; point and kill fish | 250 | 600 | NG,ID,IN,BD,PH,TH,VN,US
+Pangasius; basa fillet; बासा मछली; ca tra; dory fillet; pangas | 180 | 420 |
+Common carp; carp; karpfen; karp; silver carp; grass carp | 150 | 280 | CN,PL,CZ,HU,DE,BD,IN,IQ,IR
+Snakehead fish; murrel; sol machli; सोल मछली; korameenu; ca loc | 400 | 800 | IN,VN,BD,TH,KH,ID
+Climbing perch; koi machh; anabas; gurami; puyu | 350 | 800 | BD,IN,ID,TH
+Small freshwater fish; mola; puti; kachki; choti machli; छोटी मछली | 200 | 500 | BD,IN,NP,KH
+Tengra fish; tangra; टेंगरा | 350 | 750 | IN,BD
+Pabda fish; pabda; पाबदा; butter catfish | 450 | 900 | IN,BD
+Nile perch; mbuta; sangara; capitaine | - | - | KE,UG,TZ,CD,ML,BF
+River eel; unagi; anguilla; baam machli; kuchia; बाम मछली | 400 | 1000 | JP,CN,KR,IN,BD,VN,NL
+Pike perch; zander; sudak; sandacz | - | - | DE,PL,RU,FI,HU,UA
+Lake Malawi fish; chambo; usipa; kapenta fresh | - | - | MW,ZM,ZW,TZ
+
+## Shellfish and other seafood | grocery | goods | kg | 1,0.5,2 | fishmonger;seafood_market;grocery_store;market_stall | grocery
+Prawns; shrimp; jhinga; झींगा; chingri; camarones | 350 | 800 |
+Tiger prawns; jumbo prawns; bagda chingri; टाइगर झींगा; gambas | 700 | 1400 |
+Freshwater prawns; scampi; golda chingri; गोल्डा झींगा; ulang | 600 | 1300 | BD,IN,TH,VN,PH
+Peeled prawns; cleaned shrimp; साफ झींगा | 600 | 1200 |
+Crab; kekda; केकड़ा; mud crab; kepiting; cangrejo | 350 | 1100 |
+Lobster; लॉबस्टर; langosta; homard; lobster tail | 1500 | 3500 |
+Squid; calamari; makul; स्क्विड; cumi; ojingeo | 280 | 600 |
+Octopus; pulpo; polvo; nakji; tako | 350 | 800 |
+Cuttlefish; sepia; sotong | 280 | 600 |
+Mussels; green mussels; kallummakkaya; tahong; moules; mejillones | 200 | 500 |
+Clams; tisrya; तिसऱ्या; almejas; vongole; cockles | 120 | 350 |
+Oysters; ostras; huitres; talaba | 300 | 900 | FR,JP,KR,US,CN,PH,IE,AU,ZA,HK
+Scallops; vieiras; hotate; coquilles saint jacques | - | - | US,JP,FR,CA,CN,PE,GB
+Crayfish; crawfish; kreeft; xiao long xia; langostino de rio | - | - | CN,US,SE,AU
+Sea urchin; uni; erizo | - | - | JP,CL,KR,US
+Sea cucumber; haisom; hai shen; trepang | - | - | CN,HK,KR,SG,MY
+Abalone; jeonbok; bao yu; perlemoen | - | - | KR,CN,HK,JP,AU,ZA
+Conch meat; lambi; caracol marino | - | - | BS,JM,HN,DO,TC,BZ
+Land snails; escargot; igbin; kohol | - | - | NG,GH,CI,FR,CM,PH,VN
+Edible caterpillars; mopane worms; mbinzo; madora; chenilles | - | - | ZW,ZM,CD,ZA,BW,CF
+
+## Dried, smoked and preserved fish | grocery | goods | kg | 0.5,1,0.25,2 | fishmonger;grocery_store;smokehouse;specialty_foods_store | grocery
+Dried fish; sukhi machli; सूखी मछली; shutki; karuvadu; ikan asin | 300 | 900 |
+Dried anchovies; ikan bilis; ikan teri; dilis; myeolchi; niboshi | 400 | 1000 |
+Dried prawns; dried shrimp; sukha jhinga; सूखा झींगा; ebi; hebi | 500 | 1400 |
+Ground dried crayfish; crayfish for soup; njanga | - | - | NG,CM,GH
+Stockfish; okporoko; torrfisk; tusk cod dried | - | - | NG,NO,IT,CM
+Salted cod; bacalhau; bacalao; saltfish; baccala | - | - | PT,BR,ES,IT,JM,TT,NO,PR
+Smoked salmon; lox; gravlax; rokt laks | 3000 | 6500 |
+Smoked fish; smoked catfish; smoked mackerel; kippers; tinapa | - | - | NG,GH,PH,GB,DE,PL,CD,SE,LV
+Dried bonito flakes; katsuobushi; bonito flakes | - | - | JP,US,TW
+Maldive fish; umbalakada; valhoamas; dried tuna chips | - | - | MV,LK
+Dried squid; ojingeo dried; muc kho; cumi kering | - | - | KR,VN,TH,JP,ID,CN
+Dried small lake fish; omena; dagaa; mukene; kapenta | - | - | KE,TZ,UG,ZM,ZW,MW
+Canned tuna; tinned tuna; टूना कैन; atun en lata; thon en boite | 550 | 1100 |
+Canned sardines; tinned sardines; sardinas en lata; pilchards | 350 | 800 |
+Canned mackerel; tinned mackerel; saba tin | 350 | 800 | GH,NG,JP,KR,TH,PG,FJ,SB
+Anchovy fillets in oil; anchoas; acciughe | - | - | IT,ES,US,FR
+Canned salmon; pink salmon tin | - | - | US,GB,AU,CA
+Pickled herring; rollmops; inlagd sill; matjes in jar | - | - | SE,DE,NL,PL,DK,RU,NO,LT
+
+## Breads by the loaf | grocery | goods | piece | 1,2,5,10 | bakery;grocery_store;convenience_store | grocery
+White bread; sandwich bread; double roti; डबल रोटी; pan de molde; toast bread | 35 | 60 |
+Brown bread; whole wheat bread; atta bread; ब्राउन ब्रेड; pan integral | 45 | 80 |
+Multigrain bread; seeded bread; मल्टीग्रेन ब्रेड | 55 | 110 |
+Milk bread; Japanese milk loaf; shokupan; मिल्क ब्रेड; hokkaido bread | 45 | 120 |
+Fruit bread; raisin bread; फ्रूट ब्रेड; barmbrack | 45 | 110 |
+Garlic bread; garlic loaf; गार्लिक ब्रेड | 60 | 160 |
+Sourdough bread; sauerteigbrot; pain au levain; सॉरडो ब्रेड | 180 | 400 |
+Rye bread; roggenbrot; pumpernickel; borodinsky bread; ruisleipa | 180 | 400 | DE,RU,FI,PL,LV,LT,EE,DK,UA
+Baguette; French bread; pain; banh mi bread; बैगेट | 80 | 220 |
+Ciabatta; ciabatta bread; pan ciabatta | 100 | 280 |
+Focaccia; focaccia bread; schiacciata | 180 | 450 |
+Challah; hallah; egg bread for shabbat | - | - | IL,US,FR,GB,CA
+Brioche loaf; brioche; butter brioche | 180 | 420 |
+Agege bread; soft Nigerian loaf; butter bread; ghana sugar bread | - | - | NG,GH
+Soda bread; Irish bread; damper bread | - | - | IE,GB,AU
+Corn bread; cornbread; broa | - | - | US,PT,BR
+Chipa; cheese bread of cassava; cuñape; mbeju | - | - | PY,AR,BO
+Cassava bread; casabe; bammy; kasav | - | - | DO,VE,CU,HT,JM,GY
+Injera; canjeero; laxoox; budena | - | - | ET,ER,SO,DJ,US
+Gluten free bread; ग्लूटेन फ्री ब्रेड; pan sin gluten | 200 | 450 |
+
+## Small breads and flatbreads | grocery | goods | pack | 2,1,5,10 | bakery;flatbread_shop;grocery_store;convenience_store | grocery
+Pav; pav bun; पाव; ladi pav; dinner rolls; bread rolls | 20 | 50 |
+Pandesal; pan de sal; Filipino bread rolls | - | - | PH
+Brotchen; semmel; kaiser roll; crusty rolls | - | - | DE,AT,CH,US,PL
+Burger buns; hamburger buns; बर्गर बन | 30 | 70 |
+Hot dog buns; finger rolls; long buns; bolillo; soft rolls | 35 | 80 |
+Sweet buns; cream buns; bun maska bun; मीठा बन; melonpan; anpan | 30 | 90 |
+Bagels; bagel; बेगल | 120 | 300 | US,CA,IL,GB
+Simit; gevrek; sesame bread ring; koulouri; ka'ak bread | - | - | TR,GR,LB,PS,JO,RS
+English muffins; breakfast muffins | - | - | US,GB,AU,CA
+Crumpets; crumpet | - | - | GB,AU,NZ,IE
+Kulcha bread; kulcha; कुलचा; chole kulcha bread | 25 | 60 | IN,PK
+Pizza base; पिज़्ज़ा बेस; pizza crust | 40 | 100 |
+Pita bread; khubz; kuboos; aish baladi; pide; खुब्ज | 50 | 130 |
+Naan bread; ready naan; tandoori roti packet; पैकेट नान | 60 | 160 |
+Iranian and Caucasus flatbread; lavash; barbari bread; sangak; shoti | - | - | IR,AM,AZ,GE,TR,US
+Chapati ready made; roti packet; phulka; चपाती पैकेट | 50 | 130 |
+Paratha ready to heat; malabar parotta; पराठा पैकेट; roti canai; lachha paratha | 80 | 200 |
+Corn tortillas; tortillas de maiz; tostadas | - | - | MX,US,GT,SV,HN
+Wheat tortillas; tortilla wraps; tortillas de harina; टॉर्टिला रैप | 100 | 250 |
+Rusk; toast rusk; रस्क; zwieback; suji rusk | 40 | 100 |
+Khari biscuit; puff khari; खारी; puff pastry sticks | 60 | 150 | IN,PK
+Breadsticks; grissini; soup sticks; ब्रेडस्टिक | 60 | 180 |
+Crispbread; knackebrot; rye crisps; knekkebrod | - | - | SE,FI,DE,NO,NL,GB
+Puffed rice cakes; rice cakes for diet; corn cakes; राइस केक | 150 | 350 |
+Bread crumbs; panko; ब्रेड क्रम्ब्स; pan rallado; paneermehl | 50 | 150 |
+Appam and idiyappam ready packs; hoppers; string hoppers; इडियप्पम | 50 | 120 | IN,LK,AE,GB
+
+## Cakes and pastries from the baker | grocery | goods | piece | 6,12,1,4 | bakery;patisserie_cake_shop;grocery_store | grocery
+Croissant; क्रोसां; butter croissant; medialuna; cornetto | 60 | 200 |
+Cupcake; कपकेक; fairy cake | 40 | 120 |
+Muffin; chocolate muffin; magdalena; मफिन | 40 | 140 |
+Doughnut; donut; berliner; डोनट; sufganiyah; ponchik | 50 | 150 |
+Brownie; chocolate brownie; ब्राउनी | 60 | 180 |
+Cinnamon roll; kanelbulle; zimtschnecke | 80 | 220 |
+Danish pastry; fruit pastry; wienerbrod; डेनिश पेस्ट्री | 70 | 200 |
+Mexican sweet bread; pan dulce; concha; bizcochos; facturas | - | - | MX,US,GT,AR,UY,SV
+Pastry slice; cream pastry; पेस्ट्री; gateau slice | 50 | 150 |
+Veg puff; vegetable patties; वेज पफ; पैटीज; curry puff | 20 | 50 | IN,PK,BD,AE,MY
+Egg puff; chicken puff; चिकन पफ; anda puff | 25 | 70 | IN,PK,BD
+Tea cake; plain cake loaf; dry cake; टी केक; pound cake; queque | 60 | 200 |
+Swiss roll; roll cake; स्विस रोल; brazo de reina; pionono | 60 | 250 |
+Scone; scones; cream tea scone | - | - | GB,IE,AU,NZ,ZA
+Pretzel; brezel; laugenstange | - | - | DE,US,AT,CH
+Fruit tart; tartlet; फ्रूट टार्ट; lemon tart | 60 | 180 |
+Egg tart; dan tat; pastel de nata; custard tart | - | - | HK,MO,CN,PT,TW,GB,SG
+Meat pie; steak pie; pasty; pie and pasty | - | - | AU,NZ,GB,NG,GH,ZA
+Empanada; empanadas; salteña; pastel frito | - | - | AR,CL,BO,CO,ES,PH,VE,EC
+Sausage roll; sausage rolls; saucijzenbroodje | - | - | GB,AU,NZ,NG,NL,IE
+Spinach pie; fatayer; spanakopita; borek; burek; börek | - | - | LB,GR,TR,JO,RS,BA,AL
+Lamington; coconut sponge square | - | - | AU,NZ
+Pie; apple pie; pumpkin pie; pecan pie | 300 | 900 | US,CA,GB,AU
+Moon cake; mooncake; yuebing; banh trung thu; मून केक | 200 | 700 | CN,HK,TW,VN,SG,MY,TH,ID
+
+## Breakfast cereals | grocery | goods | kg | 1,0.5,2 | grocery_store;convenience_store;health_food_store | grocery
+Corn flakes; कॉर्न फ्लेक्स; hojuelas de maiz | 280 | 500 |
+Muesli; मूसली; birchermuesli | 380 | 800 |
+Granola; crunchy oats cereal; ग्रेनोला | 500 | 1100 |
+Chocolate cereal; choco flakes; चॉको फ्लेक्स | 380 | 700 |
+Wheat flakes; bran flakes; wheat biscuits cereal; व्हीट फ्लेक्स | 350 | 750 |
+Puffed rice cereal; kids cereal; honey rings; children's cereal | 450 | 950 |
+Instant oats; flavoured oats; masala oats; मसाला ओट्स | 250 | 500 |
+Ragi malt; ragi java mix; रागी माल्ट; millet porridge mix; uji flour | 200 | 480 | IN,KE,TZ,UG,LK
+Pap powder; ogi; akamu; koko; akasan | - | - | NG,GH,BJ,HT
+
+## Pasta | grocery | goods | kg | 1,0.5,5 | grocery_store;pasta_store;wholesale_grocer | grocery
+Macaroni; मैकरोनी; elbow pasta; coditos; makarna | 90 | 220 |
+Spaghetti; स्पेगेटी; espagueti | 120 | 350 |
+Penne pasta; पेने पास्ता; rigatoni; mostaccioli | 110 | 350 |
+Fusilli pasta; spiral pasta; rotini; tornillos | 110 | 350 |
+Farfalle; bow tie pasta | 180 | 420 |
+Conchiglie; shell pasta; pasta shells | 120 | 380 |
+Lasagne sheets; lasagna noodles; लज़ान्या शीट | 350 | 800 |
+Fettuccine; tagliatelle; linguine; pappardelle | 220 | 550 |
+Orzo; risoni; kritharaki; arpa sehriye; lisan asfour | 250 | 600 | GR,TR,EG,US,IT,CY
+Whole wheat pasta; आटा पास्ता; atta pasta | 130 | 380 |
+Fresh pasta; fresh tagliatelle; ravioli; tortellini; pierogi fresh; maultaschen | - | - | IT,US,DE,FR,GB,AR,PL
+Gnocchi; potato gnocchi; noquis | - | - | IT,AR,US,UY,GB
+Spaetzle; egg noodles european; csiga | - | - | DE,AT,HU,CH
+
+## Noodles and vermicelli | grocery | goods | kg | 1,0.5,2,5 | grocery_store;asian_grocery_store;wholesale_grocer | grocery
+Instant noodles; masala noodles; नूडल्स; ramen packet; mie instan | 180 | 420 |
+Hakka noodles; chow mein noodles; हक्का नूडल्स; plain noodles | 100 | 240 |
+Egg noodles; mian; mee; pancit canton | 160 | 380 |
+Fine wheat vermicelli; semiya; seviyan; सेवई; sev for kheer; fideos | 75 | 150 |
+Rice vermicelli; rice noodles thin; bihun; idiyappam sevai; mee hoon | 140 | 350 |
+Flat rice noodles; pad thai noodles; pho noodles; banh pho; kway teow | 220 | 500 |
+Glass noodles; mung bean vermicelli; sotanghon; dangmyeon; falooda sev; फालूदा सेव | 220 | 550 |
+Soba noodles; buckwheat noodles; memil guksu | 400 | 900 | JP,KR,US
+Udon noodles; fresh thick wheat noodles | 300 | 700 | JP,KR,TW,US
+Somen; misua; mee sua; thin wheat noodles; somyeon | - | - | JP,PH,TW,CN,SG,KR
+Fresh ramen noodles; la mian; alkaline noodles | - | - | JP,CN,US,MY,TW
+Rice paper sheets; spring roll wrappers; banh trang; lumpia wrapper; स्प्रिंग रोल शीट | 300 | 700 |
+Dumpling wrappers; wonton skins; momo wrapper; gyoza skins; मोमो शीट | 150 | 400 |
+Samosa sheets; samosa patti; समोसा पट्टी; samosa pad | 120 | 280 |
+Filo pastry; phyllo; yufka; warka; malsouka | - | - | GR,TR,MA,TN,US,GB
+Shirataki noodles; konjac noodles | - | - | JP,US,GB
+
+## Sauces and dressings | grocery | goods | kg | 1,0.5,5 | grocery_store;convenience_store;wholesale_grocer;international_grocery_store | grocery
+Tomato ketchup; tomato sauce; टोमैटो केचप; catsup | 100 | 220 |
+Mayonnaise; mayo; मेयोनीज़; mayonesa; eggless mayonnaise | 160 | 340 |
+Mustard sauce; yellow mustard; kasundi; कासुंदी; senf; mostaza | 160 | 400 |
+Dijon mustard; wholegrain mustard; moutarde | 500 | 1100 |
+Soy sauce; सोया सॉस; shoyu; kecap asin; toyo; ganjang | 110 | 350 |
+Sweet soy sauce; kecap manis | - | - | ID,MY,SG,NL
+Red chilli sauce; चिली सॉस; chili sauce; sambal botol | 90 | 220 |
+Green chilli sauce; हरी मिर्च सॉस | 80 | 200 | IN,NP,BD
+Schezwan sauce; schezwan chutney; शेज़वान चटनी | 200 | 400 | IN,NP
+Sriracha; hot sauce; pepper sauce; shatta; salsa picante | 350 | 900 |
+Sweet chilli sauce; nam chim kai; thai chilli sauce | 250 | 550 |
+Oyster sauce; hao you; nam man hoi | 280 | 600 |
+Hoisin sauce; duck sauce; plum sauce | 350 | 800 | CN,HK,US,GB,VN,SG
+Fish sauce; nam pla; nuoc mam; patis; colatura | 300 | 700 | TH,VN,PH,KH,LA,MM,US
+Teriyaki sauce; yakitori sauce; तेरियाकी सॉस | 450 | 950 |
+Bulgogi sauce; korean bbq marinade; galbi sauce | - | - | KR,US,JP
+Worcestershire sauce; worcester sauce; salsa inglesa | 400 | 900 |
+Barbecue sauce; bbq sauce; बारबेक्यू सॉस | 280 | 650 |
+Pasta sauce; marinara sauce; pizza sauce; पिज़्ज़ा पास्ता सॉस; passata | 180 | 450 |
+Alfredo sauce; white pasta sauce; bechamel | 350 | 750 |
+Basil pesto; pesto genovese; पेस्टो | 700 | 1600 |
+Mexican salsa; salsa verde; salsa roja; pico de gallo | 350 | 750 |
+Salad dressing; ranch dressing; caesar dressing; thousand island; सलाद ड्रेसिंग; vinaigrette | 280 | 600 |
+Peri peri sauce; piri piri sauce; पेरी पेरी सॉस | 350 | 750 |
+Tartar sauce; tartare sauce; remoulade; टार्टर सॉस | 300 | 700 |
+Garlic sauce; toum; aioli; garlic mayonnaise; गार्लिक सॉस | 280 | 650 |
+Mint sauce; mint jelly | - | - | GB,AU,NZ,IE
+Cranberry sauce; jellied cranberry | - | - | US,CA,GB
+Apple sauce; apfelmus; appelmoes | - | - | US,DE,NL,GB,CA
+Green chutney; hari chutney; हरी चटनी; mint coriander chutney; pudina chutney | 180 | 400 | IN,PK,GB,AE
+Sweet tamarind chutney; imli chutney; इमली चटनी; saunth chutney | 160 | 380 | IN,PK,GB,AE
+Gravy granules; brown gravy mix | - | - | GB,IE,AU,ZA,US
+Okonomiyaki sauce; tonkatsu sauce; takoyaki sauce; yakisoba sauce | - | - | JP,US
+Ponzu; citrus soy sauce | - | - | JP,US
+Chimichurri; chimichurri sauce | - | - | AR,UY,US
+Red pepper relish; ajvar; lutenitsa; pindjur | - | - | RS,MK,HR,BG,BA,DE
+Spicy vegetable relish; chakalaka | - | - | ZA,BW,LS
+Mole sauce; mole poblano paste; mole rojo | - | - | MX,US
+
+## Vinegar | grocery | goods | litre | 0.5,1,5 | grocery_store;wholesale_grocer;convenience_store | grocery
+White vinegar; sirka; सिरका; distilled vinegar; vinagre blanco | 40 | 110 |
+Apple cider vinegar; seb ka sirka; सेब का सिरका | 300 | 700 |
+Balsamic vinegar; aceto balsamico; बाल्समिक सिरका | 600 | 1600 |
+Rice vinegar; komezu; राइस विनेगर; giam gao | 350 | 800 |
+Chinese black vinegar; chinkiang vinegar; zhenjiang vinegar | - | - | CN,HK,TW,US,SG
+Cane vinegar; coconut vinegar; sukang; jamun sirka; गन्ने का सिरका | 80 | 250 | PH,IN,LK
+
+## Cooking pastes | grocery | goods | kg | 1,0.5,0.25,5 | grocery_store;asian_grocery_store;international_grocery_store | grocery
+Ginger garlic paste; adrak lahsun paste; अदरक लहसुन पेस्ट | 140 | 280 |
+Tomato puree; tomato paste; टमाटर प्यूरी; double concentrate; salca; tomate frito | 90 | 250 |
+Tamarind paste; imli paste; इमली पेस्ट; puli paste | 160 | 380 |
+Curry paste; tikka paste; tandoori paste; करी पेस्ट | 350 | 750 |
+Thai curry paste; red curry paste; green curry paste; prik gaeng | 500 | 1100 |
+Laksa paste; laksa mix | - | - | MY,SG,AU
+Rendang paste; bumbu rendang; rempah; indonesian spice paste | - | - | ID,MY,SG,NL
+Tom yum paste; nam prik pao; tom yam paste | 500 | 1100 | TH,MY,SG,US
+Hot pot soup base; hotpot base; mala soup base; huo guo di liao | - | - | CN,TW,HK,SG,MY,US
+Miso paste; miso; shiro miso | 700 | 1500 | JP,US,GB,AU
+Korean soybean paste; doenjang | - | - | KR,US
+Korean chilli paste; gochujang; ssamjang | 500 | 1100 |
+Chilli bean paste; doubanjiang; black bean sauce; douchi | 450 | 1000 | CN,TW,HK,SG,US
+Shrimp paste; belacan; terasi; bagoong; kapi; mam tom | - | - | MY,ID,PH,TH,VN,MM
+Sambal; sambal oelek; sambal ulek; सांबल | - | - | ID,MY,NL,SG
+Harissa; harissa paste | - | - | TN,MA,DZ,FR,LY
+Turkish pepper paste; biber salcasi; ajika; red pepper paste | - | - | TR,GE,SY,DE,LB
+Tahini; sesame paste; tahina; ताहिनी; zhimajiang | 450 | 950 |
+Hummus; houmous; हम्मस | 400 | 850 |
+Wasabi paste; वसाबी | 1200 | 2800 | JP,US,TW,SG
+Palm nut concentrate; banga paste; moambe; sauce graine | - | - | GH,NG,CM,CI,CD,CG
+Groundnut paste for soup; pate d'arachide; dovi; tigadegue | - | - | SN,ML,GH,CI,ZW,CM
+Guacamole; गुआकामोले | - | - | US,MX,GB
+Baba ganoush; moutabal; aubergine dip | - | - | LB,JO,AE,SA,GB,US
+Tzatziki; cacik; haydari | - | - | GR,TR,CY,GB,DE
+Coconut cream block; coconut paste; नारियल क्रीम; kakang gata | 280 | 650 |
+
+## Pickles and fermented vegetables | grocery | goods | kg | 1,0.5,5 | grocery_store;indian_grocery_store;specialty_foods_store;asian_grocery_store | grocery
+Mango pickle; aam ka achar; आम का अचार; avakaya; manga achar | 180 | 380 |
+Lemon pickle; nimbu ka achar; नींबू का अचार; lime pickle | 170 | 360 |
+Mixed pickle; mix achar; मिक्स अचार | 160 | 340 |
+Green chilli pickle; mirch ka achar; मिर्च का अचार | 180 | 380 | IN,PK,NP
+Stuffed red chilli pickle; bharwa lal mirch; भरवां मिर्च अचार | 260 | 550 | IN
+Garlic pickle; lahsun achar; लहसुन का अचार | 260 | 550 |
+Gongura pickle; gongura pachadi; गोंगुरा अचार | 260 | 520 | IN,US
+Tomato pickle; tamatar achar; टमाटर का अचार | 220 | 450 | IN,NP
+Fish pickle; prawn pickle; meen achar; मछली का अचार | 700 | 1500 | IN,LK,AE
+Chicken pickle; mutton pickle; meat pickle; चिकन अचार | 800 | 1700 | IN,NP,PK,AE
+Sweet mango chutney; chhunda; छुंदा; murabba aam; मुरब्बा | 200 | 450 |
+Amla murabba; amla preserve; आंवला मुरब्बा | 180 | 380 | IN,PK
+Pickled gherkins; pickled cucumbers; dill pickles; cornichons; ogorki | 220 | 550 |
+Olives in brine; green olives; black olives; ज़ैतून; aceitunas; zeytin | 450 | 1100 |
+Pickled jalapenos; jalapeno slices in jar; हालापेनो अचार | 300 | 650 |
+Capers; kapari; alcaparras; capperi | 900 | 2000 |
+Sun dried tomatoes; pomodori secchi; सूखे टमाटर | 800 | 1700 |
+Kimchi; किमची; baechu kimchi; kkakdugi | 450 | 1000 | KR,US,JP,CN,IN,GB
+Sauerkraut; pickled cabbage; kiszona kapusta; choucroute | - | - | DE,PL,RU,UA,US,AT,FR
+Pickled mustard greens; suan cai; xue cai; dua cai | - | - | CN,TW,TH,VN,HK,SG
+Fermented dried greens; gundruk; गुन्द्रुक; sinki | 400 | 900 | NP,IN,BT
+Pickled ginger; gari sushi ginger; beni shoga | 500 | 1100 | JP,US,TW,KR
+Pickled plum; umeboshi | - | - | JP,TW,US
+Pickled yellow radish; takuan; danmuji | - | - | JP,KR,US
+Preserved lemons; citron confit; hamad msayer | - | - | MA,FR,DZ,IL
+Mixed Middle East pickles; torshi; turshi; mekhalel; pickled turnip | - | - | IR,TR,LB,SY,EG,JO
+Stuffed aubergine in oil; makdous | - | - | SY,LB,JO,PS
+Haitian pikliz; pikliz | - | - | HT,US
+Pickled green papaya; atchara; achara | - | - | PH,US
+Piccalilli; chow chow relish; pickle relish | - | - | GB,US,IE
+
+## Jam, spreads and nut butters | grocery | goods | kg | 0.5,1,0.25 | grocery_store;convenience_store;health_food_store | grocery
+Mixed fruit jam; jam; जैम; mermelada; marmelade; varenye | 200 | 420 |
+Strawberry jam; स्ट्रॉबेरी जैम | 260 | 600 |
+Orange marmalade; मार्मलेड | 300 | 700 |
+Rose petal jam; gulkand; गुलकंद | 250 | 550 | IN,PK
+Guava paste; goiabada; bocadillo; guava jelly; quince paste | - | - | BR,CO,CU,VE,ES,DO
+Peanut butter; पीनट बटर; mantequilla de mani; pindakaas | 260 | 550 |
+Almond butter; cashew butter; बादाम बटर | 1000 | 1900 |
+Chocolate hazelnut spread; chocolate spread; चॉकलेट स्प्रेड; nut nougat cream | 450 | 950 |
+Coconut jam; kaya; coco jam; matamis na bao | - | - | MY,SG,PH,TH,ID
+Yeast extract spread | - | - | GB,AU,NZ
+Biscuit spread; speculoos spread | - | - | BE,NL,FR,US
+
+## Canned and jarred food | grocery | goods | kg | 0.5,1,2,5 | grocery_store;international_grocery_store;wholesale_grocer;convenience_store | grocery
+Canned baked beans; baked beans in tomato sauce; बेक्ड बीन्स | 200 | 400 |
+Canned chickpeas; tinned chickpeas; डिब्बाबंद छोले | 220 | 450 |
+Canned kidney beans; canned black beans; tinned beans; डिब्बाबंद राजमा | 220 | 480 |
+Refried beans; frijoles refritos; frijoles volteados | - | - | MX,US,GT,HN,SV
+Canned sweet corn; tinned corn; डिब्बाबंद स्वीट कॉर्न | 180 | 360 |
+Canned tomatoes; peeled plum tomatoes; chopped tomatoes; pelati | 180 | 420 |
+Canned mushrooms; डिब्बाबंद मशरूम | 180 | 380 |
+Canned pineapple; pineapple slices tin; डिब्बाबंद अनानास | 180 | 350 |
+Canned peaches; duraznos en almibar; peach halves tin | 250 | 480 |
+Fruit cocktail tin; canned mixed fruit; डिब्बाबंद मिक्स फल | 200 | 400 |
+Canned lychee; lychees in syrup; डिब्बाबंद लीची | 220 | 450 |
+Mango pulp; aamras tin; आम रस; kesar mango pulp | 130 | 300 |
+Canned corned beef; corned beef; bully beef | - | - | PH,GB,NG,GH,WS,FJ,TO,PG,US
+Luncheon meat tin; canned ham; canned pork | - | - | US,KR,PH,HK,GB,CN,SG
+Canned soup; tinned soup; tomato soup can | - | - | US,GB,CA,DE,AU
+Vine leaves in brine; stuffed vine leaves; dolma; warak enab | - | - | TR,GR,LB,AM,SY,US
+Canned rasgulla; rasgulla tin; gulab jamun tin; डिब्बाबंद रसगुल्ला | 200 | 350 |
+Canned ackee; tinned callaloo | - | - | GB,US,CA,JM
+Canned jackfruit; young jackfruit in brine; डिब्बाबंद कटहल | - | - | US,GB,DE,AU,CA
+
+## Ready mixes and ready meals | grocery | goods | kg | 1,0.5,0.25,5 | grocery_store;indian_grocery_store;convenience_store;wholesale_grocer | grocery
+Idli mix; idli rava; instant idli; इडली मिक्स | 110 | 240 | IN,US,AE,GB,LK
+Dosa mix; instant dosa; rava dosa mix; डोसा मिक्स | 120 | 260 | IN,US,AE,GB
+Fresh idli dosa batter; dosa batter; इडली डोसा बैटर; dosai maavu | 60 | 110 | IN,SG,US,AE
+Gulab jamun mix; गुलाब जामुन मिक्स | 220 | 400 |
+Dhokla mix; khaman mix; ढोकला मिक्स | 180 | 350 | IN,US,GB
+Upma mix; instant upma; उपमा मिक्स | 220 | 450 | IN
+Instant poha mix; poha ready mix; पोहा मिक्स | 280 | 550 | IN
+Vada mix; medu vada mix; bajji bonda mix; वड़ा मिक्स | 180 | 360 | IN
+Khichdi mix; ready khichdi; खिचड़ी मिक्स | 160 | 380 | IN
+Kheer mix; payasam mix; phirni mix; खीर मिक्स | 320 | 650 |
+Soup powder; instant soup; soup mix; सूप पैकेट; cup soup | 500 | 1100 |
+Ready to eat curry; retort dal makhani; heat and eat meals; रेडी टू ईट | 300 | 650 |
+Japanese curry roux; curry cubes | - | - | JP,KR,TW,US
+Falafel mix; फलाफल मिक्स; taamiya mix | 350 | 750 |
+Pancake mix; waffle mix; पैनकेक मिक्स; hotcake mix | 250 | 550 |
+Instant rice; microwave rice; cooked rice cups | - | - | KR,JP,US,GB,AU,TW
+Packet macaroni and cheese; mac and cheese box; pasta sachet meal | 350 | 750 |
+
+## Frozen food | grocery | goods | kg | 1,0.5,2,5 | frozen_foods_store;grocery_store;convenience_store;wholesale_grocer | grocery
+Frozen green peas; matar frozen; फ्रोज़न मटर | 110 | 230 |
+Frozen mixed vegetables; फ्रोज़न सब्जियां | 120 | 260 |
+Frozen sweet corn; फ्रोज़न स्वीट कॉर्न | 130 | 260 |
+Frozen spinach; epinards surgeles; फ्रोज़न पालक | 150 | 320 |
+Frozen broccoli; फ्रोज़न ब्रोकली | 200 | 420 |
+Frozen okra; frozen cut bhindi; फ्रोज़न भिंडी | 140 | 300 |
+Frozen cassava; frozen yuca; frozen tapioca root; फ्रोज़न कसावा | 120 | 260 |
+Frozen grated coconut; फ्रोज़न नारियल | 250 | 480 |
+Frozen prawns; frozen shrimp; फ्रोज़न झींगा | 500 | 1100 |
+Frozen fish fillets; frozen fish; फ्रोज़न मछली | 350 | 800 |
+Frozen chicken; frozen whole chicken; फ्रोज़न चिकन | 180 | 350 |
+French fries frozen; फ्रोज़न फ्रेंच फ्राइज़; frozen chips; papas congeladas | 130 | 280 |
+Potato wedges; पोटैटो वेजेज | 180 | 350 |
+Hash browns; potato rosti; reibekuchen; हैश ब्राउन | 220 | 420 |
+Frozen aloo tikki; आलू टिक्की फ्रोज़न; potato patties | 180 | 350 | IN,US,GB,AE
+Frozen samosa; समोसा फ्रोज़न; sambousek | 220 | 450 |
+Frozen paratha; फ्रोज़न पराठा; frozen roti prata | 200 | 420 |
+Frozen spring rolls; lumpia frozen; harumaki; स्प्रिंग रोल | 280 | 600 |
+Frozen momos; frozen dumplings; gyoza; mandu; मोमो | 260 | 600 |
+Pelmeni and pierogi; pelmeni; pierogi; vareniki; uszka | - | - | RU,PL,UA,KZ,US,DE,LT
+Chicken nuggets; चिकन नगेट्स; nuggets | 350 | 650 |
+Frozen chicken burger patties; beef burgers frozen; बर्गर पैटी | 320 | 650 |
+Frozen veg kebab; hara bhara kebab; हरा भरा कबाब | 280 | 550 | IN,GB,AE,US
+Frozen seekh kebab; shami kebab frozen; सीख कबाब फ्रोज़न; kofta frozen | 450 | 850 |
+Fish fingers; fish sticks; crumbed fish; फिश फिंगर | 450 | 950 |
+Fish balls; bakso ikan; फिश बॉल | 400 | 850 | CN,HK,SG,MY,ID,PH,TH
+Crab sticks; surimi sticks; kani; क्रैब स्टिक | 450 | 950 |
+Asian fish cake; eomuk; odeng; kamaboko; chikuwa | - | - | KR,JP,TH,VN,US
+Frozen pizza; फ्रोज़न पिज़्ज़ा; tiefkuhlpizza | 450 | 950 |
+Frozen berries; frozen fruit; frozen mango; smoothie mix fruit | 400 | 900 |
+Frozen puff pastry; पफ पेस्ट्री शीट; pie crust; hojaldre | 250 | 600 |
+Tamales; humitas; pamonha; hallacas | - | - | MX,US,BR,CL,EC,VE,GT
+Frozen cheese bread; pao de queijo; pão de queijo; pan de bono | - | - | BR,CO,US,PT
+Arepas; ready arepas; arepa | - | - | CO,VE,US,ES
+Frozen steamed buns; siopao; bao; mantou; chinese buns | - | - | CN,PH,HK,SG,TW,VN,MY
+
+## Tofu, soya and plant protein | grocery | goods | kg | 1,0.5,2,5 | grocery_store;health_food_store;asian_grocery_store;organic_grocery_store | grocery
+Tofu; soya paneer; सोया पनीर; bean curd; dubu; tahu | 180 | 380 |
+Silken tofu; soft tofu; sundubu; douhua | 280 | 600 | JP,KR,CN,US,SG,TW
+Fried tofu; tofu puffs; aburaage; tau pok | - | - | JP,CN,SG,MY,ID,TH
+Tofu skin; yuba; bean curd sticks; fu zhu | - | - | CN,JP,HK,VN,SG,TW
+Tempeh; tempe; टेम्पेह | 450 | 900 | ID,MY,US,NL,IN
+Natto; fermented soybeans; tungrymbai; akhuni; hawaijar; cheonggukjang | - | - | JP,KR,IN,NP
+Soya chunks; soya badi; सोया बड़ी; textured vegetable protein; soya mince; nutri nuggets | 110 | 200 |
+Soya chaap; सोया चाप; malai chaap | 160 | 300 | IN
+Seitan; wheat gluten meat; mian jin | - | - | US,CN,GB,DE,JP
+Plant based mince; vegan burger patties; vegan sausages; mock meat | 600 | 1300 |
+Dried lentil dumplings; moong badi; urad badi; बड़ी; bori; masyaura | 220 | 450 | IN,NP,BD
+Vegan cheese; dairy free cheese; cashew cheese | 900 | 1900 |
+
+## Indian savoury snacks | grocery | goods | kg | 1,0.5,2,5 | grocery_store;indian_sweets_shop;indian_grocery_store;bakery | grocery
+Bhujia; sev bhujia; भुजिया; bikaneri bhujia; aloo bhujia | 260 | 440 |
+Sev; besan sev; सेव; ratlami sev; nylon sev; omapodi | 220 | 420 | IN,PK,GB,AE,US
+Namkeen mixture; mixture; नमकीन; chevda; bombay mix; navratan mix | 220 | 420 |
+Poha chivda; chivda; चिवड़ा; makai chivda | 220 | 420 | IN,GB
+Chakli; murukku; चकली; chakri; chakralu | 280 | 550 | IN,LK,SG,MY
+Mathri; namak pare; मठरी; nimki; shakkarpara namkeen | 240 | 460 | IN,PK,BD
+Khakhra; खाखरा; methi khakhra | 260 | 500 | IN,US,GB
+Gathiya; fafda; गाठिया; papdi gathiya | 260 | 480 | IN,GB
+Banana chips; kela chips; केला चिप्स; kerala chips; kripik pisang | 320 | 600 |
+Jackfruit chips; कटहल चिप्स; chakka varattiyathu | 500 | 1000 | IN,VN,TH,US
+Roasted masala peanuts; masala moongfali; मसाला मूंगफली; kacang goreng; salted peanuts | 180 | 380 |
+Fried moong dal; fried chana dal; मूंग दाल नमकीन; dal moth | 220 | 420 | IN,PK
+Masala cashews; roasted kaju; मसाला काजू; salted cashews | 1000 | 1700 |
+Roasted makhana; flavoured fox nuts; रोस्टेड मखाना | 1100 | 2200 | IN,US,GB
+Dry samosa; dry kachori; mini samosa; सूखी कचौरी | 260 | 480 | IN,GB
+Peanut chikki; chikki; चिक्की; kadalai mittai; moongfali patti | 220 | 420 | IN,PK,NP,LK
+Sesame brittle; gajak; गजक; revdi; रेवड़ी; til patti | 260 | 500 | IN,PK
+Soya sticks; soya chips; सोया स्टिक; diet namkeen | 200 | 380 | IN
+
+## Papad and things to fry | grocery | goods | kg | 0.5,1,2,5 | grocery_store;indian_grocery_store;wholesale_grocer | grocery
+Urad papad; papad; पापड़; appalam; papadum; poppadom | 280 | 480 |
+Moong papad; मूंग पापड़ | 300 | 500 | IN,GB
+Rice papad; chawal ke papad; चावल पापड़; khichiya; arisi appalam | 200 | 400 | IN
+Potato papad; aloo papad; आलू पापड़ | 250 | 480 | IN
+Sabudana papad; साबूदाना पापड़; farali papad | 260 | 500 | IN
+Fryums; colour papad; फ्रायम्स; pipe papad; far far | 100 | 220 | IN,PK,BD,GB
+Pani puri shells; golgappa puri; पानी पूरी; puchka; panipuri puri | 180 | 380 | IN,PK,BD,NP,GB,AE
+Papdi for chaat; papri; पापड़ी; bhel puri mix; भेल मिक्स | 220 | 400 | IN,PK,GB,AE
+Sun dried rice crisps; vadam; vathal; kurdai; कुरडई; kurdi | 220 | 450 | IN,LK
+Prawn crackers; krupuk; kerupuk; kroepoek; keropok | 350 | 750 | ID,MY,NL,VN,SG,GB,CN
+Sun dried chilli; curd chilli; mor milagai; दही मिर्च | 350 | 750 | IN,LK
+
+## Snacks of the world | grocery | goods | kg | 1,0.5,0.25 | grocery_store;convenience_store;wholesale_grocer;candy_store | grocery
+Potato chips; crisps; आलू चिप्स; papas fritas de bolsa; batata frita | 350 | 650 |
+Nachos; tortilla chips; corn chips; totopos; नाचोस | 380 | 750 |
+Popcorn; ready popcorn; पॉपकॉर्न; caramel popcorn; pipoca | 400 | 900 |
+Microwave popcorn; popcorn packet; माइक्रोवेव पॉपकॉर्न | 300 | 650 |
+Corn puffs; cheese puffs; cheese balls; puffcorn; पफ कॉर्न | 280 | 550 |
+Plantain chips; chifles; mariquitas; kpekere | - | - | NG,GH,EC,CO,PE,CU,CM,UG
+Cassava chips; yuca chips; kripik singkong; opak | 250 | 500 | ID,IN,BR,KE,JM
+Vegetable crisps; beetroot chips; okra chips; kale chips; वेज चिप्स | 700 | 1500 |
+Pretzels snack; salted pretzel sticks; salzstangen | 350 | 750 | US,DE,GB,CH,AT
+Rice crackers; senbei; arare; rice cakes snack | 500 | 1100 | JP,TW,TH,CN,US,KR
+Seaweed snack; roasted seaweed crisps; crispy gim | 1500 | 3500 |
+Fried dough snack; chin chin; kuli kuli | - | - | NG,GH,CM,BJ
+Mixed nuts salted; cocktail nuts; roasted mixed nuts; party mix | 900 | 1700 |
+Dried pork floss; rousong; meat floss; ruốc | - | - | SG,CN,TW,TH,VN,MY,HK
+Protein bars; energy bars; granola bars; एनर्जी बार; barras de cereal | 900 | 2200 |
+
+## Biscuits and crackers | grocery | goods | kg | 1,0.5,2,5 | grocery_store;convenience_store;bakery;wholesale_grocer | grocery
+Glucose biscuits; glucose biscuit; ग्लूकोज़ बिस्किट; petit beurre | 100 | 180 |
+Marie biscuits; marie biscuit; मैरी बिस्किट; galletas maria; rich tea biscuits | 130 | 230 |
+Cream biscuits; sandwich biscuits; क्रीम बिस्किट; orange cream biscuits | 150 | 320 |
+Salted crackers; cream crackers; नमकीन बिस्किट; soda crackers; saltines; galletas de soda | 160 | 380 |
+Chocolate chip cookies; cookies; चॉकलेट चिप कुकीज़ | 280 | 600 |
+Butter cookies; Danish butter cookies; बटर कुकीज़ | 350 | 900 |
+Nankhatai; naan khatai; नानखटाई; atta biscuits; bakery biscuits | 250 | 480 | IN,PK,BD
+Osmania biscuits; fruit biscuits; karachi biscuits; उस्मानिया बिस्किट | 300 | 550 | IN
+Digestive biscuits; डाइजेस्टिव बिस्किट; oat biscuits | 200 | 420 |
+Shortbread; shortbread fingers | - | - | GB,US,AU,NZ
+Crumbly lard biscuits; polvorones; mantecados; mantecadas | - | - | ES,MX,PH
+Pineapple tarts; pineapple cake; feng li su; kuih tart | - | - | SG,MY,TW,ID
+Wafers; wafer biscuits; वेफर बिस्किट; stroopwafel; barquillos | 300 | 650 |
+Gingerbread biscuits; ginger biscuits; ginger nuts; speculaas; pryaniki | 250 | 600 |
+Biscotti; cantuccini; almond biscotti | 700 | 1500 | IT,US,FR,GB,AU
+Ladyfinger biscuits; savoiardi; sponge fingers for tiramisu | 700 | 1500 |
+Alfajores; alfajor | - | - | AR,UY,PE,CL,ES
+Date filled cookies; maamoul; kahk; klecha; kolompeh | - | - | EG,LB,SY,JO,IQ,IR,SA,PS
+
+## Indian sweets | grocery | goods | kg | 1,0.5,2,5 | indian_sweets_shop;grocery_store;bakery;dairy_store | grocery
+Gulab jamun; गुलाब जामुन; kala jamun; pantua | 260 | 480 |
+Rasgulla; rosogolla; रसगुल्ला; roshogolla | 240 | 440 | IN,BD,NP,PK
+Rasmalai; ras malai; रसमलाई | 420 | 750 | IN,BD,PK
+Jalebi; imarti; जलेबी; jilapi; zulbia | 200 | 420 | IN,PK,BD,NP,IR
+Motichoor laddoo; boondi laddu; लड्डू; ladoo; nukti | 280 | 550 |
+Besan laddoo; बेसन लड्डू; magas | 350 | 650 | IN,PK
+Dry fruit laddoo; gond laddu; गोंद लड्डू; methi laddu; ragi laddu | 550 | 1200 | IN
+Kaju katli; kaju barfi; काजू कतली; cashew sweet | 850 | 1400 | IN,NP,GB,US,AE
+Milk barfi; burfi; बर्फी; mawa barfi | 400 | 750 | IN,PK,BD,NP,FJ,TT
+Coconut barfi; nariyal barfi; नारियल बर्फी; coconut laddu; thengai burfi | 300 | 600 | IN,LK
+Milk peda; peda; पेड़ा; mathura peda; dharwad peda | 400 | 700 | IN
+Milk cake; kalakand; कलाकंद; मिल्क केक | 420 | 720 | IN
+Sandesh; sondesh; संदेश मिठाई; nolen gur sandesh | 450 | 900 | IN,BD
+Mysore pak; मैसूर पाक | 400 | 850 | IN,LK
+Soan papdi; sohan papdi; सोन पापड़ी; patisa | 220 | 420 | IN,PK,BD
+Halwa; suji halwa; gajar halwa; moong dal halwa; हलवा | 350 | 750 | IN,PK,BD
+Bombay halwa; karachi halwa; कराची हलवा; muscoth halwa; tirunelveli halwa | 350 | 700 | IN,PK,AE
+Petha sweet; agra petha; आगरा पेठा; ash gourd candy | 160 | 340 | IN
+Ghevar; घेवर; malai ghevar | 400 | 850 | IN
+Balushahi; badusha; बालूशाही | 280 | 520 | IN,NP,PK,BD
+Shakkarpara; khaja; शक्करपारा; shankarpali | 240 | 460 | IN,NP
+Gujiya; karanji; गुजिया; nevri; kajjikaya | 420 | 800 | IN
+Rabri; basundi; रबड़ी; malai rabdi; lachha rabri | 380 | 700 | IN,PK
+Shrikhand; aamras shrikhand; श्रीखंड | 260 | 450 | IN
+Mixed sweets; mithai; मिठाई; assorted mithai | 400 | 800 |
+
+## Sweets of the world | grocery | goods | kg | 0.5,1,2 | candy_store;bakery;international_grocery_store;grocery_store | grocery
+Baklava; baqlawa; बकलावा; pistachio baklava | 1200 | 2600 |
+Turkish delight; lokum; rahat | 900 | 2000 | TR,GR,RO,CY,BG,GB
+Sesame halva; halva; tahin helvasi; halawa; khalva | 700 | 1500 | TR,EG,GR,RU,IL,LB,IQ
+Kunafa; knafeh; kunefe; kanafeh; كنافة | - | - | EG,JO,PS,TR,LB,SA,SY,AE
+Basbousa; semolina cake; namoura; revani | - | - | EG,SY,LB,TR,GR,SA
+Stuffed pancakes of Ramadan; qatayef; atayef | - | - | EG,JO,PS,LB,SY,SA
+Mochi; daifuku; मोची मिठाई | - | - | JP,TW,US,KR,SG
+Red bean pancake; dorayaki | - | - | JP,TW,US
+Korean rice cake; tteok; tteokbokki rice cakes; garaetteok | - | - | KR,US,JP,CN
+Nougat; turron; torrone; gaz sweet | 900 | 2200 | ES,IT,IR,FR,PH,TW
+Marzipan; mazapan; persipan; मार्ज़िपान | 1100 | 2200 | DE,ES,MX,PT,EE,DK
+Dodol; kalamay; wajik; sticky rice sweet | 300 | 700 | ID,MY,PH,IN,LK
+Brigadeiro; beijinho | - | - | BR,PT
+Peanut fudge; pacoca; paçoca; pe de moleque | - | - | BR
+Coconut candy; cocada; coconut toffee; keo dua | - | - | BR,VN,CO,MX,NG,PH
+Tamarind candy; imli toffee; इमली कैंडी; tamarind balls; pulpa de tamarindo | 220 | 480 | MX,TH,IN,JM,PH
+Halloween candy; trick or treat sweets | - | - | US,CA,GB,IE,AU
+Churchkhela; pestil; pastila | - | - | GE,TR,AM,RU,AZ
+Marshmallows; मार्शमैलो; malvaviscos | 500 | 1100 |
+Hard boiled candy; toffee; टॉफी; lollipops; bonbons; caramelos | 200 | 450 |
+Jelly sweets; gummy bears; जेली कैंडी; gomitas; jelly beans | 350 | 850 |
+Liquorice sweets; licorice candy; salmiakki; lakrits | - | - | NL,FI,SE,DK,IS,DE,GB
+Chewing gum; bubble gum; च्युइंग गम; chicle | 500 | 1100 |
+Mouth freshener; mukhwas; मुखवास; sweet saunf; coated fennel | 280 | 600 | IN,GB,AE,PK
+Digestive candy; churan goli; चूरन गोली; aam pachak; anardana goli | 300 | 650 | IN,PK,NP
+
+## Chocolate | grocery | goods | kg | 0.5,1,0.25 | chocolatier;candy_store;grocery_store;convenience_store | grocery
+Milk chocolate bar; chocolate; चॉकलेट; tableta de chocolate | 700 | 1500 |
+Dark chocolate; डार्क चॉकलेट; bitter chocolate | 900 | 2200 |
+White chocolate; व्हाइट चॉकलेट | 700 | 1600 |
+Cooking chocolate; compound chocolate slab; couverture; कुकिंग चॉकलेट | 260 | 600 |
+Chocolate gift box; assorted chocolates; pralines; truffles; चॉकलेट गिफ्ट बॉक्स | 900 | 2500 |
+Homemade chocolates; handmade chocolate; होममेड चॉकलेट | 600 | 1300 |
+Chocolate chips; choco chips; चॉको चिप्स | 280 | 700 |
+
+## Ice cream and frozen desserts | grocery | goods | litre | 1,0.7,2,4 | ice_cream_shop;grocery_store;frozen_foods_store;convenience_store | grocery
+Ice cream tub; ice cream; आइसक्रीम; family pack ice cream; helado; sorvete | 180 | 450 |
+Kulfi; कुल्फी; malai kulfi; matka kulfi | 350 | 700 | IN,PK,BD,GB,AE
+Sorbet; fruit ice; ice lollies; ice pops; paletas | 200 | 500 |
+Sugar free ice cream; vegan ice cream; dairy free ice cream; शुगर फ्री आइसक्रीम | 400 | 900 |
+Custard ready made; pudding cups; creme caramel; leche flan; flan | - | - | PH,GB,MX,FR,US,ES
+
+## Tea and herbal tea | grocery | goods | kg | 0.5,1,0.25,5 | coffee_and_tea_supplies;grocery_store;tea_wholesaler;convenience_store | grocery
+Black tea; tea leaves; chai patti; चाय पत्ती; tea powder; te negro | 320 | 650 |
+Assam tea; CTC tea; असम चाय | 350 | 800 |
+Darjeeling tea; दार्जिलिंग चाय | 1200 | 4000 |
+Nilgiri tea; नीलगिरी चाय | 350 | 900 | IN
+Ceylon tea; Sri Lankan tea; सीलोन चाय | - | - | LK,AE,IQ,RU,TR,LY,AU
+Tea bags; चाय बैग; teabags; English breakfast tea bags | 800 | 1900 |
+Earl grey tea; bergamot tea | 1200 | 3000 |
+Green tea; ग्रीन टी; te verde; ryokucha; sencha | 900 | 2400 |
+Matcha; matcha powder; माचा | 4500 | 12000 |
+Kashmiri kahwa; kahwa; कहवा; kehwa | 1500 | 3500 | IN,PK
+Pink tea leaves; noon chai; sheer chai; नून चाय | 500 | 1200 | IN,PK
+Oolong tea; wulong; tieguanyin | 1800 | 5000 | CN,TW,HK,JP,SG
+Pu erh tea; pu'er; dark tea; black brick tea | - | - | CN,HK,MY,TW,MN
+White tea; सफेद चाय; bai cha | 4000 | 12000 |
+Jasmine tea; jasmine green tea; hua cha; चमेली चाय | 1200 | 3000 | CN,HK,ID,VN,US
+Smoked tea; lapsang souchong; russian caravan tea | - | - | CN,GB,DE,RU
+Barley tea; mugicha; boricha; roasted corn tea | - | - | JP,KR,TW
+Instant tea; ready tea mix; premix chai; इंस्टेंट चाय; teh tarik mix; ginger tea mix | 400 | 750 |
+Lemon iced tea mix; iced tea powder; आइस टी पाउडर | 380 | 750 |
+Yerba mate; mate tea; chimarrao; terere herb | - | - | AR,UY,PY,BR,SY,LB
+Rooibos tea; redbush tea; honeybush | - | - | ZA,NA,GB,DE,NL
+Chamomile tea; manzanilla; babunaj; कैमोमाइल चाय; kamillentee | 1500 | 3800 |
+Peppermint tea; mint tea; pfefferminztee | 1000 | 2500 |
+Tulsi tea; तुलसी चाय; holy basil tea | 900 | 2200 | IN,US,GB
+Mixed herbal tea; fruit tea; tisane; हर्बल चाय; fruchtetee | 1100 | 2800 |
+Lemongrass tea; लेमनग्रास चाय; te de limoncillo | 800 | 2000 |
+Moringa tea; मोरिंगा चाय | 900 | 2200 |
+Ginger tea; अदरक की चाय; teh jahe; saenggang cha | 700 | 1700 |
+Butterfly pea flower; aparajita flower tea; अपराजिता फूल; bunga telang | 1500 | 3500 | TH,IN,MY,ID,SG
+Chrysanthemum tea; ju hua | - | - | CN,HK,SG,TW,MY
+Mountain tea; sideritis; tsai tou vounou; dag cayi | - | - | GR,TR,BG,AL
+Linden tea; ceai de tei; ihlamur; tilleul | - | - | RO,TR,FR,BG,DE
+Ayurvedic herbal brew; kadha mix; काढ़ा; coriander coffee | 500 | 1200 | IN
+
+## Coffee, cocoa and malt drinks | grocery | goods | kg | 0.5,1,0.25 | coffee_and_tea_supplies;grocery_store;coffee_roastery;convenience_store | grocery
+Coffee beans; roasted coffee beans; कॉफी बीन्स; cafe en grano; bun qahwa | 800 | 2000 |
+Ground coffee; filter coffee powder; फिल्टर कॉफी; degree coffee; cafe molido | 650 | 1500 |
+Coffee with chicory; chicory coffee; चिकोरी कॉफी; kaapi podi | 450 | 900 | IN,LK,FR,US
+Instant coffee; इंस्टेंट कॉफी; cafe soluble; soluble coffee | 1600 | 3200 |
+Green coffee beans; unroasted coffee; ग्रीन कॉफी | 450 | 1000 |
+Arabic coffee; gahwa; qahwa arabiya; light roast cardamom coffee | 1200 | 2800 | SA,AE,KW,QA,OM,BH,JO
+Turkish coffee; turk kahvesi; Greek coffee; bosnian coffee | 1200 | 2800 | TR,GR,EG,LB,RS,BA,CY
+Decaf coffee; decaffeinated coffee; डिकैफ कॉफी | 1800 | 4000 |
+Coffee capsules; coffee pods; espresso capsules; कॉफी कैप्सूल | 4500 | 9000 |
+Three in one coffee; coffee premix; kopi mix; white coffee sachets; ca phe sua | 450 | 900 |
+Vietnamese coffee; ca phe; robusta coffee powder | - | - | VN,US,ID,PH
+Cocoa powder; कोको पाउडर; cacao en polvo; kakao | 700 | 1700 |
+Drinking chocolate; hot chocolate powder; tablea; champurrado; हॉट चॉकलेट | 450 | 1000 |
+Malted milk drink; malt powder; health drink powder; माल्ट पाउडर | 380 | 600 |
+Badam drink powder; almond milk mix; बादाम ड्रिंक पाउडर | 550 | 1100 | IN,US,AE
+Thandai powder; thandai mix; ठंडाई | 600 | 1300 | IN
+
+## Juices | grocery | goods | litre | 1,5,2,12 | grocery_store;convenience_store;beverage_supplier;food_beverage_distributor | grocery
+Orange juice; संतरे का जूस; jugo de naranja; suco de laranja | 100 | 220 |
+Mango drink; mango juice; aam ka ras; मैंगो ड्रिंक | 65 | 130 |
+Apple juice; सेब का जूस; apfelsaft | 100 | 200 |
+Mixed fruit juice; मिक्स फ्रूट जूस | 95 | 180 |
+Pineapple juice; अनानास जूस | 100 | 200 |
+Guava juice; अमरूद जूस; guava nectar | 95 | 180 |
+Pomegranate juice; अनार जूस; nar suyu | 150 | 380 |
+Cranberry juice; क्रैनबेरी जूस | 140 | 380 |
+Grape juice; अंगूर जूस; mosto; traubensaft; communion juice | 110 | 280 |
+Tomato juice; vegetable juice; carrot juice | 120 | 280 |
+Lemon juice bottle; lime juice concentrate; नींबू रस बोतल | 180 | 400 |
+Aloe vera juice; aloe drink; एलोवेरा जूस | 180 | 380 |
+Amla juice; आंवला जूस; gooseberry juice | 180 | 380 | IN,US,AE,GB
+Packed coconut water; coconut water carton; पैक नारियल पानी | 200 | 400 |
+Sugarcane juice; ganne ka ras; गन्ने का रस; caldo de cana; nuoc mia | 60 | 140 |
+Hibiscus drink; jus de bissap; zobo drink; sobolo; agua de jamaica | - | - | SN,NG,GH,ML,CI,MX,EG,SD
+Tamarind drink; jus de tamarin; agua de tamarindo; tamarhindi | - | - | SN,ML,MX,EG,SY,TH
+Passion fruit juice; suco de maracuja; jugo de maracuya | - | - | BR,KE,CO,PE,EC,VN
+Soursop juice; jugo de guanabana; jus sirsak | - | - | CO,ID,DO,VN,JM,EC
+Cashew juice; cajuina; suco de caju | - | - | BR
+
+## Soft drinks and cold drinks | grocery | goods | litre | 2,1,5,12 | convenience_store;grocery_store;beverage_supplier;food_beverage_distributor | grocery
+Cola; cola drink; कोला; cold drink; thanda; refresco de cola | 40 | 80 |
+Lemon lime soda; lemon soda; निंबू सोडा; gaseosa; lemonade fizzy | 40 | 80 |
+Orange soda; orangeade; ऑरेंज कोल्ड ड्रिंक | 40 | 80 |
+Diet cola; sugar free soft drink; zero sugar cola; डाइट कोला | 55 | 120 |
+Soda water; club soda; सोडा वाटर; seltzer | 25 | 60 |
+Tonic water; टॉनिक वाटर | 160 | 350 |
+Ginger ale; ginger beer without alcohol; tangawizi soda; जिंजर एल | 130 | 320 |
+Root beer; sarsaparilla; sarsi | - | - | US,CA,PH,TW
+Cream soda; creme soda | - | - | US,CA,ZA,GB,AU
+Guarana soda; guarana; guaraná | - | - | BR,PY,PT
+Energy drink; एनर्जी ड्रिंक; bebida energetica | 200 | 500 |
+Sports drink; electrolyte drink; isotonic drink; स्पोर्ट्स ड्रिंक | 100 | 220 |
+Malt drink without alcohol; malta; malzbier alcohol free; malt soda | - | - | NG,GH,PR,CU,CO,VE,DE,CM
+Bottled iced tea; ice tea; आइस टी बोतल; te helado; cha gelado | 90 | 200 |
+Cold coffee bottle; ready to drink coffee; canned coffee; कोल्ड कॉफी | 200 | 420 |
+Spiced lemon drink; shikanji; jaljeera drink; nimbu pani; शिकंजी | 50 | 120 | IN,PK
+Raw mango drink; aam panna; आम पना | 80 | 190 | IN
+Kombucha; कोम्बुचा | 350 | 800 |
+Kvass; kvas; gira | - | - | RU,UA,BY,LV,LT,PL
+Fruit compote drink; kompot; uzvar | - | - | RU,UA,PL,RO,KZ
+Horchata; rice and tiger nut drink; kunun aya | - | - | MX,ES,US,SV
+Purple corn drink; chicha morada | - | - | PE,US
+Ginger juice; gnamakoudji; jus de gingembre | - | - | CI,SN,ML,GN,BF
+Millet drink; kunu; kunun zaki; bushera | - | - | NG,NE,GH,UG
+Warm maize drink; atole; api morado; colada | - | - | MX,GT,BO,EC,SV
+Lassi; sweet lassi; mango lassi; लस्सी | 90 | 180 | IN,PK,BD,GB,AE
+Salted yoghurt drink; doogh; ayran bottle; tan drink | - | - | IR,AF,TR,DE,AZ,AM
+Probiotic milk drink; fermented milk drink; प्रोबायोटिक ड्रिंक | 180 | 320 |
+
+## Syrups and drink concentrates | grocery | goods | litre | 0.75,1,5 | grocery_store;convenience_store;wholesale_grocer | grocery
+Rose syrup; gulab sharbat; गुलाब शरबत; rose sherbet; sirap bandung | 160 | 320 |
+Khus syrup; khus sharbat; खस शरबत; vetiver syrup | 160 | 320 | IN,PK
+Orange squash; lemon squash; fruit cordial; स्क्वैश; sirup | 140 | 300 |
+Mango squash; litchi squash; pineapple squash; मैंगो स्क्वैश | 140 | 300 | IN,PK,LK
+Kokum syrup; kokum sharbat; कोकम शरबत | 180 | 380 | IN
+Coffee syrup; caramel syrup; vanilla syrup; hazelnut syrup; mocktail syrup | 450 | 1100 |
+Chocolate syrup; चॉकलेट सिरप; dessert topping | 320 | 650 |
+Elderflower cordial; blackcurrant cordial; grenadine | - | - | GB,DE,AT,SE,FR,DK
+
+## Drinking water and ice | grocery | goods | piece | 5,1,10,12 | water_delivery;water_store;convenience_store;grocery_store | grocery
+Water can 20 litre; 20 litre jar; पानी का कैन; bidon de agua; galon air; garrafon | 40 | 110 |
+Water bottle 1 litre; mineral water bottle; पानी की बोतल; agua embotellada | 14 | 25 |
+Large water bottle 5 litre; 5 litre water jar; पांच लीटर पानी | 50 | 85 |
+Sparkling mineral water; carbonated water bottle; agua con gas; sprudel; स्पार्कलिंग वाटर | 50 | 180 |
+Sachet water bag; pure water; sachet d'eau; pani pouch; पानी पाउच | - | - | NG,GH,BJ,TG,SL,LR,CI,IN
+Alkaline water bottle; black water bottle; एल्कलाइन पानी | 50 | 140 |
+Bag of ice cubes; ice cubes; बर्फ; ice bag; hielo en bolsa | 30 | 90 |
+Ice block; ice slab; बर्फ की सिल्ली; barra de hielo; es balok | 250 | 600 |
+
+## Baking ingredients | grocery | goods | kg | 0.5,1,0.25,5 | grocery_store;wholesale_grocer;specialty_foods_store | grocery
+Baking powder; बेकिंग पाउडर; polvo de hornear; backpulver | 180 | 450 |
+Baking soda; meetha soda; मीठा सोडा; khane ka soda; bicarbonato | 60 | 160 |
+Dry yeast; instant yeast; खमीर; यीस्ट; levadura seca | 400 | 900 |
+Fresh yeast; compressed yeast; ताज़ा यीस्ट; hefe | 140 | 320 |
+Custard powder; कस्टर्ड पाउडर; vla powder | 160 | 320 |
+Cake mix; eggless cake premix; केक मिक्स; brownie mix | 160 | 400 |
+Gelatin powder; gelatine sheets; जिलेटिन; gulaman | 700 | 1500 |
+Agar agar; china grass; चाइना ग्रास; kanten; gulaman bar | 1600 | 3500 |
+Jelly crystals; jelly powder; जेली पाउडर; gelatina en polvo | 300 | 600 |
+Citric acid; nimbu ka phool; नींबू का फूल; tatri; टाटरी; lemon salt | 120 | 280 |
+Cream of tartar; tartaric acid powder; क्रीम ऑफ टार्टर | 700 | 1600 |
+Meringue powder; egg white powder; albumen powder | 900 | 2000 |
+Glazed cherries; candied cherry; karonda cherry; चेरी मीठी | 180 | 380 |
+Candied peel; mixed peel; orange peel sugared; संतरा छिलका मीठा | 220 | 480 |
+Sprinkles; sugar pearls; hundreds and thousands; स्प्रिंकल्स; silver dragees | 220 | 600 |
+Fondant; sugar paste; icing paste; फोंडेंट | 220 | 480 |
+Whipped topping cream; bakery cream; व्हिप टॉपिंग; icing cream | 180 | 320 |
+Edible gum; gond; गोंद; dink; gum arabic for laddu | 600 | 1500 | IN,PK
+Tragacanth gum; gond katira; गोंद कतीरा; katira | 500 | 1200 | IN,PK,IR,BD
+Silver leaf for sweets; chandi varak; चांदी वर्क | - | - | IN,PK
+
+## Essences, colours and flower waters | grocery | goods | ml | 100,50,20,500 | grocery_store;specialty_foods_store;indian_grocery_store | grocery
+Vanilla essence; vanilla extract; वनीला एसेंस; esencia de vainilla | 1 | 4 |
+Food colour; food coloring; खाने का रंग; colorante alimentario; gel colour | 1 | 5 |
+Rose water for cooking; gulab jal; गुलाब जल; mai ward | 0.4 | 1.5 |
+Kewra water; kewda jal; केवड़ा जल; screwpine water | 0.4 | 1.5 | IN,PK,BD
+Orange blossom water; mazaher; eau de fleur d'oranger | - | - | LB,MA,TN,SY,FR,EG
+Fruit essence; pineapple essence; butterscotch essence; एसेंस | 1 | 4 |
+Pandan essence; pandan paste; pasta pandan | - | - | MY,ID,PH,SG,TH
+Almond essence; almond extract; बादाम एसेंस | 1 | 4 |
+
+## Baby food | grocery | goods | kg | 1,0.5,2 | grocery_store;pharmacy;convenience_store;baby_gear_and_nursery_store | grocery
+Follow on milk; toddler milk; growing up milk; stage 3 milk | 900 | 2200 |
+Baby fruit puree; baby food jars; baby food pouches; compota para bebe; beikost | 900 | 2000 |
+Baby biscuits; teething rusks; teething biscuits; बेबी बिस्किट | 500 | 1300 |
+Baby porridge mix; sprouted ragi powder; शिशु आहार; ragi baby food | 350 | 900 |
+Raw banana powder; nendran banana powder; kaya podi; केला पाउडर | 450 | 1000 | IN,LK
+Baby snacks puffs; melty puffs; baby rice crackers | 2000 | 4500 |
+Baby drinking water; nursery water; babywasser | - | - | US,DE,FR,GB,IT
+
+## Food for special diets | grocery | goods | kg | 1,0.5,2 | health_food_store;organic_grocery_store;vitamin_and_supplement_store;grocery_store | grocery
+Gluten free flour; ग्लूटेन फ्री आटा; harina sin gluten | 130 | 380 |
+Gluten free pasta; gluten free noodles; millet noodles | 280 | 700 |
+Gluten free biscuits; gluten free cookies; ग्लूटेन फ्री बिस्किट | 500 | 1200 |
+Diabetic flour; low GI atta; sugar control atta; शुगर कंट्रोल आटा | 80 | 220 | IN
+Low GI rice; diabetic rice; लो जीआई चावल | 90 | 250 | IN,SG,AE,AU
+Sugar free biscuits; diabetic biscuits; शुगर फ्री बिस्किट | 350 | 750 |
+Sugar free sweets; diabetic mithai; शुगर फ्री मिठाई | 700 | 1500 | IN,AE
+Sugar free chocolate; keto chocolate; शुगर फ्री चॉकलेट | 1300 | 3000 |
+Keto flour; low carb flour; कीटो आटा; keto bread mix | 350 | 800 |
+Whey protein powder; protein powder; प्रोटीन पाउडर; proteina en polvo | 1500 | 3500 |
+Plant protein powder; pea protein; vegan protein powder; soy protein | 1100 | 2800 |
+Meal replacement shake; adult nutrition powder; elderly nutrition drink; न्यूट्रिशन पाउडर | 1000 | 2200 |
+Nutritional yeast; nooch | 1800 | 4000 |
+Moringa powder; मोरिंगा पाउडर; drumstick leaf powder; malunggay powder | 400 | 900 |
+Spirulina powder; spirulina; स्पिरुलिना | 900 | 2200 |
+Maca powder; maca root powder | - | - | PE,US,DE,GB
+Acai powder; berry powder; beetroot powder; चुकंदर पाउडर | 700 | 1800 |
+
+## Food for Hindu, Jain and Sikh worship and fasts | grocery | goods | kg | 1,0.5,2,5 | grocery_store;religious_and_spiritual_goods_store;indian_grocery_store;indian_sweets_shop | grocery
+Batasha; batashe; बताशा; sugar drops for puja; patasha | 90 | 180 | IN,NP,BD,PK
+Elaichi dana prasad; sugar coated cardamom; इलायची दाना; makhana mishri prasad | 100 | 200 | IN,NP
+Panchmeva; five dry fruits for puja; पंचमेवा | 500 | 1000 | IN,NP
+Vrat flour mix; fasting flour; vrat ka atta; व्रत का आटा; farali atta; bhajani upvas | 140 | 300 | IN,US,GB
+Fasting snacks; vrat namkeen; farali chivda; व्रत नमकीन; upvas chivda | 300 | 580 | IN
+Panjiri; पंजीरी; dhaniya panjiri; atta panjiri | 300 | 650 | IN,PK
+Thekua; ठेकुआ; khajuria; chhath prasad | 300 | 600 | IN,NP
+Anarsa; अनरसा; adhirasam; arsa; ariselu | 350 | 700 | IN,NP
+Modak; ukadiche modak; मोदक; mawa modak; kozhukattai | 450 | 1000 | IN
+Sugar toys for Diwali; khilone; खील खिलौने; saakhar bataashe | 110 | 220 | IN
+Tilgul laddu; til laddu; तिलगुल; til ke laddu; ellu bella | 280 | 560 | IN,NP
+Puja rice; akshat; अक्षत; unbroken rice for puja | 60 | 130 | IN,NP
+Jain food without onion and garlic; jain masala; जैन मसाला; jain namkeen | 280 | 700 | IN
+Sel roti flour; sel roti; सेल रोटी; tihar sweets | - | - | NP,IN
+
+## Food for Ramadan and Eid | grocery | goods | kg | 1,0.5,2,5 | grocery_store;indian_sweets_shop;market_stall;international_grocery_store | grocery
+Roasted vermicelli for Eid; sheer khurma mix; शीर खुरमा; bhuni seviyan; lachha semai | 150 | 380 | IN,PK,BD,GB,AE
+Pheni; फेनी; sutarfeni; khajla; feni for sehri | 280 | 550 | IN,PK
+Haleem; ready haleem; harees; हलीम खाना; hareesa | 500 | 900 | IN,PK,AE,BD,GB,SA
+Iftar dates in bulk; ramzan khajur; रमज़ान खजूर; iftar khajoor; kurma ramadan | 160 | 450 |
+Dried apricot sheet; qamar al din; amardeen | - | - | EG,SY,JO,LB,SA,SD
+Ketupat; ketupat casing; lontong; lemang | - | - | ID,MY,SG,BN
+Halal marshmallows; halal gelatin sweets; halal gummies | - | - | GB,FR,DE,US,SG,AE,MY
+
+## Food for Christmas, Easter and other Christian days | grocery | goods | piece | 1,2,5,12 | bakery;grocery_store;patisserie_cake_shop;chocolatier | grocery
+Christmas plum cake; plum cake; rich fruit cake; क्रिसमस केक; प्लम केक | 300 | 900 |
+Christmas pudding; plum pudding | - | - | GB,IE,AU,NZ,ZA
+Mince pies; mince pie | - | - | GB,IE,AU,NZ
+Panettone; pandoro; panetone; pan dulce navideño | 600 | 1800 | IT,BR,PE,AR,ES,US,VE
+Stollen; christstollen; dresdner stollen | - | - | DE,AT,CH,NL,US
+Yule log cake; buche de noel; यूल लॉग केक | 600 | 1600 | FR,BE,CA,VN,LB,CI
+Gingerbread house; lebkuchenhaus; pepparkakshus; जिंजरब्रेड हाउस | 500 | 1800 | DE,US,SE,GB,NO
+Candy cane; peppermint candy stick; कैंडी केन | 15 | 60 |
+Advent calendar with chocolate; adventskalender | 400 | 1500 | DE,GB,AT,US,CH,DK,SE
+Chocolate Easter egg; ईस्टर एग; ovo de pascoa; huevo de pascua; osterei | 60 | 400 |
+Hot cross buns; हॉट क्रॉस बन | 30 | 80 | GB,AU,NZ,ZA,IN,IE,JM
+Easter bread; kulich; paska; cozonac; tsoureki; colomba | - | - | RU,UA,RO,GR,BG,IT,MD
+Kings cake; galette des rois; rosca de reyes; roscon; bolo rei | - | - | FR,MX,ES,US,PT,BE
+Bread of the dead; pan de muerto; guagua de pan; tantawawa | - | - | MX,EC,BO,PE,GT
+
+## Jewish, Chinese and other festival food | grocery | goods | kg | 1,0.5,2 | grocery_store;kosher_grocery_store;asian_grocery_store;bakery | grocery
+Matzah; matza; matzoh; matzo meal | - | - | IL,US,GB,FR,CA,AR,AU
+Gefilte fish; gefilte fish jar | - | - | IL,US,GB,CA
+Matzo ball mix; kneidlach mix; kosher soup mix | - | - | IL,US,GB,CA
+Hamantaschen; oznei haman | - | - | IL,US,GB,CA
+Babka; krantz cake; chocolate babka | - | - | IL,US,PL,CA
+Rugelach; rogaliki | - | - | IL,US,CA,PL
+Kosher beef; kosher chicken; glatt kosher meat | - | - | IL,US,GB,FR,CA,AR
+New Year rice cake; nian gao; tikoy; kue keranjang | - | - | CN,PH,ID,MY,SG,HK
+Vietnamese new year cake; banh chung; banh tet | - | - | VN,US,AU
+Sticky rice dumplings; zongzi; ba chang; bakcang | - | - | CN,HK,TW,SG,MY,ID
+Sweet rice balls; tangyuan; yuanxiao; banh troi; wedang ronde | - | - | CN,TW,HK,VN,SG,MY,ID
+Osechi new year food box; osechi; kagami mochi | - | - | JP
+Songpyeon; chuseok rice cakes | - | - | KR
+Korean honey cookies; yakgwa; hangwa | - | - | KR,US
+Nowruz cookies; nan-e nokhodchi; nan-e berenji; shirini norouzi | - | - | IR,AF,US,CA
+Wheat sprout pudding; samanu; sumalak; samanak | - | - | IR,AF,TJ,UZ,AZ,KG
+Losar biscuits; khapse; खाप्से; tibetan new year cookies | 300 | 600 | IN,NP,BT
+Ethiopian fasting food; shiro powder; shiro flour; mekelesha | - | - | ET,ER,US
+
+## Food gift boxes and festival packs | grocery | goods | pack | 1,5,10,25 | grocery_store;indian_sweets_shop;gift_shop;specialty_foods_store | grocery
+Dry fruit gift box; diwali dry fruits; ड्राई फ्रूट गिफ्ट बॉक्स; mewa box | 400 | 1800 |
+Diwali sweets box; mithai ka dabba; दिवाली मिठाई डिब्बा; festival sweets box | 300 | 1200 | IN,NP,GB,US,AE,SG
+Fruit basket; fruit gift basket; फलों की टोकरी; canasta de frutas | 500 | 1800 |
+Grocery gift hamper; food hamper; गिफ्ट हैम्पर; christmas hamper; canasta navideña; cesta basica gift | 700 | 3000 |
+Monthly ration kit; dry ration kit; राशन किट; food parcel; cesta basica; canasta basica | 700 | 2500 |
+Ramadan food pack; ramzan ration kit; iftar box; रमज़ान राशन किट; zakat food pack | 900 | 2800 |
+Pongal kit; sankranti kit; पोंगल किट; pongal pot kit | 250 | 900 | IN,LK,SG,MY
+Onam sadya kit; onam kit; ओणम किट | 400 | 1200 | IN,AE
+Whole spice box; khada masala pack; खड़ा मसाला पैकेट; spice gift box | 150 | 700 |
+
+## Food that comes every month | grocery | monthly | month | 1,3,6,12 | grocery_store;dairy_store;greengrocer;food_delivery_service | grocery
+Milk every morning; roz ka doodh; रोज़ का दूध; milk subscription; milkman | 1700 | 2400 |
+Bread every morning; daily bread delivery; ब्रेड रोज़; bread subscription | 900 | 1800 |
+Vegetable box every week; veg box; sabzi subscription; सब्ज़ी हर हफ्ते; organic vegetable box; cesta de verduras | 1200 | 3200 |
+Fruit box every week; fruit subscription; फल हर हफ्ते; office fruit delivery | 1200 | 3500 |
+Eggs every week; egg subscription; अंडे हर हफ्ते | 350 | 750 |
+Drinking water cans every month; water can subscription; पानी कैन महीना; monthly water jar | 450 | 1300 |
+Fresh coconut water every day; tender coconut subscription; रोज़ नारियल पानी | 1400 | 2600 | IN,LK,TH
+Coffee subscription; monthly coffee beans; tea subscription | 500 | 1500 |
+Snack box every month; mystery snack box | 500 | 1500 |
+Meat and fish box every month; meat box subscription | - | - | US,GB,AU,CA,DE,NZ

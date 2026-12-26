@@ -2,9 +2,10 @@
 import { call, del, fail, get, getKept, put, signedIn } from "../api.js";
 import { ago, clock, day, lang, nameOf, num, t, tn } from "../i18n.js";
 import { money, parseMoney, plain, quote } from "../money.js";
-import { crowd, film } from "../scene.js";
+import { ready } from "../research.js";
+import { film } from "../scene.js";
 import { sizeText, slotText, what } from "../share.js";
-import { choosePlace, needMe, S, setMe, thing, waiting } from "../state.js";
+import { choosePlace, needMe, S, setMe, pickThing, thing, waiting } from "../state.js";
 import { $, ask, busy, chips, empty, head, html, icon, raw, stars, toast } from "../ui.js";
 import { UNITS } from "./ask.js";
 import { teamRow, THEME_NAMES } from "./home.js";
@@ -15,7 +16,7 @@ let data = null, e = null;
 const reachChips = (v) => chips("s-reach", [[5, t("{km} km", { km: 5 })], [10, t("{km} km", { km: 10 })], [25, t("{km} km", { km: 25 })], [100, t("{km} km", { km: 100 })], [0, t("The whole country")]], v);
 
 export const shop = {
-  nav: "shop",
+  nav: "me",
   render() {
     if (!S.me?.shop) return html`<div class="wide two"><section class="cover tall">${film("shop")}<div><h1 tabindex="-1">${t("Get many customers at once")}</h1><p>${t("Teams of neighbours ask for one price. You offer once, serve them together, and get paid directly by them.")}</p></div></section>
       <div class="pad"><ul class="ok"><li>${icon.tick}<span>${t("Free: no fee, no commission, no contract")}</span></li><li>${icon.tick}<span>${t("You set the price for 5, 10 or 50 people")}</span></li><li>${icon.tick}<span>${t("Keep a secret lowest price: the app bids for you, never below it")}</span></li><li>${icon.tick}<span>${t("Customers come with a code, so you know they are real")}</span></li></ul><div class="foot"><a class="btn" href="#shop/edit">${t("Add my shop")}</a></div></div></div>`;
@@ -25,7 +26,7 @@ export const shop = {
       <div class="wide two"><div class="left pad">${data.orders ? html`<div class="facts"><p><b class="num">${num(data.orders)}</b> ${t("orders served")}</p><p><b class="num">${money(data.money, s.currency, lang())}</b> ${t("earned with teams")}</p></div>` : ""}
       <h2>${t("My offers")}</h2>${act.length ? html`<div class="list">${act.map((o) => html`${teamRow(o)}${o.to_serve ? html`<p class="v good">${icon.tick}<b>${tn(o.to_serve, "1 customer to serve", "{n} customers to serve")}</b></p>` : o.state === "deciding" ? html`<p class="q">${t("The team is deciding")}</p>` : ""}`)}</div>` : html`<p class="q">${t("You have no open offers.")}</p>`}
       <h2>${t("Offers that come by themselves")}</h2><p class="q">${t("Write your team prices once. Every new team for it gets your offer in the same second.")}</p><div class="list">${data.usual.map((u) => html`<div class="row2"><span class="grow"><b>${nameOf(u)}</b><span class="q">${[sizeText(u.unit, u.size), u.tiers.map(([n, p]) => `${num(n)}+: ${money(p, s.currency, lang())}`).join(", ")].filter(Boolean).join(" · ")}</span></span><button class="round" data-do="drop" data-v="${u.id}" aria-label="${t("Remove")}">${icon.trash}</button></div>`)}</div><a class="btn plain" href="#shop/usual">${icon.plus}${t("Add team prices")}</a></div>
-      <div class="right pad"><h2>${t("Teams looking for you")}</h2>${data.fresh.length ? html`<div class="list">${data.fresh.map((x) => html`${teamRow(x)}<a class="btn sun small" href="#t/${x.id}/offer">${t("Make an offer")}</a>`)}</div>` : empty(crowd(5), t("No new team right now"), t("You get a message when neighbours want something you sell. Tell your customers to start a team."))}
+      <div class="right pad"><h2>${t("Teams looking for you")}</h2>${data.fresh.length ? html`<div class="list">${data.fresh.map((x) => html`${teamRow(x)}<a class="btn sun small" href="#t/${x.id}/offer">${t("Make an offer")}</a>`)}</div>` : empty(film("barista"), t("No new team right now"), t("You get a message when neighbours want something you sell. Tell your customers to start a team."))}
       ${old.length ? html`<h2>${t("Earlier")}</h2><div class="list">${old.slice(0, 20).map((x) => html`<a class="row2" href="#t/${x.id}"><span class="grow"><b>${nameOf(x)}</b><span class="q">${x.offer_state === "won" ? t("You won this one") : x.offer_state === "withdrawn" ? t("Taken back") : t("Another shop won, or the team ended")}</span></span>${icon.next}</a>`)}</div>` : ""}</div></div>`;
   },
   async enter() { data = null; S.draw(); if (signedIn() && (!S.me || S.me.shop)) try { await getKept("/v1/shop", null, {}, (r) => { data = r; setMe({ ...S.me, shop: data.shop }); S.draw(); }); return; } catch (x) { if (x.code === "no_shop") setMe({ ...S.me, shop: null }); else fail(x); } S.draw(); },
@@ -33,7 +34,7 @@ export const shop = {
 };
 
 export const editShop = {
-  nav: "shop",
+  nav: "me",
   render: () => !e ? "" : html`${head(S.me?.shop ? t("Change my shop") : t("Add my shop"))}<form class="pad narrow" data-submit="s-save"><div class="field"><label for="s-name">${t("Name of the shop or business")}</label><input id="s-name" maxlength="60" required value="${e.name}"></div>
     <div class="field"><label for="s-phone">${t("Phone, with country code")}</label><input id="s-phone" type="tel" autocomplete="tel" required value="${e.phone}" placeholder="+91 98765 43210"><small>${t("Only customers who are booked with you see it.")}</small></div>
     <p class="lab">${t("What do you sell or do?")}</p><div class="pick">${Object.entries(THEME_NAMES()).map(([k, v]) => html`<button type="button" data-do="s-kind" data-v="${k}" aria-pressed="${e.kinds.includes(k)}">${v}</button>`)}</div>
@@ -45,7 +46,7 @@ export const editShop = {
   async enter() { if (!(await needMe())) return void history.back(); const s = S.me.shop; e = { name: s?.name || "", phone: s?.phone || "", kinds: s?.kinds || [], about: s?.about || "", reach: s?.reach_km ?? 10, place: s ? { name: s.place, label: "", cc: s.cc, lat: s.lat, lon: s.lon } : S.place }; S.draw(); },
   acts: {
     "s-kind": (el) => { read(); const v = el.dataset.v; e.kinds = e.kinds.includes(v) ? e.kinds.filter((k) => k !== v) : [...e.kinds, v]; S.draw(); }, "s-reach": (el) => { read(); e.reach = +el.dataset.v; S.draw(); },
-    "s-place": async () => { read(); const had = S.place, p = await choosePlace(t("Where is your shop?")); if (p) { e.place = p; if (had) { S.place = had; } S.draw(); } },
+    "s-place": async () => { read(); const had = S.place, p = await choosePlace(t("Where is your shop?"), !had); if (p) { e.place = p; S.draw(); } },
     "s-save": async (form) => { read(); if (!e.kinds.length) return toast(t("Choose what you sell."), true); if (!e.place) return toast(t("Choose the area."), true); const b = $(".btn:not(.plain)", form); busy(b, true); try { const p = e.place; const s = await put("/v1/shop", { name: e.name, phone: e.phone, kinds: e.kinds, about: e.about, reach_km: e.reach, place: { name: p.name, label: p.label || "", cc: p.cc, lat: p.lat, lon: p.lon } }); setMe({ ...S.me, shop: s }); toast(t("Your shop is ready.")); const back = sessionStorage.getItem("tp.back"); sessionStorage.removeItem("tp.back"); location.replace(back || "#shop"); } catch (x) { fail(x); } finally { busy(b, false); } },
     "s-close": async () => { if (await ask(t("Remove my shop?"), t("Your open offers are taken back. Ratings stay, without your phone number."), t("Remove my shop"))) try { await del("/v1/shop"); setMe({ ...S.me, shop: null }); location.hash = "#shop"; } catch (x) { fail(x); } },
   },
@@ -88,13 +89,13 @@ const pull = () => { if (!f) return; f.tiers.forEach((r, i) => { r.n = $("#o-n" 
 const locked = () => !!(x?.shop?.offer) && !usual;
 
 export const offer = {
-  nav: "shop",
+  nav: "me",
   render() {
     if (!f) return html`${head(t("My offer"))}<div class="pad"><div class="wait"></div></div>`;
     const o = build(), it = usual ? thing(f.code) : x;
     return html`${head(usual ? t("My team prices") : t("My offer"), usual ? "" : [nameOf(x), what(x), x.place].filter(Boolean).join(", "))}<form class="wide two" data-submit="o-send" data-in="o-any" data-change="o-any"><div class="left pad">
       ${usual ? html`<p class="lab">${t("For what?")}</p>${f.code ? html`<div class="row2"><b class="grow">${nameOf(it)}</b><button type="button" class="link" data-do="o-code" data-v="">${t("Change")}</button></div>
-        <div class="pair"><input id="o-size" inputmode="decimal" value="${f.size}" aria-label="${t("Size")}"><select id="o-unit" aria-label="${t("Unit")}">${Object.entries(UNITS()).map(([k, v]) => html`<option value="${k}" ${raw(k === f.unit ? "selected" : "")}>${v}</option>`)}</select></div>` : html`<div class="list tall">${S.things.things.filter((k) => S.me.shop.kinds.includes(k.theme)).map((k) => html`<button type="button" class="row2" data-do="o-code" data-v="${k.code}"><b>${nameOf(k)}</b>${icon.next}</button>`)}</div>`}`
+        <div class="pair"><input id="o-size" inputmode="decimal" value="${f.size}" aria-label="${t("Size")}"><select id="o-unit" aria-label="${t("Unit")}">${Object.entries(UNITS()).map(([k, v]) => html`<option value="${k}" ${raw(k === f.unit ? "selected" : "")}>${v}</option>`)}</select></div>` : html`<button type="button" class="btn plain" data-do="o-pick">${icon.search}${t("Search a thing or a service")}</button>`}`
         : html`<p>${t("{n} people want {q} in all. You can offer until {when}.", { n: num(x.people), q: num(x.qty), when: `${day(x.ends_at)}, ${clock(x.ends_at)}` })}</p>`}
       <h2>${t("Price for one")}</h2><p class="q">${locked() ? t("A price can only go down now.") : t("Lower for more people. This is what wins teams.")}</p>
       <div class="steps">${f.tiers.map((r, i) => html`<div class="stepline" data-k="t${i}"><span>${t("from")}</span><input id="o-n${i}" class="n" inputmode="numeric" value="${r.n}" ${raw(i ? "" : "readonly")} aria-label="${t("From how many")}"><div class="money"><input id="o-p${i}" inputmode="decimal" value="${r.p}" autocomplete="off" aria-label="${t("Price for one")}"><span>${C()}</span></div>${i ? html`<button type="button" class="round" data-do="o-less" data-v="${i}" aria-label="${t("Remove")}">${icon.close}</button>` : html`<span class="round"></span>`}</div>`)}</div>${f.tiers.length < 8 ? html`<button type="button" class="link" data-do="o-more">${icon.plus}${t("Another step")}</button>` : ""}
@@ -108,7 +109,7 @@ export const offer = {
       <div class="foot"><button class="btn">${usual ? t("Save my team prices") : locked() ? t("Send the lower price") : t("Send my offer")}</button><p class="q">${t("You promise to keep this price for the team.")}</p></div></div></form>`;
   },
   async enter(p, route) {
-    usual = route === "usual"; f = null; x = null; S.draw();
+    ready().then(() => S.draw(), () => {}); usual = route === "usual"; f = null; x = null; S.draw();
     if (!usual) { try { x = await get("/v1/teams/" + p[0]); teamScreen.refresh(x); } catch (z) { fail(z); return void (location.hash = "#"); } }
     if (!S.me?.shop) { sessionStorage.setItem("tp.back", location.hash); toast(t("Add your shop first. It takes one minute and is free.")); return void location.replace("#shop/edit"); }
     if (!usual && !x.shop?.can_offer) { toast(x.shop ? sayWhy(x.shop.why) : "", true); return void location.replace("#t/" + x.id); }
@@ -124,6 +125,7 @@ export const offer = {
     "o-pay": (el) => { pull(); f.pay = el.dataset.v; S.draw(); }, "o-try": (el) => { pull(); f.people = +el.dataset.v; S.draw(); },
     "o-slot": () => { pull(); if (!f.d || !f.a || !f.b || f.b <= f.a) return toast(t("Choose a day, and a start before the end."), true); if (new Date(`${f.d}T${f.b}`) < new Date()) return toast(t("This time is over already."), true); add(`${f.d}T${f.a}/${f.b}`); },
     "o-slot2": () => { pull(); if (f.own.trim()) { add(f.own.trim()); f.own = ""; S.draw(); } }, "o-noslot": (el) => { pull(); f.slots.splice(+el.dataset.v, 1); S.draw(); },
+    "o-pick": async () => { pull(); const v = await pickThing(S.me.shop.kinds, t("For what?")); if (v) offer.acts["o-code"]({ dataset: { v } }); },
     "o-code": (el) => { pull(); f.code = el.dataset.v; const k = thing(f.code); if (k) { f.unit = k.unit; f.size = k.size; f.pay = k.kind === "goods" ? "delivery" : k.kind === "monthly" ? "monthly" : "after"; } S.draw(); },
     "o-send": async (form) => {
       pull(); const o = build(); if (usual && !f.code) return toast(t("Choose what these prices are for."), true);

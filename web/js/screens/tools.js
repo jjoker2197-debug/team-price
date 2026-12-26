@@ -3,6 +3,8 @@ import { fail, get } from "../api.js";
 import { fair, online } from "../fair.js";
 import { lang, nameOf, num, t, tn } from "../i18n.js";
 import { cheapest, latin, money, parseMoney, quote, split } from "../money.js";
+import { read } from "../needs.js";
+import { ready } from "../research.js";
 import { sizeText, shareText } from "../share.js";
 import { cur, needPlace, S } from "../state.js";
 import { $, busy, chips, head, html, icon, raw } from "../ui.js";
@@ -28,10 +30,10 @@ export const price = screen(() => t("Is this price good?"), () => {
   return html`<form data-submit="p-find"><div class="field"><label for="p-q">${t("What is it, and how much of it?")}</label><input id="p-q" maxlength="300" value="${p.q}" placeholder="${t("For example: 5 litres of cooking oil")}" required></div>${amount("p-price", p.price, t("The price you were told"))}<button class="btn">${t("Check")}</button></form>
     ${!p.found ? "" : !n ? html`<p class="note">${t("Write what it is in a few words.")}</p>` : html`<h2>${nameOf(n)}</h2><p class="q">${[sizeText(n.unit, n.size), n.details, n.qty > 1 ? t("{n} of them", { n: n.qty }) : ""].filter(Boolean).join(", ")}</p>${n.others?.length ? html`<div class="pick">${n.others.map((o) => html`<button data-do="p-other" data-v="${nameOf(o)}">${nameOf(o)}</button>`)}</div>` : ""}
       ${got && n.qty > 1 ? html`<p>${t("Your price for one: {price}", { price: M(one) })}</p>` : ""}${fair(n.usual, one, cur())}${p.web === "wait" ? html`<p class="q" role="status">${t("Searching the internet. This can take a minute.")}<span class="dots"><i></i><i></i><i></i></span></p>` : p.web ? online(p.web, one, cur()) : S.start?.online_prices ? html`<button class="btn plain" data-do="p-web">${icon.web}${t("Look on the internet")}</button>` : ""}
-      <a class="btn sun" href="#ask/${encodeURIComponent(p.q)}">${t("Get it cheaper with a team")}</a>`}`;
+      ${n.code ? html`<a class="btn plain" href="#item/${n.code}">${icon.scale}${t("Compare prices")}</a>` : ""}<a class="btn sun" href="#ask/${encodeURIComponent(p.q)}">${t("Get it cheaper with a team")}</a>`}`;
 }, { acts: {
   calc: () => { p.q = $("#p-q").value; p.price = $("#p-price").value; if (p.found) S.draw(); },
-  "p-find": async (form) => { p.q = $("#p-q").value; p.price = $("#p-price").value; if (!(await needPlace())) return; busy($(".btn", form), true); try { p.found = await get("/v1/understand", { text: p.q, cc: S.place.cc }); p.web = null; p.i = 0; } catch (e) { fail(e); } busy($(".btn", form), false); S.draw(); },
+  "p-find": async (form) => { p.q = $("#p-q").value; p.price = $("#p-price").value; if (!(await needPlace())) return; busy($(".btn", form), true); try { await ready(); p.found = read(p.q, S.place.cc, cur()); p.web = null; p.i = 0; } catch (e) { fail(e); } busy($(".btn", form), false); S.draw(); },
   "p-other": (el) => { p.q = el.dataset.v; $("#p-q").value = p.q; price.acts["p-find"]($("form")); },
   "p-web": async () => { const n = p.found[p.i]; p.web = "wait"; S.draw(); try { p.web = await get("/v1/online", { code: n.code, title: n.title, details: n.details, unit: n.unit, size: n.size, cc: S.place.cc }, { wait: 90 }); } catch (e) { p.web = null; fail(e); } S.draw(); },
 } });

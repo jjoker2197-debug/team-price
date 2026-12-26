@@ -1,0 +1,1811 @@
+# Building, electrical, plumbing, tools, garden, farm and fuel goods
+# Prices: usual range in India, rupees, late 2026, for one unit. Bag of cement = 50 kg.
+
+# ---- building materials
+
+## Cement and lime | build | goods | bag | 50,100,20,10 | cement_supplier;building_supply_store;hardware_store | parts
+Ordinary Portland cement; OPC cement; OPC 53 grade; OPC 43 grade; ओपीसी सीमेंट | 360 | 480 |
+Portland pozzolana cement; PPC cement; fly ash cement; पीपीसी सीमेंट | 340 | 440 |
+Slag cement; PSC cement; blast furnace cement | 330 | 430 |
+White cement bag; safed cement; सफेद सीमेंट | 900 | 1400 |
+Waterproof cement; water repellent cement | 380 | 520 |
+Masonry cement; mortar cement | 330 | 450 | US,CA,ZA
+Rapid setting cement; quick setting cement; fast setting cement | 600 | 1500 |
+Hydrated lime; slaked lime; builders lime; bujha chuna; चूना; cal hidratada | 200 | 500 |
+Quicklime; burnt lime; cal viva; unbujha chuna | 250 | 600 |
+Lime mortar; lime putty mortar; mortier de chaux | 400 | 1200 | IT,FR,GB,ES,DE,MA
+Fly ash; rakh; फ्लाई ऐश | 60 | 150 | IN,CN,BD
+
+## Ready mixes in bags | build | goods | bag | 10,20,40,5 | building_supply_store;hardware_store;cement_supplier | parts
+Ready mix concrete bag; dry concrete mix; premix concrete | 200 | 450 |
+Dry mortar mix; ready mix mortar; bagged mortar | 220 | 450 |
+Ready mix plaster; premixed cement plaster; ready plaster | 230 | 420 |
+Block jointing mortar; AAC block adhesive; block joining chemical; ब्लॉक जोड़ने का मसाला | 300 | 520 |
+Non-shrink grout; construction grout; machine foundation grout | 450 | 1100 |
+Self levelling compound; floor leveller; self leveling cement | 700 | 1800 |
+Concrete repair mortar; polymer repair mortar; patching mortar | 600 | 1800 |
+Floor hardener; non metallic floor hardener | 350 | 800 |
+Render mix; monocouche render; exterior render; crepi | 400 | 1200 | GB,IE,ES,PT,FR,DE
+Refractory cement; fire cement; fireclay mortar; furnace cement | 500 | 1600 |
+
+## Plaster and gypsum | build | goods | bag | 10,20,40,5 | building_supply_store;hardware_store;paint_store | parts
+Plaster of Paris bag; POP bag; pop powder; प्लास्टर ऑफ पेरिस; yeso | 180 | 350 |
+Gypsum plaster; one coat plaster; जिप्सम प्लास्टर | 260 | 450 |
+Joint compound; drywall mud; jointing powder; plasterboard filler | 450 | 1100 |
+Clay plaster; earth plaster; lehmputz; mud plaster | 700 | 2500 |
+Gypsum powder; gypsum stone powder | 120 | 300 |
+
+## Sand and stone in bags | build | goods | bag | 20,50,10,100 | sand_and_gravel_supplier;building_supply_store;hardware_store | parts
+Sand bag; river sand bag; balu bag; रेत की बोरी; saco de arena | 50 | 130 |
+Plastering sand; fine sand; soft sand; pit sand | 60 | 140 |
+Paving sand; jointing sand; kiln dried sand | 90 | 260 | GB,IE,US,CA,AU,NZ,DE,NL
+Silica sand; quartz sand; filter sand | 250 | 700 |
+Play sand for children; sandpit sand; sandbox sand | 200 | 500 |
+Gravel bag; crushed stone bag; gitti bag; गिट्टी की बोरी | 50 | 130 |
+Pea gravel; pea shingle; small round gravel | 150 | 400 |
+Ballast; all in aggregate; sand and stone mix | 100 | 300 | GB,IE,ZA,KE
+
+## Sand, stone and earth by the trip | build | goods | trip | 1,2,3,5 | sand_and_gravel_supplier;aggregate_supplier;building_supply_store | parts
+River sand truck load; nadi ki ret; balu trolley; नदी की रेत; arena de rio | 9000 | 32000 |
+M sand truck load; manufactured sand; crushed sand; एम सैंड | 7000 | 24000 | IN,LK,MY,SG
+Sharp sand load; concrete sand; coarse sand; bajri; बजरी | 8000 | 26000 |
+Crushed stone load; aggregate truck; blue metal; gitti truck; गिट्टी | 7000 | 24000 |
+Stone dust; quarry dust; crusher dust; patthar ka chura; स्टोन डस्ट | 4000 | 12000 |
+Building stone load; rubble stone; foundation stone; khanda patthar; बिल्डिंग स्टोन | 5000 | 16000 |
+Boulder load; large boulders; big garden stones | 6000 | 20000 |
+Hardcore; road base; sub base; base course gravel | 5000 | 15000 |
+Murram; moorum; laterite gravel; marram; मुरम | 2500 | 8000 | IN,KE,UG,TZ,NG,GH
+Filling earth; fill dirt; bharav mitti; भराव की मिट्टी | 1500 | 6000 |
+Brick chips; broken bricks; khoa; surkhi; ईंट की रोड़ी | 4000 | 12000 | IN,BD,PK,NP
+Coral stone load; coral aggregate | - | - | KE,TZ,MV,PH,BB
+
+## Bricks and blocks | build | goods | piece | 1000,500,3000,5000 | building_supply_store;cement_supplier;masonry_contractor | parts
+Clay brick; burnt clay brick; lal eent; पक्की ईंट; tijolo macico | 7 | 13 |
+Fly ash brick; cement brick; राख की ईंट | 5 | 9 | IN,BD,CN
+AAC block; autoclaved aerated concrete block; aircrete block; एएसी ब्लॉक | 45 | 110 |
+Hollow concrete block; cinder block; breeze block; hollow block; होलो ब्लॉक; blocos de concreto | 32 | 70 |
+Solid concrete block; dense concrete block; solid block; सॉलिड ब्लॉक | 28 | 60 |
+Hollow clay block; terracotta block; ladrillo hueco; tijolo baiano | 35 | 95 |
+Perforated brick; engineering brick; cored brick | 10 | 25 |
+Facing brick; exposed brick; wire cut brick; clinker brick | 14 | 55 |
+Fire brick; refractory brick; firebrick; agni eent; अग्नि ईंट | 40 | 110 |
+Interlocking soil block; compressed earth block; ISSB brick | 14 | 35 | UG,KE,TZ,IN,ZA,NG
+Laterite block; laterite stone; vettukallu; चीरा पत्थर | 35 | 70 | IN,BF,LK,GH
+Mud brick; adobe brick; kacchi eent; adobe; कच्ची ईंट | 3 | 15 |
+Glass block; glass brick; ladrillo de vidrio | 120 | 450 |
+Breeze wall block; jali block; ventilation block; cobogo; screen block; सीमेंट जाली | 45 | 250 |
+Terracotta jali; clay jali; mitti ki jali; टेराकोटा जाली | 40 | 180 | IN,VN,MX,ES
+Concrete lintel; precast lintel; beam over door | 250 | 900 |
+
+## Paving, kerbs and concrete pieces | build | goods | piece | 100,500,50,200 | building_supply_store;stone_supplier;retaining_wall_supplier | parts
+Paver block; interlocking tile; interlock brick; paving block; पेवर ब्लॉक; adoquin | 14 | 40 |
+Grass paver; grass block paver; turf stone; ग्रास पेवर | 35 | 90 |
+Paving slab; patio slab; concrete flagstone; concrete paver | 60 | 350 |
+Kerb stone; curb stone; road edging; bordur; कर्ब स्टोन | 90 | 300 |
+Garden edging stone; lawn edging block; bordure de jardin | 40 | 200 |
+Retaining wall block; landscape wall block; bloc de soutenement | 100 | 600 |
+Chequered tile; parking tile; cement chequered tile; चेकर्ड टाइल | 25 | 60 | IN,BD,PK,LK
+Cobblestone; granite sett; cube stone; pave de pierre; kopfsteinpflaster | 12 | 60 |
+Concrete drain channel; U drain; precast drain | 300 | 1500 |
+Concrete manhole cover; RCC chamber cover; precast manhole cover | 350 | 2000 |
+Cement well ring; concrete ring; RCC ring; kuan ring; anillo de concreto; सीमेंट रिंग | 700 | 3500 |
+Precast boundary wall panel; readymade compound wall; precast wall slab | 350 | 1200 | IN,ZA,KE,AE,PH
+
+## Steel for building | build | goods | kg | 500,1000,100,50 | iron_and_steel_store;metal_supplier;building_supply_store | parts
+TMT bar; TMT rebar; deformed bar; tor steel; टीएमटी सरिया; vergalhao | 54 | 76 |
+Mild steel round bar; MS round rod; plain bar; गोल सरिया | 56 | 80 |
+Steel stirrup rings; rebar ring; column ring; churi; रिंग; estribos | 60 | 90 |
+Binding wire for rebar; tie wire; annealed wire; bandhan taar; बाइंडिंग तार; alambre recocido | 70 | 110 |
+MS angle; angle iron; L angle; लोहे का एंगल; cantoneira | 55 | 80 |
+MS channel; C channel; steel U channel; चैनल | 56 | 82 |
+I beam; H beam; steel joist; girder; गर्डर; viga de acero | 56 | 85 |
+MS flat bar; flat iron; patti; लोहे की पट्टी; solera | 55 | 80 |
+MS square bar; square rod; चौकोर सरिया | 56 | 82 |
+MS square pipe; square tube; box pipe; hollow section; चौकोर पाइप; metalon | 62 | 95 |
+MS round pipe; mild steel tube; लोहे का पाइप | 62 | 95 |
+MS plate; steel plate; checkered plate; लोहे की प्लेट | 58 | 90 |
+MS sheet; cold rolled sheet; CR sheet; लोहे की चादर | 62 | 95 |
+Stainless steel pipe; SS pipe; steel railing pipe; स्टील पाइप | 210 | 380 |
+Stainless steel sheet; SS sheet; inox sheet | 210 | 400 |
+Stainless steel rod; SS rod; inox bar | 220 | 420 |
+Aluminium section; aluminium profile; aluminum extrusion; एल्युमिनियम सेक्शन | 270 | 420 |
+Aluminium sheet; aluminum plate; एल्युमिनियम चादर | 270 | 420 |
+Copper sheet; copper plate for craft; tamba chadar; तांबे की चादर | 900 | 1350 |
+Brass rod; brass bar; pital rod; पीतल की छड़ | 600 | 950 |
+
+## Wire mesh, netting and jali | build | goods | metre | 10,30,50,5 | iron_and_steel_store;hardware_store;building_supply_store | parts
+Welded wire mesh; welded mesh roll; weld mesh; वेल्ड मेश | 60 | 260 |
+Chain link fence; chain link mesh; diamond mesh; jali fencing; चेन लिंक जाली; malla ciclonica | 90 | 320 |
+Barbed wire; kante wali taar; काँटेदार तार; alambre de puas; arame farpado | 6 | 14 |
+Concertina wire; razor wire; blade wire; झाड़ी तार | 35 | 110 |
+Chicken wire; hexagonal wire mesh; poultry mesh; murgi jali; मुर्गी जाली | 25 | 90 |
+Plaster mesh; crack mesh; chicken mesh for plaster; expanded metal lath | 15 | 60 |
+Fibreglass mesh for plaster; alkali resistant mesh; EIFS mesh | 18 | 60 |
+Expanded metal mesh; jaali sheet; steel jali; metal desplegado | 120 | 450 |
+Rebar mesh; BRC mesh; reinforcement fabric; malla electrosoldada | 150 | 500 |
+Bamboo fence roll; reed fence; reed screen roll | 90 | 400 |
+
+## Timber | build | goods | piece | 10,20,5,50 | lumber_store;building_supply_store;sawmill | parts
+Pine plank; pine board; chir ki lakdi; चीड़ का फट्टा | 150 | 700 |
+Pine stud; two by four; 2x4 lumber; CLS timber; construction lumber | 180 | 450 |
+Teak plank; teak wood; sagwan lakdi; सागौन की लकड़ी; teca | 900 | 6000 |
+Sal wood beam; sal lakdi; साल की लकड़ी | 700 | 4000 | IN,NP,BD
+Sheesham plank; rosewood plank; shisham lakdi; शीशम की लकड़ी | 800 | 4500 | IN,PK
+Mango wood plank; aam ki lakdi; आम की लकड़ी | 250 | 1200 | IN
+Eucalyptus pole; gum pole; safeda balli; सफेदा बल्ली | 120 | 450 |
+Casuarina pole; ballies; balli; scaffolding pole of wood; बल्ली | 100 | 350 |
+Bamboo pole; baans; bambu; बांस; bambou | 60 | 260 |
+Hardwood beam; timber beam; shahtir; लकड़ी का बीम | 1500 | 9000 |
+Oak board; oak plank; planche de chene | 1500 | 8000 | GB,FR,DE,US,PL,IT
+Treated fence post; wooden fence post; mourão | 200 | 900 |
+Cedar board; cedar plank | 800 | 4000 | US,CA,MA,LB
+Mahogany plank; mogno; caoba | 1200 | 7000 | GH,NG,PH,FJ,ID,BR
+Meranti plank; balau timber; kayu meranti | 600 | 3500 | MY,ID,SG,PH
+Wooden batten; roof batten; wood strip; लकड़ी की पट्टी; liston | 40 | 200 |
+Railway sleeper; wooden sleeper; railroad tie; oak sleeper | 1500 | 5000 |
+Coconut lumber; coco lumber; nariyal lakdi | 150 | 700 | PH,FJ,ID,LK,WS
+Decking board; wooden decking plank; deck board | 400 | 2500 |
+Glulam beam; laminated beam; LVL beam | 3000 | 20000 | US,CA,DE,AT,SE,FI,JP
+
+## Plywood and boards by the sheet | build | goods | piece | 5,10,20,2 | lumber_store;building_supply_store;woodworking_supply_store | parts
+Commercial plywood; MR plywood; ply board; कमर्शियल प्लाई; triplay | 900 | 3200 |
+Marine plywood; BWP plywood; waterproof plywood; मरीन प्लाई | 1800 | 5200 |
+Shuttering plywood; film faced plywood; formwork ply; शटरिंग प्लाई | 1500 | 3200 |
+Flexible plywood; bendy ply; flexi ply | 1800 | 3800 |
+Block board; blockboard sheet; लकड़ी का ब्लॉक बोर्ड | 1700 | 4200 |
+MDF board; medium density fibreboard; एमडीएफ बोर्ड | 700 | 2800 |
+HDHMR board; high density moisture resistant board; green MDF | 1700 | 3800 | IN
+Particle board; chipboard; aglomerado; पार्टिकल बोर्ड | 600 | 2000 |
+Pre laminated board; melamine board; prelam particle board; melamina | 1200 | 3500 |
+OSB board; oriented strand board; sterling board | 900 | 2600 |
+Hardboard; pegboard sheet | 250 | 800 |
+WPC board; wood plastic composite board; PVC foam board; डब्ल्यूपीसी बोर्ड | 1500 | 4500 |
+Laminate sheet; mica sheet | 600 | 3000 |
+Acrylic laminate sheet; high gloss laminate; acrylic board | 2500 | 9000 |
+Wood veneer sheet; veneer; decorative veneer; विनियर | 1800 | 8000 |
+Gypsum board; plasterboard; drywall sheet; tablaroca; जिप्सम बोर्ड | 350 | 850 |
+Fibre cement board; cement board; backer board; सीमेंट बोर्ड | 600 | 2200 |
+Calcium silicate board; calsil board; false ceiling board | 500 | 1500 |
+Finger joint board; edge glued pine panel; rubberwood board | 2200 | 6000 |
+Cork sheet; cork board roll | 300 | 2000 |
+
+## Roofing sheets and tiles | build | goods | piece | 10,20,50,100 | building_supply_store;hardware_store;iron_and_steel_store | parts
+Corrugated iron sheet; GI roofing sheet; tin sheet; mabati; zinc roofing sheet; टीन की चादर | 500 | 1600 |
+Colour coated roofing sheet; PPGI sheet; box profile sheet; colour sheet; कलर शीट | 700 | 2200 |
+Cement roofing sheet; fibre cement sheet; asbestos free roofing sheet; सीमेंट की चादर | 550 | 1300 |
+Polycarbonate sheet; clear roofing sheet; transparent chadar; पॉलीकार्बोनेट शीट | 900 | 4500 |
+FRP roofing sheet; fibre sheet; fibreglass roofing sheet; फाइबर शीट | 500 | 1800 |
+UPVC roofing sheet; plastic roofing sheet; PVC roof sheet | 700 | 2200 |
+Insulated roof panel; PUF panel; sandwich panel; पफ पैनल | 1800 | 6000 |
+Clay roof tile; mangalore tile; khaprail; teja; खपरैल; tuile | 25 | 90 |
+Concrete roof tile; cement roof tile | 50 | 130 |
+Stone coated roof tile; stone coated steel tile | 350 | 900 | NG,KE,GH,PH,US,NZ
+Slate roof tile; natural slate tile; ardoise; pizarra | 60 | 300 | GB,IE,FR,ES,DE,US
+Roof shingles bundle; asphalt shingles; bitumen shingles | 2000 | 4500 | US,CA,RU,PL
+Wooden shingle; cedar shake | 40 | 250 | US,CA,ID,DE
+Ridge cap; roof ridge; ridge tile; नोक की चादर; cumbrera | 150 | 600 |
+Bitumen corrugated sheet | 700 | 1500 |
+Rain gutter; roof gutter; eavestrough; parnala; canaleta; परनाला | 250 | 1200 |
+Turbo ventilator; roof turbine vent; wind ventilator; टर्बो वेंटिलेटर | 2200 | 6000 |
+Skylight; roof window; claraboya | 3000 | 45000 |
+Chimney cowl; chimney cap; chimney pot | 600 | 5000 | GB,IE,FR,US,IT
+Thatch roofing; palm thatch; makuti; nipa shingles; छप्पर | 60 | 350 | KE,TZ,PH,ID,MX,ZA
+
+## Tiles by area | build | goods | sq_ft | 200,500,1000,100 | tile_store;flooring_store;building_supply_store | parts
+Vitrified tile; polished porcelain tile; विट्रिफाइड टाइल; porcelanato | 40 | 130 |
+Ceramic floor tile; ceramic tile; फर्श टाइल; ceramica | 28 | 70 |
+Wall tile; bathroom wall tile; दीवार की टाइल; azulejo | 28 | 90 |
+Kitchen backsplash tile; kitchen wall tile; dado tile | 35 | 150 |
+Mosaic tile; glass mosaic; swimming pool tile; मोज़ेक टाइल | 70 | 350 |
+Subway tile; metro tile; brick shaped wall tile | 60 | 200 |
+Outdoor tile; anti skid tile; porch tile; terrace tile | 40 | 120 |
+Wood look tile; wooden strip tile; wood plank tile | 50 | 150 |
+Terracotta floor tile; saltillo tile; clay floor tile; टेराकोटा टाइल; cotto | 35 | 180 |
+Cement tile; hydraulic tile; encaustic tile; Athangudi tile; carreaux de ciment | 80 | 350 |
+Terrazzo tile; mosaic chips tile; granito tile; टेराज़ो | 50 | 260 |
+Zellige tile; Moroccan tile; bejmat | 250 | 900 | MA,FR,ES,US
+Elevation tile; front wall tile; exterior wall cladding tile; एलिवेशन टाइल | 40 | 160 |
+Cool roof tile; heat reflective terrace tile; heat proof tile | 35 | 90 | IN,AE,SA
+
+## Natural stone slabs | build | goods | sq_ft | 100,200,500,50 | granite_supplier;stone_supplier;marble_and_granite_professional;tile_store | parts
+Granite slab; granite stone; granito; ग्रेनाइट | 70 | 300 |
+White marble slab; marble; makrana marble; संगमरमर; marmol | 80 | 450 |
+Italian marble; imported marble; carrara marble; marmo | 350 | 1200 |
+Kota stone; kota patthar; कोटा पत्थर | 28 | 70 | IN
+Sandstone slab; red sandstone; dholpur stone; लाल पत्थर; arenisca | 40 | 160 |
+Slate slab; slate stone; स्लेट पत्थर | 40 | 180 |
+Limestone slab; shahabad stone; tandoor stone; pierre calcaire; चूना पत्थर | 30 | 200 |
+Travertine; travertino | 180 | 600 | TR,IT,IR,MX,US
+Onyx slab; onyx marble; green onyx | 500 | 2500 |
+Quartz countertop; engineered stone slab; quartz slab; kitchen platform stone | 200 | 900 |
+Quartzite slab; natural quartzite | 200 | 1200 |
+Basalt stone slab; lava stone slab; volcanic stone; andesite | 80 | 400 | ID,MX,IT,IN
+Jaisalmer stone; yellow limestone; जैसलमेर पत्थर | 60 | 180 | IN
+Stone cladding; stacked stone; ledgestone; wall cladding stone | 60 | 350 |
+Sintered stone slab; porcelain slab countertop; large format slab | 300 | 1200 |
+Solid surface sheet; acrylic solid surface | 500 | 1500 |
+
+## Flooring | build | goods | sq_ft | 200,500,100,1000 | flooring_store;home_improvement_store;building_supply_store | parts
+Laminate flooring; laminate wood floor; लैमिनेट फ्लोरिंग | 75 | 220 |
+Engineered wood flooring; engineered hardwood floor | 220 | 750 |
+Solid hardwood flooring; hardwood floor; parquet floor; lakdi ka farsh | 350 | 1200 |
+Vinyl plank flooring; LVT flooring; SPC flooring; luxury vinyl plank | 65 | 260 |
+Vinyl sheet flooring; PVC flooring roll; linoleum; पीवीसी फर्श | 18 | 90 |
+Bamboo flooring; bamboo floor boards | 200 | 500 |
+Cork flooring; cork floor tile | 200 | 600 | PT,US,DE,FR
+Carpet tile; modular carpet tile; office carpet tile | 55 | 200 |
+Wall to wall carpet; fitted carpet; broadloom carpet | 35 | 220 |
+Rubber flooring; gym floor mat; rubber tile; रबर फ्लोरिंग | 60 | 220 |
+Raised access flooring; false flooring; computer room floor | 150 | 400 |
+Tatami flooring; tatami mat floor; 畳 | - | - | JP,TW
+WPC decking; composite decking; outdoor deck tile | 180 | 450 |
+Flooring underlay; foam underlayment; carpet underlay | 6 | 40 |
+
+## Ceiling and wall panels | build | goods | piece | 20,50,10,100 | building_supply_store;home_improvement_store;hardware_store | parts
+PVC ceiling panel; plastic ceiling panel; पीवीसी सीलिंग पैनल; techo PVC | 180 | 500 |
+Mineral fibre ceiling tile; acoustic ceiling tile; grid ceiling tile | 90 | 300 |
+Gypsum ceiling tile; vinyl gypsum tile; PVC laminated ceiling tile | 70 | 180 |
+Metal ceiling tile; aluminium ceiling tile | 150 | 450 |
+PVC wall panel; marble look wall panel; UV marble sheet; पीवीसी वॉल पैनल | 250 | 2500 |
+Fluted wall panel; louver panel; charcoal panel; slat wall panel; फ्लूटेड पैनल | 400 | 2500 |
+Acoustic wall panel; sound absorbing panel; echo panel | 250 | 3000 |
+Aluminium composite panel; ACP sheet; एसीपी शीट | 1800 | 5500 |
+High pressure laminate cladding; HPL exterior cladding | 3500 | 9000 |
+Ceiling channel; metal stud; GI channel for false ceiling; furring channel; perfil para tablaroca | 60 | 200 |
+Ceiling T grid; T bar ceiling grid; टी ग्रिड | 60 | 200 |
+Cornice; crown moulding; coving; ceiling moulding; सीलिंग मोल्डिंग | 80 | 600 |
+Skirting board; baseboard; plinth board; स्कर्टिंग; rodape | 60 | 500 |
+Weatherboard; vinyl siding; exterior siding board | 300 | 1500 | US,CA,NZ,AU,GB
+
+## Doors | build | goods | piece | 1,2,5,10 | door_sales_service;building_supply_store;home_improvement_store | parts
+Flush door; plywood flush door; फ्लश डोर | 2200 | 7000 |
+Solid wood door; teak door; main door; लकड़ी का दरवाज़ा; puerta de madera | 9000 | 45000 |
+Panel door; moulded panel door; पैनल डोर | 2500 | 9000 |
+PVC bathroom door; plastic door; पीवीसी दरवाज़ा; porta sanfonada | 1200 | 4500 |
+WPC door; waterproof door; डब्ल्यूपीसी डोर | 4500 | 12000 |
+FRP door; fibre door; fibreglass door | 3000 | 9000 |
+Steel security door; safety door; iron door; लोहे का दरवाज़ा; puerta blindada | 7000 | 40000 |
+Glass door; toughened glass door; frameless glass door; कांच का दरवाज़ा | 6000 | 25000 |
+Sliding patio door; French door; balcony sliding door; स्लाइडिंग डोर | 12000 | 60000 |
+Mosquito net door; screen door; fly screen door; जाली वाला दरवाज़ा; mosquitero para puerta | 2000 | 8000 |
+Fire rated door; fire door; fire exit door | 12000 | 35000 |
+Rolling shutter; shop shutter; roller shutter; शटर; cortina metalica | 9000 | 45000 |
+Garage door; sectional garage door; up and over door | 25000 | 150000 |
+Collapsible gate; channel gate; accordion gate; चैनल गेट | 6000 | 25000 | IN,BD,NP,PK,LK
+Main iron gate; compound gate; driveway gate; लोहे का गेट; porton | 12000 | 90000 |
+Folding door; bifold door; accordion door | 3000 | 30000 |
+Barn door; sliding barn door | 8000 | 35000 | US,CA,AU,GB
+Shoji screen door; fusuma; paper sliding door; 障子 | - | - | JP
+Door frame; chaukhat; door jamb; दरवाज़े की चौखट; batente | 1500 | 9000 |
+Attic ladder door; loft hatch; loft ladder | 6000 | 30000 | GB,US,CA,DE,NL
+Pet door; cat flap; dog door | 1200 | 6000 |
+
+## Windows and shades | build | goods | piece | 1,2,5,10 | window_supplier;building_supply_store;home_improvement_store | parts
+UPVC window; vinyl window; यूपीवीसी खिड़की | 5000 | 28000 |
+Aluminium sliding window; aluminum window; एल्युमिनियम खिड़की; ventana de aluminio | 4000 | 22000 |
+Wooden window; timber window; लकड़ी की खिड़की | 4500 | 22000 |
+Louvre window; jalousie window; louvred window; रोशनदान | 700 | 5000 |
+Steel window; iron window; metal casement; लोहे की खिड़की | 2500 | 10000 |
+Double glazed window; insulated glass window | 9000 | 45000 |
+Window grill; burglar bars; khidki grill; खिड़की की ग्रिल; reja de ventana | 1200 | 7000 |
+Window shutter; wooden shutters; persiana; volet | 2500 | 15000 | IT,FR,ES,PT,US,BR,GR
+Electric roller shutter window; volet roulant; rolladen | 9000 | 45000 | FR,DE,ES,IT,BE
+Awning; retractable awning; canopy shade; shop awning; छज्जा शेड; toldo | 6000 | 45000 |
+Window mosquito mesh; insect screen; khidki jali; खिड़की की जाली | 400 | 2500 |
+Window sill; stone window sill; reja sill | 300 | 1800 |
+Air vent; ventilation louver; exhaust louvre; वेंटिलेटर | 150 | 900 |
+
+## Glass and mirror | build | goods | sq_ft | 20,50,10,100 | glass_and_mirror_sales_service;window_supplier;hardware_store | parts
+Clear float glass; plain window glass; sada kaanch; सादा कांच; vidro comum | 35 | 100 |
+Toughened glass; tempered glass; टफन ग्लास; vidrio templado | 90 | 260 |
+Laminated glass; safety glass; लैमिनेटेड ग्लास | 160 | 420 |
+Frosted glass; obscure glass; bathroom glass; धुंधला कांच | 50 | 160 |
+Mirror glass sheet; wall mirror cut to size; darpan; शीशा | 70 | 220 |
+Reflective glass; tinted glass; sun control glass | 55 | 180 |
+Double glazing unit; insulated glass unit; DGU glass | 280 | 700 |
+Lacquered glass; back painted glass; kitchen splashback glass | 120 | 380 |
+Stained glass panel; coloured glass; tiffany glass; रंगीन कांच | 350 | 2500 |
+Acrylic sheet; एक्रिलिक शीट | 70 | 350 |
+
+## Heat and sound insulation | build | goods | piece | 5,10,20,2 | building_supply_store;insulation_installation;home_improvement_store | parts
+Glass wool roll; fibreglass insulation roll; lana de vidrio; ग्लास वूल | 1500 | 4500 |
+Rock wool slab; mineral wool; stone wool batt; lana de roca; रॉक वूल | 250 | 900 |
+EPS sheet; thermocol sheet; polystyrene sheet; styrofoam board; थर्मोकोल शीट; isopor | 60 | 400 |
+XPS board; extruded polystyrene board; rigid foam board | 350 | 1100 |
+PIR insulation board; polyurethane foam board; PUF slab | 800 | 3500 |
+Reflective foil insulation; bubble foil insulation; attic foil; एल्युमिनियम फॉइल इन्सुलेशन | 1200 | 4000 |
+Sheep wool insulation; natural wool insulation; hemp insulation batt | 1500 | 5000 | NZ,GB,DE,AT,IE
+Wood fibre insulation board; holzfaserplatte | 900 | 3500 | DE,AT,CH,FR,PL
+Cellulose insulation; blown in insulation; paper insulation | 900 | 2000 | US,CA,SE,FI
+Door draught strip; weather strip; door gap seal; door bottom seal; दरवाज़े की पट्टी | 80 | 500 |
+Soundproof foam; acoustic foam; egg crate foam | 40 | 250 |
+Window insulation film; heat control window film; sun film | 300 | 1800 |
+
+## Waterproofing | build | goods | kg | 5,10,20,1 | paint_store;hardware_store;building_supply_store;waterproofing | parts
+Liquid waterproofing for cement; integral waterproofing compound; वॉटरप्रूफिंग लिक्विड; hidrofugo | 90 | 220 |
+Terrace waterproof coating; roof coating; elastomeric coating; छत का वॉटरप्रूफ पेंट; impermeabilizante | 180 | 420 |
+Cementitious waterproof coating; two part waterproof coating | 130 | 300 |
+Liquid rubber coating; rubber paint; liquid membrane | 250 | 600 |
+Polyurethane waterproofing; PU waterproof coating | 350 | 800 |
+Epoxy injection resin; crack injection resin | 450 | 1200 |
+Bitumen; tar; coal tar; asphalt; डामर; brea | 55 | 110 |
+Bitumen emulsion; bitumen primer; cold tar | 70 | 180 |
+Crack filler paste; wall crack filler; दरार भरने का पेस्ट; masilla para grietas | 90 | 300 |
+Crystalline waterproofing; tank waterproofing powder; tanking slurry | 200 | 550 |
+
+## Waterproof sheets and rolls | build | goods | piece | 1,2,5,10 | building_supply_store;roofing;hardware_store | parts
+APP membrane roll; bitumen membrane; torch on felt; tar felt; manto asfaltico; टार फेल्ट | 1200 | 3500 |
+Roofing felt; underlay felt; tar paper roll | 700 | 3000 |
+Roof underlayment; breathable membrane; house wrap | 3500 | 14000 | US,CA,GB,DE,FR,PL,SE
+EPDM rubber sheet; pond rubber membrane; EPDM roofing roll | 6000 | 30000 |
+Damp proof course; DPC roll; damp proof membrane | 400 | 2500 |
+Polythene builders sheet; plastic sheet roll; पन्नी का रोल; plastico negro | 700 | 3500 |
+Self adhesive flashing tape; butyl tape; leak repair tape; waterproof tape | 150 | 900 |
+Lead flashing roll; aluminium flashing roll; roof flashing | 1000 | 8000 |
+Dimple drainage sheet; drainage membrane; foundation dimple board | 2500 | 9000 |
+Water stop bar; PVC water stopper; swellable water bar | 700 | 3500 |
+
+## Wall and ceiling paint | build | goods | litre | 10,20,4,1 | paint_store;hardware_store;home_improvement_store | parts
+Interior emulsion paint; emulsion; latex wall paint; इमल्शन पेंट; pintura vinilica; tinta acrilica | 150 | 600 |
+Exterior emulsion paint; weatherproof paint; outside wall paint; masonry paint; बाहरी पेंट | 180 | 650 |
+Distemper; washable distemper; acrylic distemper; डिस्टेंपर | 60 | 130 | IN,BD,NP,PK
+Wall primer; cement primer; water based primer; दीवार का प्राइमर; sellador | 90 | 230 |
+Ceiling paint; ceiling white | 110 | 300 |
+Textured wall paint; rustic texture; टेक्सचर पेंट; pasta texturizada | 90 | 350 |
+Damp proof paint; anti damp primer; seepage paint; सीलन रोकने वाला पेंट | 250 | 550 |
+Heat reflective roof paint; cool roof paint; summer cool paint | 200 | 480 |
+Anti mould paint; bathroom paint; kitchen and bath paint | 300 | 900 |
+Limewash paint; mineral paint; silicate paint; kalkfarbe | 200 | 1200 |
+Chalkboard paint; blackboard paint; ब्लैकबोर्ड पेंट | 350 | 1200 |
+Metallic wall paint; designer wall finish paint | 700 | 2500 |
+Universal stainer; paint tint; colourant for paint; स्टेनर | 700 | 1500 |
+
+## Wood, metal and floor paint | build | goods | litre | 1,4,5,10 | paint_store;hardware_store;home_improvement_store | parts
+Enamel paint; oil paint for doors; gloss paint; इनेमल पेंट; esmalte sintetico | 230 | 480 |
+Metal primer; red oxide primer; anti rust primer; रेड ऑक्साइड; anticorrosivo | 150 | 380 |
+Rust converter paint; anti rust paint; direct to metal paint | 400 | 1200 |
+Wood primer; लकड़ी का प्राइमर | 170 | 380 |
+Wood varnish; clear varnish; वार्निश; barniz; verniz | 230 | 600 |
+PU wood polish; polyurethane wood coating; पीयू पॉलिश | 450 | 1300 |
+Melamine wood polish; lacquer polish; मेलामाइन पॉलिश | 350 | 750 |
+French polish; shellac polish; spirit polish; lakh polish; स्पिरिट पॉलिश | 300 | 800 |
+Wood stain; wood dye; lasur | 400 | 1400 |
+Decking oil; teak oil; linseed oil for wood; अलसी का तेल लकड़ी के लिए | 350 | 1500 |
+Epoxy floor paint; garage floor coating; epoxy floor coating; एपॉक्सी फ्लोर पेंट | 400 | 1100 |
+Concrete sealer; stone sealer; tile sealer; paver sealer | 250 | 900 |
+Road marking paint; parking line paint; thermoplastic road paint | 200 | 500 |
+Aluminium paint; silver paint for gates; सिल्वर पेंट | 260 | 520 |
+Swimming pool paint; chlorinated rubber paint | 450 | 1300 |
+Paint thinner; thinner; थिनर; aguarras | 90 | 220 |
+Turpentine; tarpin tel; तारपीन का तेल | 110 | 350 |
+Paint stripper; paint remover; पेंट रिमूवर; removedor de tinta | 350 | 900 |
+Boat paint; marine antifouling paint; hull paint | 700 | 3500 |
+
+## Putty and fillers | build | goods | kg | 20,40,5,10 | paint_store;hardware_store;building_supply_store | parts
+Wall putty; white cement putty; skim coat; वॉल पुट्टी; massa corrida | 18 | 45 |
+Acrylic wall putty; ready mixed putty; एक्रिलिक पुट्टी | 35 | 90 |
+Wood filler; wood putty; लकड़ी की पुट्टी; masilla para madera | 200 | 700 |
+Metal putty; body filler paste; लोहे की पुट्टी | 150 | 450 |
+Chalk powder; whiting; khadiya; खड़िया पाउडर | 12 | 40 |
+Whitewash lime; pakki safedi; chuna for wall; सफेदी का चूना; cal para pintar | 15 | 45 |
+
+## Painting tools | build | goods | piece | 2,5,1,10 | paint_store;hardware_store;home_improvement_store | parts
+Paint brush; wall brush; पेंट ब्रश; brocha; trincha | 30 | 300 |
+Paint roller; roller brush; पेंट रोलर; rodillo; rolo de pintura | 90 | 450 |
+Roller sleeve; paint roller refill; roller cover | 50 | 250 |
+Paint tray; roller tray | 60 | 250 |
+Roller extension pole; telescopic pole for paint roller | 250 | 1000 |
+Paint sprayer; airless paint sprayer; electric paint spray machine; पेंट स्प्रे मशीन | 1500 | 9000 |
+Masking tape; painters tape; मास्किंग टेप; cinta de enmascarar | 30 | 180 |
+Drop cloth; dust sheet; paint cover sheet | 80 | 600 |
+Putty knife; putty blade; scraper; पुट्टी ब्लेड; espatula | 25 | 200 |
+Sandpaper sheet; emery paper; regmal; रेगमाल; lija; lixa | 10 | 35 |
+Sanding block; sanding sponge; hand sander block | 50 | 300 |
+Wall stencil; paint stencil; wall design stencil; दीवार का स्टेंसिल | 150 | 1200 |
+Wire brush; rust brush; लोहे का ब्रश; cepillo de alambre | 40 | 200 |
+Paint mixer rod; paint stirrer for drill; mixing paddle | 120 | 700 |
+Spray paint can; aerosol paint; स्प्रे पेंट; pintura en aerosol | 150 | 450 |
+
+## Glues and sealants by the piece | build | goods | piece | 1,2,5,10 | hardware_store;home_improvement_store;paint_store | parts
+Silicone sealant; silicone tube; सिलिकॉन सीलेंट; silicona; silicone vedante | 120 | 400 |
+Acrylic sealant; painters caulk; gap filler sealant; decorators caulk | 90 | 280 |
+Polyurethane sealant; PU sealant tube; expansion joint sealant | 250 | 650 |
+Expanding foam spray; PU foam can; gap filling foam; espuma de poliuretano | 280 | 750 |
+Construction adhesive tube; grab adhesive; mounting glue | 200 | 600 |
+Epoxy adhesive; two part epoxy glue; एपॉक्सी गोंद | 60 | 450 |
+Epoxy putty stick; leak repair putty; epoxy compound; एपॉक्सी पुट्टी | 30 | 200 |
+Chemical anchor; injection mortar; anchor resin cartridge | 450 | 1500 |
+Sealant applicator; caulking applicator; cartridge dispenser; सीलेंट लगाने का औज़ार | 120 | 700 |
+Double sided tape; mounting tape; foam tape; डबल साइड टेप | 40 | 350 |
+Duct tape; cloth tape; डक्ट टेप; cinta americana | 120 | 400 |
+Aluminium foil tape; duct sealing tape | 100 | 350 |
+
+## Glues by weight | build | goods | kg | 5,20,1,10 | hardware_store;building_supply_store;tile_store | parts
+White wood glue; PVA glue; carpenter glue; लकड़ी का गोंद; cola branca; cola vinilica | 130 | 320 |
+Contact adhesive; rubber adhesive; neoprene glue; रबर वाला गोंद; cola de contato | 250 | 550 |
+Tile adhesive; tile glue; टाइल चिपकाने का मसाला; pegazulejo; argamassa colante | 14 | 45 |
+Tile grout powder; joint filler for tiles; टाइल ग्राउट; boquilla; rejunte | 35 | 120 |
+Epoxy grout; epoxy tile grout; stain free grout; एपॉक्सी ग्राउट | 280 | 650 |
+Floor and carpet adhesive; vinyl floor glue | 180 | 500 |
+Wallpaper paste; wallpaper glue | 200 | 900 |
+Concrete bonding agent; SBR latex; bonding liquid; एसबीआर लेटेक्स | 180 | 380 |
+
+## Tile fitting goods | build | goods | pack | 1,2,5,10 | tile_store;hardware_store;building_supply_store | parts
+Tile spacers; tile crosses; tile spacer packet; टाइल स्पेसर; crucetas | 30 | 200 |
+Tile levelling clips; tile leveling system; leveling wedges | 200 | 900 |
+Tile trim; tile edge profile; corner bead for tiles; टाइल बीडिंग | 100 | 600 |
+Corner bead for plaster; angle bead; drywall corner bead | 100 | 500 |
+Drywall joint tape; paper joint tape; fibre mesh tape | 60 | 300 |
+
+# ---- plumbing
+
+## Water supply pipes | build | goods | metre | 10,20,50,100 | pipe_supplier;hardware_store;building_supply_store | parts
+CPVC pipe; hot water plastic pipe; सीपीवीसी पाइप | 55 | 260 |
+UPVC pressure pipe; PVC water pipe; पीवीसी पाइप; tuberia de PVC; cano PVC | 35 | 250 |
+PPR pipe; polypropylene pipe; green water pipe; tubo termofusion | 60 | 300 |
+PEX pipe; pex tubing; cross linked pipe | 60 | 280 |
+Composite pipe; multilayer pipe; PEX-AL-PEX pipe | 80 | 280 |
+GI pipe; galvanised iron pipe; जीआई पाइप; tubo galvanizado | 160 | 700 |
+Copper pipe; copper tube; तांबे का पाइप; tubo de cobre | 350 | 1500 |
+HDPE pipe; black poly pipe; polyethylene pipe; काला पाइप; manguera negra | 20 | 250 |
+Borewell casing pipe; well casing pipe; बोरिंग केसिंग पाइप | 250 | 900 |
+Borewell column pipe; submersible column pipe; riser pipe | 180 | 650 |
+Pipe insulation sleeve; foam pipe cover; hot pipe insulation | 30 | 160 |
+
+## Drain pipes and drains | build | goods | piece | 1,5,10,2 | pipe_supplier;hardware_store;building_supply_store | parts
+SWR drainage pipe; PVC soil pipe; sewer pipe; waste pipe; सीवर पाइप; tubo de esgoto | 500 | 1800 |
+Corrugated drain pipe; double wall corrugated pipe; culvert pipe | 900 | 6000 |
+RCC hume pipe; concrete pipe; ह्यूम पाइप; tubo de concreto | 900 | 7000 |
+French drain pipe; perforated drain pipe; land drain pipe | 900 | 5000 |
+Floor drain; floor trap; nahani trap; नाली की जाली; coladera; ralo | 80 | 900 |
+Shower channel drain; linear drain; long floor drain | 900 | 5000 |
+Gully trap; P trap; water seal trap; गली ट्रैप | 120 | 700 |
+Bottle trap; basin waste trap; sink trap; बोतल ट्रैप; sifon | 150 | 1100 |
+Inspection chamber; plastic manhole chamber; chamber cover | 700 | 4500 |
+Cast iron manhole cover; CI cover; मैनहोल ढक्कन | 1500 | 9000 |
+Grease trap; oil separator for kitchen; trampa de grasa; ग्रीस ट्रैप | 2500 | 20000 |
+Septic tank; plastic septic tank; bio septic tank; सेप्टिक टैंक; fosa septica | 9000 | 60000 |
+Biogas toilet digester; bio toilet tank; bio digester tank; बायो टॉयलेट टैंक | 12000 | 45000 | IN,KE,TZ,NP,GH
+Cockroach trap for drain; anti odour drain cover; one way drain valve | 80 | 500 |
+
+## Pipe fittings and valves | build | goods | piece | 5,10,2,20 | hardware_store;pipe_supplier;building_supply_store | parts
+Pipe elbow; pipe bend; 90 degree elbow; एल्बो; codo; joelho | 8 | 120 |
+Pipe tee; T joint; टी जॉइंट | 10 | 150 |
+Pipe coupler; pipe socket; coupling; कपलिंग; niple | 8 | 90 |
+Pipe reducer; reducing socket; रिड्यूसर | 10 | 110 |
+Pipe union; union joint; यूनियन | 30 | 250 |
+Tank connector; bulkhead fitting; tank nipple; टैंक निप्पल | 30 | 250 |
+Ball valve; stop valve; shut off valve; बॉल वाल्व; llave de paso; registro de esfera | 60 | 900 |
+Gate valve; wheel valve; गेट वाल्व | 250 | 1800 |
+Non return valve; check valve; foot valve; एनआरवी वाल्व | 150 | 1500 |
+Float valve; ball cock; tank float; बॉल कॉक; boia; flotador | 80 | 700 |
+Pressure reducing valve; water pressure regulator | 600 | 4500 |
+Angle valve; angle cock; angular stop cock; एंगल कॉक | 120 | 900 |
+Pipe clamp; pipe clip; saddle clamp; पाइप क्लैंप; abrazadera | 5 | 80 |
+Hose clamp; jubilee clip; worm drive clamp; होज़ क्लिप | 10 | 90 |
+Pipe repair clamp; leak repair clamp | 80 | 700 |
+Thread seal tape; PTFE tape; plumbers tape; white tape for pipe; थ्रेड टेप | 10 | 60 |
+PVC solvent cement; pipe glue; CPVC solvent; पाइप सॉल्यूशन; pegamento PVC | 40 | 400 |
+Flexible connection pipe; braided connector; connection hose; कनेक्शन पाइप; chicote | 60 | 450 |
+Water meter; पानी का मीटर; hidrometro | 700 | 3500 |
+Hemp thread for plumbing; plumbers hemp; san ka dhaga; सन का धागा | 20 | 150 |
+
+## Taps and showers | build | goods | piece | 1,2,4,6 | bathroom_fixture_store;kitchen_and_bath_store;hardware_store | parts
+Basin tap; pillar cock; wash basin faucet; वॉश बेसिन नल; grifo de lavabo; torneira | 300 | 3500 |
+Bib cock; wall tap; pani ka nal; नल; llave de agua | 80 | 1200 |
+Garden tap; outdoor faucet; hose tap; hose bib; बगीचे का नल | 120 | 900 |
+Basin mixer; hot and cold tap; mixer tap; मिक्सर नल; monomando | 1200 | 7000 |
+Kitchen sink tap; sink mixer; kitchen faucet; सिंक का नल | 500 | 7000 |
+Pull out kitchen faucet; pull down sprayer tap | 2500 | 12000 |
+Shower head; overhead shower; rain shower; शावर; regadera; chuveiro | 250 | 4000 |
+Hand shower; telephone shower; handheld shower; हैंड शावर | 350 | 2500 |
+Shower mixer; bath mixer; shower valve; diverter; डाइवर्टर | 1500 | 9000 |
+Thermostatic shower mixer; thermostatic valve | 5000 | 20000 |
+Shower panel; shower column; shower tower | 6000 | 25000 |
+Electric shower head; instant hot shower; chuveiro eletrico; ducha electrica | 900 | 3500 | BR,PY,PE,EC,CO,GT,CR
+Health faucet; bidet sprayer; toilet jet spray; shattaf; हेल्थ फॉसेट | 250 | 1800 |
+Sensor tap; automatic faucet; touchless tap; सेंसर नल | 1800 | 9000 |
+Push tap; self closing tap; press cock; पुश कॉक | 500 | 2500 |
+Shower hose; shower pipe; hose for shower | 150 | 700 |
+Tap aerator; foam flow; water saving nozzle; नल की जाली | 20 | 250 |
+Tap cartridge; tap spindle; mixer cartridge; नल का स्पिंडल | 60 | 600 |
+Bath tub spout; wall spout | 400 | 2500 |
+Drinking water tap; RO tap; filter faucet; आरओ नल | 100 | 900 |
+
+## Toilets, basins and baths | build | goods | piece | 1,2,3,4 | bathroom_fixture_store;kitchen_and_bath_store;building_supply_store | parts
+Western toilet; commode; one piece toilet; वेस्टर्न कमोड; inodoro; vaso sanitario | 3000 | 16000 |
+Wall hung toilet; wall mounted commode; floating toilet | 5000 | 22000 |
+Squat toilet; Indian toilet seat; orissa pan; squatting pan; इंडियन सीट | 900 | 3500 |
+Japanese toilet seat; electronic bidet seat; smart toilet seat; 温水洗浄便座 | 12000 | 60000 |
+Smart toilet; automatic toilet; intelligent toilet | 25000 | 120000 |
+Bidet; bide; बिडेट | 4000 | 15000 | IT,ES,PT,AR,UY,FR
+Urinal; urinal pot; मूत्रालय; mingitorio; mictorio | 900 | 7000 |
+Toilet seat cover; commode seat; commode lid; टॉयलेट सीट कवर; tapa de inodoro | 350 | 2800 |
+Flush tank; PVC cistern; toilet cistern; फ्लश टैंक; caixa acoplada | 700 | 3000 |
+Concealed cistern; in wall cistern; concealed flush tank | 4500 | 16000 |
+Flush valve; flushometer; flush cock; फ्लश वाल्व | 1500 | 5000 |
+Toilet tank repair kit; flush fitting set; cistern fitting; फ्लश टैंक फिटिंग | 180 | 1200 |
+Composting toilet; dry toilet; urine diverting toilet; banheiro seco | 9000 | 80000 | SE,NO,FI,US,CA,ZA,AU,HT
+Camping toilet; portable toilet; chemical toilet | 2500 | 15000 |
+Wash basin; wall mounted sink; hand wash basin; वॉश बेसिन; lavabo; pia de banheiro | 900 | 6000 |
+Table top basin; counter top basin; vessel sink; टेबल टॉप बेसिन | 1500 | 9000 |
+Pedestal basin; pedestal sink; basin with stand | 2000 | 7500 |
+Bathroom vanity; vanity unit; basin cabinet; बाथरूम वैनिटी; gabinete de banheiro | 5000 | 45000 |
+Bathtub; acrylic bath; बाथटब; banera; banheira | 12000 | 70000 |
+Whirlpool bath; jet bathtub; spa bath | 60000 | 300000 |
+Wooden soaking tub; ofuro; hinoki bath; 檜風呂 | - | - | JP,US,CA
+Shower tray; shower base; shower pan | 4000 | 18000 |
+Shower enclosure; glass shower cubicle; shower cabin; शावर केबिन; box de banheiro | 12000 | 60000 |
+Shower screen; bath screen; glass shower partition | 7000 | 30000 |
+
+## Bathroom fittings | build | goods | piece | 1,2,4,6 | bathroom_fixture_store;hardware_store;home_goods_store | parts
+Towel rod; towel bar; towel rail; तौलिया रॉड; toallero | 200 | 2200 |
+Heated towel rail; towel warmer; towel radiator | 5000 | 25000 | GB,IE,DE,FR,IT,PL,RU,TR,UA
+Towel ring; napkin ring for basin; टॉवल रिंग | 150 | 900 |
+Robe hook; bathroom hook; खूंटी | 60 | 600 |
+Soap dish holder; soap stand; साबुनदानी; jabonera | 60 | 700 |
+Bathroom corner shelf; glass shelf; shower caddy; बाथरूम शेल्फ | 200 | 2000 |
+LED bathroom mirror; backlit mirror; lighted mirror; एलईडी शीशा | 2000 | 12000 |
+Grab bar; bathroom safety handle; support rail; पकड़ने की रॉड; barra de apoyo | 350 | 2500 |
+Shower curtain rod; curtain rail for bath | 200 | 1500 |
+Wall mounted soap dispenser; liquid soap dispenser; सोप डिस्पेंसर | 250 | 1800 |
+Hand dryer; automatic hand dryer; secador de manos | 2500 | 18000 |
+Bathroom exhaust fan; extractor fan; bathroom vent fan; एग्जॉस्ट फैन; extractor de bano | 900 | 4500 |
+Baby changing station; wall mounted changing table | 9000 | 35000 |
+
+## Kitchen fittings | build | goods | piece | 1,2,4,5 | kitchen_and_bath_store;hardware_store;home_improvement_store | parts
+Stainless steel sink; kitchen sink; single bowl sink; स्टील सिंक; fregadero; pia de cozinha | 1500 | 9000 |
+Double bowl sink; two bowl kitchen sink; sink with drainboard | 3500 | 16000 |
+Granite composite sink; quartz sink | 5000 | 18000 |
+Butler sink; farmhouse sink; belfast sink; ceramic kitchen sink | 9000 | 35000 | GB,IE,US,CA,AU,NZ
+Sink waste coupling; basin waste; drain strainer; सिंक कपलिंग | 120 | 700 |
+Food waste disposer; garbage disposal; sink grinder; in sink crusher | 9000 | 30000 |
+Modular kitchen basket; kitchen drawer basket; tandem box; मॉड्यूलर किचन बास्केट | 700 | 5000 |
+Bottle pull out; pull out pantry; masala pull out | 1500 | 7000 |
+Corner carousel unit; magic corner; lazy susan unit | 3500 | 22000 |
+Kitchen cabinet shutter; cabinet door; किचन कैबिनेट शटर | 900 | 6000 |
+Dish rack for cabinet; plate rack; थाली स्टैंड फिटिंग | 500 | 3000 |
+Kitchen worktop; laminate countertop; butcher block top; wooden worktop | 3000 | 25000 |
+
+## Water tanks and storage | build | goods | piece | 1,2,3,5 | building_supply_store;hardware_store;pipe_supplier | parts
+Plastic water tank; overhead tank; 1000 litre tank; छत की टंकी; tinaco; caixa d'agua | 4500 | 12000 |
+Large water storage tank; 5000 litre tank; bulk water tank | 25000 | 60000 |
+Underground water tank; sump tank; cisterna; अंडरग्राउंड टंकी | 14000 | 60000 |
+Stainless steel water tank; SS water tank; स्टील की टंकी | 9000 | 45000 |
+Loft tank; small water tank; 200 litre tank; लॉफ्ट टैंक | 1300 | 4500 |
+Water drum; 200 litre drum; plastic barrel; पानी का ड्रम; tambo de agua; bidon | 900 | 2500 |
+Jerrycan; jerry can; water can; जेरीकैन; mtungi wa maji; bidon plastique | 90 | 500 |
+IBC tank; 1000 litre cube tank; tote tank; cuve IBC | 4500 | 14000 |
+Collapsible water bag; pillow tank; bladder tank | 3500 | 40000 |
+Rain water tank; rain barrel; rainwater butt; water butt | 3000 | 18000 | AU,NZ,GB,US,DE,KE,ZA
+Rain water harvesting filter; rainwater filter; वर्षा जल फिल्टर | 2500 | 12000 |
+Tank stand; steel water tank stand; tower for water tank; टंकी का स्टैंड | 3500 | 30000 |
+Water tank cover; tank lid; टंकी का ढक्कन | 200 | 900 |
+Water level controller; automatic pump switch; float switch; वॉटर लेवल कंट्रोलर | 350 | 3000 |
+Water level alarm; tank overflow alarm; टंकी अलार्म | 200 | 900 |
+
+## Water pumps for home | build | goods | piece | 1,2,3,5 | hardware_store;pipe_supplier;electrical_supply_store | parts
+Water motor pump; monoblock pump; half hp pump; पानी की मोटर; bomba de agua | 2000 | 7000 |
+Self priming pump; suction pump; jet pump; सेल्फ प्राइमिंग पंप | 2500 | 9000 |
+Pressure booster pump; water pressure pump; pressure pump; प्रेशर पंप; bomba presurizadora | 4000 | 25000 |
+Submersible pump; borewell pump; deep well pump; सबमर्सिबल पंप; bomba sumergible | 9000 | 40000 |
+Sewage pump; dirty water pump; drainage pump; गंदे पानी का पंप | 4500 | 25000 |
+Sump pump; basement pump; flood pump | 3500 | 18000 |
+Hot water circulation pump; circulator pump; heating pump | 4500 | 22000 |
+Solar water pump; solar pump set; सोलर पंप; bomba solar | 25000 | 250000 |
+Hand pump; village hand pump; चापाकल; हैंडपंप; bomba manual | 1500 | 9000 |
+Rope pump; rope and washer pump; bomba de mecate | - | - | NI,TZ,GH,ET,GT
+Pump pressure tank; expansion tank; hydropneumatic tank | 1800 | 12000 |
+Automatic pump controller; dry run protector; pressure switch for pump | 700 | 3500 |
+Pump starter panel; submersible starter; motor starter box; मोटर स्टार्टर | 1200 | 6000 |
+
+## Water filters and softeners | build | goods | piece | 1,2,4,3 | water_softening_equipment_supplier;water_purification_service;hardware_store;home_improvement_store | parts
+Whole house water filter; main line filter; point of entry filter | 2500 | 18000 |
+Water softener; salt based softener; हार्ड वॉटर सॉफ्टनर; descalcificador | 9000 | 60000 |
+Tap water softener filter; shower filter; hard water filter for bathroom; शावर फिल्टर | 500 | 2500 |
+Sediment filter cartridge; spun filter; PP filter candle; स्पन फिल्टर | 60 | 350 |
+Carbon filter cartridge; activated carbon filter; कार्बन फिल्टर | 150 | 900 |
+RO membrane; reverse osmosis membrane; आरओ मेम्ब्रेन | 700 | 2500 |
+UV water steriliser; UV lamp for water filter; यूवी लैंप | 400 | 6000 |
+Ceramic water filter; ceramic candle filter; filtro de barro; clay pot filter | 500 | 3500 |
+Biosand filter; slow sand filter; household sand filter | 2500 | 9000 | KE,HT,KH,GT,ET,UG
+Iron removal filter; borewell water filter; आयरन रिमूवल फिल्टर | 5000 | 35000 |
+Sand media filter; pressure sand filter; multimedia filter | 9000 | 50000 |
+Tap mounted water filter; faucet water filter | 400 | 2500 |
+Water TDS meter; water tester; टीडीएस मीटर | 150 | 900 |
+
+## Water treatment by weight | build | goods | kg | 5,25,10,1 | water_softening_equipment_supplier;hardware_store;hot_tub_and_pool_store | parts
+Water softener salt; softener salt pellets; regeneration salt; सॉफ्टनर नमक | 18 | 70 |
+Bleaching powder; ब्लीचिंग पाउडर; chlorinated lime | 35 | 90 |
+Pool chlorine; TCCA powder; chlorine granules; पूल क्लोरीन; cloro para alberca | 200 | 500 |
+Alum; fitkari; potash alum; फिटकरी; alumbre | 40 | 130 |
+Activated carbon granules; filter carbon; एक्टिवेटेड कार्बन | 90 | 280 |
+Softener resin; ion exchange resin | 180 | 450 |
+Borehole gravel pack; filter gravel for well; filter media pebbles | 10 | 40 |
+
+## Water heaters and home heating | build | goods | piece | 1,2,4,3 | appliance_store;hvac_supplier;hardware_store;home_improvement_store | goods
+Solar water heater; solar geyser; सोलर वॉटर हीटर; calentador solar | 14000 | 45000 |
+Gas water heater; tankless gas heater; gas geyser; गैस गीज़र; calentador de paso | 4500 | 22000 |
+Combi boiler; gas boiler; central heating boiler; caldera; kombi | 60000 | 160000 | GB,IE,TR,IT,PL,DE,FR,ES,UA,RU,NL
+Heat pump water heater; heat pump boiler; एयर सोर्स वॉटर हीटर | 60000 | 180000 |
+Air source heat pump; house heat pump; luftwaermepumpe | 250000 | 900000 | DE,GB,FR,SE,NO,FI,NL,US,CA,JP
+Panel radiator; central heating radiator; heizkorper; radiateur | 4000 | 18000 | GB,IE,TR,IT,PL,DE,FR,ES,UA,RU,CN
+Electric radiator; wall heater; panel heater; convector heater | 2500 | 14000 |
+Underfloor heating mat; floor heating cable; ondol film; radiant floor kit | 5000 | 30000 | KR,DE,GB,US,CA,SE,NO,CN,TR
+Radiator valve; thermostatic radiator valve; TRV | 700 | 3500 | GB,IE,TR,IT,PL,DE,FR,ES,UA,RU
+Room thermostat; smart thermostat; heating control | 1500 | 20000 |
+Geyser heating element; water heater element; गीज़र एलिमेंट; resistencia de calentador | 250 | 1200 |
+Magnesium anode rod; geyser anode; water heater anode | 250 | 1500 |
+# ---- electrical goods
+
+## Wires and cables | build | goods | metre | 90,10,50,100 | electrical_supply_store;hardware_store;electrical_wholesaler | parts
+House wire; copper building wire; FR wire; bijli ka taar; बिजली का तार; cable electrico | 11 | 75 |
+Flexible cable; round flexible cord; three core flexible wire; फ्लेक्सिबल तार | 25 | 160 |
+Twin and earth cable; NM cable; flat house cable | 45 | 180 | GB,IE,US,CA,AU,NZ,ZA
+Aluminium service wire; twin flat service cable; सर्विस वायर | 12 | 60 | IN,BD,NP,PK
+Armoured cable; underground cable; SWA cable; आर्मर्ड केबल | 70 | 700 |
+Submersible flat cable; pump cable; सबमर्सिबल केबल | 40 | 220 |
+Earthing wire; earth cable; green wire; ground wire | 12 | 120 |
+Speaker wire; twin bell wire; figure eight cable | 8 | 50 |
+Welding cable; copper welding lead; वेल्डिंग केबल | 90 | 400 |
+Solar DC cable; PV wire; सोलर केबल | 35 | 90 |
+Control cable; multicore cable; signal cable | 30 | 250 |
+Alarm and CCTV cable; 3+1 camera wire; सीसीटीवी केबल | 10 | 35 |
+Overhead bare conductor; aluminium conductor; ACSR wire | 20 | 120 |
+Conduit pipe; PVC wiring pipe; electrical conduit; बिजली का पाइप; eletroduto | 10 | 60 |
+Flexible conduit; corrugated wiring pipe; GI flexible pipe | 6 | 60 |
+Cable trunking; casing capping; wire cover strip; केसिंग पट्टी; canaleta para cable | 12 | 90 |
+Cable tray; perforated cable tray; ladder tray | 120 | 600 |
+
+## Switches and sockets | build | goods | piece | 10,20,5,50 | electrical_supply_store;hardware_store;electrical_wholesaler | parts
+Light switch; modular switch; bijli ka switch; स्विच; interruptor; apagador | 20 | 250 |
+Wall socket; power outlet; plug point; receptacle; सॉकेट; tomacorriente | 40 | 450 |
+USB wall socket; USB charging outlet; type C wall socket | 400 | 1800 |
+Switch plate; modular plate; face plate; स्विच प्लेट | 50 | 500 |
+Switch board box; back box; concealed metal box; junction box for switch; स्विच बोर्ड | 25 | 250 |
+Dimmer switch; fan regulator; light dimmer; फैन रेगुलेटर | 100 | 900 |
+Smart switch; WiFi switch; touch switch; स्मार्ट स्विच | 600 | 4500 |
+Motion sensor switch; occupancy sensor; PIR sensor switch; सेंसर स्विच | 250 | 1500 |
+Bell push; doorbell button; घंटी का स्विच | 30 | 250 |
+Door bell; wireless doorbell; darwaze ki ghanti; दरवाज़े की घंटी; timbre | 120 | 1500 |
+Timer switch; plug timer; digital time switch; टाइमर स्विच | 300 | 2500 |
+Electrical plug; plug top; 3 pin plug; प्लग; clavija | 20 | 200 |
+Ceiling rose; connector block; terminal strip | 10 | 90 |
+Lamp holder; bulb holder; होल्डर; socket for bulb; bocal | 15 | 150 |
+Industrial plug and socket; CEE plug; three phase plug | 250 | 1500 |
+Weatherproof outdoor socket; IP65 socket box; outdoor electrical box | 300 | 1800 |
+
+## Power boards and adapters | build | goods | piece | 1,2,5,10 | electrical_supply_store;electronics_store;hardware_store | goods
+Extension board; power strip; extension cord with sockets; एक्सटेंशन बोर्ड; multicontacto; filtro de linha | 200 | 1800 |
+Extension cord reel; cable reel; drum extension lead; केबल रील | 900 | 6000 |
+Multi plug adapter; three way plug; मल्टी प्लग; benjamim; ladron electrico | 40 | 350 |
+Voltage stabiliser; stabilizer for AC; voltage regulator; स्टेबलाइजर; regulador de voltaje | 1500 | 8000 |
+Step down transformer; 220 to 110 converter; voltage converter | 700 | 6000 |
+Surge protector; fridge guard; TV guard; voltage protector | 400 | 3000 |
+
+## Breakers, boards and earthing | build | goods | piece | 1,2,5,10 | electrical_supply_store;electrical_wholesaler;hardware_store | parts
+MCB; miniature circuit breaker; एमसीबी; disyuntor; breaker termico; pastilla termica | 110 | 500 |
+RCCB; residual current device; RCD; GFCI breaker; ELCB; आरसीसीबी | 1200 | 4500 |
+MCCB; moulded case breaker; main breaker | 2500 | 15000 |
+Distribution board; DB box; consumer unit; breaker panel; fuse box; डीबी बॉक्स | 700 | 7000 |
+Kit kat fuse; fuse carrier; fuse holder; फ्यूज | 30 | 200 | IN,BD,NP,PK,LK
+HRC fuse; cartridge fuse; glass fuse | 40 | 350 |
+Main switch; isolator; changeover switch; मेन स्विच; चेंजओवर | 350 | 4500 |
+Automatic transfer switch; ATS panel; generator changeover | 3500 | 25000 |
+Contactor; magnetic contactor; motor contactor; कॉन्टैक्टर | 600 | 5000 |
+Overload relay; motor protection relay; ओवरलोड रिले | 500 | 3000 |
+Energy sub meter; electric sub meter; kWh meter; बिजली का सब मीटर | 400 | 2500 |
+Prepaid electricity meter; token meter; smart sub meter | 2500 | 8000 | ZA,KE,NG,GH,TZ,UG,IN,BD
+Earthing rod; ground rod; earthing electrode; अर्थिंग रॉड; varilla de tierra | 500 | 4500 |
+Earthing chemical bag; earthing compound; अर्थिंग पाउडर | 250 | 900 |
+Lightning arrester; lightning rod; lightning conductor; तड़ित चालक; pararrayos | 1200 | 9000 |
+Capacitor for motor; run capacitor; fan condenser; कंडेंसर | 40 | 500 |
+
+## Electrical small goods | build | goods | pack | 1,2,5,10 | electrical_supply_store;hardware_store;fastener_supplier | goods
+Insulation tape; electrical tape; bijli ki tape; बिजली की टेप; cinta aislante | 60 | 250 |
+Cable ties; zip ties; nylon tie; केबल टाई; cinchos; abracadeira de nylon | 40 | 300 |
+Wire connectors; wire nuts; lever connectors; push in wire connector | 80 | 600 |
+Cable lugs; crimp terminals; thimble for wire; ring terminal; थिम्बल | 60 | 500 |
+Heat shrink tube set; heat shrink sleeve; हीट श्रिंक ट्यूब; termorretractil | 100 | 500 |
+Cable clips; nail cable clip; wire clip; तार की क्लिप; grampas para cable | 25 | 150 |
+Cable gland; gland set; केबल ग्लैंड | 40 | 400 |
+Wire markers; cable label; cable tag | 60 | 400 |
+
+## Lamps and bulbs | build | goods | piece | 5,10,2,20 | lighting_store;electrical_supply_store;hardware_store | goods
+LED bulb; light bulb; एलईडी बल्ब; foco LED; lampada LED; ampoule | 50 | 250 |
+LED tube light; batten light; T5 tube; ट्यूब लाइट; tubo LED | 120 | 500 |
+Rechargeable emergency bulb; inverter bulb; backup bulb; इमरजेंसी बल्ब | 180 | 550 |
+Filament bulb; vintage bulb; edison bulb; incandescent bulb; पीला बल्ब | 20 | 300 |
+Halogen lamp; halogen bulb; G9 bulb; MR16 spotlight bulb; हैलोजन | 40 | 350 |
+Smart bulb; WiFi bulb; colour changing bulb; स्मार्ट बल्ब | 350 | 1800 |
+Night lamp; night light; plug in night light; नाइट लैंप; luz de noche | 40 | 400 |
+Infrared heat lamp; heat bulb; brooder lamp; लाल बल्ब | 150 | 900 |
+Compact fluorescent lamp; CFL bulb; energy saver bulb; सीएफएल | 90 | 300 |
+LED driver; LED power supply; LED adapter for strip | 80 | 1200 |
+
+## Light fittings | build | goods | piece | 1,2,4,10 | lighting_store;lighting_fixtures_and_equipment;electrical_supply_store;home_improvement_store | goods
+LED panel light; ceiling panel light; recessed panel; एलईडी पैनल लाइट | 200 | 1500 |
+Downlight; recessed light; COB light; pot light; can light; डाउनलाइट | 150 | 1200 |
+Surface ceiling light; flush mount light; ceiling lamp; plafon; plafoniera | 350 | 3500 |
+Pendant light; hanging light; hanging lamp; लटकन लाइट; lampara colgante | 500 | 8000 |
+Chandelier; jhoomar; झूमर; candelabro; lustre | 3000 | 30000 |
+Wall light; wall sconce; bracket light; दीवार लाइट; aplique | 350 | 3000 |
+Track light; spot light on rail; ट्रैक लाइट | 400 | 2500 |
+Strip light; LED strip roll; profile light; rope light; एलईडी स्ट्रिप; fita de LED | 150 | 2000 |
+Under cabinet light; wardrobe light; sensor cabinet light | 200 | 1500 |
+Picture light; mirror light; mirror front light; शीशे की लाइट | 400 | 3000 |
+Flood light; LED floodlight; halogen flood lamp; फ्लड लाइट; reflector LED; refletor | 400 | 5000 |
+Street light; road light; LED street lamp; स्ट्रीट लाइट; luminaria publica | 700 | 6000 |
+High bay light; warehouse light; factory light; हाई बे लाइट | 1500 | 8000 |
+Gate light; bollard light; pillar light; post lamp; गेट लाइट | 400 | 5000 |
+Garden light; spike light; path light; landscape light; गार्डन लाइट | 250 | 2500 |
+Bulkhead light; outdoor wall light; waterproof light fitting | 200 | 1800 |
+Emergency exit light; exit sign light; emergency twin spot | 700 | 4000 |
+Ceiling light with fan; fan with lamp; fandelier | 3000 | 18000 |
+
+## Fans for house and work | build | goods | piece | 1,2,4,10 | electrical_supply_store;appliance_store;electronics_store | goods
+Ceiling fan; pankha; छत का पंखा; सीलिंग फैन; ventilador de techo | 1300 | 4500 |
+BLDC ceiling fan; energy saving fan; remote ceiling fan; बीएलडीसी पंखा | 2500 | 6500 |
+Wall mounted fan; wall fan; दीवार पंखा | 1300 | 3500 |
+Kitchen exhaust fan; ventilation fan; rasoi ka exhaust; किचन एग्जॉस्ट फैन | 900 | 3500 |
+Industrial exhaust fan; heavy duty exhaust; axial fan | 2500 | 15000 |
+Industrial pedestal fan; farrata fan; drum fan; फर्राटा पंखा | 2500 | 9000 |
+Industrial ceiling fan; HVLS fan; big factory fan | 60000 | 250000 |
+Air curtain; door air curtain; एयर कर्टन | 6000 | 25000 |
+Inline duct fan; duct blower; tube fan | 1500 | 9000 |
+Outdoor misting fan; mist fan; water spray fan; मिस्ट फैन | 6000 | 25000 |
+
+## Batteries and backup power | build | goods | piece | 1,2,4,3 | battery_inverter_supplier;battery_store;electrical_supply_store | goods
+Home inverter; power backup inverter; UPS inverter; इन्वर्टर; inversor de corriente | 4500 | 15000 |
+Inverter battery; tubular battery; 150Ah battery; इन्वर्टर बैटरी | 9000 | 19000 |
+Lithium inverter battery; LiFePO4 battery; lithium battery pack; लिथियम बैटरी | 18000 | 90000 |
+Home energy storage battery; wall battery | 150000 | 800000 | AU,DE,US,ZA,GB,IT,PK,NG
+Inverter with battery set; inverter battery combo; इन्वर्टर बैटरी सेट | 14000 | 38000 | IN,BD,NP,PK,NG
+Sealed lead acid battery; SMF battery; UPS battery; 12V 7Ah battery | 800 | 9000 |
+Deep cycle battery; gel battery; leisure battery | 9000 | 35000 |
+Battery trolley; inverter stand; इन्वर्टर ट्रॉली | 700 | 2500 | IN,BD,NP,PK,NG
+Portable power station; solar generator box; camping power station | 14000 | 150000 |
+Distilled water for battery; battery water; बैटरी का पानी; agua destilada | 20 | 150 |
+Battery charger for lead acid; 12V charger; trickle charger; बैटरी चार्जर | 700 | 5000 |
+Battery terminal clamp; battery lug; बैटरी टर्मिनल | 40 | 300 |
+
+## Solar goods | build | goods | piece | 1,2,4,10 | solar_installation;battery_inverter_supplier;electrical_supply_store | goods
+Solar panel; PV panel; solar plate; सोलर पैनल; सोलर प्लेट; painel solar | 1500 | 18000 |
+Flexible solar panel; bendable solar panel | 3500 | 18000 |
+Foldable solar charger; portable solar panel; camping solar panel | 1800 | 15000 |
+Solar inverter; off grid solar inverter; hybrid inverter; सोलर इन्वर्टर | 7000 | 90000 |
+Grid tie inverter; on grid inverter; string inverter; ऑन ग्रिड इन्वर्टर | 18000 | 90000 |
+Micro inverter; solar microinverter; balcony solar inverter | 7000 | 18000 |
+Balcony solar kit; plug in solar kit; balkonkraftwerk | 25000 | 70000 | DE,AT,FR,IT,ES,NL,BE
+Solar charge controller; MPPT controller; PWM charge controller; सोलर चार्ज कंट्रोलर | 700 | 8000 |
+Solar home light kit; pay as you go solar kit; solar home system; सोलर होम लाइट; kit solar para casa | 1500 | 15000 | KE,TZ,UG,NG,ET,IN,BD,RW,ZM,MM
+Solar street light; all in one solar light; सोलर स्ट्रीट लाइट; lampara solar | 700 | 9000 |
+Solar garden light; solar stake light; solar lawn lamp; सोलर गार्डन लाइट | 120 | 900 |
+Solar wall light; solar motion sensor light; सोलर सेंसर लाइट | 250 | 1500 |
+Solar lantern; solar lamp; solar reading lamp; सोलर लालटेन; taa ya sola | 350 | 2500 |
+Solar fan; solar table fan; DC solar fan; सोलर पंखा | 1200 | 5000 |
+Solar panel stand; solar mounting structure; solar bracket; सोलर स्टैंड | 700 | 6000 |
+MC4 connector; solar cable connector | 25 | 150 |
+Solar combiner box; ACDB DCDB box; solar DC breaker box | 1500 | 9000 |
+Solar panel cleaning brush; solar wiper; solar cleaning kit | 900 | 7000 |
+Solar cooker; box solar cooker; सोलर कुकर; cocina solar | 2500 | 12000 |
+Small wind turbine; home windmill generator; पवन चक्की | 25000 | 200000 |
+Pico hydro generator; micro hydro turbine | - | - | PH,NP,LA,VN,PE
+
+## Generators | build | goods | piece | 1,2 | electrical_supply_store;hardware_store;machine_and_tool_rental | goods
+Petrol generator; portable generator; gasoline genset; जनरेटर; planta de luz; gerador | 14000 | 80000 |
+Diesel generator; silent genset; DG set; डीजल जनरेटर; planta electrica diesel | 70000 | 600000 |
+Inverter generator; quiet camping generator | 28000 | 150000 |
+Gas generator; LPG generator; natural gas standby generator | 35000 | 400000 |
+Generator alternator; dynamo head; अल्टरनेटर | 9000 | 60000 |
+Generator canopy; genset sound proof box; generator cover | 3000 | 30000 |
+Generator hour meter; engine hour meter | 250 | 1200 |
+
+# ---- tools
+
+## Hand tools | build | goods | piece | 1,2,5,10 | hardware_store;tools_wholesaler;do_it_yourself_store | parts
+Claw hammer; hathoda; हथौड़ा; martillo; martelo; nyundo | 150 | 900 |
+Sledge hammer; big hammer; ghan; घन; marreta | 350 | 1800 |
+Ball pein hammer; engineers hammer; chipping hand hammer | 180 | 700 |
+Rubber mallet; tile mallet; रबर हथौड़ा; mazo de goma | 120 | 600 |
+Screwdriver; pechkas; पेचकस; desarmador; chave de fenda | 40 | 350 |
+Pliers; combination pliers; plas; प्लास; alicate; pinzas | 150 | 700 |
+Long nose pliers; needle nose pliers; नोज़ प्लास | 130 | 600 |
+Side cutter; wire cutter; diagonal pliers; तार कटर | 130 | 700 |
+Wire stripper; cable stripper; वायर स्ट्रिपर; pelacables | 100 | 900 |
+Locking pliers; grip lock pliers; mole grips | 250 | 1000 |
+Adjustable spanner; adjustable wrench; screw wrench; रिंच; llave inglesa; perica | 200 | 1200 |
+Pipe wrench; stillson wrench; pipe pana; पाइप रिंच; llave stilson | 250 | 1800 |
+Water pump pliers; slip joint pliers; tongue and groove pliers | 250 | 1000 |
+Basin wrench; tap spanner; sink nut wrench | 200 | 900 |
+Hacksaw; hacksaw frame; लोहा काटने की आरी; arco de sierra | 120 | 700 |
+Hand saw; wood saw; aari; लकड़ी की आरी; serrucho; serrote | 200 | 1200 |
+Japanese pull saw; ryoba saw; dozuki; のこぎり | 700 | 4500 |
+Coping saw; fret saw; mitre box saw | 150 | 900 |
+Wood chisel; chheni; रुखानी; formon; formao | 90 | 700 |
+Cold chisel; stone chisel; lohe ki chheni; छेनी; cincel; talhadeira | 60 | 450 |
+Hand plane; wood planer; randa; रंदा; cepillo de carpintero | 350 | 3000 |
+Metal file; steel file; reti; रेती; lima; triangular file | 80 | 450 |
+Wood rasp; rasp file; escofina | 120 | 600 |
+Crowbar; pry bar; sabbal; सब्बल; barreta; pe de cabra | 200 | 1200 |
+Bolt cutter; chain cutter; बोल्ट कटर; cizalla | 500 | 3000 |
+Tin snips; sheet metal cutter; aviation snips; चादर कैंची; tijera de hojalatero | 200 | 1200 |
+Utility knife; box cutter; paper cutter; कटर; estilete | 30 | 350 |
+Hand stapler tacker; hand tacker; upholstery stapler; टैकर; engrapadora | 250 | 1500 |
+Rivet tool; hand riveter; pop riveter; रिवेट मशीन; remachadora | 250 | 1500 |
+C clamp; G clamp; शिकंजा; prensa C; sargento | 80 | 700 |
+Bar clamp; F clamp; quick clamp for wood | 200 | 1500 |
+Bench vice; bench vise; बेंच वाइस; tornillo de banco; morsa | 700 | 6000 |
+Centre punch; nail punch; punch tool; पंच | 40 | 300 |
+Pipe cutter; PVC pipe cutter; tube cutter; पाइप कटर | 200 | 2000 |
+Pipe threading die; die set for pipe; पाइप डाई | 900 | 7000 |
+Tile cutter; manual tile cutter; tile cutting machine by hand; टाइल कटर; cortadora de azulejo | 900 | 7000 |
+Glass cutter; kaanch katne ka cutter; कांच कटर | 60 | 500 |
+Suction lifter; glass suction cup; tile suction cup | 250 | 1500 |
+Work light; rechargeable site lamp; inspection lamp | 350 | 3000 |
+
+## Tool sets | build | goods | set | 1,2,3 | hardware_store;tools_wholesaler;do_it_yourself_store | goods
+Home tool kit; household tool set; tool box set; औज़ार किट; juego de herramientas | 700 | 6000 |
+Spanner set; open end wrench set; chabi set; पाना सेट; juego de llaves | 350 | 3000 |
+Socket set; ratchet set; goti set; गोटी सेट; juego de dados | 700 | 6000 |
+Hex key set; allen key set; L key set; एलन की सेट | 100 | 700 |
+Screwdriver set; precision screwdriver set; पेचकस सेट | 150 | 1500 |
+Drill bit set; barma set; ड्रिल बिट सेट; juego de brocas | 200 | 2000 |
+Hole saw set; hole cutter; होल सॉ | 300 | 2500 |
+Router bit set; trimmer bit set | 500 | 3000 |
+Wood carving tool set; carving chisels; नक्काशी औज़ार | 300 | 4000 |
+Tap and die set; thread cutting set; टैप डाई सेट | 600 | 4500 |
+Electrician tool kit; insulated tool set; इलेक्ट्रीशियन किट | 900 | 6000 |
+
+## Masonry and measuring tools | build | goods | piece | 1,2,5,10 | hardware_store;building_supply_store;tools_wholesaler | parts
+Brick trowel; karni; करनी; cuchara de albanil; colher de pedreiro | 80 | 500 |
+Plastering trowel; gurmala; finishing trowel; गुरमाला; llana; desempenadeira | 90 | 600 |
+Notched trowel; tile adhesive trowel; llana dentada | 100 | 600 |
+Wooden float; plaster float; rusa mala; रूसा | 60 | 300 |
+Aluminium straight edge; plaster screed bar; fanti; फंटी; regla de aluminio | 350 | 1500 |
+Mortar pan; tasla; ghamela; head pan; तसला; karai for cement | 120 | 450 |
+Builders bucket; rubber bucket; cement bucket; सीमेंट की बाल्टी; balde de obra | 80 | 350 |
+Wheelbarrow; hand trolley for sand; thela; व्हीलबैरो; carretilla; carrinho de mao | 1800 | 6500 |
+Spirit level; bubble level; लेवल; nivel de burbuja | 120 | 1500 |
+Plumb bob; sahul; साहुल; plomada; prumo | 60 | 400 |
+Line string; mason line; sootli; सूत; hilo de albanil | 20 | 150 |
+Steel measuring tape; inch tape; feeta; इंची टेप; फीता; cinta metrica | 50 | 500 |
+Long measuring tape; 30 metre tape; land measuring tape; surveyors tape | 250 | 1500 |
+Laser distance meter; laser measure; लेज़र टेप | 1200 | 8000 |
+Laser level; cross line laser; rotary laser; लेज़र लेवल | 1800 | 25000 |
+Water level tube; transparent level pipe; लेवल पाइप | 80 | 300 |
+Try square; carpenter square; गुनिया; escuadra | 80 | 600 |
+Angle finder; digital protractor; bevel gauge | 150 | 1800 |
+Chalk line reel; marking line; dora; tiralineas | 100 | 600 |
+Vernier caliper; digital caliper; वर्नियर कैलिपर; calibrador; paquimetro | 250 | 3500 |
+Digital multimeter; tester meter; volt meter; मल्टीमीटर; multimetro | 300 | 3000 |
+Line tester; voltage tester pen; current tester; टेस्टर; probador de corriente | 30 | 250 |
+Clamp meter; ampere clamp; क्लैंप मीटर; pinza amperimetrica | 700 | 6000 |
+Wall scanner; stud finder; stud detector | 800 | 6000 |
+Moisture meter; wood moisture tester; damp meter | 600 | 4500 |
+Infrared thermometer for work; laser temperature meter | 600 | 4500 |
+Concrete cube mould; slump cone | 700 | 3500 |
+
+## Power tools | build | goods | piece | 1,2,3,5 | hardware_store;tools_wholesaler;home_improvement_store | goods
+Drill machine; electric drill; power drill; ड्रिल मशीन; taladro; furadeira | 1300 | 6000 |
+Cordless drill; battery drill; cordless screwdriver; बैटरी ड्रिल; taladro inalambrico | 2000 | 14000 |
+Impact driver; impact wrench; cordless impact; इम्पैक्ट रिंच; llave de impacto | 3000 | 20000 |
+Rotary hammer drill; SDS drill; हैमर ड्रिल; rotomartillo; martelete | 3000 | 18000 |
+Demolition hammer; breaker machine; jackhammer; तोड़ने की मशीन; rompedora | 6500 | 40000 |
+Angle grinder; grinder machine; कटर ग्राइंडर; esmeriladora; amoladora; esmerilhadeira | 1500 | 8000 |
+Marble cutter machine; tile saw; stone cutter; मार्बल कटर; serra marmore | 2000 | 9000 |
+Circular saw; wood cutter machine; सर्कुलर आरी; sierra circular; serra circular | 3000 | 18000 |
+Jigsaw machine; electric jigsaw; जिगसॉ; sierra caladora; serra tico tico | 1800 | 12000 |
+Reciprocating saw; sabre saw; sierra sable | 3500 | 18000 |
+Mitre saw; chop saw for wood; mitre machine; sierra ingletadora | 9000 | 45000 |
+Table saw; wood saw table; sierra de mesa | 12000 | 80000 |
+Metal cut off machine; chop saw for iron; लोहा काटने की मशीन; tronzadora | 6000 | 18000 |
+Electric planer; wood planer machine; रंदा मशीन; plaina eletrica | 2500 | 12000 |
+Orbital sander; sanding machine; belt sander; घिसाई मशीन; lijadora; lixadeira | 1500 | 10000 |
+Wood router; trimmer machine; palm router; राउटर मशीन; tupia | 1800 | 14000 |
+Bench grinder; table grinder; बेंच ग्राइंडर; esmeril de banco | 2000 | 9000 |
+Heat blower; hot air tool; hot air blower; हीट ब्लोअर; pistola de calor | 800 | 4500 |
+Air blower machine; hand blower; dust blower; ब्लोअर मशीन; sopladora | 900 | 6000 |
+Rotary tool; mini grinder; engraving tool | 900 | 8000 |
+Pneumatic nailer; brad nailer; framing nailer; clavadora | 2500 | 25000 |
+Glue melt tool; hot glue applicator; ग्लू स्टिक मशीन | 150 | 900 |
+Air compressor; compressor machine; हवा वाला कंप्रेसर; compresor de aire | 6500 | 45000 |
+High pressure washer; pressure washer; jet washer; प्रेशर वॉशर; hidrolavadora; lavadora de alta pressao | 5000 | 30000 |
+Wall chaser; wall groove cutter; groove machine; दीवार काटने की मशीन | 5000 | 25000 |
+Core cutting machine; diamond core drill | 14000 | 60000 |
+Lathe for wood; wood turning lathe; खराद मशीन; torno para madera | 15000 | 120000 |
+Shop vacuum; wet and dry vacuum; dust extractor | 4500 | 30000 |
+
+## Site machines | build | goods | piece | 1,2 | machine_and_tool_rental;tools_wholesaler;building_supply_store | goods
+Concrete mixer machine; cement mixer; कंक्रीट मिक्सर; revolvedora; betoneira | 22000 | 120000 |
+Concrete vibrator; needle vibrator; वाइब्रेटर मशीन | 5000 | 25000 |
+Plate compactor; earth rammer; tamping rammer; कॉम्पैक्टर | 25000 | 110000 |
+Mini lift for site; builders hoist; monkey hoist; मटेरियल लिफ्ट | 20000 | 120000 |
+Chain pulley block; chain hoist; chain kuppi; चेन कुप्पी; polipasto | 2500 | 20000 |
+Electric winch; mini electric hoist; malacate | 7000 | 40000 |
+Bar bending machine; rebar bender; सरिया मोड़ने की मशीन | 7000 | 90000 |
+Block making machine; brick making machine; ईंट बनाने की मशीन; bloquera | 25000 | 400000 |
+Wall plastering machine; plaster spray machine | 35000 | 250000 |
+Hydraulic hand pallet truck; pallet jack; पैलेट ट्रॉली; patin hidraulico | 14000 | 35000 |
+Hydraulic bottle jack; lifting jack; जैक | 900 | 6000 |
+
+## Tool parts and discs | build | goods | piece | 5,10,1,20 | hardware_store;tools_wholesaler;abrasives_supplier | goods
+Cutting disc; metal cutting wheel; कटिंग ब्लेड; disco de corte | 25 | 150 |
+Grinding disc; grinding wheel; घिसने वाला पत्थर; disco de desbaste | 40 | 200 |
+Diamond blade; tile cutting blade; marble blade; डायमंड ब्लेड; disco diamantado | 120 | 1200 |
+Flap disc; sanding disc; disco flap | 30 | 200 |
+Circular saw blade; TCT blade; लकड़ी काटने का ब्लेड | 250 | 1800 |
+Hacksaw blade; aari ka blade; आरी ब्लेड; segueta | 10 | 90 |
+Masonry drill bit; concrete drill bit; hammer bit; ड्रिल बिट; broca de widia | 30 | 400 |
+Metal drill bit; HSS drill; cobalt drill bit | 25 | 250 |
+Wood drill bit; auger bit; spade bit | 40 | 450 |
+Wire wheel brush; cup brush for grinder | 60 | 350 |
+Polishing pad; buffing pad; buffing wheel; पॉलिशिंग पैड | 60 | 500 |
+Carbon brush for power tool; grinder carbon; कार्बन ब्रश | 20 | 150 |
+Sharpening stone; whetstone; dhaar lagane ka patthar; सान पत्थर; piedra de afilar | 80 | 900 |
+Power tool battery; spare drill battery | 900 | 7000 |
+
+## Tool storage and lifting | build | goods | piece | 1,2,5 | hardware_store;tools_wholesaler;home_improvement_store | goods
+Tool box; tool case; औज़ार पेटी; caja de herramientas | 300 | 4000 |
+Tool bag; tool belt; tool pouch; औज़ार बैग | 250 | 2500 |
+Tool trolley; roller tool cabinet; mechanic tool chest | 6000 | 60000 |
+Workbench; carpenter bench; folding workbench; banco de trabajo | 3000 | 25000 |
+Small parts organiser; screw box; bin rack | 200 | 2500 |
+Sack truck; hand truck; moving dolly; carretilla de carga; diablito | 1800 | 9000 |
+Nylon rope; rope; plastic rope; rassi; रस्सी; soga | 60 | 900 |
+Wire rope; steel cable; तार वाली रस्सी; cable de acero | 200 | 2000 |
+Steel chain; lohe ki zanjeer; ज़ंजीर; cadena de acero | 100 | 1500 |
+Lifting sling; webbing sling; round sling | 250 | 3000 |
+D shackle; bow shackle; carabiner hook; टर्नबकल | 40 | 400 |
+
+# ---- fasteners, locks, door goods
+
+## Nails and screws by weight | build | goods | kg | 1,5,10,2 | hardware_store;fastener_supplier;iron_and_steel_store | parts
+Wire nails; iron nails; keel; कील; clavos; pregos | 75 | 130 |
+Concrete nails; steel nails; masonry nails; कंक्रीट कील | 150 | 350 |
+Roofing nails; umbrella nails; clavos para techo | 120 | 260 |
+Shoe tacks and upholstery nails; carpet tacks; tachuelas | 180 | 450 |
+Nut bolts by weight; hex bolts; nat bolt; नट बोल्ट; tornillos y tuercas | 110 | 260 |
+Steel washers; plain washer; वाशर; arandelas | 110 | 300 |
+Fence staples; U nails; grampas para cerca | 100 | 250 |
+
+## Screws, plugs and small fixings | build | goods | pack | 1,2,5,10 | hardware_store;fastener_supplier;home_improvement_store | parts
+Drywall screws; black screws; gypsum screws; ड्राईवॉल स्क्रू; tornillos tablarroca | 80 | 450 |
+Wood screws; chipboard screws; pech; लकड़ी के पेंच; parafuso para madeira | 60 | 500 |
+Self drilling screws; roofing screws; SDS screws; tek screws; pijas | 120 | 700 |
+Stainless steel screws; SS screws; steel pech | 120 | 900 |
+Wall plugs; rawl plug; gitti for screw; expansion plug; गट्टी; taquetes | 20 | 200 |
+Anchor bolts; rawl bolt; expansion bolt; anchor fastener; एंकर बोल्ट; taquete expansivo | 80 | 900 |
+Pop rivets; blind rivets; रिवेट; remaches; rebites | 60 | 400 |
+Threaded rod; stud bolt rod; all thread bar; थ्रेडेड रॉड | 60 | 500 |
+Screw hooks; cup hooks; eye hooks; हुक | 30 | 250 |
+Adhesive wall hooks; stick on hooks; चिपकने वाले हुक | 60 | 400 |
+L bracket; corner bracket; angle cleat; एल ब्रैकेट; escuadra metalica | 40 | 500 |
+Timber connector plate; joist hanger; truss plate | 100 | 900 | US,CA,GB,AU,NZ,DE
+Staple pins for tacker; tacker pins; टैकर पिन | 40 | 200 |
+Picture hanging kit; picture hooks; wall hanging nails | 40 | 350 |
+
+## Door and cabinet hardware | build | goods | piece | 2,4,10,20 | hardware_store;building_supply_store;woodworking_supply_store | parts
+Door hinge; butt hinge; kabza; कब्ज़ा; bisagra; dobradica | 25 | 300 |
+Soft close hinge; hydraulic cabinet hinge; concealed hinge; सॉफ्ट क्लोज़ कब्ज़ा | 60 | 450 |
+Floor spring; glass door closer; फ्लोर स्प्रिंग | 1500 | 7000 |
+Door closer; hydraulic door closer; डोर क्लोज़र; cierrapuertas | 600 | 4500 |
+Door handle; darwaze ka handle; दरवाज़े का हैंडल; manija; macaneta | 150 | 1800 |
+Door knob; round handle; perilla; pomo | 150 | 1500 |
+Cabinet handle; drawer pull; almari handle; अलमारी हैंडल; jaladera; puxador | 30 | 450 |
+Drawer slide; telescopic channel; ball bearing slide; दराज चैनल; corredera de cajon | 150 | 1500 |
+Tower bolt; barrel bolt; chitkani; चिटकनी; pasador; ferrolho | 30 | 350 |
+Aldrop; door sliding bolt; kundi; कुंडी | 80 | 600 | IN,BD,NP,PK
+Hasp and staple; padlock hasp; kundi for lock; portacandado | 40 | 300 |
+Door stopper; magnetic door stopper; डोर स्टॉपर; tope de puerta | 40 | 500 |
+Door eye viewer; peephole; magic eye; डोर आई; mirilla | 60 | 500 |
+Door knocker; aldaba | 150 | 2000 |
+Door chain; safety door latch; security chain; दरवाज़े की चेन | 60 | 450 |
+Panic bar; push bar for exit door | 2500 | 12000 |
+Sliding door track; wardrobe sliding roller; barn door track; स्लाइडिंग चैनल | 400 | 5000 |
+Magnetic catch; cabinet magnet; touch latch | 15 | 150 |
+Gas strut; gas lift for bed; hydraulic lifter for cabinet | 200 | 1800 |
+Caster wheel; trolley wheel; furniture wheel; पहिया; rodaja; rodizio | 50 | 500 |
+Letter box; mail box; post box; लेटर बॉक्स; buzon | 400 | 5000 |
+
+## Locks and safes | build | goods | piece | 1,2,5,3 | hardware_store;key_and_locksmith;home_improvement_store | goods
+Padlock; tala; ताला; candado; cadeado; kufuli | 100 | 1000 |
+Combination padlock; number lock; नंबर वाला ताला | 100 | 1200 |
+Mortise lock; mortice door lock; मोर्टिस लॉक; cerradura de embutir | 700 | 6000 |
+Night latch; rim lock; main door lock; नाइट लैच | 700 | 4500 |
+Cylindrical lock; tubular lock; door knob lock; बेलनाकार ताला | 350 | 2000 |
+Deadbolt; cerrojo; deadlock | 700 | 5000 |
+Lock cylinder; euro cylinder; lock barrel; लॉक सिलेंडर; bombin | 250 | 3000 |
+Smart door lock; fingerprint lock; digital lock; डिजिटल लॉक; cerradura inteligente | 4000 | 30000 |
+Drawer lock; cupboard lock; almirah lock; दराज का ताला | 50 | 500 |
+Shutter lock; rolling shutter side lock; शटर लॉक | 150 | 1200 |
+Glass door lock; patch lock | 300 | 2500 |
+Key safe box; key lock box; wall key safe | 500 | 3000 |
+Home safe; locker box; tijori; तिजोरी; caja fuerte; cofre | 3000 | 30000 |
+Key blank; duplicate key blank | 10 | 120 |
+Electromagnetic lock; access control door lock; EM lock | 1200 | 6000 |
+
+## Ladders and scaffolding | build | goods | piece | 1,2,10,20 | hardware_store;machine_and_tool_rental;building_supply_store | parts
+Step ladder; household ladder; folding ladder; seedhi; सीढ़ी; escalera de tijera | 1200 | 7000 |
+Extension ladder; straight ladder; लंबी सीढ़ी; escalera extensible | 3000 | 18000 |
+Telescopic ladder; telescoping ladder | 4500 | 16000 |
+Bamboo ladder; baans ki seedhi; बांस की सीढ़ी | 300 | 1500 | IN,BD,NP,ID,VN,PH,MM
+Multi purpose ladder; aluminium multi fold ladder | 4500 | 15000 |
+Step stool; kitchen step; two step ladder; स्टूल सीढ़ी | 500 | 3000 |
+Scaffolding pipe; scaffold tube; पाड़ का पाइप; andamio tubo | 450 | 1500 |
+Scaffolding frame; cuplock standard; H frame scaffold; पाड़; andamio; andaime | 900 | 3000 |
+Scaffold coupler; scaffold clamp; swivel clamp | 60 | 200 |
+Adjustable steel prop; shuttering jack; props jack; puntal metalico; escora | 800 | 2200 |
+Shuttering plate; formwork plate; centring plate; शटरिंग प्लेट; cimbra | 900 | 2500 |
+Scaffold board; walk plank; walkway plank | 500 | 2500 |
+Mobile scaffold tower; wheeled scaffolding; aluminium tower | 14000 | 120000 |
+Trestle; saw horse; ghodi; घोड़ी; caballete | 500 | 3000 |
+Rope ladder; escape ladder; rassi ki seedhi | 600 | 4500 |
+
+## Work safety gear | build | goods | piece | 5,10,20,1 | safety_equipment_store;hardware_store;uniform_store | goods
+Safety helmet; hard hat; construction helmet; सेफ्टी हेलमेट; casco de seguridad; capacete de obra | 90 | 900 |
+Reflective safety vest; hi vis vest; safety jacket; सेफ्टी जैकेट; chaleco reflectante | 50 | 450 |
+Safety goggles; eye protection glasses; सेफ्टी चश्मा; lentes de seguridad | 50 | 600 |
+Dust mask; respirator mask; N95 work mask; धूल मास्क; mascarilla para polvo | 10 | 150 |
+Half face respirator; gas mask with filter; paint respirator | 450 | 3500 |
+Ear muffs; ear defenders; hearing protection; protector auditivo | 200 | 1500 |
+Safety harness; full body harness; fall protection belt; सेफ्टी बेल्ट; arnes | 700 | 5000 |
+Safety net; fall protection net; construction net; सेफ्टी नेट; red de seguridad | 700 | 6000 |
+Knee pads; tiler knee pads; घुटने का पैड; rodilleras | 200 | 1500 |
+Coverall; boiler suit; work overalls; dangri; डांगरी; overol | 450 | 2500 |
+Raincoat for work; rain suit; waterproof work suit | 350 | 2500 |
+Traffic cone; road cone; ट्रैफिक कोन; cono vial | 150 | 700 |
+Caution tape roll; barricade tape; danger tape; cinta de peligro | 60 | 300 |
+Safety sign board; warning sign; चेतावनी बोर्ड; letrero de seguridad | 60 | 700 |
+Fire extinguisher; aag bujhane wala cylinder; अग्निशामक; extintor | 900 | 5000 |
+Fire blanket; manta ignifuga | 350 | 2000 |
+Smoke alarm; smoke detector; धुआँ अलार्म; detector de humo | 400 | 3000 |
+Carbon monoxide alarm; CO detector; gas leak alarm; LPG leak detector; गैस लीक अलार्म | 500 | 3500 |
+Fire hose; fire hose reel; hose box; अग्नि नली | 2000 | 9000 |
+Fire bucket; sand bucket for fire; आग की बाल्टी | 300 | 900 |
+Eye wash station; emergency eye wash | 1500 | 15000 |
+First aid box for workplace; workplace first aid cabinet; फर्स्ट एड बॉक्स | 350 | 2500 |
+
+## Work gloves and boots | build | goods | pair | 5,10,1,20 | safety_equipment_store;hardware_store;uniform_store | goods
+Cotton work gloves; knitted gloves; सूती दस्ताने; guantes de algodon | 10 | 60 |
+Rubber coated gloves; grip gloves; nitrile coated gloves; रबर वाले दस्ताने | 35 | 250 |
+Leather work gloves; welding gloves; चमड़े के दस्ताने; guantes de carnaza | 90 | 700 |
+Electrical insulating gloves; high voltage gloves; बिजली के दस्ताने | 400 | 3500 |
+Cut resistant gloves; anti cut gloves | 150 | 900 |
+Chemical resistant gloves; long rubber gloves for work | 80 | 600 |
+Safety shoes; steel toe shoes; safety boots; सेफ्टी शूज़; botas de seguridad; botina de seguranca | 600 | 4500 |
+Gumboots; rubber boots; wellington boots; गम बूट; botas de hule; galochas | 300 | 1800 |
+
+## Welding goods | build | goods | piece | 1,2,5 | welding_supply_store;hardware_store;tools_wholesaler | goods
+Arc welding machine; inverter welding machine; welder; वेल्डिंग मशीन; soldadora; maquina de solda | 4500 | 25000 |
+MIG welding machine; CO2 welder; मिग वेल्डिंग मशीन | 14000 | 80000 |
+TIG welding machine; argon welding machine; टिग वेल्डिंग मशीन | 12000 | 70000 |
+Plasma cutter; plasma cutting machine; cortadora de plasma | 18000 | 120000 |
+Laser welding machine; handheld laser welder; fibre laser welder | 180000 | 600000 |
+Spot welding machine; battery spot welder | 2500 | 40000 |
+Welding helmet; welding mask; auto darkening helmet; वेल्डिंग हेलमेट; careta para soldar | 250 | 3000 |
+Welding goggles; gas welding glasses; वेल्डिंग चश्मा | 80 | 500 |
+Welding electrode holder; welding holder; होल्डर वेल्डिंग; portaelectrodo | 150 | 900 |
+Earth clamp for welding; ground clamp; अर्थ क्लैंप | 80 | 500 |
+Gas cutting torch; oxy fuel cutter; गैस कटर; soplete de corte | 1500 | 7000 |
+Blow torch; blow lamp; brazing torch; ब्लो लैंप; soplete | 250 | 2500 |
+Gas regulator for welding; oxygen regulator; argon regulator | 700 | 4500 |
+Oxygen cylinder refill for welding; industrial oxygen refill; ऑक्सीजन सिलेंडर वेल्डिंग | 250 | 700 |
+Argon gas refill; shielding gas refill; आर्गन गैस | 900 | 3500 |
+Acetylene gas refill; acetylene cylinder refill; dissolved acetylene | 1200 | 3500 |
+CO2 cylinder refill; carbon dioxide refill; सीओ2 रिफिल | 350 | 1200 |
+Soldering iron; kaiya; सोल्डरिंग आयरन; cautin; ferro de solda | 150 | 1500 |
+Welding blanket; fire resistant welding curtain | 700 | 5000 |
+Welding magnet; magnetic welding clamp; वेल्डिंग मैग्नेट | 120 | 800 |
+
+## Welding rods and wire | build | goods | kg | 5,2,10,20 | welding_supply_store;hardware_store;iron_and_steel_store | parts
+Welding rod; welding electrode; mild steel electrode; वेल्डिंग रॉड; electrodo; eletrodo | 90 | 190 |
+Stainless steel welding rod; SS electrode; SS 308 rod | 450 | 900 |
+Cast iron welding rod; nickel electrode | 900 | 3500 |
+MIG wire; CO2 welding wire; flux cored wire; alambre para soldar MIG | 95 | 260 |
+TIG filler rod; TIG wire; brazing rod | 150 | 900 |
+Soldering tin; tin solder; solder wire reel; ranga; रांगा; estano para soldar | 1500 | 4500 |
+Flux paste; brazing flux; soldering paste; suhaga; सुहागा फ्लक्स | 200 | 900 |
+# ---- garden
+
+## Flowering plants | home | goods | piece | 5,2,10,20 | nursery_and_gardening_store;florist;greenhouse | clothes
+Rose plant; gulab ka paudha; गुलाब का पौधा; rosal; roseira | 50 | 350 |
+Hibiscus plant; gudhal; गुड़हल; cayena; gumamela | 40 | 250 |
+Jasmine plant; mogra; chameli; मोगरा; melati; sampaguita | 40 | 250 |
+Marigold plant; genda; गेंदे का पौधा; cempasuchil plant | 10 | 40 |
+Bougainvillea; paper flower; बोगनवेलिया; buganvilla | 60 | 500 |
+Geranium plant; pelargonium; geranio | 80 | 350 |
+Petunia plant; पेटूनिया | 15 | 80 |
+Chrysanthemum plant; guldaudi; गुलदाउदी; crisantemo; 菊 | 30 | 200 |
+Orchid plant; phalaenopsis; ऑर्किड; orquidea; anggrek | 300 | 1500 |
+Anthurium plant; flamingo flower; एंथुरियम | 200 | 900 |
+Hydrangea; hortensia; हाइड्रेंजिया; 紫陽花 | 150 | 900 |
+Lavender plant; lavanda; लैवेंडर | 120 | 500 |
+Azalea plant; rhododendron plant; अज़ेलिया | 150 | 900 |
+Peace lily; spathiphyllum; पीस लिली | 100 | 500 |
+Plumeria tree; frangipani; champa; चंपा; kamboja | 100 | 900 |
+Lotus plant; kamal; कमल का पौधा; water lily plant | 150 | 900 |
+Christmas star plant; poinsettia; nochebuena; पॉइनसेटिया | 100 | 450 |
+Protea plant; king protea | - | - | ZA,AU,NZ,US
+Camellia plant; tsubaki; 椿 | 200 | 1500 | JP,CN,KR,US,GB,PT
+
+## Indoor and leafy plants | home | goods | piece | 2,5,1,10 | nursery_and_gardening_store;florist;greenhouse | clothes
+Money plant; pothos; devil's ivy; मनी प्लांट; potus; jiboia | 40 | 300 |
+Snake plant; sansevieria; mother in law's tongue; स्नेक प्लांट; lengua de suegra | 100 | 500 |
+Areca palm; एरेका पाम; palma areca | 150 | 800 |
+ZZ plant; zamioculcas; ज़ेडज़ेड प्लांट | 150 | 600 |
+Rubber plant; ficus elastica; रबर प्लांट | 120 | 700 |
+Monstera; swiss cheese plant; मॉन्स्टेरा; costela de adao | 200 | 1200 |
+Fiddle leaf fig; ficus lyrata | 400 | 2500 |
+Spider plant; ribbon plant; chlorophytum; स्पाइडर प्लांट | 40 | 200 |
+Aloe vera plant; ghritkumari; एलोवेरा का पौधा; sabila; babosa | 40 | 250 |
+Succulent plant; suculenta; सकुलेंट | 50 | 300 |
+Cactus plant; कैक्टस; cacto | 60 | 500 |
+Bonsai tree; bonsai; बोनसाई; 盆栽 | 400 | 5000 |
+Lucky bamboo; dracaena; लकी बैम्बू; bambu da sorte | 100 | 600 |
+Fern plant; boston fern; फर्न; samambaia; helecho | 60 | 400 |
+Croton plant; क्रोटन | 50 | 300 |
+Jade plant; lucky plant; जेड प्लांट; arbol de jade | 50 | 350 |
+Air plant; tillandsia | 100 | 500 |
+Aquarium plant; live water plant; एक्वेरियम का पौधा | 40 | 300 |
+
+## Herb and vegetable plants | home | goods | piece | 5,10,2,20 | nursery_and_gardening_store;farmers_market;greenhouse | clothes
+Holy basil plant; tulsi; तुलसी का पौधा; ocimum | 20 | 100 |
+Basil plant; sweet basil; albahaca; manjericao; basilico | 40 | 200 |
+Mint plant; pudina plant; पुदीने का पौधा; hierbabuena | 25 | 150 |
+Rosemary plant; romero; alecrim; रोज़मेरी | 80 | 350 |
+Curry leaf plant; kadi patta; करी पत्ता का पौधा; meetha neem | 40 | 200 | IN,LK,MY,SG,AE,GB
+Lemongrass plant; citronella; लेमनग्रास; sereh; serai | 40 | 200 |
+Thyme plant; tomillo; थाइम | 80 | 300 |
+Tomato seedling; tamatar ka paudha; टमाटर का पौधा; plantin de tomate | 3 | 30 |
+Chilli seedling; mirch ka paudha; मिर्च का पौधा; plantin de chile | 3 | 30 |
+Strawberry plant; स्ट्रॉबेरी का पौधा; planta de fresa | 15 | 100 |
+Betel leaf plant; paan ka paudha; पान का पौधा | 40 | 200 | IN,BD,LK,MM,TH
+Stevia plant; meethi tulsi; स्टीविया | 40 | 200 |
+Brahmi plant; bacopa; ब्राह्मी का पौधा | 30 | 150 | IN,LK,NP
+
+## Trees and saplings | farm | goods | piece | 10,50,100,5 | nursery_and_gardening_store;farm_equipment_and_supply;greenhouse | clothes
+Mango sapling; grafted mango plant; aam ka paudha; आम का पौधा; arbol de mango | 80 | 500 |
+Guava sapling; amrud ka paudha; अमरूद का पौधा; guayabo | 40 | 250 |
+Lemon tree sapling; nimbu ka paudha; नींबू का पौधा; limonero | 50 | 350 |
+Orange tree; mandarin plant; santra ka paudha; संतरे का पौधा; naranjo | 60 | 400 |
+Papaya sapling; papita ka paudha; पपीते का पौधा | 15 | 80 |
+Banana sapling; tissue culture banana; kele ka paudha; केले का पौधा; hijuelo de platano | 15 | 80 |
+Coconut sapling; nariyal ka paudha; नारियल का पौधा; coqueiro | 80 | 500 |
+Pomegranate sapling; anar ka paudha; अनार का पौधा | 40 | 250 |
+Apple tree sapling; seb ka paudha; सेब का पौधा; manzano; macieira | 80 | 600 |
+Avocado sapling; grafted avocado; aguacate; एवोकाडो का पौधा; mparachichi | 150 | 700 |
+Olive tree; olivo; jaitoon ka paudha; ज़ैतून का पौधा; zeytin fidani | 200 | 2500 |
+Grape vine plant; angoor ki bel; अंगूर की बेल; parra; videira | 40 | 350 |
+Fig tree; anjeer ka paudha; अंजीर का पौधा; higuera | 60 | 400 |
+Date palm sapling; tissue culture date palm; khajoor ka paudha; खजूर का पौधा | 1500 | 5000 | AE,SA,EG,IN,DZ,TN,IQ,OM,MA,PK
+Dragon fruit plant; pitaya cutting; ड्रैगन फ्रूट का पौधा; thanh long | 30 | 200 |
+Coffee seedling; coffee plant; mche wa kahawa; almacigo de cafe | 8 | 60 | BR,CO,ET,UG,KE,VN,IN,HN,PE,GT,ID,TZ,RW
+Tea seedling; tea plant; chai ka paudha; चाय का पौधा | 6 | 40 | IN,KE,LK,CN,BD,RW,VN,UG
+Cocoa seedling; cacao plant; plantula de cacao | 10 | 80 | GH,CI,NG,CM,EC,ID,BR,PE,DO
+Oil palm seedling; bibit sawit; पाम ऑयल का पौधा | 150 | 500 | ID,MY,TH,NG,GH,CI,CO,IN
+Rubber tree seedling; bibit karet | 40 | 150 | TH,ID,VN,IN,CI,LK,MY
+Cashew sapling; kaju ka paudha; काजू का पौधा; cajueiro | 40 | 200 | IN,VN,TZ,CI,NG,BR,MZ,GH
+Peach tree; plum tree; aadu ka paudha; आड़ू का पौधा; durazno | 60 | 500 |
+Cherry tree sapling; cerezo; चेरी का पौधा | 200 | 1500 | TR,US,CL,DE,IR,IT,ES,JP
+Walnut sapling; akhrot ka paudha; अखरोट का पौधा; nogal | 150 | 900 |
+Durian sapling; bibit durian; ต้นทุเรียน | 200 | 1200 | TH,MY,ID,VN,PH
+Teak sapling; sagwan ka paudha; सागौन का पौधा | 10 | 80 |
+Eucalyptus sapling; safeda paudha; सफेदा का पौधा; muda de eucalipto | 5 | 25 |
+Neem tree sapling; neem ka paudha; नीम का पौधा; mwarobaini | 15 | 100 |
+Moringa sapling; drumstick tree; sahjan ka paudha; सहजन का पौधा; malunggay | 15 | 100 |
+Bamboo sapling; baans ka paudha; बांस का पौधा | 20 | 200 |
+Hedge plant; boxwood; thuja; cypress hedge; seto | 40 | 400 |
+Shade tree; gulmohar; street tree sapling; छायादार पेड़ | 40 | 500 |
+Real Christmas tree; abeto de navidad | 800 | 6000 | US,CA,GB,DE,FR,DK,AU,IE,NL,MX
+
+## Flower bulbs and lawn by the piece | home | goods | piece | 10,20,50,5 | nursery_and_gardening_store;florist | clothes
+Tulip bulb; tulipan; ट्यूलिप बल्ब; tulp | 20 | 80 |
+Lily bulb; लिली का बल्ब; bulbo de lirio | 25 | 120 |
+Daffodil bulb; narcissus bulb; nargis; नरगिस | 20 | 80 |
+Gladiolus bulb; gladiolo; ग्लेडियोलस | 8 | 40 |
+Tuberose bulb; rajnigandha; रजनीगंधा; nardo | 5 | 25 | IN,BD,MX,TH
+Dahlia tuber; डहलिया | 30 | 250 |
+Saffron corm; crocus bulb; kesar bulb; केसर का बल्ब | 15 | 60 | IN,IR,AF,ES,MA,NL
+
+## Lawn grass | home | goods | sq_ft | 200,500,1000,100 | nursery_and_gardening_store;home_improvement_store | clothes
+Lawn turf; sod grass; natural grass roll; ghaas ka lawn; लॉन की घास; pasto en rollo | 8 | 40 |
+Artificial grass; synthetic turf; plastic grass; आर्टिफिशियल घास; pasto sintetico; grama sintetica | 25 | 130 |
+
+## Pots and planters | home | goods | piece | 5,10,2,20 | nursery_and_gardening_store;home_goods_store;home_decor_store | clothes
+Plastic flower pot; gamla; गमला; maceta; vaso de planta | 20 | 250 |
+Clay flower pot; terracotta pot; mitti ka gamla; मिट्टी का गमला; maceta de barro | 25 | 350 |
+Ceramic planter; ceramic pot for plants; सिरेमिक गमला | 150 | 1500 |
+Cement planter; concrete pot; सीमेंट का गमला | 150 | 1500 |
+Fibre planter; FRP planter; large decorative planter | 700 | 5000 |
+Hanging basket; hanging pot; लटकने वाला गमला; macetero colgante | 60 | 500 |
+Grow bag; plant bag; ग्रो बैग; bolsa de cultivo | 15 | 150 |
+Raised garden bed; planter box; vegetable bed box | 1500 | 9000 |
+Window box; railing planter; balcony planter; रेलिंग गमला; balconera | 120 | 1200 |
+Vertical garden frame; green wall panel; वर्टिकल गार्डन | 200 | 2000 |
+Pot saucer; plate under pot; गमले की प्लेट | 15 | 150 |
+Plant stand; pot stand; गमला स्टैंड | 300 | 3000 |
+Seedling tray; germination tray; pro tray; पौध ट्रे; almaciguera | 12 | 150 |
+Self watering pot; water reservoir planter | 150 | 1200 |
+Jute plant hanger; macrame hanger; मैक्रेमे हैंगर | 80 | 700 |
+Kokedama; moss ball plant; 苔玉 | 250 | 900 | JP,US,FR,DE
+
+## Soil and growing media | home | goods | bag | 1,2,5,10 | nursery_and_gardening_store;hydroponic_gardening_store;farming_equipment_and_supply_store | parts
+Potting soil; potting mix; gamle ki mitti; गमले की मिट्टी; sustrato; terra vegetal | 100 | 500 |
+Garden soil; topsoil; bagiche ki mitti; बगीचे की मिट्टी; tierra negra | 80 | 350 |
+Red soil bag; lal mitti; लाल मिट्टी | 70 | 250 | IN,LK
+Coco peat; coir pith; cocopeat block; कोकोपीट; fibra de coco | 60 | 400 |
+Peat moss; sphagnum peat; turba | 400 | 2500 |
+Perlite; perlita; परलाइट | 150 | 900 |
+Vermiculite; वर्मीक्युलाइट | 150 | 900 |
+Clay pebbles; LECA balls; expanded clay; argila expandida | 200 | 900 |
+Bark mulch; wood chip mulch; pine bark | 250 | 900 |
+Rice husk ash; carbonised rice hull; rakh for plants | 40 | 200 | PH,VN,TH,IN,ID,BD
+Decorative pebbles; white garden pebbles; gol patthar; सजावटी पत्थर; piedra decorativa | 100 | 600 |
+Bonsai soil; akadama; 赤玉土 | 400 | 2000 |
+Cactus soil mix; succulent mix | 120 | 500 |
+
+## Garden hand tools | home | goods | piece | 1,2,5,10 | nursery_and_gardening_store;hardware_store;farming_equipment_store | parts
+Garden trowel; hand trowel; khurpi; खुरपी; palita de jardin | 40 | 350 |
+Shovel; belcha; phawda; फावड़ा; pala; koleo | 200 | 900 |
+Garden spade; digging spade; bel spade; कुदाल | 250 | 1200 |
+Garden fork; digging fork; pitchfork; trinche | 300 | 1500 |
+Garden rake; leaf rake; panja; पंजा; rastrillo; ancinho | 150 | 900 |
+Garden hoe; hand hoe; kudal; azadon; enxada; jembe | 150 | 700 |
+Hand weeder; dandelion remover tool; weeding fork; निराई खुरपी | 60 | 500 |
+Pruning shears; secateurs; hand pruner; कटर पौधे का; tijera de podar | 150 | 1500 |
+Hedge shears; hedge scissors; बाड़ की कैंची | 350 | 1800 |
+Loppers; branch cutter; डाल काटने की कैंची | 450 | 2500 |
+Pruning saw; folding saw; टहनी की आरी; serrucho de podar | 200 | 1500 |
+Pole pruner; fruit picker pole; फल तोड़ने का डंडा | 400 | 3500 |
+Grafting knife; grafting tool; कलम का चाकू; navaja de injerto | 80 | 900 |
+Bulb planter; dibber; hole digger for bulbs | 120 | 700 |
+Post hole digger; earth auger by hand; गड्ढा खोदने का औज़ार; pala hoyadora | 500 | 2500 |
+Grass shears; lawn scissors; ghaas ki kainchi; घास की कैंची | 150 | 900 |
+Lawn edger; half moon edger | 350 | 1800 |
+Watering can; jhari; झारी; regadera de jardin; regador | 100 | 800 |
+Garden hand sprayer; plant mist bottle; पौधों का स्प्रे; rociador | 50 | 500 |
+Garden gloves; gardening gloves; बागवानी दस्ताने | 60 | 500 |
+Garden kneeler; kneeling pad; garden seat | 250 | 2000 |
+
+## Watering the garden | home | goods | piece | 1,2,5,3 | nursery_and_gardening_store;hardware_store;irrigation_service | parts
+Garden hose; water pipe for garden; pani ka pipe; पानी का पाइप; manguera de jardin; mangueira | 350 | 2500 |
+Hose nozzle; spray nozzle; water spray head; पाइप का नोज़ल | 80 | 900 |
+Hose reel; hose trolley; hose winder | 900 | 7000 |
+Hose connector; quick connector; tap connector | 30 | 300 |
+Lawn sprinkler; garden sprinkler; फव्वारा स्प्रिंकलर; aspersor de jardin | 120 | 1500 |
+Drip kit for pots; balcony drip system; गमलों का ड्रिप किट | 300 | 2500 |
+Garden water timer; automatic watering timer; irrigation controller | 900 | 5000 |
+Watering globe; self watering spike; plant drip bulb | 60 | 400 |
+Soil moisture meter; soil pH meter; मिट्टी नमी मीटर | 250 | 1500 |
+
+## Garden machines | home | goods | piece | 1,2 | lawn_mower_store;farming_equipment_store;hardware_store | goods
+Lawn mower; grass cutting machine; घास काटने की मशीन; podadora; cortador de grama | 3500 | 45000 |
+Ride on mower; lawn tractor; garden tractor | 150000 | 500000 | US,CA,AU,NZ,GB,IE,ZA,DE
+Robot lawn mower; robotic mower; maehroboter | 45000 | 250000 |
+Brush cutter; grass trimmer; string trimmer; strimmer; ब्रश कटर; desbrozadora | 5000 | 25000 |
+Trimmer line; nylon cutting line; brush cutter wire; hilo para desbrozadora | 100 | 700 |
+Hedge trimmer; hedge cutting machine; हेज ट्रिमर; cortasetos | 3500 | 18000 |
+Chainsaw; chain saw; पेड़ काटने की मशीन; motosierra; motosserra | 5000 | 45000 |
+Chainsaw chain; saw chain; चेनसॉ की चेन | 350 | 1800 |
+Leaf blower; leaf vacuum; पत्ता ब्लोअर | 2500 | 20000 |
+Garden shredder; wood chipper; branch chipper; trituradora de ramas | 15000 | 120000 |
+Garden tiller; mini cultivator; motoazada; motocultor de jardin | 14000 | 60000 |
+Log splitter; wood splitter; partidora de lena | 18000 | 120000 | US,CA,GB,DE,FR,PL,SE,FI,NO,AU
+Snow blower; snow thrower | 25000 | 180000 | US,CA,RU,NO,SE,FI,JP,KZ
+Snow shovel; snow pusher; pala de nieve | 400 | 2500 | US,CA,RU,NO,SE,FI,JP,DE,PL,AT,CH,UA
+
+## Garden things and outdoor living | home | goods | piece | 1,2,4,3 | outdoor_furniture_store;nursery_and_gardening_store;home_improvement_store | clothes
+Garden bench; park bench; बगीचे की बेंच; banco de jardin | 2500 | 18000 |
+Garden table and chairs; patio set; outdoor dining set; गार्डन टेबल कुर्सी; juego de jardin | 6000 | 60000 |
+Garden swing; jhoola; झूला; porch swing; columpio de jardin | 4000 | 30000 |
+Sun lounger; pool lounger; deck chair; tumbona; espreguicadeira | 2500 | 18000 |
+Garden umbrella; patio umbrella; beach parasol; गार्डन छाता; sombrilla; ombrelone | 1500 | 20000 |
+Gazebo; garden canopy; pergola kit; गज़ेबो; cenador | 6000 | 90000 |
+Shade sail; sun shade cloth; vela de sombra | 700 | 6000 |
+Garden shed; tool shed; storage shed; caseta de jardin | 15000 | 120000 | US,CA,GB,IE,AU,NZ,DE,FR,SE,NL
+Small greenhouse; garden polytunnel; balcony greenhouse; mini invernadero | 2000 | 25000 |
+Garden trellis; plant support net; climbing net; बेल का जाल; malla espaldera | 150 | 1500 |
+Plant stakes; moss pole; coir pole; पौधे का सहारा; tutor para plantas | 40 | 350 |
+Plastic garden fence; picket fence panel; small garden border | 200 | 2000 |
+Artificial hedge panel; plastic green wall; vertical grass mat | 150 | 1200 |
+Garden fountain; water fountain; fuente de jardin; फव्वारा | 3500 | 35000 |
+Fountain pump; pond pump; फव्वारे की मोटर | 300 | 3000 |
+Pond liner; koi pond liner; तालाब की शीट | 1500 | 18000 |
+Garden statue; garden gnome; buddha garden statue; बगीचे की मूर्ति | 700 | 9000 |
+Stone lantern; ishidoro; 石灯籠 | 4000 | 60000 | JP,ID,US,GB
+Compost bin; home composter; khad banane ka dibba; खाद का डिब्बा; compostera; composteira | 700 | 7000 |
+Bokashi bin; kitchen compost bucket | 900 | 4500 |
+Barbecue grill; charcoal grill; BBQ; बारबेक्यू; parrilla; churrasqueira | 1200 | 15000 |
+Fire pit; outdoor fire bowl; brasero | 2500 | 25000 |
+Outdoor pizza oven; tandoor oven; clay oven; तंदूर; horno de barro | 3000 | 45000 |
+Patio heater; gas patio heater; outdoor heater | 7000 | 35000 |
+Pool filter pump; swimming pool pump; bomba de alberca | 5000 | 35000 |
+Hot tub; outdoor spa; inflatable hot tub | 45000 | 500000 | US,CA,GB,DE,NZ,AU,SE,NO,FI,NL
+Trampoline; garden trampoline; brincolin; cama elastica | 6000 | 40000 |
+
+## Garden seeds in packets | home | goods | pack | 5,10,2,3 | nursery_and_gardening_store;agricultural_seed_store | clothes
+Flower seeds packet; phool ke beej; फूलों के बीज; semillas de flores | 25 | 150 |
+Vegetable seed kit; kitchen garden seeds; sabzi ke beej; सब्जी के बीज; semillas de hortalizas | 50 | 400 |
+Lawn grass seed; doob ghaas ka beej; दूब घास के बीज; semilla de pasto; grama semente | 100 | 700 |
+Microgreen seeds; sprouting seeds; माइक्रोग्रीन बीज | 60 | 350 |
+Herb seeds; basil seeds for planting; oregano seeds; semillas de hierbas | 30 | 200 |
+Sunflower seeds for planting; surajmukhi ke beej; सूरजमुखी के पौधे के बीज | 30 | 200 |
+Rooting hormone powder; जड़ बढ़ाने का पाउडर; hormona de enraizamiento | 60 | 350 |
+Yellow sticky trap; insect sticky card; चिपकने वाला ट्रैप; trampa cromatica | 80 | 400 |
+Fruit fly trap; pheromone trap; फेरोमोन ट्रैप | 60 | 500 |
+
+# ---- farm goods
+
+## Grain seeds | farm | goods | kg | 5,10,40,20 | agricultural_seed_store;farming_equipment_and_supply_store;agricultural_cooperative | parts
+Wheat seed; gehu ka beej; गेहूं का बीज; semilla de trigo; buğday tohumu | 35 | 80 |
+Paddy seed; rice seed; dhan ka beej; धान का बीज; benih padi; mbegu ya mpunga | 40 | 120 |
+Hybrid paddy seed; hybrid rice seed; हाइब्रिड धान बीज | 250 | 450 |
+Maize seed; hybrid corn seed; makka ka beej; मक्का का बीज; semilla de maiz; mbegu ya mahindi | 150 | 600 |
+Pearl millet seed; bajra ka beej; बाजरे का बीज; semence de mil | 150 | 500 | IN,NE,ML,SN,NG,SD,BF,PK
+Sorghum seed; jowar ka beej; ज्वार का बीज; mbegu ya mtama | 80 | 350 |
+Finger millet seed; ragi ka beej; रागी का बीज; mbegu ya ulezi | 50 | 160 | IN,UG,KE,TZ,ET,NP
+Barley seed; jau ka beej; जौ का बीज; semilla de cebada | 35 | 90 |
+Oat seed; jai ka beej; जई का बीज; semilla de avena | 45 | 110 |
+Teff seed; ጤፍ | - | - | ET,ER
+Quinoa seed for sowing; semilla de quinua | 200 | 700 | PE,BO,EC,IN
+Buckwheat seed; kuttu ka beej; कुट्टू का बीज | 60 | 200 | RU,UA,CN,JP,NP,IN,PL
+
+## Pulse and oil crop seeds | farm | goods | kg | 5,10,20,2 | agricultural_seed_store;farming_equipment_and_supply_store;agricultural_cooperative | parts
+Chickpea seed; chana ka beej; चने का बीज; semilla de garbanzo | 80 | 160 |
+Pigeon pea seed; arhar ka beej; tur seed; अरहर का बीज; mbegu ya mbaazi | 130 | 300 |
+Green gram seed; moong ka beej; मूंग का बीज; mung bean seed | 130 | 280 |
+Black gram seed; urad ka beej; उड़द का बीज | 130 | 280 | IN,BD,MM,NP
+Lentil seed; masoor ka beej; मसूर का बीज; semilla de lenteja | 90 | 190 |
+Field pea seed; matar ka beej; मटर का बीज; semilla de arveja | 90 | 300 |
+Bean seed; rajma ka beej; राजमा का बीज; semilla de frijol; mbegu ya maharagwe | 130 | 350 |
+Cowpea seed; lobia ka beej; लोबिया का बीज; semence de niebe | 100 | 300 |
+Soybean seed; soya ka beej; सोयाबीन का बीज; semilla de soya; semente de soja | 70 | 150 |
+Groundnut seed; peanut seed; moongfali ka beej; मूंगफली का बीज; semilla de mani | 100 | 220 |
+Mustard seed for sowing; sarson ka beej; rapeseed; सरसों का बीज | 90 | 900 |
+Sunflower seed for farm; hybrid sunflower seed; सूरजमुखी का बीज; semilla de girasol | 300 | 900 |
+Sesame seed for sowing; til ka beej; तिल का बीज; ajonjoli; simsim | 180 | 400 |
+Linseed for sowing; flax seed for sowing; alsi ka beej; अलसी का बीज | 80 | 180 |
+Safflower seed; kusum ka beej; कुसुम का बीज; cartamo | 80 | 200 |
+Castor seed; arandi ka beej; अरंडी का बीज; ricino | 150 | 600 | IN,CN,BR,MZ,ET
+
+## Vegetable seeds by the gram | farm | goods | g | 10,50,100,500 | agricultural_seed_store;farming_equipment_and_supply_store;nursery_and_gardening_store | parts
+Tomato seed; tamatar ka beej; टमाटर का बीज; semilla de tomate | 8 | 80 |
+Chilli seed; mirch ka beej; मिर्च का बीज; semilla de chile; pepper seed | 10 | 80 |
+Brinjal seed; eggplant seed; baingan ka beej; बैंगन का बीज; semilla de berenjena | 5 | 40 |
+Onion seed; pyaz ka beej; प्याज का बीज; semilla de cebolla | 1 | 6 |
+Cabbage seed; patta gobhi ka beej; पत्ता गोभी का बीज; semilla de repollo; mbegu ya kabichi | 10 | 60 |
+Cauliflower seed; phool gobhi ka beej; फूल गोभी का बीज | 10 | 70 |
+Broccoli seed; ब्रोकली का बीज | 25 | 120 |
+Capsicum seed; bell pepper seed; shimla mirch ka beej; शिमला मिर्च का बीज; pimenton | 40 | 250 |
+Cucumber seed; kheera ka beej; खीरे का बीज; semilla de pepino | 3 | 40 |
+Watermelon seed; tarbooj ka beej; तरबूज का बीज; semilla de sandia | 5 | 60 |
+Muskmelon seed; kharbuja ka beej; खरबूजे का बीज; semilla de melon | 5 | 60 |
+Pumpkin seed for sowing; kaddu ka beej; कद्दू का बीज; semilla de calabaza | 2 | 15 |
+Bottle gourd seed; lauki ka beej; लौकी का बीज | 2 | 15 | IN,BD,PK,NP,LK
+Bitter gourd seed; karela ka beej; करेले का बीज; ampalaya seed | 3 | 25 | IN,PH,BD,VN,CN,LK,PK
+Ridge gourd seed; turai ka beej; तोरई का बीज; luffa seed | 2 | 18 | IN,CN,VN,PH,BD
+Carrot seed; gajar ka beej; गाजर का बीज; semilla de zanahoria | 1 | 12 |
+Radish seed; mooli ka beej; मूली का बीज; daikon seed | 0.5 | 4 |
+Beetroot seed; chukandar ka beej; चुकंदर का बीज; semilla de betabel | 1 | 6 |
+Lettuce seed; salad patta ka beej; लेट्यूस का बीज; semilla de lechuga | 4 | 50 |
+Chinese cabbage seed; pak choi seed; bok choy seed; 白菜种子 | 3 | 30 | CN,KR,JP,VN,PH,TH,MY,IN
+Amaranth seed; chaulai ka beej; चौलाई का बीज; mchicha seed | 0.6 | 4 |
+Collard greens seed; kale seed; mbegu ya sukuma wiki; semente de couve | 2 | 20 | KE,TZ,UG,US,BR,PT,ZA
+African nightshade seed; mbegu ya managu; mnavu | - | - | KE,TZ,UG,CM
+
+## Vegetable seeds by the kilo | farm | goods | kg | 1,2,5,10 | agricultural_seed_store;farming_equipment_and_supply_store;agricultural_cooperative | parts
+Okra seed; bhindi ka beej; lady finger seed; भिंडी का बीज; semence de gombo; quiabo | 500 | 4500 |
+Spinach seed; palak ka beej; पालक का बीज; semilla de espinaca | 100 | 500 |
+Coriander seed for sowing; dhaniya ka beej; धनिया का बीज; semilla de cilantro | 120 | 400 |
+Fenugreek seed for sowing; methi ka beej; मेथी का बीज | 90 | 250 | IN,PK,BD,ET,EG,TR
+French bean seed; bush bean seed; फ्रेंच बीन का बीज; semilla de ejote | 250 | 900 |
+Seed potato; aloo ka beej; आलू का बीज; papa semilla; mbegu ya viazi | 20 | 60 |
+Garlic seed bulbs; lehsun ka beej; लहसुन का बीज; ajo semilla | 100 | 350 |
+Ginger seed rhizome; adrak ka beej; अदरक का बीज; jengibre semilla | 60 | 200 |
+Turmeric seed rhizome; haldi ka beej; हल्दी का बीज | 40 | 120 | IN,BD,MM,NG,VN,LK
+Yam seed; seed yam; yam sett; semence d'igname | 40 | 150 | NG,GH,BJ,CI,TG,CM,JM
+Taro corm for planting; arbi ka beej; अरबी का बीज; dalo sucker | 30 | 100 | IN,FJ,WS,GH,NG,PH,CN
+
+## Cash crop and fodder seeds | farm | goods | kg | 1,5,10,2 | agricultural_seed_store;farming_equipment_and_supply_store;livestock_feed_and_supply_store | parts
+Cotton seed; kapas ka beej; कपास का बीज; semilla de algodon | 500 | 2200 | IN,PK,CN,US,BR,UZ,TR,ML,BF,EG,TZ
+Jute seed; paat ka beej; जूट का बीज; পাট বীজ | 150 | 350 | IN,BD,NP
+Sugar beet seed; semilla de remolacha azucarera | - | - | RU,FR,DE,US,TR,PL,UA,EG
+Berseem seed; Egyptian clover; barseem ka beej; बरसीम का बीज | 150 | 450 | IN,PK,EG
+Alfalfa seed; lucerne seed; rijka ka beej; रिजका का बीज; semilla de alfalfa | 350 | 900 |
+Fodder sorghum seed; sudan grass seed; chari ka beej; चरी का बीज | 60 | 200 |
+Fodder maize seed; hara chara makka; चारा मक्का बीज; maiz forrajero | 45 | 120 |
+Ryegrass seed; pasture grass seed; semilla de raigras; pasto semilla | 150 | 600 |
+Brachiaria seed; signal grass seed; semente de capim; pasto brachiaria | 600 | 2500 | BR,CO,MX,KE,PY,BO,PE,TZ,RW
+White clover seed; trebol blanco | 600 | 1500 | NZ,IE,GB,AU,UY,FR,US
+Green manure seed; dhaincha ka beej; sunn hemp seed; ढैंचा का बीज | 60 | 180 |
+Cumin seed for sowing; jeera ka beej; जीरे का बीज | 300 | 700 | IN,IR,TR,SY,EG
+
+## Planting pieces and spawn | farm | goods | piece | 100,500,1000,50 | agricultural_seed_store;farmers_market;farming_equipment_and_supply_store | parts
+Sugarcane sett; sugarcane seed cane; ganne ka beej; गन्ने का बीज; cana semilla | 2 | 8 |
+Cassava stem cutting; cassava planting stick; bouture de manioc; maniva | 1 | 6 | NG,GH,CD,TH,BR,TZ,UG,ID,MZ,BJ
+Sweet potato vine cutting; shakarkand ki bel; शकरकंद की बेल; mbegu ya viazi vitamu | 0.5 | 3 |
+Napier grass cutting; elephant grass stem; हाथी घास; pasto elefante; king grass | 0.6 | 4 |
+Pineapple sucker; ananas ka paudha; अनानास का पौधा; hijuelo de pina | 5 | 25 |
+Agave plant for planting; hijuelo de agave | - | - | MX
+
+## Mushroom and small farm starters | farm | goods | kg | 1,5,10,2 | agricultural_seed_store;farming_equipment_and_supply_store;hydroponic_gardening_store | parts
+Mushroom spawn; mushroom seed; mushroom ka beej; मशरूम का बीज; semilla de hongos | 80 | 250 |
+Azolla culture; azolla for cattle feed; अजोला; azolla starter | 60 | 300 | IN,LK,VN,PH,BD
+
+## Fertiliser by the bag | farm | goods | bag | 5,10,20,2 | fertilizer_store;agricultural_cooperative;farming_equipment_and_supply_store | parts
+Urea fertiliser; urea; यूरिया; nitrogen fertilizer; urea ya kukuzia | 242 | 300 |
+DAP fertiliser; diammonium phosphate; डीएपी; mbolea ya kupandia | 1300 | 1500 |
+NPK fertiliser; complex fertiliser; एनपीके खाद; triple 15; abono completo; triple 17 | 1200 | 1950 |
+Muriate of potash; potash fertiliser; MOP; पोटाश; cloruro de potasio | 1500 | 1900 |
+Sulphate of potash; SOP fertiliser; sulfato de potasio | 2200 | 4500 |
+Single super phosphate; SSP; सिंगल सुपर फॉस्फेट; superfosfato | 400 | 650 |
+Triple super phosphate; TSP fertiliser | 1200 | 2000 | BD,PK,KE,LK,BR,TZ
+Ammonium sulphate; अमोनियम सल्फेट; sulfato de amonio | 900 | 1400 |
+Calcium ammonium nitrate; CAN fertiliser; कैल्शियम अमोनियम नाइट्रेट | 900 | 1500 | IN,KE,UG,TZ,IE,DE,NL,ZA,EG
+Gypsum for farm; krishi gypsum; जिप्सम खेत के लिए; yeso agricola | 150 | 350 |
+Agricultural lime; dolomite powder; kheti ka chuna; खेती का चूना; cal agricola; calcario | 150 | 400 |
+Zinc sulphate bag; जिंक सल्फेट; sulfato de zinc | 700 | 1500 |
+Bentonite sulphur; sulphur fertiliser; सल्फर खाद | 500 | 1200 |
+
+## Fertiliser in small packs | farm | goods | kg | 1,5,10,25 | fertilizer_store;farming_equipment_and_supply_store;nursery_and_gardening_store | parts
+Water soluble fertiliser; NPK 19 19 19; घुलनशील खाद; fertilizante soluble | 120 | 320 |
+Micronutrient mix; chelated micronutrients; सूक्ष्म पोषक तत्व | 150 | 900 |
+Calcium nitrate; कैल्शियम नाइट्रेट; nitrato de calcio | 50 | 160 |
+Potassium nitrate; NOP fertiliser; nitrato de potasio | 130 | 300 |
+Boron fertiliser; borax for crops; बोरॉन | 150 | 500 |
+Epsom salt for plants; magnesium sulphate; मैग्नीशियम सल्फेट | 30 | 180 |
+Ferrous sulphate; iron sulphate; hara kasis; फेरस सल्फेट; sulfato ferroso | 25 | 120 |
+Humic acid granules; ह्यूमिक एसिड; acido humico | 100 | 600 |
+Seaweed extract powder; seaweed fertiliser; समुद्री घास खाद; extracto de algas | 250 | 1500 |
+Slow release fertiliser; controlled release granules | 250 | 1200 |
+
+## Liquid plant food and biofertiliser | farm | goods | litre | 1,5,2,10 | fertilizer_store;farming_equipment_and_supply_store;nursery_and_gardening_store | parts
+Liquid seaweed fertiliser; kelp liquid; लिक्विड सीवीड | 200 | 900 |
+Nano urea; liquid urea; नैनो यूरिया | 380 | 520 | IN,NP,LK,BR
+Fish emulsion fertiliser; fish amino acid; मछली की खाद | 200 | 900 |
+Hydroponic nutrient solution; hydroponic A and B solution; solucion nutritiva | 200 | 900 |
+Rhizobium culture; nitrogen fixing bacteria; राइजोबियम कल्चर; inoculante | 180 | 500 |
+PSB biofertiliser; phosphate solubilising bacteria; जैव उर्वरक; biofertilizante | 180 | 500 |
+Neem oil for plants; neem ka tel; नीम का तेल पौधों के लिए; aceite de neem | 250 | 700 |
+Jeevamrut; panchagavya; जीवामृत; पंचगव्य | 40 | 200 | IN,NP,LK
+EM solution; effective microorganisms; compost activator; वेस्ट डीकंपोजर | 80 | 500 |
+Wood vinegar; mokusaku; pyroligneous acid; 木酢液 | 150 | 600 | JP,TH,KR,CN,BR,PH
+
+## Compost and manure | farm | goods | kg | 50,20,10,100 | fertilizer_store;nursery_and_gardening_store;agricultural_cooperative | parts
+Vermicompost; worm castings; kechua khad; केंचुआ खाद; humus de lombriz | 6 | 25 |
+Cow dung manure; gobar ki khad; गोबर की खाद; estiercol de vaca; farmyard manure | 2 | 15 |
+City compost; green waste compost; organic compost; जैविक खाद; compost organico | 4 | 20 |
+Chicken manure; poultry manure; murgi ki khad; मुर्गी की खाद; gallinaza | 2 | 15 |
+Goat manure; sheep manure; bakri ki khad; बकरी की खाद | 4 | 25 |
+Horse manure; stable manure; estiercol de caballo | 2 | 15 |
+Neem cake; neem khali; नीम की खली | 25 | 90 | IN,LK,BD,NP,NE
+Mustard cake for plants; sarson khali; सरसों की खली खाद | 30 | 90 | IN,BD,NP
+Bone meal; haddi ka churan; बोन मील; harina de hueso | 35 | 150 |
+Bat guano; guano de isla; guano fertiliser | 60 | 400 | PE,PH,TH,US,CL,MG
+Biochar; charcoal for soil; बायोचार | 25 | 150 |
+Rock phosphate; phosphate rock; रॉक फॉस्फेट; roca fosforica | 8 | 30 |
+Bokashi bran; bokashi compost starter; ぼかし肥料 | 80 | 400 |
+
+## Irrigation goods by the metre | farm | goods | metre | 100,200,500,50 | farming_equipment_and_supply_store;pipe_supplier;irrigation_service | parts
+Drip lateral pipe; drip irrigation line; drip tube; ड्रिप पाइप; cinta de goteo; mangueira gotejadora | 5 | 20 |
+Rain hose; micro sprinkler hose; रेन पाइप | 10 | 35 | IN,CN,TH,VN,KE
+Lay flat hose; canvas discharge hose; delivery pipe; लपेटा पाइप; manguera plana | 25 | 140 |
+Suction hose; green suction pipe; सक्शन पाइप; manguera de succion | 90 | 450 |
+Irrigation PVC pipe; agricultural pipe; खेत का पाइप | 35 | 200 |
+Sprinkler pipe; HDPE sprinkler pipe; स्प्रिंकलर पाइप | 45 | 160 |
+
+## Irrigation goods by the piece | farm | goods | piece | 1,10,50,5 | farming_equipment_and_supply_store;farming_equipment_store;irrigation_service | parts
+Dripper; drip emitter; ड्रिपर; gotero; gotejador | 1.5 | 12 |
+Impact sprinkler; farm sprinkler head; स्प्रिंकलर नोज़ल; aspersor de impacto | 90 | 700 |
+Rain sprinkler for big fields; irrigation cannon; big volume sprinkler; aspersor canon | 2500 | 15000 |
+Drip irrigation kit for one acre; ड्रिप सिंचाई किट; kit de riego por goteo | 14000 | 45000 |
+Disc filter; screen filter for drip; ड्रिप फिल्टर; filtro de discos | 600 | 5000 |
+Venturi injector; fertigation tank; वेंचुरी; inyector de fertilizante | 500 | 4500 |
+Irrigation solenoid valve; automatic field valve | 900 | 5000 |
+Farm pond liner; geomembrane; HDPE pond sheet; खेत तालाब शीट; geomembrana | 9000 | 90000 |
+Diesel water pump set; engine pump; डीजल इंजन पंप; motobomba diesel | 14000 | 45000 |
+Petrol water pump; portable engine pump; motobomba; पेट्रोल पानी पंप | 8000 | 28000 |
+Treadle pump; foot pump for irrigation; pedal pump; पैडल पंप | 3500 | 12000 | BD,KE,MW,ZM,TZ,IN,MM
+
+## Farm nets, sheets and fence goods | farm | goods | piece | 1,2,5,10 | farming_equipment_and_supply_store;farming_equipment_store;fence_and_gate_sales_service | parts
+Agro shade net; green shade net; hari jali; शेड नेट; malla sombra; sombrite | 700 | 6000 |
+Mulch film; plastic mulch sheet; मल्चिंग पेपर; plastico para acolchado | 900 | 3000 |
+Ground cover sheet; mulch mat; anti grass mat; खरपतवार रोकने की शीट; malla antimaleza | 900 | 5000 |
+Greenhouse film; polyhouse sheet; UV plastic for greenhouse; पॉलीहाउस शीट; plastico de invernadero | 2500 | 18000 |
+Anti bird net; bird netting; pakshi jaal; पक्षी जाल; malla antipajaros | 300 | 3500 |
+Insect net; anti insect net; crop cover net; कीट रोधी जाल; malla antiafidos | 900 | 7000 |
+Hail net; apple orchard net; ओलावृष्टि जाल; malla antigranizo | 1500 | 9000 |
+Frost cover fleece; crop fleece; plant frost cloth; manta termica | 400 | 3500 |
+Tarpaulin; tirpal; तिरपाल; lona; carpa plastica; turubai | 400 | 4500 |
+Electric fence energiser; solar fence machine; zatka machine; झटका मशीन; cerca electrica; eletrificador | 2500 | 14000 |
+Electric fence wire; polywire; fence rope; झटका तार | 300 | 2500 |
+Fence insulator; electric fence insulator pack; aislador de cerca | 100 | 700 |
+Cement fence pole; concrete fence post; khamba; सीमेंट का खंभा; poste de concreto | 200 | 600 |
+Farm gate; field gate; livestock gate; tranquera; porteira | 5000 | 30000 |
+Scarecrow; bijuka; reflective bird scarer; बिजूका; espantapajaros | 100 | 900 |
+Bird scare tape; reflective ribbon; chamkili patti; चमकीली पट्टी | 60 | 300 |
+
+## Farm sheds and storage | farm | goods | piece | 1,2,5,10 | farming_equipment_and_supply_store;farming_equipment_store;building_supply_store | parts
+Polytunnel kit; tunnel greenhouse; polyhouse frame; पॉली टनल; macrotunel | 20000 | 200000 |
+Metal grain bin; grain silo; anaj ki kothi; अनाज की कोठी; silo metalico | 2500 | 40000 |
+Hermetic grain bag; airtight grain storage bag; अनाज का एयरटाइट बैग; mfuko wa kuhifadhi nafaka | 80 | 300 |
+Jute sack; gunny bag; bori; बोरी; saco de yute; gunia | 25 | 90 |
+Plastic woven sack; PP bag; katta; प्लास्टिक का कट्टा; saco de rafia; costal | 8 | 35 |
+Leno mesh bag; onion bag; potato net bag; प्याज की जाली बोरी; arpilla | 5 | 25 |
+Vegetable crate; plastic farm crate; tomato crate; कैरेट; caja cosechera; caixa agricola | 150 | 450 |
+Bamboo basket for harvest; tokri; टोकरी; canasto; kikapu | 60 | 400 |
+Silage bag; silage film; साइलेज बैग; bolsa para ensilaje | 60 | 900 |
+Bale twine; baler twine roll; hilo de empacar; फसल बांधने की सुतली | 300 | 2500 |
+Solar dryer; crop dryer; food drying rack; सोलर ड्रायर; secador solar | 7000 | 70000 |
+Grain moisture meter; अनाज नमी मीटर; medidor de humedad de grano | 2500 | 18000 |
+Platform weighing scale; electronic farm scale; तौल कांटा; bascula | 2500 | 12000 |
+
+## Farm hand tools | farm | goods | piece | 1,2,5,10 | farming_equipment_and_supply_store;hardware_store;farmers_market | parts
+Sickle; hansiya; darati; हंसिया; दरांती; foice | 60 | 350 |
+Scythe; long grass cutter blade; guadana; Sense | 700 | 4500 | DE,AT,RO,PL,UA,RU,ES,GB
+Pickaxe; gainti; गैंती; zapapico; picareta; sururu | 250 | 900 |
+Mattock; heavy digging hoe; azadon grande; gaiti phawda | 250 | 900 |
+Axe; kulhadi; कुल्हाड़ी; hacha; machado; shoka | 250 | 1500 |
+Seed dibbler; hand seed planter; jab planter; बीज बोने का औज़ार; matraca sembradora | 700 | 4000 |
+Push seeder; wheel seeder; hand push seed drill; पहिया बीज मशीन; sembradora manual | 3500 | 14000 |
+Wheel hoe; hand cultivator; व्हील हो; cultivador manual | 1200 | 5000 |
+Cono weeder; paddy weeder; कोनो वीडर | 1200 | 3000 | IN,BD,LK,VN,PH,MG
+Knapsack sprayer; backpack sprayer; spray pump; स्प्रे पंप; mochila aspersora; pulverizador costal | 900 | 3500 |
+Battery sprayer; rechargeable farm sprayer; बैटरी स्प्रे पंप; fumigadora de bateria | 2200 | 6000 |
+Power sprayer; engine sprayer; HTP sprayer; एचटीपी स्प्रेयर | 7000 | 28000 |
+Hand fertiliser spreader; seed broadcaster; खाद छिड़कने की मशीन; esparcidor manual | 900 | 6000 |
+Hand maize sheller; corn sheller; makka chhilne ki machine; मक्का छीलने का औज़ार; desgranadora manual | 80 | 900 |
+Grain winnowing machine; grain cleaning fan; aventadora; अनाज ओसाने का पंखा | 1500 | 9000 |
+Coconut dehusker; coconut tree climber; नारियल छीलने की मशीन | 400 | 4500 | IN,LK,PH,ID,TH,KE,FJ
+Soil test kit; mitti jaanch kit; मिट्टी जांच किट; kit de analisis de suelo | 500 | 5000 |
+Rain gauge; varsha mapi; वर्षामापी; pluviometro | 200 | 1800 |
+
+## Small farm machines | farm | goods | piece | 1,2 | farming_equipment_store;farm_equipment_and_supply;tractor_dealer | goods
+Power tiller; walking tractor; two wheel tractor; पावर टिलर; motocultor | 90000 | 250000 |
+Power weeder; mini tiller; inter cultivator; पावर वीडर; motoazada agricola | 14000 | 70000 |
+Mini tractor; small tractor; compact tractor; मिनी ट्रैक्टर; mini tractor agricola | 300000 | 600000 |
+Rotavator; rotary tiller for tractor; रोटावेटर; rotocultivador | 80000 | 140000 |
+Tractor plough; cultivator tines; disc harrow; हल; arado; grade aradora | 18000 | 110000 |
+Animal drawn plough; ox plough; bail ka hal; बैल का हल; arado de bueyes; plau | 1500 | 7000 | IN,ET,KE,TZ,ZM,ML,NP,PE,BO,UG
+Tractor trailer; trolley for tractor; ट्रैक्टर ट्रॉली; remolque agricola | 90000 | 300000 |
+Seed drill for tractor; zero till drill; सीड ड्रिल; sembradora | 45000 | 120000 |
+Rice transplanter; paddy planting machine; धान रोपाई मशीन; máy cấy lúa | 150000 | 500000 |
+Reaper machine; crop reaper; फसल काटने की मशीन; segadora | 60000 | 180000 |
+Thresher machine; multi crop thresher; थ्रेशर; trilladora | 35000 | 250000 |
+Paddy thresher with pedal; pedal thresher; धान झाड़ने की मशीन | 5000 | 18000 | IN,BD,NP,PH,MM,LA
+Mini rice mill; rice huller; मिनी राइस मिल; piladora de arroz | 14000 | 90000 |
+Atta chakki machine; grain mill; posho mill; flour grinding machine; आटा चक्की मशीन; molino de granos | 12000 | 80000 |
+Oil press machine; oil expeller; tel ghani; तेल निकालने की मशीन; prensa de aceite | 14000 | 150000 |
+Groundnut sheller machine; peanut decorticator; मूंगफली छीलने की मशीन | 5000 | 40000 |
+Seed cleaner grader; grain cleaning machine; अनाज साफ करने की मशीन | 25000 | 180000 |
+Cassava grater; garri processing machine; rapeuse a manioc | 18000 | 80000 | NG,GH,BJ,TG,CM,CI,SL
+Coffee pulper; despulpadora de cafe; despolpador | 12000 | 90000 | CO,ET,HN,GT,UG,PE,IN,ID,KE,BR
+Post hole auger machine; earth auger; गड्ढा खोदने की मशीन; ahoyadora | 9000 | 28000 |
+Farm spraying drone; agriculture drone; कृषि ड्रोन; dron agricola | 350000 | 900000 |
+Grain dryer machine; paddy dryer; अनाज सुखाने की मशीन; secadora de granos | 90000 | 900000 |
+Straw baler; hay baler; पुआल गट्ठर मशीन; empacadora de paja | 200000 | 900000 |
+
+## Hydroponic goods | farm | goods | piece | 1,2,5,10 | hydroponic_gardening_store;nursery_and_gardening_store;farming_equipment_and_supply_store | goods
+Hydroponic kit; NFT system; soilless growing kit; हाइड्रोपोनिक किट; kit hidroponico | 1500 | 18000 |
+Hydroponic tower; vertical grow tower; torre hidroponica | 4000 | 35000 |
+Net pot; hydroponic cup; नेट पॉट; canastilla hidroponica | 3 | 20 |
+Plant grow light; LED grow lamp; ग्रो लाइट; luz de cultivo | 500 | 5000 |
+Mushroom growing kit; grow your own mushroom box; kit de cultivo de setas | 200 | 1200 |
+Mushroom bag; polypropylene grow bag for mushroom; मशरूम बैग | 2 | 15 |
+Rockwool cubes; grow cubes; cubos de lana de roca | 100 | 900 |
+Greenhouse heater; greenhouse exhaust fan; polyhouse fan | 3500 | 30000 |
+
+## Cattle and farm animal feed | farm | goods | bag | 5,10,2,20 | livestock_feed_and_supply_store;agricultural_cooperative;farming_equipment_and_supply_store | parts
+Cattle feed pellets; dairy meal; pashu aahar; पशु आहार; concentrado para ganado; racao para gado | 1100 | 1900 |
+Calf starter feed; bachhde ka aahar; बछड़ा आहार; iniciador para terneros | 1300 | 2200 |
+Goat feed; sheep feed; bakri dana; बकरी दाना; alimento para cabras | 1200 | 2000 |
+Pig feed; hog feed; sow and weaner meal; सूअर का दाना; alimento para cerdos; racao para suinos | 1400 | 2300 |
+Horse feed; ghoda dana; horse oats; घोड़े का दाना; alimento para caballos | 1300 | 3000 |
+Rabbit feed; rabbit pellets; khargosh dana; खरगोश का दाना; alimento para conejos | 1200 | 2500 |
+Camel feed; oont ka chara; ऊँट का दाना | 1200 | 2200 | AE,SA,OM,IN,EG,SO
+Wheat bran for cattle; gehu ka chokar; salvado de trigo; pumba za ngano; pashu chokar; पशु चोकर | 900 | 1500 |
+Rice bran for cattle; dhan ki bhusi; de oiled rice bran; चावल की भूसी; dedak padi; darak | 700 | 1500 |
+Cottonseed cake; binola khal; kapas khali; बिनौला खल; torta de algodon | 1600 | 2600 |
+Mustard oil cake; sarson ki khal; सरसों की खल; torta de colza | 1300 | 2000 |
+Groundnut oil cake; moongfali khal; मूंगफली की खल | 1900 | 3000 | IN,NG,SN,SD,BD
+Soybean meal; soya DOC; सोयाबीन खली; harina de soya; farelo de soja | 2000 | 3200 |
+Maize for feed; crushed maize; makka dana; मक्का दाना; maiz quebrado; quirera | 1100 | 1600 |
+Beet pulp; sugar beet pulp feed | 1200 | 2500 | GB,IE,FR,DE,US,PL,RU,EG
+Copra cake; coconut cake; nariyal khal; bungkil kelapa; नारियल खली | 1300 | 2200 | IN,PH,ID,LK,VU,WS
+
+## Fodder and bedding | farm | goods | kg | 100,500,50,1000 | livestock_feed_and_supply_store;agricultural_cooperative;farmers_market | parts
+Wheat straw; bhusa; tudi; भूसा; paja de trigo | 6 | 16 |
+Paddy straw; rice straw; parali; पुआल; jerami; rơm | 3 | 10 |
+Hay; dry grass; sukhi ghaas; सूखी घास; heno; feno | 8 | 30 |
+Alfalfa hay; lucerne hay; रिजका सूखा; heno de alfalfa | 20 | 50 |
+Silage; maize silage; साइलेज; ensilaje; silagem | 6 | 14 |
+Green fodder; hara chara; हरा चारा; forraje verde; majani ya ng'ombe | 2 | 8 |
+Wood shavings; sawdust for animal bedding; lakdi ka burada; लकड़ी का बुरादा; viruta de madera | 6 | 25 |
+Rice husk; dhan ka chhilka; धान का छिलका; cascarilla de arroz; sekam | 4 | 12 |
+Molasses for cattle; sheera; gud ka sheera; शीरा; melaza; melaco | 15 | 45 |
+Horse bedding straw; hemp animal bedding | 15 | 80 | GB,IE,FR,DE,US,NL,AU
+
+## Feed supplements | farm | goods | kg | 5,1,25,10 | livestock_feed_and_supply_store;agricultural_cooperative;farming_equipment_and_supply_store | parts
+Mineral mixture; khanij mishran; मिनरल मिक्सचर; खनिज मिश्रण; sales minerales | 70 | 220 |
+Cattle salt; pashu namak; पशु नमक; sal para ganado; sal mineral para gado | 8 | 35 |
+Mineral lick block; salt lick; urea molasses block; चाटन ईंट; bloque nutricional; jiwe la chumvi | 50 | 160 |
+Bypass fat; rumen protected fat; बाईपास फैट | 110 | 220 |
+Calcium powder for cattle; limestone grit; oyster shell grit; कैल्शियम पाउडर पशु; conchilla | 15 | 90 |
+Milk replacer; calf milk powder; बछड़े का दूध पाउडर; sustituto lacteo | 180 | 400 |
+Fish meal; machhli ka churan; मछली चूरा; harina de pescado; tepung ikan | 60 | 160 |
+Yeast for cattle feed; toxin binder; feed additive; यीस्ट कल्चर | 200 | 700 |
+
+## Poultry and fish feed | farm | goods | bag | 5,10,1,20 | livestock_feed_and_supply_store;farming_equipment_and_supply_store;agricultural_cooperative | parts
+Broiler starter feed; broiler dana; pre starter; ब्रॉयलर दाना; alimento iniciador para pollos | 1900 | 2700 |
+Broiler finisher feed; ब्रॉयलर फिनिशर; engorda para pollo | 1800 | 2600 |
+Layer feed; layer mash; ande wali murgi ka dana; लेयर दाना; ponedora alimento; chakula cha kuku wa mayai | 1500 | 2300 |
+Chick feed; chick mash; chuza dana; चूज़ों का दाना | 1700 | 2600 |
+Duck feed; battakh dana; बत्तख का दाना; pakan bebek | 1500 | 2400 |
+Floating fish feed; fish pellets; machhli ka dana; मछली का दाना; alimento para tilapia; pakan ikan | 900 | 2200 |
+Shrimp feed; prawn feed; झींगा का दाना; alimento para camaron; pakan udang | 1800 | 3000 | IN,EC,VN,TH,ID,BD,MX,PH
+
+## Dairy goods | farm | goods | piece | 1,2,5,10 | farming_equipment_and_supply_store;farming_equipment_store;livestock_feed_and_supply_store | goods
+Milking machine; doodh nikalne ki machine; दूध निकालने की मशीन; ordenadora; ordenhadeira | 18000 | 90000 |
+Milk can; milk churn; doodh ka drum; दूध का कैन; cantara lechera; mkebe wa maziwa | 700 | 4500 |
+Milking bucket; stainless milk pail; doodh ki balti; दूध की बाल्टी; balde de ordena | 350 | 2500 |
+Cream separator; milk cream machine; मलाई निकालने की मशीन; descremadora | 3500 | 35000 |
+Milk analyser; milk fat machine; दूध फैट मशीन; analizador de leche | 15000 | 50000 |
+Bulk milk cooler; milk chilling tank; दूध ठंडा करने की टंकी; tanque enfriador de leche | 120000 | 600000 |
+Khoya making machine; mawa machine; milk boiler machine; मावा मशीन | 25000 | 120000 | IN,BD,NP,PK
+Cattle rubber mat; cow mat; gaay ka mat; गाय का मैट; tapete para vacas | 1500 | 4000 |
+Chaff cutter; fodder cutting machine; kutti machine; toka machine; कुट्टी मशीन; picadora de forraje | 7000 | 45000 |
+Feed mixer machine; feed grinder; दाना मिक्सर; mezcladora de alimento | 25000 | 200000 |
+Pellet making machine for feed; feed pellet mill; peletizadora | 35000 | 250000 |
+Cattle water trough; automatic water bowl; pashu pani hauz; पानी का कटोरा पशु; bebedero para ganado | 500 | 5000 |
+Feeding trough; manger; naand; नांद; comedero para ganado | 400 | 5000 |
+Livestock ear tag; pashu tag; कान का टैग; arete para ganado; brinco para gado | 5 | 40 |
+Ear tag applicator; tagging pliers; areteadora | 250 | 1500 |
+Cow halter; cattle rope; gaay ki rassi; गाय की रस्सी; bozal; cabresto | 50 | 500 |
+Cow bell; ghanti for cattle; गाय की घंटी; cencerro; Kuhglocke | 80 | 900 |
+Hoof trimming tool; hoof knife; खुर काटने का औज़ार | 250 | 2500 |
+Sheep shears; wool clipper; bhed ki oon kaatne ki machine; भेड़ की ऊन काटने की मशीन; tijera de esquilar | 500 | 6000 |
+Horse shoe; ghode ki naal; घोड़े की नाल; herradura; ferradura | 60 | 500 |
+Cattle brush; cow scratching brush; पशु ब्रश; rascador para vacas | 80 | 600 |
+Shed fogger for cattle; cow shed cooling fan; mist system for dairy; गौशाला फॉगर | 1500 | 18000 |
+
+## Poultry goods | farm | goods | piece | 1,5,10,2 | farming_equipment_and_supply_store;livestock_feed_and_supply_store;farming_equipment_store | goods
+Egg incubator; hatching machine; ande sene ki machine; अंडा इनक्यूबेटर; incubadora; chocadeira | 3000 | 35000 |
+Chicken feeder; poultry feeder; murgi feeder; मुर्गी का दाना बर्तन; comedero para pollos | 60 | 450 |
+Chicken drinker; poultry drinker; bell drinker; मुर्गी का पानी बर्तन; bebedero para pollos | 60 | 600 |
+Nipple drinker; poultry nipple; niple para gallinas | 8 | 40 |
+Chicken coop; hen house; murgi ka dadba; मुर्गी का दड़बा; gallinero; galinheiro | 2500 | 25000 |
+Layer cage; battery cage for hens; मुर्गी का पिंजरा; jaula para gallinas; kandang ayam | 4500 | 25000 |
+Chick brooder; gas brooder; चूज़ा ब्रूडर; criadora para pollitos; kitalu cha vifaranga | 700 | 7000 |
+Poultry crate; chicken transport crate; मुर्गी का क्रेट | 700 | 2000 |
+Nesting box for hens; hen laying box; ponedero; nido para gallinas | 300 | 3500 |
+Egg candling lamp; egg tester light; ovoscopio | 150 | 1200 |
+Rabbit cage; rabbit hutch; khargosh ka pinjra; खरगोश का पिंजरा; conejera | 1200 | 9000 |
+
+## Bee-keeping goods | farm | goods | piece | 1,2,5,10 | apiary_beekeeper;farming_equipment_and_supply_store;farming_equipment_store | goods
+Bee hive box; langstroth hive; madhumakkhi peti; मधुमक्खी का डिब्बा; colmena; colmeia | 1300 | 7000 |
+Top bar hive; Kenyan top bar hive; traditional log hive | 1500 | 5000 | KE,TZ,UG,ET,ZM,US
+Bee hive frame; wax foundation sheet; मोम शीट; cera estampada; marco para colmena | 25 | 180 |
+Bee suit; beekeeping suit; bee veil; मधुमक्खी सूट; traje de apicultor | 500 | 5000 |
+Bee smoker; dhuan daani; मधुमक्खी स्मोकर; ahumador | 350 | 2000 |
+Honey extractor; honey spinner; shahad nikalne ki machine; शहद निकालने की मशीन; extractor de miel | 3500 | 35000 |
+Hive tool; bee brush; uncapping knife; herramienta apicola | 100 | 900 |
+Queen excluder; bee pollen trap; excluidor de reina | 100 | 700 |
+Honey jar for packing; empty honey bottle; शहद की खाली शीशी; frasco para miel | 6 | 40 |
+
+## Fishing and fish farm goods | farm | goods | piece | 1,2,5,10 | hunting_and_fishing_store;farming_equipment_and_supply_store;fish_farm_hatchery | goods
+Fishing net; gill net; machhli ka jaal; मछली का जाल; red de pesca; rede de pesca | 700 | 9000 |
+Cast net; throw net; phenkne wala jaal; atarraya; tarrafa; फेंकने वाला जाल | 700 | 5000 |
+Fish trap; crab trap; lobster pot; nasa; covo; bubu ikan | 250 | 4000 |
+Net twine; fishing twine; jaal ka dhaga; जाल का धागा; hilo para redes | 120 | 900 |
+Fishing long line; hook line for work; palangre; espinel | 300 | 4500 |
+Fishing hooks box; मछली का कांटा; anzuelos; ndoano | 40 | 500 |
+Net float; fishing buoy; boya; flutuador de rede | 10 | 120 |
+Lead sinker; net weight; plomada de pesca; सीसा वज़न | 8 | 100 |
+Fish cage for lake; floating fish cage; jaula flotante; keramba jaring apung | 18000 | 200000 |
+Pond aerator; paddle wheel aerator; aireador de estanque; तालाब एरेटर; kincir air tambak | 9000 | 45000 |
+Air pump for fish tank farm; ring blower; biofloc blower; बायोफ्लॉक ब्लोअर | 3500 | 30000 |
+Biofloc tank; tarpaulin fish tank; round fish tank; बायोफ्लॉक टैंक; tanque de geomembrana | 9000 | 60000 |
+Automatic fish feeder; fish feeding machine; alimentador automatico de peces | 4000 | 40000 |
+Fish smoking oven; smoking kiln; chorkor oven; four a fumer le poisson | - | - | GH,SN,CI,NG,TZ,UG
+Fish drying rack; dry fish net; machhli sukhane ki jali; मछली सुखाने की जाली | 300 | 4000 |
+Fish scaling and cutting knife; fillet knife; machhli kaatne ka chaku; मछली काटने का चाकू; cuchillo filetero | 120 | 1500 |
+Insulated fish box; ice box for fish; thermocol fish box; मछली का बर्फ का डिब्बा; hielera para pescado | 500 | 6000 |
+Life jacket for boat; life vest; लाइफ जैकेट; chaleco salvavidas; colete salva vidas | 350 | 3500 |
+Boat anchor; nanga; नाव का लंगर; ancla; ancora | 500 | 6000 |
+Mooring rope; boat rope; नाव की रस्सी; cabo de amarre | 300 | 4500 |
+Fish finder; echo sounder; sonar for boat; ecosonda | 6000 | 60000 |
+Pond water test kit; pH test kit for pond; तालाब पानी जांच किट | 250 | 2500 |
+
+## Silk, wool and other small farm goods | farm | goods | piece | 1,2,5,10 | farming_equipment_and_supply_store;farming_equipment_store;agricultural_cooperative | parts
+Silkworm rearing tray; chandraki; mountage; रेशम कीट ट्रे | 60 | 500 | IN,CN,TH,VN,BD,UZ
+Mulberry sapling; shahtoot ka paudha; शहतूत का पौधा; morera | 5 | 60 |
+Vermicompost bed; worm bed bag; केंचुआ खाद बेड; cama para lombricultura | 900 | 3000 |
+Biogas plant for farm; gobar gas plant; flexible biogas digester; गोबर गैस प्लांट; biodigestor | 14000 | 90000 |
+Bullock cart wheel; cart wheel; bail gaadi ka pahiya; बैलगाड़ी का पहिया | 1500 | 9000 | IN,MM,PK,ET,MG,BD,ML
+Rubber tapping knife; pisau sadap karet; रबर टैपिंग चाकू | 80 | 500 | TH,ID,VN,MY,IN,LK,CI,LR
+Fruit picking bag; harvest apron; bolsa cosechera; फल तोड़ने का थैला | 200 | 2500 |
+Fruit foam net; fruit packing sleeve; bagging paper for fruit; फल बैग | 1 | 6 |
+Sheep crook; livestock crook; charwaha lathi; चरवाहे की लाठी | 60 | 900 |
+
+# ---- fuel and heating goods
+
+## Cooking gas by the cylinder | fuel | goods | piece | 1,2,4 | propane_supplier;gas_station;natural_gas_utility_provider | energy
+LPG cylinder refill 14 kg; cooking gas refill; rasoi gas refill; रसोई गैस सिलेंडर; एलपीजी रिफिल; botijao de gas | 800 | 1100 |
+Small LPG cylinder refill 5 kg; chhota cylinder; mini gas cylinder refill; छोटा गैस सिलेंडर; mtungi mdogo wa gesi | 320 | 650 |
+Commercial gas cylinder refill 19 kg; hotel gas cylinder; restaurant LPG; कमर्शियल गैस सिलेंडर | 1550 | 2100 |
+Large propane cylinder; 45 kg propane bottle; 47 kg LPG cylinder; cilindro de gas grande | 3800 | 5500 |
+Propane tank exchange; 20 lb propane tank; BBQ gas bottle; barbecue propane | 1200 | 2500 | US,CA,GB,IE,AU,NZ,DE
+Butane gas bottle; bombona de butano; bouteille de gaz; botija de gas butano | 900 | 1800 | ES,FR,PT,MA,DZ,TN,EG,GB
+Butane canister; camping gas cartridge; portable stove gas can; कैंपिंग गैस; 부탄가스 | 80 | 300 |
+
+## Gas fittings | fuel | goods | piece | 1,2,5 | propane_supplier;hardware_store;kitchen_supply_store | parts
+Gas regulator; LPG regulator; cylinder regulator; गैस रेगुलेटर; regulador de gas | 200 | 900 |
+Gas hose pipe; LPG rubber tube; suraksha gas pipe; गैस पाइप; manguera de gas | 120 | 600 |
+Gas cylinder trolley; cylinder stand; सिलेंडर ट्रॉली | 150 | 700 |
+Cylinder level indicator; gas level gauge; गैस लेवल मीटर | 200 | 1500 |
+
+## Liquid fuel and heating oil | fuel | goods | litre | 20,200,500,1000 | gas_station;fuel_dock;propane_supplier | energy
+Diesel in drum; doorstep diesel; bulk diesel; डीज़ल डिलीवरी; diesel a domicilio | 86 | 105 |
+Domestic heating oil; home heating oil; heizoel; fioul domestique; gasoleo de calefaccion | 80 | 130 | GB,IE,DE,FR,US,CA,AT,CH,BE,ES,GR
+Kerosene for stove and lamp; mitti ka tel; paraffin; मिट्टी का तेल; mafuta ya taa; 灯油 | 60 | 110 |
+Biodiesel; jaiv diesel; बायोडीज़ल | 80 | 115 |
+Bioethanol fuel; fireplace ethanol; ethanol for burner; bioetanol para chimenea | 150 | 500 |
+Liquid paraffin for heater; indoor heater fuel; petroleo para estufa | 100 | 300 | FR,IT,ES,JP,KR,GB
+Waste vegetable oil for fuel; used cooking oil fuel | 35 | 70 |
+
+## Firewood, coal and charcoal | fuel | goods | kg | 50,100,20,500 | firewood;b2b_coal_and_coke;farmers_market | energy
+Split firewood; jalane ki lakdi; जलाने की लकड़ी; lena; lenha; kuni | 7 | 20 |
+Kiln dried logs; seasoned hardwood logs; birch logs; bois de chauffage | 18 | 60 | GB,IE,FR,DE,US,SE,NO,FI,PL,EE,LV,LT
+Kindling; small fire sticks; choti lakdi; आग सुलगाने की लकड़ी; ocote | 20 | 90 |
+Wood charcoal; lakdi ka koyla; लकड़ी का कोयला; carbon vegetal; carvao; mkaa | 30 | 80 |
+Barbecue charcoal; BBQ charcoal; lump charcoal; बारबेक्यू कोयला; carbon para asado | 60 | 180 |
+Coconut shell charcoal; nariyal ka koyla; briket arang batok; नारियल के खोल का कोयला | 50 | 140 |
+Binchotan; white charcoal; 備長炭 | - | - | JP,KR,TH,US
+Steam coal; house coal; pathar ka koyla; पत्थर का कोयला; carbon mineral; uhlie | 12 | 35 |
+Smokeless coal; anthracite; antracita; धुआँ रहित कोयला | 25 | 60 | GB,IE,PL,TR,CN,KR,UA
+Coke for furnace; hard coke; कोक कोयला | 30 | 60 |
+Peat briquettes; turf for fire; peat fuel | - | - | IE,GB,EE,LT,BY,FI
+Bamboo charcoal; baans ka koyla; 竹炭; बांस का कोयला | 40 | 180 | JP,CN,TH,VN,IN,ID
+
+## Pellets and briquettes | fuel | goods | kg | 50,100,15,500 | firewood;b2b_coal_and_coke;home_improvement_store | energy
+Wood pellets; heating pellets; holzpellets; pellet di legno; वुड पेलेट | 12 | 35 |
+Sawdust briquette; wood briquettes; heat logs; लकड़ी का ब्रिकेट; briqueta de aserrin | 9 | 30 |
+Biomass briquette; white coal; agro waste briquette; सफेद कोयला; बायोमास ब्रिकेट | 7 | 16 |
+Rice husk briquette; rice husk pellet; cui trau | 7 | 18 | BD,VN,IN,TH,PH,KH
+Charcoal briquettes; mkaa mbadala; coal dust briquettes; चारकोल ब्रिकेट; briquetas de carbon | 30 | 90 |
+Honeycomb coal briquette; beehive coal; yeontan; 蜂窝煤; than to ong | 8 | 25 | CN,VN,KR,KP,NP
+Cow dung cake; upla; kanda; gobar ke upale; उपले; गोबर के कंडे | 5 | 40 | IN,BD,NP,PK
+Olive pomace fuel; olive pits for heating; hueso de aceituna; pirina | 10 | 30 | ES,TR,IT,GR,TN,MA,JO
+Compressed coir briquette; coconut husk fuel; नारियल का छिलका | 6 | 20 | IN,LK,PH,ID
+
+## Fire lighting goods | fuel | goods | pack | 1,2,5,10 | hardware_store;convenience_store;home_goods_store | goods
+Firelighters; fire starter cubes; आग सुलगाने के क्यूब; pastillas de encendido | 60 | 300 |
+Gel fuel; chafing dish fuel; food warmer gel; जेल फ्यूल | 100 | 500 |
+Solid fuel cubes; hexamine cubes; camping fuel cubes; pastillas de combustible | 60 | 350 |
+Lamp wicks; stove wicks; batti; स्टोव की बत्ती; mechas | 20 | 150 |
+
+## Stoves and room heaters | fuel | goods | piece | 1,2,3 | hardware_store;fireplace_service;appliance_store;home_improvement_store | goods
+Improved cook stove; smokeless chulha; clean cookstove; jiko okoa; धुआँ रहित चूल्हा; estufa mejorada | 500 | 4500 |
+Charcoal stove; jiko; angeethi; अंगीठी; सिगड़ी; anafre | 200 | 1800 |
+Clay stove; mitti ka chulha; मिट्टी का चूल्हा; anglo; fogon de barro | 100 | 700 |
+Kerosene stove; wick stove; mitti tel stove; स्टोव मिट्टी तेल; cocina a kerosene | 300 | 1500 |
+Rocket stove; portable wood stove; estufa rocket | 900 | 6000 |
+Biomass pellet stove for cooking; gasifier stove; पेलेट चूल्हा | 1500 | 9000 |
+Large commercial wood stove; bhatti; भट्टी; fogon industrial | 2500 | 25000 |
+Biogas stove; gobar gas chulha; गोबर गैस चूल्हा; estufa de biogas | 700 | 3000 | IN,CN,NP,KE,VN,TZ,BD,RW
+Single burner gas stove; camping gas stove; chhota gas chulha; छोटा गैस चूल्हा; hornilla de gas | 500 | 2500 |
+High pressure gas burner; canteen burner; bhatti burner; गैस भट्टी बर्नर; quemador de alta presion | 500 | 4500 |
+Wood burning stove; log burner; cast iron stove; poele a bois; kaminofen; salamandra a lena | 9000 | 120000 |
+Pellet stove for heating; pelletofen; stufa a pellet; estufa de pellets | 60000 | 250000 | IT,FR,ES,DE,AT,US,CL,PT
+Bukhari heater; traditional wood heater; बुखारी; sheet iron heater stove | 1500 | 14000 | IN,PK,AF,NP,BT
+Soba stove; coal stove for room; odun sobasi; буржуйка | 3500 | 25000 | TR,PL,UA,RU,GE,KG,MN,RO,BG
+Fireplace insert; electric fireplace; bioethanol fireplace; चिमनी अंगीठी; chimenea electrica | 9000 | 90000 |
+Gas room heater; LPG heater; portable gas heater; गैस हीटर; calefactor a gas; sopa a gas | 2500 | 14000 |
+Kerosene heater; paraffin heater; 石油ストーブ; 등유난로 | 4500 | 25000 | JP,KR,CN,TR,PK,US,JO,LB
+Diesel heater; industrial space heater; hot air heater for hall; canon de chaleur | 7000 | 45000 |
+Kotatsu; heated table; こたつ | - | - | JP
+Kangri; fire pot for warmth; कांगड़ी; کانگڑی | 200 | 900 | IN
+Stove pipe; flue pipe; chimney pipe; चिमनी पाइप; tubo de estufa | 300 | 4500 |
+Fireplace tool set; fire poker; ash bucket; log basket; juego de chimenea | 700 | 6000 |
+Chimney brush; flue cleaning brush; चिमनी ब्रश; deshollinador | 300 | 2500 |

@@ -1,0 +1,2524 @@
+# Food ready to eat, events and ceremonies, travel, stays, sports, music, toys and other fun.
+# Prices are the usual range in India in rupees, late 2026, for one unit. "-" = not usually sold in India, so no honest price.
+
+## Indian curries and main dishes | food | goods | plate | 1,2,4,10 | indian_restaurant;north_indian_restaurant;food_delivery_service;caterer | dining
+Paneer butter masala; paneer makhani; butter paneer; पनीर बटर मसाला | 180 | 380 |
+Kadai paneer; kadhai paneer; karahi paneer; कड़ाही पनीर | 180 | 380 |
+Shahi paneer; शाही पनीर | 190 | 380 |
+Palak paneer; spinach with paneer; पालक पनीर | 170 | 350 |
+Matar paneer; mutter paneer; peas and paneer; मटर पनीर | 160 | 330 |
+Malai kofta; मलाई कोफ्ता | 180 | 360 |
+Dal makhani; black lentils in butter; दाल मखनी | 160 | 330 |
+Dal tadka; yellow dal; dal fry; दाल तड़का | 100 | 230 |
+Rajma curry; red bean curry; राजमा | 100 | 230 |
+Chana masala; chickpea curry; chole; छोले | 100 | 230 |
+Aloo gobi; potato and cauliflower curry; आलू गोभी | 110 | 230 |
+Baingan bharta; mashed roasted aubergine; roasted eggplant curry; बैंगन भरता | 120 | 250 |
+Bhindi masala; okra fry; bhindi fry; भिंडी मसाला | 110 | 240 |
+Mixed vegetable curry; mix veg; मिक्स वेज सब्ज़ी | 120 | 260 |
+Kadhi pakora; punjabi kadhi; yogurt curry; कढ़ी पकोड़ा | 100 | 220 |
+Sarson ka saag; mustard greens curry; सरसों का साग | 130 | 300 | IN,PK
+Egg curry; anda curry; अंडा करी | 100 | 230 |
+Butter chicken; murgh makhani; बटर चिकन | 250 | 500 |
+Chicken tikka masala; चिकन टिक्का मसाला | 240 | 480 |
+Chicken curry; murgh curry; चिकन करी | 180 | 380 |
+Kadai chicken; chicken karahi; कड़ाही चिकन | 230 | 460 |
+Mutton curry; goat curry; मटन करी | 280 | 550 |
+Rogan josh; mutton rogan josh; रोगन जोश | 300 | 600 |
+Mutton korma; qorma; मटन कोरमा | 280 | 560 |
+Keema matar; minced meat with peas; कीमा मटर | 220 | 450 |
+Vindaloo; pork vindaloo; chicken vindaloo; विंदालू | 240 | 480 |
+Goan fish curry; xitt kodi; फिश करी | 220 | 480 |
+Prawn curry; shrimp curry; jhinga curry; झींगा करी | 280 | 580 |
+
+## Kebabs and grills from the tandoor | food | goods | plate | 1,2,4,10 | indian_restaurant;north_indian_restaurant;barbecue_restaurant;caterer | dining
+Tandoori chicken; roast chicken from the clay oven; तंदूरी चिकन | 220 | 450 |
+Chicken tikka; चिकन टिक्का | 210 | 420 |
+Chicken malai tikka; reshmi tikka; चिकन मलाई टिक्का | 230 | 440 |
+Paneer tikka; पनीर टिक्का | 180 | 370 |
+Seekh kebab; mince kebab on a skewer; सीख कबाब | 180 | 400 |
+Shami kebab; शामी कबाब | 150 | 320 | IN,PK,BD
+Galouti kebab; galawati kebab; lucknowi kebab; गलौटी कबाब | 200 | 450 | IN
+Chapli kebab; peshawari kebab; چپلی کباب | 160 | 350 | PK,AF,IN
+Chicken 65; चिकन 65 | 170 | 340 | IN
+Tandoori fish; fish tikka; amritsari fish; मछली टिक्का | 260 | 520 |
+Tandoori soya chaap; malai chaap; सोया चाप | 130 | 280 | IN
+Hara bhara kebab; spinach and pea kebab; हरा भरा कबाब | 140 | 280 | IN
+Kathi roll; kolkata roll; kati roll; काठी रोल | 80 | 200 | IN,BD
+Tandoori momos; तंदूरी मोमो | 110 | 220 | IN,NP
+
+## Biryani and rice dishes of South Asia | food | goods | plate | 1,2,4,10 | hyderabadi_restaurant;indian_restaurant;pakistani_restaurant;caterer | dining
+Chicken biryani; चिकन बिरयानी | 160 | 350 |
+Mutton biryani; goat biryani; मटन बिरयानी | 240 | 480 |
+Vegetable biryani; veg biryani; वेज बिरयानी | 130 | 280 |
+Egg biryani; anda biryani; अंडा बिरयानी | 120 | 250 |
+Prawn biryani; shrimp biryani; झींगा बिरयानी | 260 | 520 |
+Kacchi biryani; dhaka kacchi; কাচ্চি বিরিয়ানি | 250 | 480 | BD,IN
+Beef biryani; tehari; বিফ তেহারি | 140 | 300 | BD,PK,IN
+Vegetable pulao; veg pulav; पुलाव | 110 | 240 |
+Jeera rice; cumin rice; जीरा राइस | 90 | 190 |
+Khichdi; khichuri; rice and lentil porridge; खिचड़ी | 90 | 210 | IN,BD,PK,NP
+Curd rice; thayir sadam; yogurt rice; दही चावल | 70 | 160 | IN,LK
+Lemon rice; chitranna; नींबू चावल | 70 | 160 | IN,LK
+Tamarind rice; puliyodarai; pulihora; इमली चावल | 70 | 170 | IN
+Bisi bele bath; ಬಿಸಿ ಬೇಳೆ ಬಾತ್; बिसी बेले भात | 80 | 180 | IN
+Rajma chawal; red beans with rice; राजमा चावल | 80 | 200 | IN
+Kadhi chawal; कढ़ी चावल | 80 | 190 | IN,PK
+Chole chawal; छोले चावल | 80 | 190 | IN,PK
+Dal chawal; dal bhat; lentils with rice; दाल चावल | 70 | 170 | IN,NP,BD,PK
+
+## Breads fresh from the oven or pan | food | goods | piece | 4,10,20,50 | indian_restaurant;north_indian_restaurant;flatbread_shop;caterer | dining
+Tandoori roti; तंदूरी रोटी | 12 | 35 | IN,PK,NP,BD
+Chapati; roti; phulka; चपाती | 6 | 20 |
+Rumali roti; handkerchief bread; रुमाली रोटी | 20 | 50 | IN,PK
+Butter naan; naan; बटर नान | 35 | 80 |
+Garlic naan; गार्लिक नान | 50 | 100 |
+Kulcha; amritsari kulcha; कुलचा | 40 | 110 | IN,PK
+Lachha paratha; layered flatbread; लच्छा पराठा | 35 | 80 | IN,PK,BD
+Aloo paratha; potato stuffed flatbread; आलू पराठा | 40 | 110 | IN,PK
+Paneer paratha; पनीर पराठा | 60 | 140 | IN
+Malabar parotta; kerala parotta; roti canai; പൊറോട്ട; परोट्टा | 18 | 45 | IN,LK,MY,SG
+Missi roti; gram flour flatbread; मिस्सी रोटी | 25 | 60 | IN,PK
+Makki ki roti; corn flatbread; मक्की की रोटी | 25 | 60 | IN,PK
+Bajra roti; bajra rotla; pearl millet flatbread; बाजरे की रोटी | 20 | 50 | IN
+Jowar bhakri; sorghum flatbread; jolada rotti; ज्वारी भाकरी | 18 | 45 | IN
+Thepla; methi thepla; થેપલા; थेपला | 12 | 30 | IN
+Poori; puri; fried puffed bread; पूरी | 8 | 20 | IN,PK,BD,NP
+Appam; hoppers; aappam; അപ്പം; अप्पम | 20 | 60 | IN,LK
+
+## South Indian breakfast and tiffin items | food | goods | plate | 1,2,4,10 | south_indian_restaurant;breakfast_and_brunch_restaurant;canteen;caterer | dining
+Idli; steamed rice cakes; இட்லி; इडली | 40 | 100 | IN,LK,SG,MY
+Masala dosa; மசாலா தோசை; मसाला डोसा | 70 | 170 |
+Plain dosa; thosai; தோசை; सादा डोसा | 50 | 120 |
+Rava dosa; semolina dosa; रवा डोसा | 80 | 170 | IN,LK,SG,MY
+Mysore masala dosa; मैसूर मसाला डोसा | 90 | 190 | IN
+Onion uttapam; uthappam; उत्तपम | 80 | 170 | IN,LK,SG,MY
+Medu vada; ulundu vadai; மெது வடை; मेदु वड़ा | 50 | 110 | IN,LK,SG,MY
+Idli vada sambar; इडली वड़ा सांभर | 60 | 140 | IN
+Pongal; ven pongal; பொங்கல்; पोंगल | 60 | 130 | IN,LK
+Upma; rava upma; उपमा | 40 | 90 | IN,LK
+Pesarattu; green gram dosa; పెసరట్టు; पेसरट्टू | 60 | 130 | IN
+Set dosa; sponge dosa; सेट डोसा | 60 | 130 | IN
+Puttu and kadala curry; steamed rice cylinders; പുട്ട് കടല; पुट्टु कडला | 70 | 160 | IN,LK
+Idiyappam; string hoppers; nool puttu; இடியாப்பம்; इडियप्पम | 50 | 130 | IN,LK,MY,SG
+Paniyaram; kuzhi paniyaram; appe; குழிப்பணியாரம்; अप्पे | 50 | 120 | IN
+Poori masala; puri with potato curry; पूरी मसाला | 60 | 130 | IN
+Parotta with salna; பரோட்டா சால்னா | 70 | 160 | IN,LK
+Kothu parotta; kottu roti; கொத்து பரோட்டா; कोत्तु परोट्टा | 100 | 240 | IN,LK
+
+## Indian street food and chaat | food | goods | plate | 1,2,4,10 | street_vendor;food_truck_stand;fast_food_restaurant;caterer | dining
+Pani puri; golgappa; puchka; gupchup; पानी पूरी; गोलगप्पे | 20 | 70 | IN,BD,PK,NP
+Bhel puri; bhelpuri; jhalmuri; भेल पूरी | 30 | 90 | IN,BD
+Sev puri; सेव पूरी | 40 | 100 | IN
+Dahi puri; दही पूरी | 50 | 110 | IN
+Papdi chaat; पापड़ी चाट | 50 | 120 | IN,PK
+Samosa chaat; समोसा चाट | 40 | 110 | IN,PK
+Aloo tikki chaat; आलू टिक्की चाट | 40 | 110 | IN,PK
+Dahi bhalla; dahi vada; dahi bara; lentil dumplings in yogurt; दही भल्ला; दही वड़ा | 50 | 120 | IN,PK,BD
+Raj kachori; राज कचौरी | 70 | 150 | IN
+Pav bhaji; पाव भाजी | 80 | 200 | IN
+Vada pav; bombay burger; वड़ा पाव | 20 | 60 | IN
+Dabeli; kutchi dabeli; દાબેલી; दाबेली | 25 | 60 | IN
+Misal pav; मिसल पाव | 60 | 150 | IN
+Chole bhature; chana bhatura; छोले भटूरे | 80 | 200 | IN,PK
+Chole kulche; matar kulcha; छोले कुलचे | 50 | 130 | IN
+Poha; kanda poha; flattened rice breakfast; पोहा | 25 | 70 | IN
+Sabudana khichdi; tapioca pearl khichdi; साबूदाना खिचड़ी | 50 | 120 | IN
+Dhokla; khaman; ખમણ ઢોકળા; ढोकला | 40 | 100 | IN
+Khandvi; ખાંડવી; खांडवी | 60 | 130 | IN
+Bun maska; buttered bun; बन मस्का | 30 | 80 | IN
+Bread pakora; ब्रेड पकोड़ा | 20 | 50 | IN,PK
+Onion pakora; bhajiya; pyaz ke pakode; onion bhaji; प्याज़ के पकोड़े | 40 | 110 |
+Bombay sandwich; grilled vegetable sandwich; ग्रिल सैंडविच | 60 | 150 | IN
+Veg momos; steamed dumplings; momo; मोमोज़ | 60 | 140 | IN,NP,BT
+Chicken momos; चिकन मोमोज़ | 80 | 180 | IN,NP,BT
+Egg roll; anda roll; अंडा रोल | 40 | 90 | IN,BD
+Bhutta; roasted corn cob; roasted sweetcorn; भुट्टा | 20 | 50 | IN,PK,BD,NP
+Shakarkandi chaat; roasted sweet potato; शकरकंदी | 30 | 80 | IN
+
+## Fried and baked snacks by the piece | food | goods | piece | 10,20,50,100 | indian_sweets_shop;bakery;canteen;caterer | dining
+Samosa; singara; समोसा | 12 | 30 |
+Kachori; pyaz kachori; dal kachori; कचौरी | 15 | 40 | IN,PK
+Batata vada; aloo bonda; potato fritter ball; बटाटा वड़ा | 12 | 30 | IN
+Vegetable puff; veg patties; veg puff; वेज पैटीज़ | 18 | 40 | IN,LK
+Chicken puff; chicken patties; चिकन पफ | 28 | 60 | IN,LK,PK
+Egg puff; एग पफ | 22 | 45 | IN,LK
+Vegetable cutlet; veg cutlet; वेज कटलेट | 20 | 50 | IN,BD,LK
+Fish cutlet; फिश कटलेट | 35 | 80 | IN,LK,BD
+Dal vada; parippu vada; masala vadai; दाल वड़ा | 10 | 25 | IN,LK
+Paneer roll; puff roll with paneer; पनीर रोल | 40 | 100 | IN
+Spring roll; veg spring roll; स्प्रिंग रोल | 25 | 70 |
+Banana fritter; pazham pori; pisang goreng; goreng pisang; പഴംപൊരി | 12 | 35 | IN,ID,MY,SG
+
+## Thalis and full set meals | food | goods | plate | 1,10,25,50 | indian_restaurant;canteen;caterer;food_delivery_service | dining
+Veg thali; vegetarian set meal; शाकाहारी थाली | 100 | 280 | IN,NP
+Non veg thali; chicken thali; नॉन वेज थाली | 180 | 400 | IN,NP
+Gujarati thali; ગુજરાતી થાળી; गुजराती थाली | 200 | 480 | IN
+Rajasthani thali; राजस्थानी थाली | 220 | 500 | IN
+Maharashtrian thali; महाराष्ट्रीयन थाली | 180 | 400 | IN
+Bengali fish thali; machher jhol bhaat; বাঙালি থালি | 180 | 420 | IN,BD
+South Indian meals on banana leaf; elai sappadu; வாழை இலை சாப்பாடு; साउथ इंडियन मील्स | 120 | 300 | IN,LK,SG,MY
+Andhra meals; ఆంధ్ర భోజనం | 130 | 320 | IN
+Punjabi thali; पंजाबी थाली | 150 | 350 | IN
+Onam sadya; kerala sadya; ഓണസദ്യ | 250 | 650 | IN,AE
+Goan fish thali; xitt kodi thali; गोअन फिश थाली | 200 | 450 | IN
+Nepali dal bhat set; thakali set; दाल भात सेट | 150 | 350 | NP,IN
+Jain thali; food without onion and garlic; जैन थाली | 130 | 320 | IN
+Fasting thali; vrat ki thali; navratri thali; व्रत की थाली | 150 | 350 | IN
+
+## Regional dishes of India | food | goods | plate | 1,2,4,10 | indian_restaurant;rajasthani_restaurant;bengali_restaurant;caterer | dining
+Dal baati churma; दाल बाटी चूरमा | 130 | 320 | IN
+Litti chokha; लिट्टी चोखा | 50 | 150 | IN,NP
+Laal maas; rajasthani red mutton; लाल मांस | 320 | 620 | IN
+Gatte ki sabzi; गट्टे की सब्ज़ी | 130 | 280 | IN
+Undhiyu; ઊંધિયું; उंधियू | 130 | 300 | IN
+Hyderabadi haleem; mutton haleem; हलीम | 160 | 350 | IN,PK,BD
+Nihari; نہاری; निहारी | 180 | 420 | PK,IN,BD
+Chettinad chicken; செட்டிநாடு கோழி; चेट्टिनाड चिकन | 220 | 440 | IN,SG,MY
+Kerala beef fry; beef ularthiyathu; ബീഫ് ഉലർത്തിയത് | 160 | 340 | IN
+Fish moilee; meen moilee; മീൻ മോളി | 240 | 480 | IN
+Macher jhol; bengali fish curry; মাছের ঝোল; माछेर झोल | 160 | 380 | IN,BD
+Shorshe ilish; hilsa in mustard; সর্ষে ইলিশ | 350 | 800 | IN,BD
+Kosha mangsho; bengali mutton curry; কষা মাংস | 280 | 520 | IN,BD
+Thukpa; tibetan noodle soup; थुकपा | 110 | 260 | IN,NP,BT
+Pork with bamboo shoot; naga pork curry | 200 | 420 | IN
+Assam fish tenga; masor tenga; মাছৰ টেঙা | 160 | 360 | IN
+Kolhapuri mutton; tambda pandhra rassa; कोल्हापुरी मटन | 260 | 520 | IN
+Dhansak; parsi dhansak; धनसाक | 220 | 450 | IN
+Kashmiri wazwan plate; gushtaba; वाज़वान | 450 | 1100 | IN
+Chicken ghee roast; kundapura ghee roast; चिकन घी रोस्ट | 260 | 480 | IN
+Ragi mudda with curry; ragi ball meal; ರಾಗಿ ಮುದ್ದೆ | 80 | 200 | IN
+Dalma; odia dalma; ଡାଲମା | 90 | 200 | IN
+
+## Dishes of Pakistan, Bangladesh, Nepal and Sri Lanka | food | goods | plate | 1,2,4,10 | pakistani_restaurant;bangladeshi_restaurant;nepalese_restaurant;sri_lankan_restaurant | dining
+Paya; siri paye; trotters stew; پائے; पाया | 160 | 350 | PK,IN,BD
+Halwa puri breakfast; halwa poori; حلوہ پوری; हलवा पूरी | 80 | 180 | PK,IN
+Chicken sajji; whole roast chicken with rice; سجی | - | - | PK
+Beef pulao; yakhni pulao; بیف پلاؤ | 180 | 380 | PK,IN
+Bun kebab; بن کباب | 60 | 140 | PK
+Beef kala bhuna; কালা ভুনা | - | - | BD
+Panta ilish; fermented rice with hilsa; পান্তা ইলিশ | - | - | BD
+Bhuna khichuri with beef; ভুনা খিচুড়ি | 150 | 320 | BD,IN
+Mejbani beef; mezban; মেজবানি মাংস | - | - | BD
+Newari samay baji; समय बजी | - | - | NP
+Dhido set; millet dhindo meal; ढिंडो | - | - | NP
+Sel roti; rice ring bread; सेल रोटी | 60 | 140 | NP,IN
+Lamprais; rice baked in banana leaf; ලම්ප්රයිස් | - | - | LK
+Sri Lankan rice and curry; බත් කරි | 200 | 450 | LK
+Pol sambol with string hoppers; පොල් සම්බෝල | - | - | LK
+Ema datshi; chilli and cheese stew; ཨེ་མ་དར་ཚིལ | 180 | 350 | BT,IN
+Garudhiya; maldivian tuna soup with rice; ގަރުދިޔަ | - | - | MV
+
+## Indian sweets by weight | food | goods | kg | 1,0.5,2,5 | indian_sweets_shop;candy_store;caterer | dining
+Gulab jamun; गुलाब जामुन | 300 | 600 |
+Rasgulla; rosogolla; রসগোল্লা; रसगुल्ला | 280 | 550 | IN,BD
+Kaju katli; kaju barfi; cashew fudge; काजू कतली | 850 | 1500 |
+Motichoor laddu; boondi laddu; मोतीचूर लड्डू | 380 | 700 |
+Besan laddu; gram flour laddu; बेसन लड्डू | 420 | 750 |
+Milk barfi; khoya barfi; बर्फी | 450 | 800 |
+Milk cake; kalakand; alwar mawa; कलाकंद | 450 | 800 | IN,PK
+Peda; mathura peda; dharwad peda; पेड़ा | 450 | 800 | IN
+Jalebi; जलेबी | 200 | 450 |
+Imarti; jangiri; इमरती | 260 | 500 | IN,PK
+Soan papdi; patisa; सोन पापड़ी | 220 | 450 | IN,PK,BD
+Mysore pak; ಮೈಸೂರು ಪಾಕ್; मैसूर पाक | 450 | 950 | IN
+Gajar ka halwa; carrot halwa; गाजर का हलवा | 350 | 650 | IN,PK
+Moong dal halwa; मूंग दाल हलवा | 450 | 800 | IN
+Sooji halwa; semolina pudding; sheera; सूजी हलवा | 220 | 420 | IN,PK,BD
+Karachi halwa; bombay halwa; कराची हलवा | 350 | 650 | IN,PK
+Balushahi; badusha; बालूशाही | 320 | 580 | IN,PK
+Ghevar; घेवर | 450 | 950 | IN
+Gujiya; karanji; nevri; गुझिया | 450 | 850 | IN
+Malpua; मालपुआ | 320 | 600 | IN,NP,BD
+Sandesh; সন্দেশ; संदेश | 450 | 900 | IN,BD
+Cham cham; chomchom; চমচম; चमचम | 350 | 600 | IN,BD,PK
+Coconut laddu; nariyal laddu; नारियल लड्डू | 380 | 700 | IN,LK
+Til laddu; til gul; sesame balls; तिल के लड्डू | 350 | 650 | IN,NP
+Gond laddu; gum laddu; गोंद के लड्डू | 550 | 1000 | IN
+Dry fruit laddu; date and nut laddu; ड्राई फ्रूट लड्डू | 900 | 1600 | IN
+Modak; ukadiche modak; kozhukattai; मोदक | 500 | 1000 | IN
+Puran poli; holige; obbattu; bobbatlu; पूरन पोली | 300 | 600 | IN
+Shakkarpara; sweet flour bites; शक्करपारा | 220 | 420 | IN,PK
+Mixed mithai box; assorted sweets; मिक्स मिठाई डिब्बा | 450 | 950 | IN,PK,BD,NP
+Bengali mishti box; মিষ্টি; बंगाली मिठाई | 400 | 800 | IN,BD
+
+## Puddings and cold sweets by the serving | food | goods | plate | 1,4,10,25 | dessert_shop;indian_sweets_shop;ice_cream_shop;caterer | dining
+Kheer; rice pudding; payasam; खीर | 50 | 140 |
+Rabri; thickened sweet milk; रबड़ी | 70 | 160 | IN,PK
+Rasmalai; रसमलाई | 60 | 150 |
+Phirni; firni; फिरनी | 60 | 140 | IN,PK,AF,BD
+Shahi tukda; double ka meetha; शाही टुकड़ा | 70 | 160 | IN,PK
+Kulfi stick; malai kulfi; matka kulfi; कुल्फी | 30 | 100 | IN,PK,BD
+Falooda; faluda; फालूदा | 80 | 190 | IN,PK,BD,MM
+Mishti doi; sweet yogurt; মিষ্টি দই; मिष्टी दोई | 35 | 90 | IN,BD
+Shrikhand; amrakhand; श्रीखंड | 60 | 130 | IN
+Ice cream sundae; आइसक्रीम संडे | 100 | 260 |
+Gelato scoop; italian ice cream | 120 | 260 |
+Shaved ice; ice gola; raspado; बर्फ का गोला | 25 | 90 |
+Halo-halo | - | - | PH
+Bingsu; korean shaved ice; 빙수 | 250 | 500 | KR,SG,MY
+Tiramisu | 200 | 420 |
+Panna cotta | 180 | 350 |
+Creme brulee; crème brûlée | 220 | 420 |
+Chocolate brownie with ice cream; sizzling brownie; ब्राउनी | 140 | 300 |
+Knafeh; kunafa; kanafeh; كنافة | 200 | 450 |
+Umm ali; om ali; egyptian bread pudding; أم علي | - | - | EG,SA,AE,QA,KW,BH
+Mango sticky rice; ข้าวเหนียวมะม่วง | 220 | 420 | TH,LA,KH,VN,SG
+Flan; creme caramel; pudim; leche flan | 100 | 220 |
+Churros with chocolate; churro | 140 | 300 |
+
+## Chinese dishes | food | goods | plate | 1,2,4,10 | chinese_restaurant;indo_chinese_restaurant;wok_restaurant;food_delivery_service | dining
+Chow mein; fried noodles; hakka noodles; 炒面; चाऊमीन | 90 | 230 |
+Egg fried rice; veg fried rice; fried rice; 蛋炒饭; फ्राइड राइस | 110 | 260 |
+Chilli chicken; चिली चिकन | 160 | 330 | IN,BD,NP,PK,LK
+Chilli paneer; चिली पनीर | 150 | 320 | IN,NP
+Gobi manchurian; cauliflower manchurian; गोभी मंचूरियन | 110 | 240 | IN,NP,LK
+Veg manchurian; वेज मंचूरियन | 110 | 240 | IN,NP
+American chopsuey; crispy noodles in sauce; चॉप्सी | 150 | 300 | IN,NP
+Sweet and sour pork; sweet and sour chicken; 咕噜肉 | 250 | 480 |
+Kung pao chicken; gong bao chicken; 宫保鸡丁 | 240 | 460 |
+Mapo tofu; 麻婆豆腐 | 220 | 420 |
+Peking duck; beijing roast duck; 北京烤鸭 | 1200 | 2800 |
+Char siu; barbecued pork; 叉烧 | 300 | 560 | CN,HK,MY,SG,TW,MO
+Hainanese chicken rice; 海南鸡饭 | 280 | 520 | SG,MY,TH,CN
+Hot pot meal; chinese hot pot; steamboat; 火锅 | 700 | 1500 |
+Dim sum; yum cha; 点心 | 220 | 450 |
+Soup dumplings; xiaolongbao; 小笼包 | 280 | 550 |
+Pan fried dumplings; potstickers; jiaozi; 饺子; 锅贴 | 180 | 380 |
+Wonton noodle soup; 云吞面 | 220 | 430 |
+Lanzhou beef noodles; hand pulled noodles; 兰州拉面 | - | - | CN
+Steamed buns; baozi; bao; 包子 | 150 | 330 |
+Congee; rice porridge; jook; 粥 | 130 | 280 | CN,HK,TW,SG,MY,TH,VN
+Braised pork rice; lu rou fan; 滷肉飯 | - | - | TW
+Beef noodle soup; niu rou mian; 牛肉麵 | 280 | 520 | TW,CN
+Roujiamo; chinese meat burger; 肉夹馍 | - | - | CN
+Jianbing; chinese breakfast crepe; 煎饼 | - | - | CN
+Malatang; spicy soup with skewers; 麻辣烫 | - | - | CN,HK,TW,MY,SG
+
+## Japanese dishes | food | goods | plate | 1,2,4,10 | japanese_restaurant;sushi_restaurant;ramen_restaurant;food_delivery_service | dining
+Sushi platter; sushi; 寿司; सुशी | 450 | 1200 |
+Sashimi; sliced raw fish; 刺身 | 550 | 1400 |
+Maki roll; california roll; 巻き寿司 | 350 | 750 |
+Ramen; ラーメン; रामेन | 320 | 650 |
+Udon noodle soup; うどん | 300 | 580 |
+Soba noodle bowl; そば | 300 | 580 |
+Tempura; 天ぷら | 320 | 650 |
+Chicken katsu curry; japanese curry; カツカレー | 350 | 650 |
+Tonkatsu; breaded pork cutlet; とんかつ | 380 | 700 | JP,KR,TW
+Teriyaki chicken; 照り焼きチキン | 330 | 620 |
+Gyudon; beef bowl; 牛丼 | 320 | 600 | JP,TW,SG,HK
+Donburi; rice bowl; 丼 | 320 | 600 |
+Bento lunch; japanese lunch box; 弁当 | 400 | 850 |
+Onigiri; rice ball; おにぎり | 120 | 260 |
+Okonomiyaki; japanese savoury pancake; お好み焼き | 330 | 620 | JP
+Takoyaki; octopus balls; たこ焼き | 250 | 480 |
+Yakitori; grilled chicken skewers; 焼き鳥 | 280 | 550 |
+Gyoza; japanese dumplings; 餃子 | 240 | 450 |
+Shabu shabu; しゃぶしゃぶ | - | - | JP,TW,SG,HK
+Osechi new year box; おせち | - | - | JP
+Oden; おでん | - | - | JP
+
+## Korean dishes | food | goods | plate | 1,2,4,10 | korean_restaurant;asian_restaurant;food_delivery_service | dining
+Bibimbap; rice with vegetables and egg; 비빔밥 | 330 | 650 |
+Korean barbecue; samgyeopsal; bulgogi set; 삼겹살 | 650 | 1500 |
+Bulgogi; marinated beef; 불고기 | 420 | 800 |
+Korean fried chicken; 치킨 | 350 | 700 |
+Kimbap; gimbap; 김밥 | 260 | 480 |
+Tteokbokki; spicy rice cakes; 떡볶이 | 250 | 480 |
+Kimchi stew; kimchi jjigae; 김치찌개 | 330 | 620 | KR
+Japchae; glass noodles with vegetables; 잡채 | 320 | 600 |
+Ramyeon; korean instant noodles in a pot; 라면 | 180 | 380 |
+Naengmyeon; cold noodles; 냉면 | - | - | KR
+Jajangmyeon; black bean noodles; 짜장면 | 320 | 600 | KR
+Samgyetang; ginseng chicken soup; 삼계탕 | - | - | KR
+Korean corn dog; 핫도그 | 140 | 280 |
+Jokbal; braised pig's feet; 족발 | - | - | KR
+
+## Dishes of Thailand, Vietnam, Laos, Cambodia and Myanmar | food | goods | plate | 1,2,4,10 | thai_restaurant;vietnamese_restaurant;southeast_asian_restaurant;food_delivery_service | dining
+Pad thai; thai fried noodles; ผัดไทย | 260 | 500 |
+Thai green curry; แกงเขียวหวาน; थाई ग्रीन करी | 270 | 520 |
+Thai red curry; แกงแดง | 270 | 520 |
+Massaman curry; แกงมัสมั่น | 280 | 540 |
+Tom yum soup; ต้มยำกุ้ง | 200 | 420 |
+Tom kha gai; coconut chicken soup; ต้มข่าไก่ | 200 | 420 |
+Som tam; green papaya salad; ส้มตำ | 200 | 380 |
+Pad kra pao; basil chicken with rice; ผัดกะเพรา | 260 | 500 | TH
+Khao soi; northern thai curry noodles; ข้าวซอย | 280 | 540 | TH,LA,MM
+Larb; laap; minced meat salad; ลาบ | - | - | TH,LA
+Pho; vietnamese noodle soup; phở | 280 | 540 |
+Banh mi; vietnamese sandwich; bánh mì | 200 | 420 |
+Fresh spring rolls; summer rolls; gỏi cuốn | 220 | 420 |
+Bun cha; grilled pork with noodles; bún chả | - | - | VN
+Com tam; broken rice with pork chop; cơm tấm | - | - | VN
+Bun bo hue; spicy beef noodle soup; bún bò Huế | - | - | VN
+Banh xeo; crispy vietnamese pancake; bánh xèo | - | - | VN
+Fish amok; អាម៉ុកត្រី | - | - | KH
+Lok lak; beef lok lak; ឡុកឡាក់ | - | - | KH
+Mohinga; fish noodle soup; မုန့်ဟင်းခါး | - | - | MM
+Tea leaf salad; lahpet thoke; လက်ဖက်သုပ် | - | - | MM
+Shan noodles; ရှမ်းခေါက်ဆွဲ | - | - | MM
+Burmese khow suey; khao suey; खाओ सुए | 260 | 500 | IN,MM
+
+## Dishes of Indonesia, Malaysia, Singapore and the Philippines | food | goods | plate | 1,2,4,10 | indonesian_restaurant;malaysian_restaurant;filipino_restaurant;southeast_asian_restaurant | dining
+Nasi goreng; indonesian fried rice | 240 | 480 | ID,MY,SG,BN,NL
+Mie goreng; mee goreng; indonesian fried noodles | 230 | 460 | ID,MY,SG,BN
+Nasi lemak; coconut rice with sambal | 260 | 500 | MY,SG,BN,ID
+Satay; sate; meat skewers with peanut sauce | 260 | 500 | ID,MY,SG,TH
+Beef rendang; rendang daging | 320 | 620 | ID,MY,SG
+Gado-gado; vegetables with peanut sauce | 220 | 420 | ID
+Bakso; meatball soup | - | - | ID
+Soto ayam; indonesian chicken soup | - | - | ID
+Nasi padang; nasi campur | - | - | ID,MY,SG
+Ayam penyet; ayam geprek; smashed fried chicken | - | - | ID,MY,SG
+Rijsttafel; indonesian rice table | - | - | NL,ID
+Laksa; curry laksa | 280 | 540 | MY,SG,ID
+Char kway teow; 炒粿條 | - | - | MY,SG
+Roti canai with dhal; roti prata | 80 | 200 | MY,SG,BN
+Chilli crab; 辣椒螃蟹 | - | - | SG,MY
+Chicken adobo; adobong manok | - | - | PH
+Sinigang; sour soup | - | - | PH
+Kare-kare; oxtail in peanut sauce | - | - | PH
+Pancit; pancit canton; pancit bihon; filipino noodles | - | - | PH
+Lumpia; lumpiang shanghai; filipino spring rolls | - | - | PH,ID
+Sisig; sizzling pork | - | - | PH
+Silog breakfast; tapsilog; longsilog | - | - | PH
+Lechon; whole roast pig; lechon baboy | - | - | PH
+
+## Middle Eastern and Turkish dishes | food | goods | plate | 1,2,4,10 | middle_eastern_restaurant;lebanese_restaurant;turkish_restaurant;arabian_restaurant | dining
+Hummus with pita; houmous; حمص; हम्मस | 160 | 340 |
+Falafel; falafel wrap; فلافل; फलाफल | 130 | 280 |
+Chicken shawarma; shawarma roll; شاورما; शवरमा | 90 | 220 |
+Mixed grill platter; mashawi; مشاوي | 500 | 1100 |
+Baba ghanoush; moutabal; بابا غنوج | 170 | 340 |
+Tabbouleh; tabouli; تبولة | 170 | 340 |
+Fattoush; فتوش | 170 | 340 |
+Mezze platter; mazza; مازة | 380 | 800 |
+Kibbeh; kubba; كبة | 200 | 400 | LB,SY,IQ,JO,PS,BR
+Stuffed vine leaves; dolma; warak enab; sarma; ورق عنب | 220 | 420 | TR,GR,LB,SY,IQ,IR,AM,AZ
+Mandi; mandi rice with meat; مندي; मंदी | 260 | 550 |
+Chicken kabsa; machboos; كبسة; مجبوس | 260 | 550 | SA,AE,KW,QA,BH,OM,YE
+Mansaf; منسف | - | - | JO,PS
+Maqluba; upside down rice; مقلوبة | - | - | PS,JO,SY,IQ,LB
+Masgouf; iraqi grilled carp; مسكوف | - | - | IQ
+Harees; هريس | - | - | AE,QA,KW,BH,OM,SA
+Musakhan; مسخن | - | - | PS,JO
+Manakish; zaatar flatbread; manaeesh; مناقيش | 150 | 320 | LB,SY,JO,PS,AE,SA
+Doner kebab; döner; dürüm | 150 | 330 |
+Adana kebab; urfa kebab; adana kebap | 300 | 600 | TR,DE,AZ
+Iskender kebab; iskender kebap | - | - | TR
+Lahmacun; turkish pizza; لحم بعجين | 180 | 360 | TR,LB,SY,AM,DE,NL
+Turkish pide | 220 | 420 | TR,DE
+Manti; turkish ravioli; mantı | - | - | TR,AM,KZ,UZ
+Turkish breakfast; serpme kahvaltı; kahvaltı | - | - | TR
+Shakshuka; eggs in tomato sauce; menemen; شكشوكة | 190 | 380 |
+Chelo kebab; chelow kabab; koobideh with rice; چلوکباب | 350 | 700 | IR,AE,IQ
+Ghormeh sabzi; herb stew; قورمه سبزی | - | - | IR
+Fesenjan; walnut and pomegranate stew; فسنجان | - | - | IR
+Saltah; سلتة | - | - | YE
+Sabich; סביח | - | - | IL
+
+## Dishes of Central Asia, Afghanistan and the Caucasus | food | goods | plate | 1,2,4,10 | central_asian_restaurant;uzbek_restaurant;afghani_restaurant;georgian_restaurant | dining
+Plov; osh; uzbek pilaf; плов; palov | - | - | UZ,TJ,KZ,KG,TM,RU
+Lagman; laghman noodles; лагман | - | - | KZ,KG,UZ,TJ,CN,RU
+Beshbarmak; бешбармак | - | - | KZ,KG
+Shashlik; grilled meat skewers; шашлык | 280 | 560 | RU,UA,KZ,UZ,GE,AM,AZ,BY,KG
+Kabuli pulao; qabuli palaw; کابلی پلو; काबुली पुलाव | 260 | 520 | AF,PK,IN
+Mantu; afghan dumplings; منتو | 180 | 360 | AF,TJ,PK
+Bolani; stuffed flatbread; بولانی | - | - | AF,PK
+Khachapuri; georgian cheese bread; ხაჭაპური | 300 | 580 | GE,RU,UA,AM
+Khinkali; georgian dumplings; ხინკალი | - | - | GE,RU
+Khorovats; armenian barbecue; խորոված | - | - | AM
+Buuz; mongolian steamed dumplings; бууз | - | - | MN
+Khuushuur; mongolian fried pie; хуушуур | - | - | MN
+
+## Dishes of West and Central Africa | food | goods | plate | 1,2,4,10 | african_restaurant;west_african_restaurant;nigerian_restaurant;ghanaian_restaurant | dining
+Jollof rice; benachin; riz au gras | - | - | NG,GH,SN,GM,LR,SL,CM,CI
+Fried rice and chicken; nigerian fried rice | - | - | NG,GH
+Fufu with soup; foufou | - | - | GH,NG,CI,CM,CD,TG,BJ
+Pounded yam; iyan; pounded yam and egusi | - | - | NG,BJ
+Egusi soup; melon seed soup | - | - | NG,CM,GH
+Ogbono soup; draw soup | - | - | NG
+Amala and ewedu; amala | - | - | NG
+Pepper soup; catfish pepper soup; goat meat pepper soup | - | - | NG,GH,CM,LR,SL
+Suya; kilishi; spicy grilled beef | - | - | NG,GH,NE,CM
+Moi moi; steamed bean pudding | - | - | NG,GH
+Akara; bean fritters; koose | - | - | NG,GH,SL,SN
+Banku and tilapia | - | - | GH
+Waakye; rice and beans of ghana | - | - | GH
+Kelewele; spicy fried plantain | - | - | GH
+Kenkey and fish; dokono | - | - | GH
+Thieboudienne; ceebu jen; senegalese fish and rice | - | - | SN,GM,MR
+Chicken yassa; poulet yassa | - | - | SN,GM,ML,GN
+Mafe; peanut stew; groundnut stew; tigadegena | - | - | ML,SN,GM,GN,CI,GH
+Attieke with fish; attiéké poisson; garba | - | - | CI,BF
+Alloco; fried plantain; dodo | - | - | CI,NG,BJ,TG,CM
+Ndole; ndolé | - | - | CM
+Poulet DG; cameroon chicken and plantain | - | - | CM
+Poulet moambe; moambe chicken; nyembwe | - | - | CD,CG,GA,AO
+Cassava leaf stew; pondu; saka saka | - | - | CD,CG,LR,SL,CF
+Tô with sauce; tuwo; tuo zaafi | - | - | BF,ML,NE,NG,GH
+
+## Dishes of East, North and Southern Africa | food | goods | plate | 1,2,4,10 | african_restaurant;ethiopian_restaurant;moroccan_restaurant;south_african_restaurant | dining
+Nyama choma; roast goat meat | - | - | KE,TZ,UG
+Ugali and sukuma wiki; ugali; sima | - | - | KE,TZ,UG,RW
+Pilau; east african spiced rice; pilau ya nyama | - | - | KE,TZ,UG
+Matoke; steamed green bananas | - | - | UG,RW,TZ,KE
+Egg and chapati roll; ugandan chapati roll | - | - | UG,KE,RW
+Githeri; maize and beans; muthere | - | - | KE
+Mishkaki; mshikaki; swahili meat skewers | - | - | TZ,KE
+Chipsi mayai; chips omelette; zege | - | - | TZ
+Injera with doro wat; ethiopian chicken stew; ዶሮ ወጥ | 450 | 900 | ET,ER,US
+Kitfo; ክትፎ | - | - | ET
+Beyaynetu; ethiopian fasting platter; በያይነቱ | - | - | ET,ER
+Bariis iskukaris; somali rice with meat | - | - | SO,KE,DJ,ET
+Canjeero breakfast; anjero; lahoh | - | - | SO,DJ,YE
+Ful medames; foul; fava bean breakfast; فول مدمس | 160 | 320 | EG,SD,SY,YE,SA
+Koshari; kushari; كشري | - | - | EG
+Molokhia with rice; ملوخية | - | - | EG,SD,TN,JO,LB,PS
+Tagine; tajine; طاجين | 380 | 750 | MA,DZ,FR
+Couscous with vegetables and meat; seksu; كسكس | 320 | 620 | MA,DZ,TN,LY,FR
+Harira; moroccan soup; حريرة | 180 | 340 | MA,DZ
+Brik; tunisian fried pastry; بريك | - | - | TN,DZ,LY
+Ojja; tunisian eggs with sausage; عجة | - | - | TN
+Lablabi; tunisian chickpea soup; لبلابي | - | - | TN
+Bunny chow; curry in a bread loaf | 200 | 400 | ZA
+Pap and wors; pap en vleis; shisa nyama | - | - | ZA,BW,LS,SZ,NA
+Bobotie | - | - | ZA
+Sadza and relish; sadza nenyama; isitshwala | - | - | ZW
+Nshima with relish; nsima | - | - | ZM,MW
+Peri-peri chicken; piri piri chicken; frango piri-piri | 280 | 600 |
+Matapa; mozambican cassava leaves | - | - | MZ
+Seswaa; pounded beef | - | - | BW
+Romazava; malagasy beef stew; ravitoto | - | - | MG
+Dholl puri; dhal puri; mauritian flatbread | - | - | MU,TT,GY
+
+## Pizzas | food | goods | piece | 1,2,3,5 | pizza_restaurant;pizza_delivery_service;italian_restaurant;food_delivery_service | dining
+Margherita pizza; cheese pizza; मार्गेरिटा पिज़्ज़ा | 150 | 450 |
+Pepperoni pizza | 280 | 650 |
+Vegetable pizza; veg pizza; farmhouse pizza; वेज पिज़्ज़ा | 200 | 520 |
+Paneer pizza; tandoori paneer pizza; पनीर पिज़्ज़ा | 230 | 550 | IN
+Chicken pizza; bbq chicken pizza; चिकन पिज़्ज़ा | 260 | 620 |
+Seafood pizza; pizza frutti di mare | 380 | 800 |
+Four cheese pizza; pizza quattro formaggi | 320 | 700 |
+Hawaiian pizza; ham and pineapple pizza | 300 | 650 |
+Calzone; folded pizza | 260 | 550 |
+Gluten free pizza | 330 | 700 |
+
+## Pasta and Italian dishes | food | goods | plate | 1,2,4,10 | italian_restaurant;pizza_restaurant;food_delivery_service;caterer | dining
+Spaghetti bolognese; tagliatelle al ragù; spag bol | 280 | 560 |
+Spaghetti carbonara; pasta carbonara | 290 | 580 |
+Pasta in red sauce; penne arrabbiata; रेड सॉस पास्ता | 180 | 400 |
+Pasta in white sauce; fettuccine alfredo; व्हाइट सॉस पास्ता | 200 | 430 |
+Pesto pasta; pasta al pesto | 260 | 520 |
+Lasagne; lasagna | 300 | 600 |
+Ravioli; tortellini | 320 | 620 |
+Gnocchi with sauce; gnocchi al pomodoro | 320 | 620 |
+Risotto; mushroom risotto | 320 | 640 |
+Mac and cheese; macaroni and cheese | 220 | 450 |
+Aubergine parmigiana; eggplant parmesan; melanzane alla parmigiana | 300 | 580 |
+Arancini; fried rice balls | 220 | 420 |
+Focaccia | 160 | 350 |
+Bruschetta | 180 | 350 |
+Antipasto platter | 500 | 1100 |
+
+## Dishes of Spain, Portugal, France and Greece | food | goods | plate | 1,2,4,10 | spanish_restaurant;french_restaurant;greek_restaurant;mediterranean_restaurant | dining
+Paella; seafood paella; paella valenciana | 450 | 950 |
+Tapas platter; tapas | 380 | 800 |
+Spanish omelette; tortilla española; tortilla de patatas | 220 | 420 | ES
+Croquettes; croquetas; kroketten | 200 | 400 | ES,NL,PT,BE
+Gazpacho; cold tomato soup | 200 | 380 | ES
+Bacalhau; portuguese salt cod; bacalhau à brás | - | - | PT,BR,AO,MZ
+Francesinha | - | - | PT
+Caldo verde; portuguese kale soup | - | - | PT
+Quiche; quiche lorraine | 220 | 450 |
+Croque monsieur; croque madame | 260 | 500 | FR,BE,CH
+Savoury crepe; galette bretonne; crêpe salée | 200 | 420 | FR,BE
+Ratatouille | 260 | 480 |
+Steak and chips; steak frites | 700 | 1600 |
+Cheese fondue; fondue savoyarde | 800 | 1800 | CH,FR
+Raclette meal | - | - | CH,FR
+Mussels and chips; moules frites | - | - | BE,FR
+Gyros; pita gyros; γύρος | 200 | 420 | GR,CY,DE,US,AU
+Souvlaki; σουβλάκι | 300 | 580 | GR,CY,US,AU
+Moussaka; μουσακάς | 330 | 640 | GR,CY,BG,RS
+Greek salad; horiatiki; χωριάτικη | 220 | 420 |
+Spinach pie; spanakopita; σπανακόπιτα | 180 | 350 | GR,CY,AL,US,AU
+
+## Dishes of Central, Eastern and Northern Europe | food | goods | plate | 1,2,4,10 | german_restaurant;polish_restaurant;eastern_european_restaurant;scandinavian_restaurant | dining
+Schnitzel; wiener schnitzel; milanesa | 380 | 750 |
+Bratwurst with roll; grilled sausage | 220 | 450 | DE,AT,CH
+Currywurst; curry sausage | - | - | DE
+Roast pork knuckle; schweinshaxe; eisbein | - | - | DE,AT,CZ
+Käsespätzle; cheese spaetzle | - | - | DE,AT,CH
+Goulash; gulyás; guláš | 350 | 680 | HU,AT,CZ,SK,DE
+Langos; lángos | - | - | HU,SK,CZ,AT,RO
+Pierogi; polish dumplings; vareniki; вареники | 260 | 500 | PL,UA,US,CA
+Bigos; hunter's stew | - | - | PL
+Zurek; żurek; sour rye soup | - | - | PL
+Roast pork with dumplings; vepřo knedlo zelo | - | - | CZ,SK
+Bryndzove halusky; bryndzové halušky | - | - | SK
+Borscht; beetroot soup; борщ | 200 | 400 | UA,RU,PL,BY,LT
+Pelmeni; russian dumplings; пельмени | 250 | 480 | RU,UA,BY,KZ
+Blini; thin russian pancakes; блины | 180 | 360 | RU,UA,BY
+Beef stroganoff; бефстроганов | 380 | 720 |
+Olivier salad; russian salad; ensaladilla rusa; оливье | 150 | 300 |
+Potato pancakes; draniki; latkes; placki ziemniaczane; драники | 180 | 340 | BY,UA,PL,DE,IL
+Chicken kiev; котлета по-київськи | 350 | 650 | UA,RU,GB
+Cevapi; ćevapi; ćevapčići | - | - | BA,RS,HR,SI,ME,MK
+Burek; börek; byrek; бурек | 160 | 330 | BA,RS,AL,MK,XK,TR,HR
+Sarmale; stuffed cabbage rolls; golubtsi; gołąbki; голубцы | - | - | RO,MD,PL,UA,RU,RS
+Shopska salad; шопска салата | - | - | BG,MK
+Cepelinai; lithuanian potato dumplings | - | - | LT
+Swedish meatballs; köttbullar | 330 | 620 | SE,FI,NO,DK
+Smorrebrod; smørrebrød; danish open sandwich | - | - | DK,NO
+Fish soup with cream; lohikeitto; salmon soup | - | - | FI,NO,SE,IS
+Stamppot; dutch mash with sausage | - | - | NL
+Carbonnade; flemish beef stew; stoofvlees | - | - | BE
+
+## Dishes of Britain and Ireland | food | goods | plate | 1,2,4,10 | british_restaurant;fish_and_chips_restaurant;irish_restaurant;pub | dining
+Fish and chips; फिश एंड चिप्स | 300 | 650 |
+Full English breakfast; fry up; full irish breakfast | 380 | 750 | GB,IE,AU
+Sunday roast; roast dinner | - | - | GB,IE,AU,NZ
+Shepherd's pie; cottage pie | 320 | 600 | GB,IE,AU
+Steak pie; meat pie | 220 | 450 | GB,AU,NZ,IE
+Cornish pasty; pasty | - | - | GB
+Bangers and mash; sausage and mash | 320 | 600 | GB,IE
+Irish stew | - | - | IE,GB
+Haggis; haggis with neeps and tatties | - | - | GB
+Jacket potato; baked potato; stuffed potato; kumpir | 160 | 350 | GB,IE,TR,US
+Sausage roll | 120 | 260 | GB,AU,NZ,IE
+Afternoon tea set; high tea; cream tea | 600 | 1500 |
+
+## Mexican dishes | food | goods | plate | 1,2,4,10 | mexican_restaurant;taco_restaurant;texmex_restaurant;food_delivery_service | dining
+Tacos; tacos al pastor; टाको | 200 | 450 |
+Burrito; burrito bowl; बरीटो | 220 | 460 |
+Quesadilla | 200 | 420 |
+Nachos with cheese; loaded nachos; नाचोज़ | 160 | 380 |
+Enchiladas | 280 | 540 |
+Fajitas | 380 | 750 |
+Tamales; tamal | - | - | MX,GT,HN,SV,CO,US
+Pozole; posole | - | - | MX,US
+Mole with chicken; mole poblano | - | - | MX
+Chilaquiles | - | - | MX
+Tostadas | 200 | 400 | MX,US
+Birria; quesabirria tacos | - | - | MX,US
+Carnitas | - | - | MX,US
+Elote; mexican street corn; esquites | 120 | 260 | MX,US
+Torta; torta ahogada; mexican sandwich | - | - | MX
+Chilli con carne; chili | 280 | 540 | US,MX,GB,CA,AU
+Guacamole with chips | 220 | 420 |
+
+## Dishes of the Caribbean and Central America | food | goods | plate | 1,2,4,10 | caribbean_restaurant;jamaican_restaurant;central_american_restaurant;cuban_restaurant | dining
+Jerk chicken; jamaican jerk | 330 | 650 | JM,TT,BB,GB,US,CA
+Jamaican patty; beef patty | - | - | JM,US,CA,GB
+Ackee and saltfish | - | - | JM
+Rice and peas; coconut rice and beans | - | - | JM,TT,BB,GY,GB
+Trinidad doubles; bara and channa | - | - | TT,GY,CA
+Caribbean roti wrap; curry goat roti | - | - | TT,GY,SR,CA,GB
+Flying fish and cou-cou | - | - | BB
+Conch fritters; cracked conch | - | - | BS,TC
+Griot; haitian fried pork; griyo | - | - | HT
+Cuban sandwich; cubano | 260 | 500 | CU,US
+Ropa vieja; shredded beef | - | - | CU,PR,PA,US
+Mofongo | - | - | PR,DO,US
+Sancocho | - | - | DO,CO,PA,VE,PR,EC
+La bandera; dominican lunch plate | - | - | DO
+Pupusas; pupusa | - | - | SV,HN,US
+Baleadas; baleada | - | - | HN
+Gallo pinto; rice and beans breakfast | - | - | CR,NI
+Casado; costa rican lunch plate | - | - | CR
+Vigoron; vigorón | - | - | NI
+Pepian; pepián | - | - | GT
+
+## South American dishes | food | goods | plate | 1,2,4,10 | latin_american_restaurant;brazilian_restaurant;peruvian_restaurant;argentine_restaurant | dining
+Empanadas; empanada; salteñas | 160 | 340 | AR,CL,CO,BO,UY,VE,PY,EC,ES
+Asado; parrillada; mixed barbecue of argentina | - | - | AR,UY,PY,CL
+Choripan; choripán | - | - | AR,UY,CL
+Milanesa napolitana | - | - | AR,UY,PY
+Feijoada; black bean stew | - | - | BR,PT
+Brazilian barbecue; churrasco; rodízio | 900 | 2000 | BR
+Pao de queijo; cheese bread balls; pão de queijo | 180 | 340 | BR
+Coxinha; brazilian chicken croquette | - | - | BR
+Moqueca; brazilian fish stew | - | - | BR
+Brazilian plate lunch; prato feito; marmitex | - | - | BR
+Acai bowl; açaí na tigela | 320 | 600 |
+Ceviche; cebiche | 350 | 700 |
+Lomo saltado; peruvian stir fried beef | - | - | PE
+Peruvian roast chicken; pollo a la brasa | - | - | PE,US,CL
+Aji de gallina; ají de gallina | - | - | PE
+Anticuchos | - | - | PE,BO
+Arepas; arepa rellena | 220 | 420 | VE,CO,US,ES
+Bandeja paisa | - | - | CO
+Ajiaco; bogota chicken soup | - | - | CO
+Pabellon criollo; pabellón criollo | - | - | VE
+Cachapa; corn pancake with cheese | - | - | VE,CO
+Completo; chilean hot dog | - | - | CL
+Pastel de choclo; corn pie | - | - | CL
+Encebollado; fish soup of ecuador | - | - | EC
+Silpancho | - | - | BO
+Pique macho | - | - | BO
+Sopa paraguaya; paraguayan corn bread | - | - | PY
+Pom; surinamese chicken pom | - | - | SR,NL
+Pepperpot; guyanese pepperpot | - | - | GY
+
+## Burgers, fried chicken and fast food | food | goods | piece | 1,2,5,10 | fast_food_restaurant;burger_restaurant;chicken_restaurant;food_delivery_service | dining
+Veg burger; vegetable burger; aloo tikki burger; वेज बर्गर | 50 | 170 |
+Cheeseburger; hamburger; beef burger; बर्गर | 150 | 380 |
+Chicken burger; crispy chicken burger; चिकन बर्गर | 100 | 260 |
+Vegan burger; plant based burger | 200 | 420 |
+Hot dog; हॉट डॉग | 90 | 230 |
+French fries; chips; frites; फ्रेंच फ्राइज़ | 80 | 180 |
+Poutine; fries with gravy and cheese | 220 | 420 | CA
+Fried chicken bucket; crispy chicken bucket; फ्राइड चिकन बकेट | 500 | 1100 |
+Buffalo wings; fried chicken wings; hot wings | 220 | 450 |
+Fried chicken nuggets; plate of nuggets | 120 | 260 |
+Rotisserie chicken; whole grilled chicken; poulet rôti; pollo asado | 400 | 750 |
+Chicken wrap; चिकन रैप | 120 | 280 |
+Club sandwich | 160 | 350 |
+Submarine sandwich; sub; hoagie; baguette sandwich | 180 | 380 |
+Grilled cheese sandwich; cheese toastie; toasted cheese; चीज़ सैंडविच | 90 | 220 |
+Philly cheesesteak; cheesesteak | 300 | 580 | US,CA
+Pulled pork sandwich; barbecue sandwich | 280 | 540 | US,CA,AU,GB
+Lobster roll | - | - | US,CA
+Bagel with cream cheese | 180 | 350 | US,CA,GB,IL
+Falafel burger | 150 | 320 |
+
+## North American and Pacific plates | food | goods | plate | 1,2,4,10 | american_restaurant;barbecue_restaurant;southern_american_restaurant;hawaiian_restaurant | dining
+Barbecue ribs; bbq spare ribs | 600 | 1200 |
+Smoked brisket plate; texas brisket | - | - | US,CA
+Fried chicken and waffles | - | - | US
+Gumbo; seafood gumbo | - | - | US
+Jambalaya | 380 | 700 | US
+Shrimp and grits | - | - | US
+Biscuits and gravy | - | - | US
+Clam chowder; new england chowder | - | - | US,CA
+Seafood boil; crawfish boil; seafood bucket | 900 | 2200 |
+Poke bowl; tuna poke | 380 | 750 |
+Hawaiian plate lunch; loco moco; kalua pork plate | - | - | US
+Hangi meal; hāngī | - | - | NZ
+Lovo feast; umu; earth oven meal | - | - | FJ,WS,TO
+Kokoda; fijian raw fish in coconut; ota ika; ika mata | - | - | FJ,TO,WS,CK
+Mumu; papua new guinea earth oven meal | - | - | PG
+Barramundi with salad; grilled barramundi | - | - | AU
+
+## Soups, salads and light meals | food | goods | plate | 1,2,4,10 | restaurant;soup_restaurant;salad_bar;health_food_restaurant | dining
+Tomato soup; टमाटर सूप | 80 | 190 |
+Sweet corn soup; स्वीट कॉर्न सूप | 90 | 200 |
+Hot and sour soup; 酸辣汤; हॉट एंड सॉर सूप | 100 | 210 |
+Chicken soup; चिकन सूप | 110 | 240 |
+Lentil soup; mercimek çorbası; شوربة عدس | 110 | 220 |
+Mushroom soup; cream of mushroom | 110 | 240 |
+Minestrone; vegetable soup | 130 | 260 |
+Caesar salad | 200 | 420 |
+Green salad; garden salad; हरा सलाद | 70 | 180 |
+Fruit bowl; fruit salad; फ्रूट सलाद | 90 | 220 |
+Sprouts salad; अंकुरित सलाद | 60 | 150 | IN
+Quinoa salad bowl; buddha bowl; healthy bowl | 250 | 480 |
+Smoothie bowl | 230 | 450 |
+
+## Eggs, pancakes and breakfast plates | food | goods | plate | 1,2,4,10 | breakfast_and_brunch_restaurant;cafe;diner;pancake_house | dining
+Omelette with toast; omelet; bread omelette; ऑमलेट | 50 | 160 |
+Egg bhurji; indian scrambled eggs; अंडा भुर्जी | 60 | 160 | IN,PK
+Scrambled eggs on toast | 120 | 280 |
+Eggs benedict | 300 | 580 |
+Pancakes with syrup; hotcakes; पैनकेक | 160 | 350 |
+Waffles; belgian waffle; gaufre; वॉफल | 120 | 300 |
+French toast; pain perdu; फ्रेंच टोस्ट | 120 | 270 |
+Avocado toast | 230 | 450 |
+Porridge; oatmeal bowl; दलिया | 80 | 200 |
+Continental breakfast; कॉन्टिनेंटल नाश्ता | 200 | 450 |
+Buffet breakfast; ब्रेकफास्ट बुफे | 250 | 700 |
+
+## Tiffin and meal plans | food | monthly | month | 1,3 | food_delivery_service;caterer;canteen;restaurant | dining
+Lunch tiffin plan; monthly lunch dabba; lunch box subscription; दोपहर का टिफिन | 2000 | 3800 |
+Dinner tiffin plan; monthly dinner dabba; रात का टिफिन | 2000 | 3800 |
+Lunch and dinner tiffin plan; two meals a day plan; दो वक्त का टिफिन | 3500 | 7000 |
+Breakfast plan; monthly breakfast delivery; नाश्ता प्लान | 1500 | 3200 |
+Jain tiffin plan; जैन टिफिन | 2200 | 4500 | IN
+South Indian tiffin plan; साउथ इंडियन टिफिन | 2200 | 4200 | IN
+Non veg tiffin plan; नॉन वेज टिफिन | 3000 | 5500 | IN,PK,BD,AE
+Student mess; mess fees; hostel mess; student meal plan; छात्र मेस | 2500 | 5000 |
+Diet meal plan; weight loss meal delivery; डाइट टिफिन | 6000 | 14000 |
+Diabetic meal plan; low sugar meal delivery; शुगर वाला टिफिन | 5000 | 10000 |
+High protein meal plan; gym meal plan; fitness meal delivery | 6500 | 14000 |
+Keto meal plan; low carb meal delivery | 8000 | 16000 |
+Vegan meal plan; plant based meal delivery | 6000 | 13000 |
+Senior citizen meal delivery; meals on wheels; बुज़ुर्गों का खाना | 3000 | 6500 |
+Meals for a new mother; postpartum meal plan; confinement meals; 月子餐 | 6000 | 15000 |
+School lunch plan; children's lunch box delivery; बच्चों का लंच बॉक्स | 1800 | 4000 |
+Office lunch plan; corporate lunch subscription; ऑफिस लंच | 2200 | 4500 |
+Fresh juice plan; daily juice subscription; जूस प्लान | 2000 | 4500 |
+Salad plan; daily salad subscription; सलाद प्लान | 3000 | 6500 |
+Fruit bowl plan; daily cut fruit delivery; कटे फल रोज़ | 2000 | 4500 |
+Halal meal plan; halal tiffin | 3500 | 7000 |
+Kosher meal plan; kosher meal delivery | - | - | IL,US,GB,FR,CA
+
+## Catering by the guest | food | service | person | 50,25,100,200 | caterer;food_delivery_service;restaurant | dining
+Vegetarian wedding buffet; veg buffet catering; शाकाहारी शादी का खाना | 400 | 1200 |
+Non vegetarian wedding buffet; नॉन वेज शादी का खाना | 550 | 1600 |
+Birthday party catering; जन्मदिन पार्टी का खाना | 250 | 600 |
+House party food; get together food; घर की पार्टी का खाना | 250 | 650 |
+Office lunch boxes; packed lunch for meeting; corporate lunch box; ऑफिस मीटिंग लंच | 150 | 350 |
+Working breakfast for office; meeting breakfast | 120 | 300 |
+Tea and snacks for a meeting; high tea catering; coffee break; चाय नाश्ता | 60 | 200 |
+Barbecue catering; bbq catering; braai catering; बारबेक्यू पार्टी | 500 | 1200 |
+Live counter catering; live food stations; लाइव काउंटर | 300 | 800 |
+Chaat counter for a party; street food stall for a party; चाट काउंटर | 120 | 300 | IN,NP,BD
+Pizza catering; wood fired pizza van for a party | 350 | 800 |
+Taco catering; taquiza | - | - | MX,US
+Finger food catering; canapes; cocktail snacks; party starters | 250 | 700 |
+Banana leaf catering; இலை சாப்பாடு கேட்டரிங்; केले के पत्ते पर भोजन | 200 | 550 | IN,LK,SG,MY
+Langar food; community kitchen meal; bhandara food; लंगर; भंडारा | 40 | 120 | IN
+Iftar catering; iftar boxes; إفطار; इफ्तार | 150 | 450 |
+Prayer meet food; pooja prasad meal; satvik catering; सात्विक भोजन | 150 | 400 | IN
+Hog roast; spit roast catering | - | - | GB,IE,AU,NZ
+Lamb on the spit; whole roast lamb; méchoui; مشوي خروف | 500 | 1100 |
+Kosher catering | - | - | IL,US,GB,FR,CA
+Halal catering | 350 | 1000 |
+Buffet dinner; all you can eat buffet; बुफे डिनर | 450 | 1500 |
+Picnic hamper; picnic basket | 300 | 900 |
+Funeral tea; food after a funeral; wake catering; mourning meal | 150 | 450 |
+
+## Bulk food trays and platters | food | goods | piece | 1,2,5 | caterer;restaurant;delicatessen;food_delivery_service | dining
+Biryani handi for a party; biryani by the pot; biryani degh; दावत की बिरयानी | 2500 | 7000 | IN,PK,BD,AE
+Samosa tray; party box of samosas; समोसा ट्रे | 500 | 1200 | IN,PK,BD,GB
+Sandwich platter; sandwich tray; सैंडविच प्लैटर | 800 | 2200 |
+Fruit platter; cut fruit tray; फ्रूट प्लैटर | 600 | 1800 |
+Cheese board; charcuterie board; grazing board; plateau de fromages | 1800 | 5000 |
+Kebab platter; mixed kebab party tray; कबाब प्लैटर | 900 | 2500 |
+Sushi party tray; party sushi boat | 2500 | 6500 |
+Vegetable stick platter; crudités and dips | 500 | 1300 |
+Dry fruit platter; nuts tray; ड्राई फ्रूट थाली | 1200 | 3500 | IN,PK,AE,SA
+Prasad packet; prasadam box; प्रसाद पैकेट | 30 | 120 | IN,NP,LK
+Snack box for guests; packed snack box; नाश्ता पैकेट | 50 | 150 | IN,BD,NP,PK,LK
+Mithai gift hamper; diwali sweet box; दिवाली मिठाई हैम्पर | 500 | 2000 | IN
+Bhog platter; chappan bhog; छप्पन भोग | 2500 | 9000 | IN
+
+## Cakes by weight | food | goods | kg | 1,0.5,2,3 | patisserie_cake_shop;custom_cakes_shop;bakery | dining
+Black forest cake; ब्लैक फॉरेस्ट केक | 700 | 1400 |
+Chocolate truffle cake; chocolate cake; चॉकलेट केक | 800 | 1600 |
+Pineapple cake; पाइनएप्पल केक | 650 | 1300 |
+Butterscotch cake; बटरस्कॉच केक | 700 | 1400 |
+Red velvet cake; रेड वेलवेट केक | 900 | 1800 |
+Vanilla sponge cake; vanilla cake; वनीला केक | 550 | 1200 |
+Fresh fruit cake; cake with fresh fruit; फ्रूट केक | 800 | 1600 |
+Plum cake; christmas cake; dundee cake; प्लम केक | 700 | 1600 |
+Cheesecake; new york cheesecake; चीज़केक | 1400 | 2800 |
+Eggless cake; egg free cake; एगलेस केक | 700 | 1500 | IN
+Vegan cake; dairy free cake | 1200 | 2400 |
+Sugar free cake; diabetic cake; शुगर फ्री केक | 1200 | 2400 |
+Gluten free cake | 1300 | 2600 |
+Ice cream cake; आइसक्रीम केक | 900 | 1900 |
+Photo cake; cake with printed picture; फोटो केक | 900 | 1800 |
+Theme cake; fondant cake; cartoon cake; थीम केक | 1400 | 3000 |
+Wedding cake; tiered cake; शादी का केक | 1500 | 3500 |
+Tres leches cake; pastel de tres leches; three milk cake | 1100 | 2200 |
+Mawa cake; मावा केक | 500 | 950 | IN
+Number cake; letter cake | 1300 | 2600 |
+
+## Pastries, buns and small cakes | food | goods | piece | 6,1,12,24 | bakery;patisserie_cake_shop;cafe;cupcake_shop | dining
+Cupcake; fairy cake; कपकेक | 50 | 140 |
+Muffin; मफिन | 50 | 130 |
+Croissant; क्रोइसां | 90 | 220 |
+Pain au chocolat; chocolate croissant | 120 | 250 |
+Doughnut; donut; डोनट | 60 | 140 |
+Eclair; éclair | 80 | 200 |
+Macaron; french macaron | 60 | 130 |
+Cinnamon roll; kanelbulle | 100 | 230 |
+Danish pastry; wienerbrød | 110 | 230 |
+Cream roll; क्रीम रोल | 20 | 60 | IN,PK,BD
+Pastry slice; cake slice; पेस्ट्री | 50 | 150 |
+Brownie; ब्राउनी पीस | 70 | 160 |
+Apple pie; tarte aux pommes; apfelstrudel | 120 | 280 |
+Lemon tart; tarte au citron | 120 | 260 |
+Pumpkin pie | - | - | US,CA
+Pecan pie | - | - | US
+Portuguese custard tart; pastel de nata; 蛋挞 | 100 | 220 | PT,HK,MO,BR,GB
+Scone | 80 | 180 | GB,IE,AU,NZ,ZA
+Lamington | - | - | AU,NZ
+Aussie meat pie; aussie pie | - | - | AU,NZ
+Baklava; baklawa; بقلاوة; बकलावा | 60 | 160 |
+Maamoul; date filled cookie; معمول | 50 | 120 | LB,SY,JO,PS,SA,AE
+Alfajor; alfajores | 80 | 180 | AR,UY,PE,CL
+Brigadeiro; brazilian chocolate ball | - | - | BR
+Concha; pan dulce; mexican sweet bread | - | - | MX,US,GT
+Chimney cake; kurtoskalacs; kürtőskalács; trdelník | 150 | 320 | HU,CZ,SK,RO
+Mooncake; 月饼; bánh trung thu | 200 | 500 | CN,HK,TW,SG,MY,VN
+Mochi; daifuku; 大福 | 90 | 200 | JP,US,TW,KR
+Dorayaki; red bean pancake; どら焼き | - | - | JP
+Taiyaki; bungeoppang; fish shaped cake; たい焼き | - | - | JP,KR
+Egg waffle; bubble waffle; 鸡蛋仔 | 150 | 300 | HK,CN,GB
+Pineapple bun; bolo bao; 菠蘿包 | - | - | HK,TW,MO
+Mandazi; mahamri; east african doughnut | - | - | KE,TZ,UG
+Puff puff; bofrot; beignet africain; mikate | - | - | NG,GH,CM,SN,CI,CD,TG,BJ
+Koeksister; koesister | - | - | ZA
+Malva pudding | - | - | ZA
+Challah; חלה | - | - | IL,US,CA,FR
+Sufganiyah; hanukkah doughnut; סופגנייה | - | - | IL,US
+Hot cross bun | 50 | 110 | GB,AU,NZ,ZA,IE,IN
+Panettone; pan dulce navideño; pan de pascua | - | - | IT,BR,AR,PE
+Stollen; christstollen | - | - | DE,AT,CH
+King cake; galette des rois; rosca de reyes; roscón de reyes | - | - | FR,ES,MX,US,BE
+Easter bread; paska; tsoureki; кулич; τσουρέκι | - | - | GR,UA,RU,RO,BG
+
+## Drinks made to order | food | goods | piece | 1,2,5,10 | cafe;smoothie_juice_bar;bubble_tea_shop;coffee_shop | dining
+Masala chai; cup of tea; cutting chai; चाय | 10 | 40 |
+Filter coffee; kaapi; ഫിൽറ്റർ കോഫി; फिल्टर कॉफी | 20 | 60 | IN,LK
+Cappuccino; कैपुचीनो | 100 | 240 |
+Caffe latte; latte | 110 | 260 |
+Espresso | 80 | 180 |
+Black coffee; americano; ब्लैक कॉफी | 80 | 190 |
+Cold coffee; iced coffee; frappe; कोल्ड कॉफी | 80 | 230 |
+Turkish coffee; greek coffee; arabic coffee; قهوة | 100 | 220 |
+Vietnamese iced coffee; cà phê sữa đá | 130 | 260 | VN,US
+Hot chocolate; हॉट चॉकलेट | 100 | 240 |
+Matcha latte; 抹茶 | 200 | 380 |
+Bubble tea; boba; pearl milk tea; 珍珠奶茶 | 160 | 330 |
+Teh tarik; pulled milk tea; தே தாரே | 60 | 150 | MY,SG,BN
+Karak chai; karak tea; شاي كرك; कड़क चाय | 20 | 80 | AE,QA,OM,BH,KW,IN
+Hong kong milk tea; 港式奶茶 | - | - | HK,MO,CN
+Lassi; sweet lassi; लस्सी | 40 | 120 |
+Ayran; doogh; laban drink; عيران | - | - | TR,IR,LB,SY,BG,AZ,DE
+Buttermilk glass; chaas; मसाला छाछ | 15 | 50 | IN,NP
+Fresh sugarcane juice; ganne ka ras; caldo de cana; गन्ने का रस | 15 | 50 |
+Fresh orange juice; mosambi juice glass; मोसंबी जूस | 50 | 130 |
+Fresh mixed fruit juice; मिक्स फ्रूट जूस | 50 | 130 |
+Mango shake; mango milkshake; मैंगो शेक | 60 | 160 |
+Milkshake; thick shake; मिल्कशेक | 80 | 220 |
+Fruit smoothie; स्मूदी | 130 | 290 |
+Fresh lime soda; nimbu pani; lemonade; limonada; नींबू पानी | 25 | 90 |
+Mocktail; virgin mojito; मॉकटेल | 110 | 280 |
+Jaljeera; जलजीरा | 25 | 60 | IN
+Aam panna; raw mango drink; आम पन्ना | 30 | 80 | IN
+Thandai; ठंडाई | 60 | 150 | IN
+Badam milk; almond milk drink; बादाम दूध | 40 | 110 | IN
+Tender coconut water; nariyal pani; coco gelado; नारियल पानी | 40 | 90 |
+Horchata; rice drink of mexico | - | - | MX,US,GT,ES,SV
+Agua fresca; agua de jamaica; fruit water | - | - | MX,US,GT
+Atole; champurrado | - | - | MX
+Hibiscus drink; bissap; sobolo; zobo; karkadeh; كركديه | - | - | NG,GH,SN,EG,SD,ML
+Yerba mate drink; chimarrão; tereré | - | - | AR,UY,PY,BR
+
+## Cooks and helpers for one occasion | food | service | job | 1 | caterer;personal_chef;event_or_party_service | service
+Cook for a party at home; halwai for one day; maharaj for function; हलवाई | 1500 | 5000 | IN,NP,PK,BD
+Private chef for a dinner; personal chef; शेफ घर पर | 4000 | 15000 |
+Waiters for a party; serving staff; server for an evening; वेटर | 700 | 1500 |
+Tea counter with server; chai stall for an event; चाय स्टॉल | 3000 | 9000 | IN,PK,BD
+Coffee cart for an event; mobile coffee bar; barista for hire | 8000 | 25000 |
+Ice cream cart for an event; ice cream van hire; आइसक्रीम स्टॉल | 5000 | 18000 |
+Popcorn and candy floss stall; cotton candy machine for a party; पॉपकॉर्न स्टॉल | 2500 | 7000 |
+Chocolate fountain hire | 4000 | 10000 |
+Mocktail counter for an event; juice bar for a party; मॉकटेल काउंटर | 6000 | 20000 |
+Paan counter for an event; पान काउंटर | 4000 | 12000 | IN,NP,BD
+Food truck for an event; food truck hire | 15000 | 50000 |
+
+## Wedding planning and wedding services | event | service | job | 1 | wedding_planning;party_and_event_planning | service
+Wedding planner; wedding organiser; shaadi planner; वेडिंग प्लानर | 50000 | 300000 |
+Wedding coordinator for the day; day of coordinator | 15000 | 60000 |
+Destination wedding planning | 100000 | 500000 |
+Engagement ceremony arrangement; ring ceremony; sagai; roka; सगाई | 25000 | 150000 |
+Haldi ceremony arrangement; pithi ceremony; हल्दी समारोह | 12000 | 60000 | IN,BD,PK,NP
+Mehndi night arrangement; henna night; kına gecesi; मेहंदी समारोह | 15000 | 80000 | IN,PK,BD,TR,MA,AE
+Sangeet arrangement; ladies sangeet; संगीत समारोह | 30000 | 200000 | IN,GB,US,CA
+Wedding reception arrangement; walima arrangement; valima; रिसेप्शन | 60000 | 400000 |
+Bachelorette party planning; hen party; bridal shower; despedida de soltera | 10000 | 50000 |
+Wedding anniversary party planning; सालगिरह पार्टी | 15000 | 80000 |
+Vow renewal ceremony | 20000 | 90000 | US,GB,AU,CA,JM
+Bridal mehndi; henna for the bride; दुल्हन मेहंदी | 3000 | 15000 |
+Mehndi for guests; henna artist for a party; मेहंदी वाला | 1500 | 6000 | IN,PK,BD,AE,MA,GB
+Safa tying for guests; turban tying; pagdi; साफा बांधना | 2500 | 10000 | IN
+Baraat ghodi; horse for the groom; ghodi wala; बारात की घोड़ी | 5000 | 20000 | IN,PK
+Decorated horse carriage; wedding buggy; baggi; बग्गी | 8000 | 35000 |
+Wedding car with decoration; bridal car; शादी की गाड़ी सजावट | 3000 | 12000 |
+Doli for the bride; palki; डोली; पालकी | 4000 | 15000 | IN,NP,BD,PK
+Hotel room booking for wedding guests; room block for guests | - | - |
+Wedding website and guest list; online RSVP page | 2000 | 10000 |
+Court marriage help; civil marriage paperwork; marriage registration help; कोर्ट मैरिज | 3000 | 15000 | IN,NP,PK,BD
+Wedding tea ceremony; 敬茶 | - | - | CN,SG,MY,VN,HK,TW
+Traditional introduction ceremony; ruracio; lobola ceremony; kwanjula; knocking ceremony | - | - | NG,GH,KE,UG,ZA,ZW
+
+## Birthday and family party planning | event | service | job | 1 | party_and_event_planning;kids_recreation_and_party;party_equipment_rental | service
+Birthday party planning; kids birthday party; बर्थडे पार्टी | 8000 | 50000 |
+First birthday party; dol party; 돌잔치; पहला जन्मदिन | 12000 | 80000 |
+Baby shower; godh bharai; seemantham; valaikappu; गोद भराई | 8000 | 45000 |
+Gender reveal party | 6000 | 30000 | US,CA,AU,MX,GB,IN
+Sweet sixteen party | 30000 | 150000 | US,CA,GB,AU
+Quinceanera party; quinceañera; fiesta de quince años; xv años | - | - | MX,US,CO,AR,CU,PE
+Surprise party planning; सरप्राइज़ पार्टी | 5000 | 30000 |
+Retirement party; farewell party; विदाई पार्टी | 10000 | 60000 |
+Housewarming party; griha pravesh party; गृह प्रवेश पार्टी | 10000 | 60000 |
+Graduation party | 10000 | 60000 |
+School reunion; family reunion; get together planning | 15000 | 90000 |
+Office party; annual day; staff party; ऑफिस पार्टी | 25000 | 200000 |
+Conference and seminar arrangement; meeting organiser; सम्मेलन | 50000 | 400000 |
+Product launch event; shop opening event; inauguration; दुकान का उद्घाटन | 20000 | 150000 |
+School annual function; school day event; स्कूल वार्षिकोत्सव | 40000 | 250000 |
+Community festival organising; mela organiser; street fair; block party; मेला | 50000 | 400000 |
+Christmas party; year end party; office christmas party | 15000 | 120000 |
+Halloween party for children | 8000 | 40000 | US,CA,GB,IE
+
+## Decoration for weddings and parties | event | service | job | 1 | party_and_event_planning;balloon_service;floral_designer;holiday_decorating_service | service
+Wedding stage decoration; stage flower decoration; स्टेज सजावट | 15000 | 100000 |
+Mandap decoration; wedding canopy; mandap; मंडप सजावट | 20000 | 120000 | IN,NP,LK,GB,US,CA
+Flower decoration at home; phoolon ki sajawat; फूलों की सजावट | 5000 | 30000 |
+House lighting for a wedding; jhalar; string lights on the house; झालर लाइट | 4000 | 20000 | IN,PK,BD,NP
+Balloon decoration; balloon arch; गुब्बारे की सजावट | 1500 | 8000 |
+Birthday decoration at home; बर्थडे सजावट | 1500 | 7000 |
+Theme party decoration; थीम सजावट | 6000 | 35000 |
+Naming ceremony decoration; cradle decoration; पालना सजावट | 3000 | 18000 | IN,NP
+Haldi decoration; mehndi decoration; हल्दी सजावट | 4000 | 25000 | IN,PK,BD
+Entrance gate decoration; welcome gate; swagat dwar; स्वागत द्वार | 6000 | 40000 | IN,NP,PK,BD
+First night room decoration; honeymoon room decoration; कमरे की सजावट | 2500 | 12000 | IN,PK,BD
+Table centrepieces; table flowers for a wedding | 4000 | 25000 |
+Church flowers for a wedding; aisle decoration | 8000 | 40000 |
+Rangoli making; kolam; floor art; रंगोली | 1000 | 6000 | IN,LK,NP
+Backdrop for photos; photo wall; selfie wall; फोटो बैकड्रॉप | 3000 | 15000 |
+Name in lights; LED letters; marquee letters | 2500 | 12000 |
+Christmas tree and lights installation | 3000 | 20000 |
+Festival lights for the building; diwali lighting; दिवाली लाइटिंग | 3000 | 20000 | IN,NP
+Shop window decoration for a festival | 3000 | 20000 |
+Chuppah hire; jewish wedding canopy; חופה | - | - | IL,US,GB,FR,CA
+Anniversary room decoration; romantic room decoration; candle light setup | 2000 | 9000 |
+
+## Tents, furniture and tableware for hire | event | service | day | 1,2,3 | party_equipment_rental;tent_house_supplier;furniture_rental_service | service
+Wedding tent; pandal; shamiana; big marquee; पंडाल; शामियाना | 10000 | 60000 |
+Small canopy tent; gazebo hire; party tent; छोटा टेंट | 1200 | 4000 |
+Waterproof tent; monsoon shed; वाटरप्रूफ पंडाल | 12000 | 60000 |
+Plastic chair hire; plastic chairs on rent; कुर्सी किराया | 8 | 20 |
+Banquet chair hire; chair with cover on rent; chiavari chair; कवर वाली कुर्सी | 35 | 90 |
+Round banquet table; dining table for guests; गोल मेज़ | 150 | 400 |
+Buffet table with cloth; बुफे टेबल | 200 | 500 |
+Wedding sofa for the couple; stage sofa; maharaja chair; स्टेज सोफा | 2500 | 9000 |
+Mattresses and floor seating; gadda; baithak; गद्दे किराये पर | 30 | 80 | IN,PK,BD,NP
+Carpet and floor covering for an event; red carpet; कालीन | 1500 | 6000 |
+Big cooking pots; degchi; bhagona; deg on rent; बड़े बर्तन | 300 | 1200 |
+Crockery hire for one guest; plates on rent; bartan kiraya; बर्तन किराया | 10 | 40 |
+Chafing dishes; food warmers; buffet set; चेफिंग डिश | 150 | 400 |
+Commercial gas stove hire; bhatti; भट्टी किराया | 250 | 700 |
+Tablecloths and napkins hire; linen hire | 800 | 3000 |
+Water dispenser for an event; water cooler hire; पानी का कैम्पर | 200 | 700 |
+Air cooler hire; event cooler; कूलर किराया | 400 | 1200 | IN,PK,AE,SA
+Mist fan hire; pedestal fan hire; पंखा किराया | 300 | 900 |
+Patio heater hire; outdoor heater; angeethi; हीटर किराया | 600 | 1800 |
+Portable toilet for an event; mobile toilet; portable loo; मोबाइल टॉयलेट | 2500 | 8000 |
+Crowd barrier hire; queue posts; barricades; बैरिकेड | 500 | 2500 |
+Exhibition stall; fair stall hire; market stall hire; प्रदर्शनी स्टॉल | 3000 | 12000 |
+Podium hire; lectern; पोडियम | 500 | 1500 |
+Ice box hire; big cooler box; आइस बॉक्स | 200 | 600 |
+
+## Sound, light and stage for hire | event | service | day | 1,2,3 | audiovisual_equipment_rental;event_technology_service;dj_service;party_equipment_rental | service
+Sound system for a party; speakers on rent; साउंड सिस्टम किराया | 3000 | 12000 |
+Big sound system for a function; line array; public address system | 15000 | 60000 |
+Portable speaker with mic; party speaker hire; माइक स्पीकर किराया | 800 | 2500 |
+Cordless microphone hire; माइक किराया | 400 | 1200 |
+Loudspeaker for announcements; horn speaker; bhonga; लाउडस्पीकर | 600 | 2000 | IN,PK,BD,NP
+Stage hire; portable stage; platform for a function; स्टेज किराया | 5000 | 25000 |
+Dance floor hire; LED dance floor; डांस फ्लोर | 8000 | 35000 |
+Party lights hire; disco lights; पार्टी लाइट | 2000 | 9000 |
+Stage lighting; par lights; स्टेज लाइट | 5000 | 25000 |
+LED wall; LED screen hire; एलईडी स्क्रीन | 10000 | 40000 |
+Projector and screen hire; प्रोजेक्टर किराया | 1500 | 5000 |
+Outdoor movie screen hire; big screen for a match | 6000 | 25000 |
+Generator for a function; genset with diesel; शादी का जनरेटर | 5000 | 18000 |
+Karaoke machine hire; कराओके | 2500 | 8000 |
+Smoke machine; fog machine; dry ice effect; स्मोक मशीन | 1000 | 4000 |
+Confetti machine; paper blaster; कंफेटी | 1000 | 4000 |
+Bubble machine hire; बबल मशीन | 700 | 2500 |
+Silent disco headphones; headphones party hire | 6000 | 25000 |
+Interpretation equipment; translation headsets for a conference | 10000 | 40000 |
+Walkie talkie hire; two way radio hire; वॉकी टॉकी | 200 | 500 |
+Laptop hire for an event; tablet hire | 500 | 1500 |
+
+## Photographers and video makers | event | service | job | 1 | event_photography_service;photography_service;videographer;photo_booth_rental | service
+Wedding video film; wedding videographer; shaadi video; शादी का वीडियो | 25000 | 120000 |
+Wedding photo and video package; फोटो वीडियो पैकेज | 50000 | 250000 |
+Birthday photographer; बर्थडे फोटोग्राफर | 4000 | 15000 |
+Pre wedding shoot; engagement shoot; प्री वेडिंग शूट | 12000 | 60000 |
+Baby photo shoot; newborn photo shoot; बेबी फोटोशूट | 4000 | 18000 |
+Maternity photo shoot; pregnancy photo shoot; मैटरनिटी शूट | 5000 | 20000 |
+Family photo shoot; family portrait; परिवार की फोटो | 3000 | 15000 |
+Drone filming; drone shoot; ड्रोन शूट | 6000 | 20000 |
+Live streaming of an event; wedding live stream; लाइव स्ट्रीमिंग | 6000 | 25000 |
+Photo booth with prints; 360 video booth; फोटो बूथ | 6000 | 25000 |
+Portfolio shoot; model portfolio; पोर्टफोलियो शूट | 6000 | 30000 |
+Product photo shoot; food photography; प्रोडक्ट फोटोग्राफी | 5000 | 30000 |
+School class photo; school photographer; स्कूल फोटो | 3000 | 15000 |
+Graduation photo shoot; convocation photos | 3000 | 12000 |
+Conference photographer; corporate event photography | 8000 | 35000 |
+Property photo and video; house photography | 3000 | 12000 |
+Short video for social media; reel making; रील बनाना | 1500 | 10000 |
+Wedding album; photo album printing; करिज़्मा एल्बम | 5000 | 25000 |
+Old photo restoration; photo repair; पुरानी फोटो ठीक करना | 200 | 1000 |
+Video editing; वीडियो एडिटिंग | 1500 | 12000 |
+Old video tapes to digital; VHS transfer; slide scanning | 400 | 1500 |
+Portrait sketch from a photo; hand drawn portrait; स्केच | 800 | 5000 |
+
+## Invitations and party printing | event | goods | piece | 100,50,200,500 | printing_service;cards_and_stationery_store;commercial_printer | service
+Wedding invitation card; shaadi ka card; شادی کارڈ; शादी का कार्ड | 12 | 90 |
+Boxed wedding invitation; invitation with sweets box; डिब्बे वाला कार्ड | 120 | 600 | IN,PK,AE
+Birthday invitation card; जन्मदिन कार्ड | 10 | 40 |
+Housewarming invitation; griha pravesh card; गृह प्रवेश कार्ड | 10 | 40 | IN,LK
+Thank you card | 8 | 35 |
+Party menu card; menu for the table | 8 | 40 |
+Table number card; place card for guests | 5 | 25 |
+Order of service booklet; mass booklet; wedding programme | 25 | 120 |
+Event ticket printing; entry pass; coupon printing; टिकट छपाई | 2 | 12 |
+Event wristband; paper wristband | 5 | 20 |
+Conference badge with lanyard; ID badge for an event; बैज | 20 | 70 |
+Certificate printing; participation certificate; प्रमाण पत्र छपाई | 15 | 60 |
+Money envelope; shagun envelope; hongbao; red packet; 红包; शगुन लिफाफा | 3 | 20 |
+Personalised sticker for favours; return gift tag | 2 | 10 |
+
+## Invitation design and event banners | event | service | job | 1 | graphic_designer;printing_service;sign_making | service
+Digital invitation card; e-invite; online invitation card; डिजिटल निमंत्रण | 300 | 2000 |
+Invitation video; wedding invitation video; निमंत्रण वीडियो | 600 | 4000 |
+Birthday banner printing; flex banner; बर्थडे बैनर | 250 | 1000 |
+Welcome board for a wedding; welcome sign; वेलकम बोर्ड | 800 | 4000 |
+Life size cut out; standee; कटआउट | 700 | 2500 |
+Wedding logo; couple monogram design | 800 | 4000 |
+Calligraphy on envelopes; handwritten invitations | 1500 | 8000 |
+
+## Music and dance performers of South Asia | event | service | job | 1 | musician;dj_service;band_orchestra_symphony;party_and_event_planning | service
+Dhol player; dhol wala; dholi; ਢੋਲ; ढोल वाला | 2500 | 10000 | IN,PK,GB,CA
+Brass band for a baraat; band baja; बैंड बाजा | 12000 | 60000 | IN,PK,NP,BD
+Shehnai player; शहनाई वादक | 6000 | 25000 | IN,NP
+Nadaswaram and thavil; mangala vadyam; நாதஸ்வரம் | 8000 | 30000 | IN,LK
+Chenda melam; panchavadyam; ചെണ്ടമേളം | 12000 | 50000 | IN
+Dhol tasha group; ढोल ताशा पथक | 10000 | 50000 | IN
+Qawwali group; قوالی; क़व्वाली | 20000 | 100000 | IN,PK,BD
+Ghazal singer; ग़ज़ल गायक | 12000 | 60000 | IN,PK
+Bhajan singers; bhajan mandali; भजन मंडली | 5000 | 30000 | IN,NP
+Jagran party; mata ki chowki; जागरण; माता की चौकी | 15000 | 80000 | IN
+Folk dance group; bhangra group; ghoomar dancers; लोक नृत्य दल | 12000 | 60000 | IN,GB,CA
+Classical dance performance; bharatanatyam recital; भरतनाट्यम | 10000 | 50000 | IN,LK,US,SG
+Dandiya night; garba event; ગરબા; डांडिया नाइट | 25000 | 150000 | IN,US,GB
+Puppet show; kathputli; कठपुतली | 4000 | 15000 | IN,PK
+Wedding choreographer; sangeet dance teacher; कोरियोग्राफर | 8000 | 40000 | IN,PK,GB,US,CA
+Orchestra with singers; musical night; ऑर्केस्ट्रा | 20000 | 100000 | IN,NP,BD
+Baul singers; বাউল গান | 6000 | 30000 | BD,IN
+
+## Musicians, dancers and hosts for any event | event | service | job | 1 | musician;dj_service;corporate_entertainment_service;party_and_event_planning | service
+Wedding DJ; dj for a party; शादी का डीजे | 8000 | 40000 |
+Live band; cover band; लाइव बैंड | 25000 | 120000 |
+Solo singer; acoustic singer; guitarist for a party; गायक | 8000 | 35000 |
+String quartet; violinist for a wedding; वायलिन वादक | 12000 | 60000 |
+Pianist for an event; keyboard player | 8000 | 35000 |
+Saxophone player for a party | 10000 | 40000 |
+Mariachi band; mariachis | - | - | MX,US,CO
+Samba dancers; brazilian drummers; batucada | 25000 | 90000 | BR,PT,ES,GB
+Steelpan player; steel drum band | - | - | TT,BB,JM,GB,US
+Bagpiper; piper for a wedding | - | - | GB,IE,CA,US,AU,NZ
+Ceilidh band; folk dance band | - | - | GB,IE
+Accordion player; akordeon; гармонист | - | - | FR,DE,PL,RU,UA,CO
+African drummers; talking drum player; djembe group | 15000 | 60000 | NG,GH,SN,CI,KE,ZA
+Dabke troupe; zaffa; arabic wedding procession; زفة; دبكة | - | - | LB,EG,JO,PS,SY,AE
+Belly dancer; fusion dancer; رقص شرقي | 10000 | 40000 | EG,TR,LB,AE
+Lion dance; dragon dance; 舞狮 | - | - | CN,HK,SG,MY,TW,VN,US
+Hula dancers; polynesian dance show; tahitian dancers | - | - | US,PF,NZ,FJ
+Flamenco show; flamenco dancers | - | - | ES,US,FR
+Gospel choir; choir for a wedding | - | - | US,GB,ZA,NG
+Master of ceremonies; anchor for an event; compere; एंकर | 6000 | 40000 |
+Stand up comedian; hasya kavi; कॉमेडियन | 15000 | 100000 |
+Quiz host; trivia night host | 5000 | 25000 | GB,US,IE,AU,CA
+Motivational speaker; guest speaker; वक्ता | 15000 | 150000 |
+Theatre group; street play; nukkad natak; नुक्कड़ नाटक | 8000 | 40000 |
+
+## Children's party entertainers and games | event | service | job | 1 | clown;magician;bounce_house_rental;kids_recreation_and_party | service
+Magician; magic show; jadugar; जादूगर | 3000 | 12000 |
+Clown for a party; joker; payaso; जोकर | 1500 | 5000 |
+Tattoo artist for children; temporary tattoos at a party; टैटू स्टॉल | 1500 | 5000 |
+Face painting; face painter; फेस पेंटिंग | 2000 | 6000 |
+Balloon twisting; balloon artist; बैलून आर्टिस्ट | 1500 | 5000 |
+Cartoon character visit; mascot for a party; कार्टून कैरेक्टर | 2000 | 7000 |
+Santa claus visit; father christmas; papá noel; सांता क्लॉज़ | 2000 | 8000 |
+Caricature artist; कैरिकेचर | 5000 | 18000 |
+Puppet theatre for children; ventriloquist | 4000 | 15000 |
+Bouncy castle; bounce house; jumping castle; बाउंसी कैसल | 4000 | 12000 |
+Inflatable water slide; pool slide hire | 7000 | 25000 |
+Trampoline hire for a party; ट्रैम्पोलिन किराया | 2500 | 8000 |
+Ball pool hire; soft play hire; बॉल पूल | 3000 | 10000 |
+Party game stalls; carnival games; fun fair stalls; गेम स्टॉल | 5000 | 25000 |
+Game coordinator for a kids party; children's entertainer; गेम होस्ट | 3000 | 12000 |
+Pinata for a party; piñata; पिनाटा | 500 | 2000 |
+Pony rides for a party; petting zoo visit | 5000 | 18000 |
+Merry go round hire; small ferris wheel; झूला किराया | 8000 | 40000 |
+Science show for children; साइंस शो | 5000 | 20000 |
+Gaming truck; video game party | 6000 | 25000 |
+
+## Hindu ceremonies with a priest | event | service | job | 1 | hindu_place_of_worship;hindu_goods_store;party_and_event_planning | service
+Wedding priest; pandit for marriage; purohit; विवाह पंडित | 5100 | 25000 | IN,NP,LK,MU,FJ,US,GB
+House warming puja; griha pravesh; grihapravesam; गृह प्रवेश पूजा | 3100 | 11000 | IN,NP,LK
+Satyanarayan katha; satyanarayan puja; सत्यनारायण कथा | 2100 | 7000 | IN,NP,US,FJ
+Ganesh puja at home; ganpati sthapana; गणेश पूजा | 1500 | 6000 | IN
+Diwali lakshmi puja; lakshmi pujan; लक्ष्मी पूजा | 1500 | 6000 | IN,NP
+Office opening puja; shop puja; दुकान की पूजा | 2100 | 9000 | IN
+New vehicle puja; vahan puja; गाड़ी की पूजा | 300 | 1500 | IN,NP
+Foundation puja; bhoomi pujan; भूमि पूजन | 3100 | 11000 | IN,NP
+Naming ceremony; namkaran; namakaran; barasala; नामकरण | 2500 | 9000 | IN,NP,LK
+First rice ceremony; annaprashan; pasni; অন্নপ্রাশন; अन्नप्राशन | 2500 | 9000 | IN,BD,NP
+First haircut ceremony; mundan; chudakarana; मुंडन | 2100 | 9000 | IN,NP
+Sacred thread ceremony; upanayana; janeu; bratabandha; उपनयन; जनेऊ | 6000 | 30000 | IN,NP
+Navagraha shanti puja; graha shanti; ग्रह शांति पूजा | 3500 | 12000 | IN,NP
+Vastu shanti puja; वास्तु शांति | 4000 | 15000 | IN
+Rudrabhishek; रुद्राभिषेक | 2500 | 12000 | IN,NP
+Sundarkand path; सुंदरकांड पाठ | 2100 | 12000 | IN
+Havan; homam; yagya; हवन | 2500 | 15000 | IN,NP
+Bhagwat katha; seven day katha; भागवत कथा | 50000 | 400000 | IN,NP
+Navratri puja; durga path; kanya pujan; दुर्गा पाठ | 2500 | 12000 | IN,NP
+Pitru shradh; tithi puja; tarpan; श्राद्ध | 2100 | 9000 | IN,NP
+Saraswati puja; সরস্বতী পূজা; सरस्वती पूजा | 1500 | 8000 | IN,BD,NP
+Karva chauth puja; करवा चौथ पूजा | 500 | 3000 | IN
+Tulsi vivah; तुलसी विवाह | 1500 | 7000 | IN,NP
+Online puja; e-puja; ऑनलाइन पूजा | 500 | 5000 | IN,US,GB,CA,AU
+Horoscope matching for marriage; kundli milan; कुंडली मिलान | 300 | 2500 | IN,NP,LK
+
+## Ceremonies of other faiths and cultures | event | service | job | 1 | religious_organization;officiating_service;party_and_event_planning | service
+Nikah ceremony; qazi for nikah; kazi; نکاح; निकाह | 2000 | 11000 |
+Aqiqah arrangement; akikah; عقيقة; अकीका | 12000 | 35000 |
+Quran recital at home; quran khwani; tahlilan; قرآن خوانی; क़ुरान ख़्वानी | 1500 | 8000 | PK,IN,BD,ID,MY
+Milad gathering; mawlid; maulid; میلاد; मीलाद | 5000 | 30000 | PK,IN,BD,EG,ID,MA
+Bismillah ceremony; ameen ceremony; آمین | 5000 | 25000 | PK,IN,BD
+Circumcision ceremony party; sünnet düğünü; khitan party | - | - | TR,ID,MY,PK,EG
+Anand karaj; sikh wedding ceremony; ਅਨੰਦ ਕਾਰਜ; आनंद कारज | 5100 | 25000 | IN,CA,GB,US
+Akhand path; ਅਖੰਡ ਪਾਠ; अखंड पाठ | 8000 | 25000 | IN,CA,GB
+Sukhmani sahib path; ਸੁਖਮਨੀ ਸਾਹਿਬ; सुखमनी साहिब पाठ | 1500 | 7000 | IN,CA,GB
+Dastar bandi; turban tying ceremony; ਦਸਤਾਰ ਬੰਦੀ | 2100 | 11000 | IN,CA
+Jain puja; snatra puja; जैन पूजा | 3000 | 15000 | IN
+Church wedding ceremony; matrimony mass; boda por la iglesia | 5000 | 30000 |
+Baptism; christening; bautizo; batizado; बपतिस्मा | 5000 | 30000 |
+First communion celebration; primera comunión; confirmation party | 8000 | 40000 | MX,ES,IT,PL,PH,BR,IE
+House blessing by a priest; house blessing | 500 | 3000 | PH,IN,US,MX,NG
+Christmas carol singers; carol group; कैरोल | 2000 | 12000 |
+Wedding celebrant; civil celebrant; humanist wedding | - | - | AU,NZ,GB,US,IE
+Bar mitzvah party; bat mitzvah; בר מצווה | - | - | IL,US,GB,CA,FR,AR
+Jewish wedding ceremony; חתונה | - | - | IL,US,GB,FR,CA
+Passover seder arrangement; סדר פסח | - | - | IL,US,GB,CA
+Buddhist blessing; paritta chanting; pirith ceremony; พระสวดมนต์; පිරිත් | 2000 | 12000 | TH,LK,MM,KH,LA
+Shinto wedding ceremony; 神前式 | - | - | JP
+Shichi-go-san celebration; seven five three; 七五三 | - | - | JP
+Coming of age ceremony; seijin shiki; 成人式 | - | - | JP,KR
+Baby full moon party; hundred days party; 满月酒; 백일 | - | - | CN,KR,SG,MY,TW,VN
+Traditional African wedding; igbo wedding; yoruba wedding; engagement alaga | - | - | NG,GH,CM,BJ
+African naming ceremony; outdooring; isomo loruko; baptême traditionnel | - | - | NG,GH,SN,GM,TG
+Umemulo; umabo; zulu ceremony | - | - | ZA
+Baby thanksgiving; dedication service in church | - | - | NG,GH,KE
+Ayi khane and nowruz table; haft sin; سفره هفت‌سین | - | - | IR,AF,AZ,TJ
+Navjote ceremony; parsi navjote; नवजोत | 10000 | 60000 | IN
+
+## Goods for festivals and ceremonies | event | goods | piece | 1,2,5,10 | party_supply_store;hindu_goods_store;religious_and_spiritual_goods_store;holiday_decor_store | goods
+Clay ganesh idol; eco friendly ganpati; ganesh murti; गणेश मूर्ति | 300 | 3000 | IN,NP,MU
+Durga idol for a pandal; দুর্গা প্রতিমা; दुर्गा मूर्ति | 8000 | 60000 | IN,BD
+Lakshmi ganesh idol pair; लक्ष्मी गणेश मूर्ति | 150 | 1200 | IN,NP
+Clay diya; oil lamp; deepam; मिट्टी का दीया | 2 | 15 | IN,NP,LK
+Paper lantern; akash kandil; diwali lantern; आकाश कंदील | 100 | 600 | IN,NP
+Toran; door hanging; bandhanwar; तोरण; बंदनवार | 80 | 600 | IN,NP
+Rakhi; राखी | 15 | 250 | IN,NP
+Holi colour packet; gulal; abir; होली का गुलाल | 20 | 100 | IN,NP
+Holi water blaster; pichkari; पिचकारी | 60 | 600 | IN,NP
+Dandiya sticks pair; डांडिया | 50 | 300 | IN
+Kalash for puja; brass kalash; कलश | 150 | 900 | IN,NP
+Puja thali set; aarti thali; पूजा थाली | 200 | 1500 | IN,NP
+Wedding garland; varmala; jaimala; वरमाला | 500 | 4000 | IN,NP
+Kite for uttarayan; patang; पतंग | 5 | 40 | IN,PK,BD,AF
+Ramadan lantern; fanous; فانوس رمضان | 250 | 1500 | EG,AE,SA,JO,LB,IN
+Eid decoration set; eid mubarak banner; زينة العيد | 150 | 900 |
+Christmas tree; artificial christmas tree; क्रिसमस ट्री | 500 | 5000 |
+Christmas baubles set; tree ornaments; boules de noël | 150 | 900 |
+Nativity set; crib set; pesebre; presepe | 400 | 3000 |
+Advent calendar; adventskalender | 500 | 2000 | DE,GB,AT,CH,US,FR
+Easter egg; chocolate easter egg; huevo de pascua | 60 | 400 |
+Halloween pumpkin lantern; plastic pumpkin bucket | 150 | 700 | US,CA,GB,IE
+Menorah; hanukkiah; חנוכייה | - | - | IL,US,GB,FR,CA,AR
+Red paper lantern; chinese new year lantern; 灯笼 | 100 | 500 | CN,TW,SG,MY,VN,HK
+Mid-autumn lantern; đèn lồng trung thu; 提灯 | 100 | 500 | VN,CN,SG,MY
+Krathong; กระทง | - | - | TH,LA
+Day of the dead altar set; ofrenda de muertos; papel picado | - | - | MX,US
+Carnival mask; venetian mask; máscara de carnaval | 100 | 800 |
+Carnival costume; fantasia de carnaval; disfraz | 500 | 3000 |
+
+## Party supplies | event | goods | pack | 1,2,3 | party_supply_store;gift_shop;discount_store | goods
+Birthday balloons; latex balloons; गुब्बारे | 80 | 300 |
+Foil number balloon; helium balloon; नंबर बैलून | 60 | 300 |
+Birthday candles; cake candles; जन्मदिन मोमबत्ती | 20 | 120 |
+Areca leaf plates; palm leaf plates; pattal; dona; पत्तल | 90 | 300 |
+Disposable glasses; paper cups for a party; डिस्पोज़ेबल गिलास | 40 | 180 |
+Party hats; birthday caps; पार्टी टोपी | 50 | 200 |
+Streamers and bunting; birthday banner set; झंडी | 80 | 300 |
+Goodie bags; party bags for children; गुडी बैग | 100 | 400 |
+Confetti pack; paper confetti; पार्टी पॉपर | 80 | 350 |
+Party tableware set; themed plates and cups | 200 | 800 |
+Disposable food containers; takeaway boxes; पार्सल डिब्बे | 150 | 500 |
+Paper bowls; bagasse bowls; पेपर कटोरी | 80 | 280 |
+
+## Return gifts, trophies and wedding favours | event | goods | piece | 10,25,50,100 | gift_shop;trophy_store;customized_merchandise_store | goods
+Return gift for a birthday; birthday favour; रिटर्न गिफ्ट | 40 | 250 |
+Wedding favour; bonbonniere; bomboniere; recuerdo de boda | 60 | 400 |
+Trophy; winner cup; ट्रॉफी | 150 | 1500 |
+Medal; sports medal; मेडल | 30 | 150 |
+Memento; award plaque; shield; स्मृति चिन्ह | 250 | 1800 |
+Shawl for honouring guests; felicitation shawl; सम्मान शॉल | 150 | 900 | IN,NP
+Printed T-shirt for a group; event T-shirt; प्रिंटेड टी शर्ट | 180 | 450 |
+Photo mug; printed mug; फोटो मग | 150 | 350 |
+Photo frame gift; personalised frame; फोटो फ्रेम गिफ्ट | 200 | 900 |
+Gift hamper; gift basket; गिफ्ट हैम्पर | 500 | 3000 |
+Corporate gift set; diary and pen set; कॉर्पोरेट गिफ्ट | 250 | 1500 |
+Silver coin; चांदी का सिक्का | 1500 | 5000 | IN,NP
+Kippah for guests; yarmulke; כיפה | - | - | IL,US,GB
+Sash for the birthday girl; bride to be sash | 80 | 250 |
+Memory book; guest book for a wedding | 300 | 1500 |
+Scented candle favour; tea light gift | 50 | 250 |
+
+## Flowers for occasions | event | goods | piece | 1,2,5,10 | florist;flower_market;wholesale_florist | grocery
+Rose bouquet; flower bouquet; ramo de rosas; गुलदस्ता | 300 | 1500 |
+Bridal bouquet; bouquet de mariée; दुल्हन का गुलदस्ता | 800 | 4000 |
+Marigold garland; genda mala; गेंदे की माला | 20 | 80 | IN,NP,TH,LK
+Jasmine garland; gajra; mogra string; மல்லிகைப்பூ; गजरा | 20 | 80 | IN,LK,TH,PH
+Rose garland; गुलाब की माला | 60 | 400 | IN,NP,PK
+Wreath; funeral wreath; corona de flores; पुष्पचक्र | 600 | 3000 |
+Boutonniere; buttonhole flower; corsage | 60 | 300 |
+Flower basket; gift flower basket; फूलों की टोकरी | 500 | 2500 |
+Orchid pot gift; potted orchid; ऑर्किड | 500 | 1800 |
+Congratulation flower stand; opening flower stand; 花篮; 화환 | - | - | CN,KR,JP,VN,TH,ID
+Lei; hawaiian flower garland; sampaguita garland | - | - | US,PF,PH
+Dried flower bouquet | 400 | 1500 |
+
+## Staff for events | event | service | person | 2,1,5,10 | event_or_party_service;security_service;valet_service;party_and_event_planning | service
+Security guard for an event; bouncer; इवेंट गार्ड | 800 | 2500 |
+Valet parking attendant; वैले पार्किंग | 800 | 1800 |
+Welcome hostess; usher; greeter; स्वागत कर्मी | 1200 | 3500 |
+Event helper; helper for a function; हेल्पर | 500 | 1100 |
+Cleaner after a party; party clean up; पार्टी के बाद सफाई | 500 | 1200 |
+Babysitter for a wedding; childcare at an event | 800 | 2500 |
+Makeup artist for guests; party makeup; पार्टी मेकअप | 1500 | 6000 |
+Hair stylist for a wedding party; हेयर स्टाइलिस्ट | 800 | 3500 |
+Saree draping helper; sari draping; साड़ी पहनाना | 500 | 2000 | IN,NP,BD,LK
+First aid person at an event; medic at an event | 1500 | 5000 |
+Sign language interpreter; साइन लैंग्वेज | 2000 | 8000 |
+Sound technician; साउंड वाला | 1500 | 4500 |
+Mocktail maker; juice bar attendant | 1500 | 4000 |
+
+## Halls and places to hire for an event | event | service | day | 1,2,3 | event_venue;auditorium;community_center;civic_center | hotel
+Banquet hall; function hall; marriage hall; kalyana mandapam; salón de fiestas; बैंक्वेट हॉल | 30000 | 200000 |
+Community hall; village hall; baratghar; panchayat hall; salle des fêtes; सामुदायिक भवन | 3000 | 25000 |
+Wedding lawn; marriage garden; party lawn; मैरिज लॉन | 40000 | 250000 |
+Farmhouse for a party; फार्महाउस किराया | 12000 | 60000 |
+Rooftop for a party; terrace venue; रूफटॉप | 8000 | 50000 |
+Small party hall; birthday hall; kitty party hall; छोटा पार्टी हॉल | 5000 | 25000 |
+Auditorium; theatre hall hire; ऑडिटोरियम | 20000 | 120000 |
+Conference room; meeting room for a day; मीटिंग रूम | 4000 | 25000 |
+Training room; classroom for hire; workshop space | 2500 | 12000 |
+Exhibition hall; trade fair hall; प्रदर्शनी हॉल | 40000 | 300000 |
+Church hall; parish hall | 4000 | 25000 |
+Beach wedding place; beach venue | 25000 | 200000 |
+Garden for a party; park pavilion hire | 5000 | 40000 |
+Private dining room; restaurant booking for a party | 8000 | 50000 |
+Photo studio for hire; film studio for a day; स्टूडियो किराया | 4000 | 25000 |
+Dance rehearsal room; रिहर्सल हॉल | 1500 | 8000 |
+Boat for a party; party yacht | 25000 | 150000 |
+Swimming pool for a party; pool party venue; पूल पार्टी | 10000 | 50000 |
+
+## Funeral and memorial services | event | service | job | 1 | funeral_service;cremation_service;mortuary_service;caterer | service
+Funeral arrangement; antim sanskar; last rites; अंतिम संस्कार | 5000 | 30000 |
+Hearse; hearse van; funeral car; shav vahan; शव वाहन | 1000 | 6000 |
+Cremation; crémation; दाह संस्कार | 2500 | 12000 |
+Burial service; grave digging; दफन | 3000 | 20000 |
+Funeral priest; antyeshti pandit; antim kriya; क्रिया कर्म पंडित | 2100 | 11000 | IN,NP
+Muslim burial help; ghusl and kafan; janazah; تجهيز الميت; कफन दफन | 2000 | 12000 |
+Freezer box for the body; mortuary box on rent; डेड बॉडी फ्रीज़र | 1500 | 5000 | IN,LK,BD,PK
+Sending a body home; repatriation of a body; dead body transport by air | 25000 | 150000 |
+Asthi visarjan; ash immersion; अस्थि विसर्जन | 2500 | 12000 | IN,NP
+Scattering ashes at sea; ashes ceremony | - | - | US,GB,AU,CA,JP
+Prayer meeting; condolence meeting; shok sabha; uthavna; शोक सभा | 5000 | 35000 | IN,PK
+Thirteenth day ceremony; terahvi; tehravin; bhoj; तेरहवीं | 15000 | 90000 | IN,NP
+Fatiha gathering; soyem; chehlum; qul; چہلم; चेहल्लुम | 10000 | 60000 | PK,IN,BD
+Memorial mass; requiem mass; misa de difuntos | 500 | 5000 |
+Wake arrangement; lying in state; velorio | - | - | PH,US,MX,IE,NG,GH
+Shiva help; sitting shiva; שבעה | - | - | IL,US,GB
+Buddhist funeral rites; 法事; งานศพ | - | - | JP,TH,TW,LK,KR,SG
+Grave cleaning and flowers; grave care; tomb care | 500 | 3000 |
+Obituary notice in a newspaper; death notice; शोक संदेश | 1500 | 12000 |
+Funeral programme printing; obituary booklet; brochure for burial | 1500 | 8000 | NG,GH,KE,US,ZA,JM
+
+## Goods for funerals | event | goods | piece | 1 | funeral_service;mortuary_service;religious_and_spiritual_goods_store | goods
+Coffin; casket; ataúd; ताबूत | 6000 | 40000 |
+Cremation urn; ashes urn; अस्थि कलश | 300 | 3000 |
+Gravestone; headstone; tombstone; lápida; कब्र का पत्थर | 8000 | 60000 |
+Burial shroud; kafan; كفن; कफन | 200 | 1500 |
+Funeral materials kit; antim sanskar samagri; अंतिम संस्कार सामग्री | 1500 | 5000 | IN,NP
+Bamboo bier; arthi; अर्थी | 500 | 2000 | IN,NP
+Memorial photo frame with garland; फोटो पर माला | 200 | 1200 | IN,NP,LK
+Memorial candle; grave candle; yahrzeit candle; znicz | 30 | 250 |
+
+## Costumes and clothes for hire | event | service | day | 1,2,3 | clothing_rental;costume_store;formal_wear_store;bridal_shop | clothes
+Fancy dress costume for children; school costume; फैंसी ड्रेस | 200 | 700 |
+Sherwani on rent; शेरवानी किराया | 1500 | 7000 | IN,PK,BD
+Bridal lehenga on rent; लहंगा किराया | 3000 | 18000 | IN,PK,BD
+Wedding gown on rent; bridal dress hire; vestido de novia alquiler | 3000 | 18000 |
+Suit on rent; tuxedo hire; smoking alquiler; सूट किराया | 900 | 4000 |
+Classical dance costume hire; bharatanatyam dress; डांस ड्रेस किराया | 300 | 1200 | IN,LK
+Artificial bridal jewellery on rent; दुल्हन ज्वेलरी किराया | 800 | 5000 | IN,PK
+Graduation gown hire; convocation gown; गाउन किराया | 200 | 800 |
+Kimono rental; 着物レンタル | - | - | JP
+Hanbok rental; 한복 대여 | - | - | KR
+Ao dai rental; thuê áo dài | - | - | VN
+Party dress on rent; evening gown hire; robe de soirée location | 800 | 4000 |
+
+## Taxi and short rides | travel | service | trip | 1,2,10,20 | taxi_service;taxi_stand;ride_share_service;town_car_service | ride
+Airport taxi; airport drop; airport pickup; taxi aeropuerto; एयरपोर्ट टैक्सी | 500 | 1800 |
+Shared airport shuttle; airport minibus; airport bus seat | 150 | 500 |
+Railway station drop; taxi to the station; स्टेशन ड्रॉप | 150 | 600 |
+City taxi ride; local cab ride; शहर की टैक्सी | 150 | 600 |
+Outstation one way cab; intercity taxi; one way taxi; आउटस्टेशन कैब | 2500 | 8000 |
+Shared taxi between towns; shared cab seat; bush taxi; taxi brousse; colectivo; grand taxi | 200 | 800 |
+Late night taxi; night cab; रात की टैक्सी | 250 | 1000 |
+Taxi with a woman driver; pink taxi; महिला ड्राइवर टैक्सी | 200 | 800 |
+Wheelchair taxi; taxi for a disabled person; accessible taxi; व्हीलचेयर टैक्सी | 500 | 2000 |
+Taxi to hospital and back; dialysis transport; अस्पताल टैक्सी | 400 | 1500 |
+Pet taxi; cab for a dog; पेट टैक्सी | 400 | 1500 |
+Seven seater cab ride; large taxi; people carrier taxi | 400 | 1500 |
+Auto rickshaw ride; tuk tuk; bajaj; auto wala; three wheeler ride; ऑटो रिक्शा | 40 | 250 |
+Shared auto; e rickshaw seat; toto; साझा ऑटो; ई रिक्शा | 10 | 40 | IN,BD,NP
+Bike taxi; motorcycle taxi; boda boda; ojek; बाइक टैक्सी | 40 | 180 |
+Cycle rickshaw ride; becak; cyclo; साइकिल रिक्शा | 20 | 100 | IN,BD,NP,VN,ID
+Water taxi; ferry seat; lancha; नाव की सवारी | 30 | 200 |
+Horse cart ride; tonga; tanga; calesa; तांगा | 100 | 500 | IN,PK,PH,EG
+
+## Cars with driver | travel | service | day | 1,2,3,7 | taxi_service;car_rental_service;limo_service;town_car_service | ride
+Car with driver for a day; cab for full day; ड्राइवर के साथ गाड़ी | 2000 | 4000 |
+Taxi for half a day; four hour cab package; आधे दिन की टैक्सी | 1000 | 2200 |
+SUV with driver for a day; seven seater with driver; एसयूवी ड्राइवर के साथ | 3200 | 6000 |
+Outstation round trip cab; outstation taxi; बाहर घूमने की टैक्सी | 2500 | 5500 |
+Luxury car with driver; chauffeur service; limousine; लग्ज़री कार किराया | 8000 | 35000 |
+Wedding guest cars; car fleet for a wedding; मेहमानों के लिए गाड़ी | 2200 | 5500 |
+Vintage car hire; classic car for a wedding; विंटेज कार | 12000 | 60000 |
+Driver for your own car; acting driver; driver on call; ड्राइवर एक दिन के लिए | 700 | 1500 |
+Four wheel drive with driver; safari jeep; 4x4 hire; जीप किराया | 3500 | 9000 |
+
+## Buses and vans for groups | travel | service | day | 1,2,3 | bus_rental;coach_bus;party_bus_rental;travel_service | ride
+Minibus with driver; tempo traveller; twelve seater van; टेम्पो ट्रैवलर | 4500 | 9000 |
+Coach with driver; fifty seater bus; tourist bus; बस किराया | 12000 | 28000 |
+Sleeper bus hire; sleeper coach hire; स्लीपर बस किराया | 18000 | 40000 | IN,PK,NP
+Wedding bus; barat bus; बारात की बस | 9000 | 25000 | IN,PK,NP,BD
+Shuttle bus for guests; event shuttle | 7000 | 22000 |
+Matatu hire; danfo hire; trotro hire; combi hire; daladala hire | - | - | KE,NG,GH,ZA,TZ
+Jeepney hire; songthaew hire; angkot rental | - | - | PH,TH,ID
+Bus for a school outing; school picnic bus; स्कूल पिकनिक बस | 7000 | 20000 |
+Party bus; party bus con música | 15000 | 60000 | US,CA,GB,AU,MX,ZA
+Truck for a group outing; luggage van with the tour | 3000 | 9000 |
+Wheelchair accessible minibus | 6000 | 15000 |
+
+## Vehicles to drive yourself | travel | service | day | 1,2,3,7 | car_rental_service;motorcycle_rental_service;bike_rental;scooter_rental | ride
+Self drive car hire; rent a car; alquiler de coche; सेल्फ ड्राइव कार | 1500 | 3500 |
+Self drive SUV hire; 4x4 self drive; सेल्फ ड्राइव एसयूवी | 2800 | 6500 |
+Electric car hire; ईवी कार किराया | 1800 | 4500 |
+Van hire; nine seater van without driver; van rental | 3500 | 8000 |
+Scooter hire; scooty on rent; moped rental; स्कूटी किराया | 350 | 800 |
+Motorbike hire; bike on rent; motorcycle rental; बाइक किराया | 600 | 1800 |
+Touring motorcycle hire; bike for a mountain trip; लद्दाख बाइक किराया | 1500 | 3500 |
+Bicycle hire; cycle on rent; bike rental; साइकिल किराया | 100 | 400 |
+Electric bicycle hire; e-bike rental | 300 | 900 |
+Tandem bicycle hire | 200 | 700 |
+Campervan hire; motorhome; caravan hire; कैंपर वैन | 6000 | 15000 |
+Child car seat hire; baby seat for a rental car | 150 | 500 |
+Roof box hire; luggage carrier hire | 200 | 700 |
+Golf cart hire; buggy hire | 1500 | 4000 |
+
+## Tickets for travel | travel | service | person | 1,2,4,6 | travel_agent;airline_ticket_agency;railway_ticket_agent;bus_ticket_agency | goods
+Domestic flight ticket; flight within the country; घरेलू फ्लाइट टिकट | 3500 | 10000 |
+International flight ticket; flight abroad; विदेश की फ्लाइट | 15000 | 75000 |
+Group flight booking; group air fare | - | - |
+Train ticket; rail ticket; tatkal ticket; रेल टिकट | 300 | 2500 |
+High speed train ticket; 新幹線; 高铁票; billete de AVE | - | - | JP,CN,FR,ES,IT,DE,KR,TW
+Rail pass for tourists; tourist rail pass | - | - | JP,FR,DE,IT,GB,CH
+Overnight bus ticket; sleeper bus ticket; स्लीपर बस टिकट | 700 | 2200 |
+Day bus ticket; coach ticket; बस टिकट | 150 | 900 |
+Ferry ticket; boat ticket to an island; फेरी टिकट | 100 | 2000 |
+Cruise ticket; cruise holiday; sea cruise; क्रूज़ | 25000 | 90000 |
+
+## Day trips and sightseeing | travel | service | person | 1,2,4,10 | tour_operator;sightseeing_tour_agency;travel_agent;walking_tour | service
+City sightseeing tour; city tour by bus; hop on hop off; शहर दर्शन | 400 | 1500 |
+Guided walking tour; heritage walk; free walking tour; हेरिटेज वॉक | 200 | 1000 |
+Food walk; street food tour; फूड वॉक | 700 | 2500 |
+Taj Mahal day trip; agra tour; ताजमहल यात्रा | 1500 | 5000 | IN
+Local tour guide; guide for a monument; गाइड | 400 | 2500 |
+Waterfall and hill day trip; एक दिन की पिकनिक | 600 | 2000 |
+Village tour; rural tourism day; गांव की सैर | 500 | 2000 |
+Farm visit; fruit picking day; agritourism; खेत की सैर | 400 | 1500 |
+Tea garden tour; coffee estate visit; चाय बागान | 300 | 1500 |
+Jungle safari; game drive; tiger safari; जंगल सफारी | 1200 | 5000 |
+Desert safari; dune drive; رحلة سفاري; रेगिस्तान सफारी | 1200 | 4000 | AE,QA,OM,SA,IN,EG,MA,TN
+Camel safari; camel ride; ऊंट सफारी | 400 | 2500 | IN,EG,MA,AE,TN,MN
+Bird watching tour; पक्षी दर्शन | 700 | 3000 |
+Whale watching; dolphin watching; avistamiento de ballenas; डॉल्फिन दर्शन | 500 | 2500 |
+Island hopping tour; paseo por las islas | 1500 | 4500 | PH,TH,ID,GR,HR,IN,FJ
+Pyramids tour; giza tour; رحلة الأهرامات | - | - | EG
+Great wall day trip; 长城一日游 | - | - | CN
+Machu Picchu trip; machu picchu tour | - | - | PE
+Northern lights tour; aurora trip | - | - | NO,FI,IS,SE,CA
+Fjord tour; fjordcruise | - | - | NO,NZ,IS
+Snow and ice day trip; snow point visit; बर्फ देखने का टूर | 700 | 3000 |
+Night city tour; नाइट टूर | 400 | 1800 |
+Museum and palace tour; fort tour; किला दर्शन | 300 | 1500 |
+Photography tour | 1500 | 6000 |
+Helicopter ride; joy ride by helicopter; हेलीकॉप्टर राइड | 3500 | 12000 |
+
+## Pilgrimages | travel | service | person | 1,2,4,10 | tour_operator;travel_agent;pilgrimage_site;travel_service | service
+Char Dham yatra; uttarakhand char dham; चार धाम यात्रा | 18000 | 45000 | IN
+Kedarnath and Badrinath yatra; do dham yatra; केदारनाथ यात्रा | 9000 | 25000 | IN
+Vaishno Devi yatra; वैष्णो देवी यात्रा | 4000 | 14000 | IN
+Amarnath yatra; अमरनाथ यात्रा | 14000 | 38000 | IN
+Tirupati darshan tour; tirumala trip; తిరుపతి యాత్ర; तिरुपति दर्शन | 2500 | 10000 | IN
+Shirdi tour; shirdi sai baba darshan; शिरडी यात्रा | 1500 | 6000 | IN
+Kashi Vishwanath and Ayodhya tour; varanasi yatra; काशी अयोध्या यात्रा | 6000 | 18000 | IN
+Mathura and Vrindavan tour; braj yatra; मथुरा वृंदावन यात्रा | 1500 | 7000 | IN
+Jagannath Puri yatra; जगन्नाथ पुरी यात्रा | 5000 | 16000 | IN
+Dwarka and Somnath yatra; द्वारका सोमनाथ यात्रा | 7000 | 20000 | IN
+Rameswaram and Madurai tour; रामेश्वरम यात्रा | 6000 | 18000 | IN
+Twelve jyotirlinga yatra; बारह ज्योतिर्लिंग यात्रा | 25000 | 75000 | IN
+Sabarimala trip; ശബരിമല യാത്ര; सबरीमाला यात्रा | 2500 | 9000 | IN
+Golden Temple tour; amritsar darshan; ਦਰਬਾਰ ਸਾਹਿਬ; स्वर्ण मंदिर यात्रा | 3000 | 10000 | IN,CA,GB
+Hemkund Sahib yatra; हेमकुंड साहिब यात्रा | 8000 | 20000 | IN
+Shikharji and Palitana yatra; jain tirth yatra; जैन तीर्थ यात्रा | 6000 | 20000 | IN
+Ajmer Sharif ziyarat; अजमेर शरीफ़ | 2000 | 8000 | IN,PK,BD
+Kailash Mansarovar yatra; कैलाश मानसरोवर यात्रा | 180000 | 320000 | IN,NP
+Pashupatinath and Muktinath yatra; पशुपतिनाथ मुक्तिनाथ यात्रा | 18000 | 45000 | IN,NP
+Hajj package; hajj tour; haji; الحج; हज यात्रा | 350000 | 850000 |
+Umrah package; umroh; العمرة; उमरा | 75000 | 160000 |
+Karbala and Najaf ziyarat; arbaeen trip; زيارة كربلاء; करबला ज़ियारत | 65000 | 140000 | IN,PK,IR,LB,BH
+Buddhist circuit tour; bodh gaya and lumbini tour; बौद्ध सर्किट यात्रा | 15000 | 50000 | IN,LK,TH,MM,NP,JP
+Adam's Peak climb; sri pada; ශ්‍රී පාද | - | - | LK
+Velankanni trip; வேளாங்கண்ணி; वेलांकन्नी यात्रा | 2500 | 9000 | IN,LK
+Holy Land tour; jerusalem pilgrimage; tierra santa | 110000 | 220000 |
+Lourdes and Fatima pilgrimage; peregrinación a fátima | - | - | PT,ES,FR,IT,PL,IE,PH
+Rome and Vatican pilgrimage | - | - | IT,PL,ES,PH,BR,MX
+Camino de Santiago walk; camino package; way of st james | - | - | ES,PT,FR,DE,IT,US
+Basilica of Guadalupe pilgrimage; peregrinación a la villa | - | - | MX,US
+Aparecida pilgrimage; romaria a aparecida | - | - | BR
+Shikoku temple pilgrimage; ohenro; お遍路 | - | - | JP
+Touba magal trip; grand magal de touba | - | - | SN,GM,MR
+
+## Holiday packages | travel | service | person | 2,1,4,6 | travel_agent;tour_operator;travel_service | service
+Goa holiday; goa trip; गोवा ट्रिप | 7000 | 22000 | IN
+Kerala holiday; houseboat and hills of kerala; केरल टूर | 12000 | 35000 | IN
+Kashmir holiday; srinagar gulmarg tour; कश्मीर टूर | 12000 | 35000 | IN
+Himachal holiday; shimla manali tour; मनाली ट्रिप | 8000 | 25000 | IN
+Ladakh trip; leh ladakh tour; लद्दाख ट्रिप | 18000 | 45000 | IN
+Rajasthan tour; jaipur udaipur jaisalmer; राजस्थान टूर | 12000 | 38000 | IN
+Andaman holiday; अंडमान टूर | 20000 | 45000 | IN
+North east India tour; meghalaya and assam trip; मेघालय टूर | 15000 | 40000 | IN
+Darjeeling and Sikkim tour; gangtok trip; दार्जिलिंग सिक्किम टूर | 13000 | 35000 | IN
+Dubai holiday; दुबई टूर | 45000 | 100000 |
+Thailand holiday; bangkok phuket tour; थाईलैंड टूर | 35000 | 80000 |
+Bali holiday; बाली टूर | 40000 | 95000 |
+Singapore and Malaysia tour; सिंगापुर टूर | 60000 | 130000 |
+Maldives holiday; मालदीव टूर | 55000 | 160000 |
+Sri Lanka holiday; श्रीलंका टूर | 32000 | 80000 |
+Nepal tour; kathmandu pokhara trip; नेपाल टूर | 15000 | 45000 |
+Bhutan tour; भूटान टूर | 28000 | 75000 |
+Vietnam holiday; वियतनाम टूर | 45000 | 100000 |
+Europe tour; eurotrip; यूरोप टूर | 160000 | 380000 |
+Turkey holiday; istanbul and cappadocia tour | 85000 | 190000 |
+East Africa safari holiday; masai mara and serengeti trip | 180000 | 450000 |
+Weekend trip from the city; weekend getaway; वीकेंड ट्रिप | 2500 | 9000 |
+Honeymoon package; luna de miel; हनीमून पैकेज | 18000 | 90000 |
+Senior citizens tour; group tour for retired people; बुज़ुर्गों का टूर | 12000 | 50000 |
+Women only group tour; महिलाओं का ग्रुप टूर | 10000 | 45000 |
+Family holiday package; फैमिली टूर | 12000 | 50000 |
+Ski holiday; ski trip with pass | 25000 | 80000 |
+All inclusive beach holiday; todo incluido | - | - | MX,DO,CU,TR,EG,ES,TN,JM
+Trekking tour; himalayan trek; ट्रेकिंग | 7000 | 22000 |
+Camping trip; group camping weekend; कैंपिंग ट्रिप | 1200 | 4000 |
+
+## Boat trips | travel | service | person | 2,4,6,10 | boat_tour;boat_charter;boat_hire_service;ferry_service | service
+River boat ride; ganga boat ride; नाव की सैर | 100 | 800 |
+Sunset cruise; sunset boat trip; सनसेट क्रूज़ | 400 | 2000 |
+Dinner cruise; dhow cruise; डिनर क्रूज़ | 900 | 3000 |
+Backwater cruise; shikara ride; शिकारा; बैकवाटर क्रूज़ | 300 | 1500 | IN
+Glass bottom boat ride; ग्लास बॉटम बोट | 400 | 1500 |
+Fishing trip by boat; pesca deportiva; मछली पकड़ने की ट्रिप | 1500 | 6000 |
+Sailing trip; sailing boat day | 1500 | 6000 |
+Speed boat ride; स्पीड बोट | 300 | 1200 |
+Mangrove boat tour; सुंदरबन टूर | 500 | 3000 | IN,BD,TH,MX
+Nile felucca ride; فلوكة | - | - | EG,SD
+Canal boat ride; gondola ride; rondvaart | - | - | IT,NL,BE,GB
+Pedal boat ride; paddle boat; पैडल बोट | 60 | 300 |
+
+## Adventure and outdoor activities | travel | service | person | 1,2,4,10 | adventure_sports_center;tour_operator;rafting_kayaking_area;adventure_sport | service
+River rafting; white water rafting; रिवर राफ्टिंग | 600 | 2500 |
+Paragliding; parapente; पैराग्लाइडिंग | 1800 | 4500 |
+Bungee jumping; बंजी जंपिंग | 3000 | 5000 |
+Zip line; canopy tour; tirolesa; ज़िप लाइन | 400 | 1800 |
+Skydiving; tandem jump; स्काईडाइविंग | 25000 | 40000 |
+Hot air balloon ride; हॉट एयर बैलून | 8000 | 16000 |
+Scuba diving trip; try dive; स्कूबा डाइविंग | 2500 | 6500 |
+Snorkelling trip; स्नॉर्कलिंग | 600 | 2500 |
+Parasailing; पैरासेलिंग | 800 | 2500 |
+Jet ski ride; water scooter; जेट स्की | 400 | 1500 |
+Banana boat ride; बनाना बोट | 250 | 800 |
+Kayaking; canoe trip; कयाकिंग | 400 | 1800 |
+Stand up paddle session | 500 | 1800 |
+Rock climbing day; abseiling; rappelling; रॉक क्लाइंबिंग | 700 | 2500 |
+Quad bike ride; ATV ride; buggy ride; एटीवी राइड | 400 | 1800 |
+Horse ride; horse trail; घुड़सवारी | 200 | 1500 |
+Cave exploring; caving trip | 800 | 3000 |
+Canyoning trip | - | - | ES,FR,CH,PH,ID,CO,ZA
+Sandboarding | 500 | 1800 | AE,PE,NA,EG,CL,IN
+Cycling tour; bike tour; साइकिल टूर | 700 | 3000 |
+Motorbike tour; group motorcycle ride; बाइक ट्रिप | 5000 | 25000 |
+Day hike with a guide; nature walk; हाइकिंग | 500 | 2000 |
+Skiing lesson; ski pass for a day; स्कीइंग | 1500 | 4500 |
+Snowmobile ride; snow scooter ride; स्नो स्कूटर | 1200 | 3500 | FI,NO,SE,CA,US,IN
+Dog sled ride; husky ride | - | - | FI,NO,SE,CA,US
+Shark cage diving | - | - | ZA,AU,MX
+
+## Help with travel papers and plans | travel | service | person | 1,2,4 | visa_agent;passport_and_visa_service;travel_agent;luggage_storage | service
+Tourist visa help; visa agent; visa form filling; टूरिस्ट वीज़ा | 500 | 4000 |
+Student visa help; स्टूडेंट वीज़ा | 5000 | 25000 |
+Work visa help; वर्क वीज़ा | 5000 | 30000 |
+Family visit visa help; फैमिली वीज़ा | 1500 | 8000 |
+Schengen visa appointment help; शेंगेन वीज़ा | 1500 | 6000 |
+Visa photo; biometric photo; वीज़ा फोटो | 60 | 250 |
+Trip planning; travel itinerary; यात्रा प्लान | 500 | 5000 |
+Document translation for a visa; certified translation; दस्तावेज़ अनुवाद | 400 | 1500 |
+International driving permit help; इंटरनेशनल ड्राइविंग परमिट | 1500 | 4000 |
+Luggage storage for a day; cloak room; left luggage; consigna; क्लॉक रूम | 50 | 400 |
+Airport meet and assist; airport fast track; lounge entry | 800 | 5000 |
+Luggage delivery; send luggage ahead; सामान भेजना | 500 | 2500 |
+Travel adviser for a move abroad; relocation help | 5000 | 40000 |
+
+## Trips for schools and groups | travel | service | person | 40,20,60,100 | tour_operator;bus_tour;travel_agent;sightseeing_tour_agency | service
+School picnic; school day outing; स्कूल पिकनिक | 400 | 1500 |
+School study tour; educational trip; excursión escolar; शैक्षिक यात्रा | 3000 | 15000 |
+Industrial visit for students; factory visit; इंडस्ट्रियल विज़िट | 500 | 3000 |
+College trip; student group tour; कॉलेज टूर | 4000 | 18000 |
+School trip abroad; student exchange trip | 60000 | 250000 |
+Office outing; team building day; company picnic; ऑफिस पिकनिक | 1200 | 5000 |
+Team offsite; corporate retreat; two day office trip; ऑफसाइट | 5000 | 18000 |
+Neighbourhood picnic; society picnic; सोसाइटी पिकनिक | 500 | 2000 |
+Trip for a sports team; away match travel | 1500 | 10000 |
+Church group outing; temple group trip; मंदिर ग्रुप यात्रा | 800 | 6000 |
+
+## Rooms for a night | hotel | service | day | 1,2,3,7 | hotel;guest_house;bed_and_breakfast;holiday_rental_home | hotel
+Budget hotel room; cheap hotel; सस्ता होटल | 700 | 1800 |
+Hotel room with air conditioning; double room; एसी होटल कमरा | 1500 | 4000 |
+Family room in a hotel; triple room; फैमिली रूम | 2500 | 6500 |
+Luxury hotel room; five star hotel; पांच सितारा होटल | 8000 | 25000 |
+Hostel bed; dormitory bed; backpacker hostel; albergue; हॉस्टल बेड | 350 | 1200 |
+Guest house room; lodge room; hospedaje; गेस्ट हाउस | 600 | 2200 |
+Homestay; room in a family home; होमस्टे | 1000 | 3500 |
+Bed and breakfast; B&B; chambre d'hôtes | 1500 | 4500 |
+Holiday apartment; short stay flat; ferienwohnung; सर्विस अपार्टमेंट | 2000 | 6500 |
+Whole villa; bungalow for a holiday; holiday home; विला किराया | 8000 | 35000 |
+Resort room; रिसॉर्ट | 4000 | 14000 |
+Beach resort room; beach hut; बीच रिसॉर्ट | 3500 | 14000 |
+Mountain cabin; chalet; cottage in the hills; कॉटेज | 2500 | 9000 |
+Farm stay; एग्रो टूरिज़्म | 1500 | 5000 |
+Tree house stay; ट्री हाउस | 4000 | 12000 |
+Houseboat stay; हाउसबोट | 5000 | 16000 |
+Camp tent stay; glamping; swiss tent; टेंट में रुकना | 1200 | 5000 |
+Campsite pitch; caravan pitch; RV site; stellplatz | 300 | 1200 |
+Desert camp; مخيم صحراوي; रेगिस्तानी कैंप | 2500 | 9000 | IN,AE,OM,MA,JO,SA,EG
+Safari lodge; jungle lodge; जंगल लॉज | 6000 | 20000 |
+Dharamshala room; yatri niwas; pilgrim lodge; धर्मशाला | 200 | 1200 | IN,NP
+Ryokan stay; 旅館 | - | - | JP
+Capsule hotel; pod hotel; カプセルホテル; कैप्सूल होटल | 800 | 2200 |
+Riad stay; رياض | - | - | MA
+Hanok stay; 한옥 | - | - | KR
+Heritage hotel; haveli stay; palace hotel; हवेली होटल | 4500 | 20000 | IN,PK
+Motel room; roadside inn | 1000 | 3000 | US,CA,AU,NZ,GB
+Mountain hut bed; refuge; berghütte | 400 | 1500 | CH,AT,FR,IT,NP,NZ,NO
+Eco lodge; mud house stay | 2500 | 8000 |
+Overwater villa | - | - | MV,PF,FJ,MY
+Pet friendly hotel room; hotel with dog | 2000 | 6000 |
+Wheelchair friendly hotel room | 2000 | 6500 |
+Room near a hospital; stay for patient family; अस्पताल के पास कमरा | 500 | 2000 |
+
+## Short use and group stays | hotel | service | job | 1 | hotel;airport_lounge;resort;retreat | hotel
+Hotel room for a few hours; day use room; घंटे के हिसाब से होटल | 500 | 2500 |
+Airport transit room; sleeping pod at the airport | 1000 | 4000 |
+Day outing at a resort; resort day pass; रिसॉर्ट डे आउट | 800 | 3000 |
+Yoga retreat; weekend yoga stay; योग रिट्रीट | 6000 | 30000 |
+Meditation retreat; vipassana stay; silent retreat | 3000 | 25000 |
+Ashram stay; आश्रम में रुकना | 500 | 4000 | IN,NP
+Naturopathy stay; ayurveda resort stay; wellness retreat; नेचुरोपैथी सेंटर | 12000 | 70000 |
+Writers retreat; artist residency | 8000 | 40000 |
+
+## Stays by the month | hotel | monthly | month | 1,3,6 | service_apartment;hostel;guest_house;self_catering_accommodation | hotel
+Serviced apartment for a month; furnished flat short term; सर्विस अपार्टमेंट महीने का | 25000 | 90000 |
+Hotel room for a month; long stay hotel; महीने का होटल | 18000 | 60000 |
+Company guest house; transit flat for staff; कंपनी गेस्ट हाउस | 25000 | 80000 |
+Hostel bed for a month; long stay dormitory | 6000 | 16000 |
+Holiday home for a season; winter stay by the sea | 30000 | 120000 |
+Stay for remote workers; coliving with desk; workation; वर्केशन | 18000 | 50000 |
+Caravan park place for a month; seasonal pitch | - | - | US,CA,GB,AU,DE,FR
+
+## Coaching in sports | fun | monthly | month | 1,3 | sports_school;sport_or_recreation_club;sports_complex | service
+Cricket coaching; cricket academy; क्रिकेट कोचिंग | 1500 | 5000 | IN,PK,BD,LK,GB,AU,ZA,NZ,NP,AF
+Football coaching; soccer training; escuela de fútbol; फुटबॉल कोचिंग | 1500 | 4500 |
+Badminton coaching; बैडमिंटन कोचिंग | 1800 | 5000 |
+Tennis lessons; clases de tenis; टेनिस कोचिंग | 2500 | 8000 |
+Table tennis coaching; ping pong lessons; टेबल टेनिस कोचिंग | 1500 | 4000 |
+Basketball coaching; बास्केटबॉल कोचिंग | 1500 | 4500 |
+Volleyball coaching; वॉलीबॉल कोचिंग | 1000 | 3500 |
+Field hockey coaching; हॉकी कोचिंग | 1000 | 3500 |
+Kabaddi coaching; कबड्डी कोचिंग | 800 | 2500 | IN,BD,PK,NP
+Athletics training; running coach; track training; एथलेटिक्स | 1000 | 3500 |
+Gymnastics class; जिमनास्टिक्स | 2000 | 5500 |
+Roller skating class; स्केटिंग क्लास | 1200 | 3000 |
+Chess coaching; शतरंज क्लास | 1200 | 4500 |
+Squash coaching | 2500 | 7000 |
+Padel coaching; clases de pádel | 4000 | 12000 |
+Pickleball coaching; पिकलबॉल कोचिंग | 2500 | 7000 |
+Golf lessons; गोल्फ कोचिंग | 5000 | 18000 |
+Archery class; तीरंदाज़ी | 2000 | 6000 |
+Fencing class; esgrima; escrime | 2500 | 7000 |
+Horse riding lessons; equitation; घुड़सवारी क्लास | 4000 | 12000 |
+Baseball training; béisbol infantil; 野球教室 | - | - | US,JP,KR,MX,DO,CU,VE,TW,CA
+Rugby training | 1500 | 4000 | GB,NZ,ZA,FR,AU,IE,FJ,IN
+Netball training | - | - | AU,NZ,GB,JM,ZA
+Handball training | - | - | DE,FR,DK,NO,ES,HU,SE
+Ice hockey training | - | - | CA,US,SE,FI,CZ,RU
+Ice skating lessons; figure skating lessons | - | - | CA,US,RU,JP,KR,FI,SE,DE
+Rowing training | 2500 | 7000 |
+Rock climbing class; bouldering class | 2500 | 6500 |
+Skateboarding lessons; स्केटबोर्डिंग | 2000 | 5000 |
+
+## Fitness and yoga | fun | monthly | month | 1,3,6,12 | gym;fitness_studio;yoga_studio;fitness_trainer | service
+Gym monthly fee; fitness centre membership; जिम फीस | 800 | 3000 |
+Women only gym; ladies gym; लेडीज़ जिम | 900 | 3000 |
+Personal trainer; personal training; entrenador personal; पर्सनल ट्रेनर | 6000 | 20000 |
+Trainer at home; home fitness trainer; घर पर ट्रेनर | 7000 | 22000 |
+Group yoga class; योग क्लास | 1000 | 3500 |
+Yoga teacher at home; घर पर योग टीचर | 5000 | 15000 |
+Prenatal yoga; pregnancy yoga; गर्भावस्था योग | 2500 | 7000 |
+Zumba class; dance fitness; ज़ुम्बा | 1500 | 3500 |
+Aerobics class; एरोबिक्स | 1200 | 3000 |
+Pilates class; reformer pilates; पिलेट्स | 4000 | 14000 |
+Cross training class; functional training | 3000 | 7000 |
+Indoor cycling class; spinning class | 2500 | 6500 |
+Outdoor boot camp; park workout group | 1500 | 4500 |
+Online workout class; ऑनलाइन फिटनेस क्लास | 600 | 2500 |
+Exercise class for seniors; chair yoga; बुज़ुर्गों का व्यायाम | 1000 | 3000 |
+Meditation class; ध्यान क्लास | 800 | 3500 |
+Tai chi class; qigong; 太极 | 1500 | 4000 |
+Aerial yoga; hammock yoga | 3000 | 8000 |
+Pole fitness class | 3500 | 9000 |
+Barre class | 3500 | 9000 |
+Calisthenics training; bodyweight training | 2000 | 5000 |
+
+## Martial arts classes | fun | monthly | month | 1,3 | martial_arts_club;karate_club;taekwondo_club;boxing_gym | service
+Karate class; 空手; कराटे क्लास | 1000 | 3000 |
+Taekwondo class; 태권도; ताइक्वांडो | 1000 | 3000 |
+Judo class; 柔道; जूडो | 1000 | 3000 |
+Boxing class; boxeo; बॉक्सिंग क्लास | 1800 | 5000 |
+Kickboxing class; किकबॉक्सिंग | 2000 | 5000 |
+Muay thai class; มวยไทย | 2500 | 6500 |
+Brazilian jiu jitsu class; bjj; jiu-jitsu | 3000 | 7500 |
+Mixed martial arts class; mma training; एमएमए | 2500 | 7000 |
+Kung fu class; wushu; 武术; कुंग फू | 1200 | 3500 |
+Self defence class; self defense for women; सेल्फ डिफेंस | 1500 | 4000 |
+Wrestling training; akhada; lucha; कुश्ती | 800 | 3000 |
+Kalaripayattu class; കളരിപ്പയറ്റ്; कलरीपयट्टू | 1500 | 4500 | IN
+Silambam class; சிலம்பம் | 800 | 2500 | IN,LK,MY
+Aikido class; 合気道 | 1500 | 4000 |
+Capoeira class | 2000 | 5000 | BR,PT,US,ES,FR
+Kendo class; 剣道 | - | - | JP,KR,US,FR
+Pencak silat class; silat | - | - | ID,MY,SG,BN
+Krav maga class | 3000 | 8000 | IL,US,FR,GB,ES
+
+## Swimming and water sports lessons | fun | monthly | month | 1,2,3 | swimming_instructor;swimming_pool;sailing_club;surfing_school | service
+Swimming class for children; बच्चों की तैराकी क्लास | 1800 | 5000 |
+Swimming class for adults; learn to swim; स्विमिंग सीखना | 2000 | 6000 |
+Swimming class for women; ladies swimming batch; महिला स्विमिंग | 2000 | 6000 |
+Baby swimming class; bébé nageur; babyschwimmen | 2500 | 7000 |
+Swimming pool pass; monthly pool membership; पूल पास | 1200 | 4000 |
+Aqua aerobics; water aerobics | 2000 | 5500 |
+Competitive swimming training; swim team | 3000 | 8000 |
+Surfing lessons; clases de surf | 6000 | 18000 | IN,AU,US,ID,PT,ES,FR,ZA,LK,BR
+Sailing lessons | 8000 | 25000 |
+Lifeguard training; lifesaving class; लाइफगार्ड ट्रेनिंग | 5000 | 15000 |
+
+## Music lessons | fun | monthly | month | 1,3 | music_school;private_tutor;musical_instrument_store | service
+Guitar lessons; clases de guitarra; गिटार क्लास | 1500 | 4500 |
+Piano lessons; klavierunterricht; पियानो क्लास | 2000 | 7000 |
+Keyboard lessons; कीबोर्ड क्लास | 1200 | 3500 |
+Violin lessons; वायलिन क्लास | 1800 | 5500 |
+Drum lessons; ड्रम क्लास | 1800 | 5000 |
+Singing lessons; vocal training; clases de canto; गायन क्लास | 1500 | 5000 |
+Hindustani vocal class; classical singing; शास्त्रीय संगीत | 1200 | 4500 | IN,PK,BD,NP
+Carnatic vocal class; carnatic music; கர்நாடக இசை | 1200 | 4500 | IN,LK,US,SG
+Tabla lessons; तबला क्लास | 1000 | 3500 | IN,PK,BD,NP,GB
+Harmonium lessons; हारमोनियम क्लास | 1000 | 3500 | IN,PK,NP,BD
+Bansuri lessons; indian flute lessons; बांसुरी क्लास | 1200 | 4000 | IN,NP
+Sitar lessons; सितार क्लास | 1500 | 5000 | IN,PK,US
+Veena lessons; வீணை வகுப்பு; वीणा क्लास | 1500 | 4500 | IN,LK
+Mridangam lessons; மிருதங்கம் வகுப்பு | 1200 | 4000 | IN,LK
+Ukulele lessons; यूकुलेले क्लास | 1200 | 3500 |
+Saxophone lessons; सैक्सोफोन क्लास | 2500 | 6500 |
+Trumpet lessons; brass instrument lessons | 2500 | 6500 |
+Flute lessons; western flute lessons | 2000 | 6000 |
+Cello lessons | 3000 | 8000 |
+Clarinet lessons; klarnet dersi | 2000 | 6000 |
+Bass guitar lessons | 1800 | 5000 |
+Accordion lessons | - | - | FR,DE,IT,PL,RU,CO
+Oud lessons; دروس العود | - | - | EG,LB,TR,IQ,SY,JO,AE
+Baglama lessons; saz lessons; bağlama kursu | - | - | TR,DE
+Guzheng lessons; 古筝课 | - | - | CN,SG,MY,TW
+Erhu lessons; 二胡课 | - | - | CN,TW,SG
+Djembe lessons; african drumming class; cours de djembé | 1500 | 4000 | SN,CI,GH,FR,GB,ML
+Choir membership; singing group; chorale | 300 | 1500 |
+DJ course; learn to dj; डीजे कोर्स | 5000 | 18000 |
+Music production course; म्यूज़िक प्रोडक्शन | 5000 | 18000 |
+Online music lessons; ऑनलाइन म्यूज़िक क्लास | 1500 | 5000 |
+
+## Dance classes | fun | monthly | month | 1,3 | dance_studio;performing_arts_venue;private_tutor | service
+Bharatanatyam class; பரதநாட்டியம்; भरतनाट्यम क्लास | 1000 | 3500 | IN,LK,SG,US,GB,MY
+Kathak class; कथक क्लास | 1000 | 3500 | IN,GB,US,PK
+Kuchipudi class; కూచిపూడి | 1000 | 3500 | IN,US
+Odissi class; ଓଡ଼ିଶୀ; ओडिसी क्लास | 1000 | 3500 | IN
+Bollywood dance class; बॉलीवुड डांस | 1200 | 3500 |
+Hip hop dance class; street dance; हिप हॉप डांस | 1500 | 4000 |
+Contemporary dance class; कंटेम्परेरी डांस | 1800 | 4500 |
+Ballet class; clases de ballet; बैले क्लास | 2500 | 7000 |
+Salsa class; clases de salsa; साल्सा क्लास | 2000 | 5000 |
+Bachata class; clases de bachata | 2000 | 5000 |
+Kizomba class; aulas de kizomba | 2000 | 5000 | AO,PT,FR,CV,BR,GB
+Tango class; clases de tango | 2500 | 6000 | AR,UY,ES,FR,DE,US,FI
+Ballroom dance class; waltz class; tanzkurs | 2500 | 6500 |
+Bhangra class; ਭੰਗੜਾ; भांगड़ा क्लास | 1200 | 3500 | IN,GB,CA,US,PK
+Garba class; dandiya class; ગરબા ક્લાસ; गरबा क्लास | 1000 | 3000 | IN,US,GB
+Belly dance class; oriental dance class | 2000 | 5000 |
+Flamenco class; clases de flamenco | - | - | ES,FR,US,JP
+Samba class; aulas de samba | - | - | BR,PT,GB
+Forró class; aulas de forró | - | - | BR,PT,DE
+Tap dance class; claqué | 2000 | 5000 |
+Jazz dance class; modern jazz | 2000 | 5000 |
+Breakdance class; b-boying; breaking | 1500 | 4000 |
+K-pop dance class; 댄스 학원; के पॉप डांस | 1800 | 4500 |
+Afro dance class; afrobeats dance class | 1800 | 4500 |
+Irish dance class | - | - | IE,GB,US,AU,CA
+Hula class; polynesian dance class; 'ori tahiti | - | - | US,JP,PF,NZ
+Folk dance class; लोक नृत्य क्लास | 800 | 2500 |
+Line dancing class; country dance class; square dancing | - | - | US,GB,AU,CA
+Dance class for small children; kids dance class; बच्चों का डांस क्लास | 1000 | 3000 |
+Couple dance lessons for a wedding; first dance lessons; कपल डांस | 6000 | 25000 |
+
+## Art, craft and hobby classes | fun | monthly | month | 1,3 | art_school;class_venue;cooking_school;craft_store | service
+Drawing class; sketching class; ड्रॉइंग क्लास | 800 | 3000 |
+Painting class; watercolour class; पेंटिंग क्लास | 1200 | 4000 |
+Pottery class; ceramics class; मिट्टी के बर्तन क्लास | 3000 | 8000 |
+Calligraphy class; 书法课; خط عربي; कैलीग्राफी क्लास | 1200 | 4000 |
+Sculpture class; clay modelling class | 2500 | 7000 |
+Mehndi class; henna course; मेहंदी क्लास | 1500 | 5000 | IN,PK,BD,GB
+Knitting and crochet class; बुनाई क्लास | 1000 | 3000 |
+Embroidery class; कढ़ाई क्लास | 1000 | 3500 |
+Photography class; फोटोग्राफी क्लास | 3000 | 10000 |
+Acting class; theatre class; clases de teatro; एक्टिंग क्लास | 3000 | 12000 |
+Baking class; cake decorating class; बेकिंग क्लास | 3000 | 10000 |
+Cooking class; clases de cocina; कुकिंग क्लास | 2500 | 9000 |
+Craft class for children; art class for kids; बच्चों का आर्ट क्लास | 800 | 3000 |
+Creative writing class; writers group | 1500 | 6000 |
+Jewellery making class; ज्वेलरी मेकिंग क्लास | 2500 | 8000 |
+Flower arranging class; ikebana class; 生け花 | 2000 | 7000 |
+Woodworking class; carpentry hobby class | 3000 | 10000 |
+Film making class; video editing class | 4000 | 15000 |
+Magic tricks class; जादू सीखना | 1500 | 5000 |
+Rangoli and folk art class; madhubani class; warli class; मधुबनी क्लास | 1000 | 3500 | IN
+
+## Short workshops and camps | fun | service | person | 1,2,4 | class_venue;educational_camp;paint_your_own_pottery_venue;makerspace | service
+Summer camp for children; holiday camp; colonia de vacaciones; समर कैंप | 2500 | 12000 |
+Sleepaway camp; scout camp; ferienlager | 6000 | 25000 |
+Football camp in the holidays; sports camp; स्पोर्ट्स कैंप | 3000 | 12000 |
+Pottery workshop for a day; try pottery | 700 | 2500 |
+Painting evening; canvas painting party | 800 | 2500 |
+Candle making workshop; मोमबत्ती वर्कशॉप | 800 | 2500 |
+Soap making workshop; साबुन वर्कशॉप | 800 | 2500 |
+Resin art workshop; रेज़िन आर्ट वर्कशॉप | 1200 | 4000 |
+Tie and dye workshop; bandhani workshop; batik workshop | 700 | 2500 |
+Block printing workshop; ब्लॉक प्रिंटिंग वर्कशॉप | 700 | 2500 |
+Terrarium workshop | 900 | 3000 |
+Bonsai workshop; बोनसाई वर्कशॉप | 900 | 3500 |
+Perfume making workshop; इत्र वर्कशॉप | 1500 | 4500 |
+Chocolate making workshop; चॉकलेट मेकिंग क्लास | 800 | 3000 |
+Stargazing night; astronomy evening; तारे देखना | 500 | 2500 |
+Drum circle; group drumming session | 500 | 2000 |
+
+## Courts, grounds and studios by the hour | fun | service | hour | 1,2,3 | sports_complex;sport_court;sport_field;badminton_court | service
+Football turf; five a side pitch; cancha de fútbol; futsal court; फुटबॉल टर्फ | 800 | 2200 |
+Box cricket ground; बॉक्स क्रिकेट | 900 | 2200 | IN,PK,BD,AE
+Cricket net practice; bowling machine hour; क्रिकेट नेट | 250 | 900 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Badminton court; बैडमिंटन कोर्ट | 250 | 700 |
+Tennis court; टेनिस कोर्ट | 300 | 1000 |
+Pickleball court; पिकलबॉल कोर्ट | 500 | 1200 |
+Padel court; pista de pádel | 1200 | 3000 |
+Squash court; स्क्वैश कोर्ट | 300 | 800 |
+Basketball court; बास्केटबॉल कोर्ट | 500 | 1500 |
+Volleyball court; beach volleyball court | 400 | 1200 |
+Table tennis table by the hour; टेबल टेनिस टेबल घंटा | 100 | 300 |
+Pool table by the hour; snooker table; billiards; स्नूकर | 150 | 450 |
+Bowling lane; बोलिंग लेन | 600 | 1800 |
+Hockey turf; artificial hockey pitch | 1500 | 4000 |
+Swimming lane by the hour | 200 | 800 |
+Golf driving range; गोल्फ रेंज | 300 | 1200 |
+Batting cage | - | - | US,JP,KR,TW,CA
+Ice rink hire | - | - | CA,US,FI,SE,RU,DE
+Climbing wall by the hour | 300 | 900 |
+Music practice room; jam room; band room; जैम रूम | 300 | 900 |
+Recording studio; रिकॉर्डिंग स्टूडियो | 600 | 3000 |
+Podcast studio | 800 | 3000 |
+Karaoke room; ktv room; 노래방; カラオケ | 500 | 2000 |
+Gaming cafe hour; pc bang; internet cafe; गेमिंग कैफे | 50 | 180 |
+Gaming console hour; console cafe | 80 | 250 |
+
+## Grounds for a match or tournament | fun | service | day | 1,2 | cricket_ground;soccer_field;stadium_arena;sport_league | service
+Cricket ground for a match; क्रिकेट मैदान बुकिंग | 4000 | 20000 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Football ground for a match; फुटबॉल मैदान बुकिंग | 4000 | 18000 |
+Indoor stadium for a tournament; इनडोर स्टेडियम | 8000 | 50000 |
+Umpire for a cricket match; अंपायर | 600 | 2000 | IN,PK,BD,LK,GB,AU,ZA
+Referee for a match; árbitro; रेफरी | 600 | 2000 |
+Scorer and live score for a match; स्कोरर | 500 | 1500 |
+Tournament entry for a team; league fee; टूर्नामेंट एंट्री | 1500 | 10000 |
+
+## Tickets and entry to fun places | fun | service | person | 1,2,4,6 | ticket_office_or_booth;amusement_park;movie_theater;museum | service
+Cinema ticket; movie ticket; entrada de cine; सिनेमा टिकट | 130 | 450 |
+Theme park ticket; amusement park; parque de diversiones; मनोरंजन पार्क | 700 | 2500 |
+Water park ticket; parque acuático; वाटर पार्क | 600 | 1800 |
+Zoo ticket; चिड़ियाघर टिकट | 40 | 200 |
+Aquarium ticket; एक्वेरियम | 100 | 900 |
+Museum ticket; entrada al museo; संग्रहालय टिकट | 20 | 500 |
+Monument entry ticket; fort entry; स्मारक टिकट | 25 | 250 |
+Science centre ticket; planetarium show; साइंस सेंटर; तारामंडल | 50 | 250 |
+Botanical garden entry; बॉटनिकल गार्डन | 20 | 150 |
+National park entry; bird sanctuary entry; राष्ट्रीय उद्यान | 50 | 500 |
+Concert ticket; music show ticket; entrada para concierto; कॉन्सर्ट टिकट | 600 | 5000 |
+Music festival pass; festivalticket | 2000 | 10000 |
+Theatre ticket; play ticket; नाटक टिकट | 200 | 1200 |
+Opera ticket; biglietto opera | - | - | IT,AT,DE,FR,RU,GB,US,AR
+Ballet ticket; билет на балет | - | - | RU,FR,GB,US,UA,DK,CU
+Comedy show ticket; stand up show; कॉमेडी शो | 300 | 1500 |
+Circus ticket; सर्कस | 150 | 900 |
+Cricket match ticket; क्रिकेट मैच टिकट | 400 | 5000 | IN,PK,BD,LK,AU,GB,ZA,NZ
+Football match ticket; soccer ticket; entrada de fútbol; फुटबॉल मैच टिकट | 150 | 2000 |
+Basketball game ticket; basketball match ticket | - | - | US,ES,TR,GR,PH,LT,AU
+Baseball game ticket; entrada de béisbol; 野球チケット | - | - | US,JP,KR,DO,VE,MX,TW
+Ice hockey game ticket | - | - | CA,US,SE,FI,CZ,CH,DE
+Go kart ride; karting; गो कार्ट | 300 | 1200 |
+Paintball game; पेंटबॉल | 400 | 1300 |
+Laser tag game; लेज़र टैग | 300 | 900 |
+Escape room; एस्केप रूम | 500 | 1300 |
+Trampoline park; jump park; ट्रैम्पोलिन पार्क | 500 | 1200 |
+Bowling game; ten pin bowling; बोलिंग गेम | 200 | 600 |
+Mini golf; crazy golf | 200 | 700 |
+Arcade game card; video arcade; गेम ज़ोन | 300 | 1500 |
+Virtual reality game; VR arcade; वीआर गेम | 200 | 900 |
+Ice skating session; आइस स्केटिंग | 400 | 1200 |
+Roller skating rink session; रोलर स्केटिंग | 150 | 500 |
+Indoor snow park; स्नो पार्क | 400 | 1200 |
+Soft play area; indoor playground; किड्स प्ले एरिया | 250 | 900 |
+Children's museum ticket | 100 | 600 |
+Cable car ticket; ropeway; teleférico; रोपवे | 100 | 900 |
+Toy train ride; heritage railway; टॉय ट्रेन | 80 | 1600 |
+Sound and light show; लाइट एंड साउंड शो | 100 | 500 |
+Viewing tower ticket; observation deck; mirador | 200 | 1200 |
+Giant wheel ride; ferris wheel; noria; जायंट व्हील | 80 | 500 |
+Fairground rides; mela rides; झूला मेला | 40 | 200 |
+Petting farm visit; children's farm | 150 | 600 |
+Corn maze; pumpkin patch visit | - | - | US,CA,GB
+Thermal pool day ticket; hot spring entry; onsen; thermalbad; 온천 | - | - | HU,JP,IS,DE,KR,NZ,TR,CZ
+
+## Clubs and memberships | fun | monthly | month | 1,3,12 | sport_or_recreation_club;library;community_center;social_club | service
+Sports club membership; स्पोर्ट्स क्लब | 1500 | 8000 |
+Library membership; lending library; reading room; लाइब्रेरी सदस्यता | 150 | 800 |
+Toy library membership; toy rental plan; खिलौना लाइब्रेरी | 500 | 1500 |
+Golf club membership; गोल्फ क्लब | 5000 | 25000 |
+Tennis club membership | 1500 | 6000 |
+Football team fee; amateur team membership; cuota del club | 500 | 2000 |
+Running club; रनिंग क्लब | 500 | 2500 |
+Cycling club; साइकिल क्लब | 300 | 2000 |
+Hiking club; trekking group membership | 300 | 1500 |
+Chess club membership | 300 | 1500 |
+Book club | 200 | 1000 |
+Scout group fee; girl guides; pfadfinder; scouts; स्काउट | 100 | 800 |
+Seniors club; laughter club; बुज़ुर्ग क्लब | 100 | 1000 |
+Activity club for children; after school activities; बच्चों का क्लब | 1000 | 4000 |
+Maker space membership; hobby workshop membership | 1500 | 6000 |
+
+## Instruments, toys and sports goods for hire | fun | monthly | month | 1,3,6 | musical_instrument_store;sport_equipment_rental;video_and_video_game_rental;piano_store | goods
+Digital piano hire; keyboard on rent; piano rental; पियानो किराया | 1500 | 4000 |
+Guitar hire; गिटार किराया | 500 | 1200 |
+Violin hire for a student | 500 | 1500 |
+Drum kit hire; ड्रम किराया | 2000 | 5000 |
+Treadmill on rent; ट्रेडमिल किराया | 1800 | 4500 |
+Exercise bike on rent; cycle for exercise on rent; एक्सरसाइज़ बाइक किराया | 900 | 2200 |
+Game console on rent; console rental; गेमिंग कंसोल किराया | 2000 | 5000 |
+Video game subscription; games on rent; गेम सब्सक्रिप्शन | 400 | 1200 |
+Children's bicycle on rent; बच्चों की साइकिल किराया | 300 | 900 |
+
+## Sports and outdoor gear hire | fun | service | day | 1,2,3,7 | sport_equipment_rental;recreational_equipment_rental;canoe_and_kayak_hire_service;beach_equipment_rental | service
+Camping tent hire; टेंट किराया कैंपिंग | 300 | 900 |
+Sleeping bag hire; स्लीपिंग बैग किराया | 80 | 250 |
+Trekking gear hire; backpack and pole hire; ट्रेकिंग सामान किराया | 200 | 700 |
+Ski and boots hire; skiverleih; alquiler de esquís; स्की किराया | 700 | 2500 |
+Snow clothes hire; snow boots hire; बर्फ के कपड़े किराया | 200 | 700 |
+Snorkel set hire | 150 | 500 |
+Kayak hire; canoe hire; कयाक किराया | 500 | 1800 |
+Paddleboard hire; SUP hire | 600 | 1800 |
+Surfboard hire; सर्फबोर्ड किराया | 500 | 1800 |
+Beach umbrella and chair hire; sunbed hire; sombrilla | 200 | 700 |
+Life jacket hire; लाइफ जैकेट किराया | 50 | 200 |
+Fishing gear hire | 200 | 700 |
+Cricket kit hire; क्रिकेट किट किराया | 300 | 900 | IN,PK,BD,LK
+Camera on rent; DSLR hire; कैमरा किराया | 600 | 2500 |
+Telescope hire | 500 | 2000 |
+Board games hire for a party; giant garden games hire | 300 | 1500 |
+
+## Cricket goods | fun | goods | piece | 1,2,6 | sporting_goods_store;sportswear_store | goods
+Cricket bat; leather ball cricket bat; क्रिकेट बैट | 1200 | 8000 | IN,PK,BD,LK,GB,AU,ZA,NZ,NP,AF
+Tennis ball cricket bat; plastic cricket bat; टेनिस बॉल बैट | 300 | 1500 | IN,PK,BD,LK,NP,AF
+Leather cricket ball; season ball; लेदर बॉल | 200 | 900 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Tennis cricket ball; tape ball; टेनिस बॉल | 40 | 120 | IN,PK,BD,LK,NP,AF
+Batting pads; leg guards for cricket; बैटिंग पैड | 700 | 3000 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Batting gloves; बैटिंग ग्लव्स | 400 | 2000 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Wicket keeping gloves; विकेट कीपिंग ग्लव्स | 500 | 2200 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Cricket helmet; क्रिकेट हेलमेट | 700 | 3000 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Cricket stumps set; wickets; स्टंप | 350 | 1800 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Full cricket kit; cricket set with bag; क्रिकेट किट | 3000 | 10000 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Cricket practice net; क्रिकेट नेट जाली | 1200 | 6000 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Bat grip; क्रिकेट बैट ग्रिप | 40 | 200 | IN,PK,BD,LK,GB,AU,ZA,NZ
+Cricket matting; cricket pitch mat; क्रिकेट मैट | 6000 | 25000 | IN,PK,BD,LK
+Cricket bag; kit bag with wheels; क्रिकेट किट बैग | 800 | 4000 | IN,PK,BD,LK,GB,AU,ZA,NZ
+
+## Football and team sports goods | fun | goods | piece | 1,2,5,11 | sporting_goods_store;sportswear_store;hockey_equipment_store | goods
+Football; soccer ball; balón de fútbol; फुटबॉल | 350 | 1800 |
+Football boots; soccer cleats; studs; tacos de fútbol; फुटबॉल जूते | 700 | 4000 |
+Shin guards; शिन गार्ड | 150 | 700 |
+Goalkeeper gloves; गोलकीपर दस्ताने | 350 | 1800 |
+Football goal net; गोल नेट | 900 | 4000 |
+Portable football goal; small goal post | 1200 | 6000 |
+Team jersey; printed team shirt; football shirt; टीम जर्सी | 250 | 800 |
+Training cones; marker cones; ट्रेनिंग कोन | 10 | 40 |
+Training bibs; team vests | 80 | 250 |
+Referee whistle; सीटी | 50 | 400 |
+Ball pump; inflator; बॉल पंप | 100 | 500 |
+Basketball; बास्केटबॉल | 450 | 2200 |
+Basketball hoop; basketball ring and board; बास्केटबॉल रिंग | 700 | 9000 |
+Volleyball; वॉलीबॉल | 400 | 1800 |
+Volleyball net; वॉलीबॉल नेट | 400 | 2500 |
+Throwball; थ्रोबॉल | 350 | 1200 | IN,LK
+Handball ball; balonmano | 400 | 1500 |
+Rugby ball | 500 | 2200 |
+Hockey stick; field hockey stick; हॉकी स्टिक | 500 | 4000 |
+Hockey ball; हॉकी बॉल | 80 | 350 |
+Ice hockey stick | - | - | CA,US,SE,FI,CZ,RU
+Baseball bat; bate de béisbol; बेसबॉल बैट | 500 | 2500 |
+Baseball glove; softball glove; catcher's mitt | 700 | 3000 |
+Baseball ball; softball ball | 150 | 600 |
+American football; gridiron ball | 600 | 2200 |
+Lacrosse stick | - | - | US,CA,GB,AU
+Netball ball | 500 | 1500 | AU,NZ,GB,JM,ZA
+Sepak takraw ball; rattan ball; ตะกร้อ | 250 | 900 | TH,MY,ID,LA,VN,PH,IN
+Kabaddi mat; कबड्डी मैट | 700 | 1800 | IN,PK,BD,NP
+
+## Racket sports goods | fun | goods | piece | 1,2,4 | sporting_goods_store;sportswear_store | goods
+Badminton racket; shuttle bat; बैडमिंटन रैकेट | 350 | 4000 |
+Feather shuttlecock tube; badminton shuttle; शटलकॉक | 350 | 1500 |
+Plastic shuttlecock box; nylon shuttle; प्लास्टिक शटल | 180 | 900 |
+Badminton net; बैडमिंटन नेट | 250 | 1500 |
+Tennis racket; raqueta de tenis; टेनिस रैकेट | 1200 | 9000 |
+Tennis ball can; can of tennis balls | 250 | 700 |
+Table tennis bat; ping pong paddle; टेबल टेनिस बैट | 200 | 2500 |
+Table tennis balls pack; ping pong balls; टेबल टेनिस बॉल | 100 | 700 |
+Table tennis table; ping pong table; टेबल टेनिस टेबल | 12000 | 40000 |
+Squash racket; स्क्वैश रैकेट | 1200 | 6000 |
+Squash ball | 120 | 400 |
+Padel racket; pala de pádel | 3000 | 15000 | ES,AR,IT,SE,FR,AE,MX,IN
+Pickleball paddle; पिकलबॉल पैडल | 900 | 6000 |
+Pickleball ball pack | 300 | 1200 |
+Racket grip tape; ग्रिप टेप | 50 | 250 |
+Racket string set; tennis string | 250 | 1500 |
+Racket bag; tennis bag | 600 | 4000 |
+
+## Fitness equipment | fun | goods | piece | 1,2 | fitness_exercise_store;sporting_goods_store;fitness_equipment_wholesaler | goods
+Dumbbell pair; pair of dumbbells; डंबल | 500 | 3000 |
+Adjustable dumbbell set; home gym set; होम जिम सेट | 1200 | 7000 |
+Weight plate; gym plate; वेट प्लेट | 250 | 2000 |
+Barbell rod; gym rod; बारबेल रॉड | 700 | 6000 |
+Kettlebell; केटलबेल | 500 | 2500 |
+Weight bench; gym bench; जिम बेंच | 2500 | 12000 |
+Treadmill; running machine; ट्रेडमिल | 18000 | 60000 |
+Exercise bike; stationary bike; एक्सरसाइज़ साइकिल | 6000 | 25000 |
+Elliptical trainer; cross trainer; क्रॉस ट्रेनर | 12000 | 45000 |
+Rowing machine | 12000 | 60000 |
+Multi gym station; मल्टी जिम | 20000 | 70000 |
+Pull-up bar; chin up bar; पुल अप बार | 500 | 2500 |
+Push-up stand; push up board; पुश अप स्टैंड | 200 | 800 |
+Resistance bands; toning tube; रेज़िस्टेंस बैंड | 200 | 1200 |
+Skipping rope; jump rope; रस्सी कूद | 80 | 600 |
+Yoga mat; esterilla de yoga; योगा मैट | 300 | 1500 |
+Yoga block; yoga brick; योगा ब्लॉक | 200 | 600 |
+Foam roller; फोम रोलर | 400 | 1500 |
+Gym ball; exercise ball; जिम बॉल | 400 | 1200 |
+Ab roller; ab wheel; एब रोलर | 250 | 900 |
+Hand gripper; हैंड ग्रिपर | 100 | 500 |
+Gym gloves; जिम ग्लव्स | 200 | 900 |
+Weightlifting belt; जिम बेल्ट | 400 | 2000 |
+Ankle weights; wrist weights; एंकल वेट | 350 | 1200 |
+Fitness trampoline; mini trampoline; rebounder | 2500 | 8000 |
+Punching bag; boxing bag; पंचिंग बैग | 800 | 5000 |
+Wooden mudgar; indian club; gada; मुगदर | 500 | 3000 | IN,IR
+
+## Goods for martial arts, skating and other sports | fun | goods | piece | 1,2 | sporting_goods_store;skate_store;golf_equipment_store;trophy_store | goods
+Boxing gloves; guantes de boxeo; बॉक्सिंग ग्लव्स | 600 | 3500 |
+Hand wraps for boxing; बॉक्सिंग पट्टी | 120 | 500 |
+Karate uniform; karate gi; कराटे ड्रेस | 500 | 2500 |
+Taekwondo uniform; dobok; ताइक्वांडो ड्रेस | 600 | 2500 |
+Judo uniform; judogi | 1500 | 6000 |
+Kick pad; focus mitt; किक पैड | 500 | 2000 |
+Head guard for boxing; sparring helmet | 700 | 3000 |
+Roller skates; quad skates; रोलर स्केट्स | 700 | 4000 |
+Inline skates; rollerblades; इनलाइन स्केट्स | 1500 | 8000 |
+Ice skates; patines de hielo | 3000 | 12000 |
+Skateboard; स्केटबोर्ड | 800 | 5000 |
+Kick scooter for children; push scooter; बच्चों का स्कूटर | 900 | 4000 |
+Skating helmet; sports helmet for children; स्केटिंग हेलमेट | 400 | 1800 |
+Knee and elbow pads; नी पैड सेट | 250 | 1200 |
+Golf club set; गोल्फ सेट | 15000 | 90000 |
+Box of golf balls; dozen golf balls; गोल्फ बॉल | 800 | 4000 |
+Golf glove; गोल्फ ग्लव | 350 | 1500 |
+Gymnastics mat; tumbling mat; जिमनास्टिक मैट | 1500 | 8000 |
+Judo mat; tatami mat; interlocking floor mat | 500 | 1800 |
+Shot put; shot put ball; गोला फेंक | 400 | 2500 |
+Discus; डिस्कस | 400 | 2500 |
+Relay baton; रिले बैटन | 40 | 200 |
+Hurdle for athletics; हर्डल | 700 | 3000 |
+Stopwatch; स्टॉपवॉच | 200 | 1200 |
+Tug of war rope; रस्साकशी रस्सी | 1000 | 5000 |
+Hula hoop; हुला हूप | 120 | 600 |
+Flying disc; frisbee; फ्रिस्बी | 80 | 600 |
+Petanque set; boules; bocce set | 1500 | 6000 | FR,IT,BE,ES,TH,VN
+Croquet set | - | - | GB,US,AU,NZ
+Dartboard; dart board; डार्ट बोर्ड | 300 | 3000 |
+Pool cue; snooker cue; स्नूकर क्यू | 500 | 5000 |
+Pool table; snooker board; billiard table; पूल टेबल | 50000 | 250000 |
+Foosball table; table football; metegol; फूसबॉल टेबल | 5000 | 35000 |
+Air hockey table | 5000 | 40000 |
+Bowling ball | - | - | US,CA,JP,KR
+Skis pair; ski set | - | - | CH,AT,FR,IT,CA,US,JP,NO,SE,FI
+Snowboard | - | - | US,CA,FR,CH,AT,JP
+Ski goggles | 700 | 4000 |
+Sledge; sled; toboggan; schlitten | - | - | CA,US,DE,AT,NO,SE,FI,RU,PL
+Yoga wheel; योगा व्हील | 700 | 2500 |
+Balance board; wobble board | 500 | 2500 |
+
+## Swimming and water sports goods | fun | goods | piece | 1,2 | swimwear_store;sporting_goods_store;surf_store;dive_store | goods
+Swimming goggles; lunettes de piscine; स्विमिंग चश्मा | 150 | 1500 |
+Swimming cap; स्विमिंग कैप | 80 | 500 |
+Swimming costume; swimsuit; bañador; स्विमिंग कॉस्ट्यूम | 400 | 2500 |
+Swimming trunks; swim shorts; स्विमिंग शॉर्ट्स | 300 | 1500 |
+Full body swimsuit; modest swimwear; مايوه شرعي | 900 | 3500 |
+Kickboard; swimming float board; किकबोर्ड | 200 | 800 |
+Arm bands; floaties; swimming ring for children; स्विमिंग रिंग | 100 | 600 |
+Life jacket; life vest; लाइफ जैकेट | 500 | 2500 |
+Nose clip and ear plugs for swimming | 80 | 400 |
+Snorkel and mask set; स्नॉर्कल सेट | 600 | 3500 |
+Diving fins; swim fins; flippers | 700 | 4000 |
+Wetsuit; combinaison néoprène | 3000 | 15000 |
+Surfboard | 15000 | 50000 | AU,US,BR,PT,ZA,ID,FR,ES,IN,NZ
+Bodyboard; boogie board | 1500 | 6000 |
+Inflatable paddleboard; SUP board | 12000 | 40000 |
+Kayak; canoe | 20000 | 80000 |
+Inflatable boat; rubber dinghy; हवा वाली नाव | 3000 | 20000 |
+Inflatable pool; paddling pool; बच्चों का पूल | 500 | 5000 |
+Pool float; inflatable lounger | 400 | 2000 |
+Beach towel; microfibre towel for swimming | 250 | 1200 |
+
+## Musical instruments | fun | goods | piece | 1 | musical_instrument_store;guitar_store;piano_store;musical_instrument_and_pro_audio_store | goods
+Acoustic guitar; guitarra acústica; अकूस्टिक गिटार | 3000 | 15000 |
+Classical guitar; spanish guitar; nylon string guitar | 4000 | 20000 |
+Electric guitar; इलेक्ट्रिक गिटार | 8000 | 40000 |
+Bass guitar; बास गिटार | 10000 | 45000 |
+Ukulele; यूकुलेले | 1500 | 7000 |
+Electronic keyboard; synthesiser; कीबोर्ड बाजा | 4000 | 30000 |
+Digital piano; electric piano; डिजिटल पियानो | 30000 | 120000 |
+Upright piano; acoustic piano; klavier; पियानो | 200000 | 600000 |
+MIDI keyboard | 5000 | 25000 |
+Violin; geige; वायलिन | 3000 | 20000 |
+Cello | 18000 | 80000 |
+Drum set; drum kit; batería; ड्रम सेट | 15000 | 70000 |
+Electronic drum kit; इलेक्ट्रॉनिक ड्रम | 20000 | 90000 |
+Snare drum; marching drum; परेड ड्रम | 2500 | 12000 |
+Tabla set; तबला | 4000 | 18000 | IN,PK,BD,NP,GB,US
+Harmonium; हारमोनियम | 8000 | 35000 | IN,PK,BD,NP,GB,CA
+Dholak; ढोलक | 1500 | 6000 | IN,PK,BD,NP
+Dhol; punjabi dhol; ढोल | 3500 | 14000 | IN,PK,GB,CA
+Sitar; सितार | 12000 | 60000 | IN,PK,US,GB
+Tanpura; तानपूरा | 9000 | 40000 | IN,PK,BD
+Electronic tanpura and tabla box; तानपूरा मशीन | 2500 | 8000 | IN
+Veena; saraswati veena; வீணை; वीणा | 20000 | 80000 | IN,LK
+Mridangam; மிருதங்கம்; मृदंगम | 7000 | 25000 | IN,LK
+Ghatam; கடம்; घटम | 800 | 3500 | IN
+Kanjira; கஞ்சிரா | 700 | 3000 | IN,LK
+Santoor; संतूर | 15000 | 60000 | IN,IR
+Sarod; सरोद | 20000 | 80000 | IN,BD
+Bansuri; bamboo flute; बांसुरी | 200 | 3500 | IN,NP,BD
+Manjira; hand cymbals; taal; मंजीरा | 200 | 1000 | IN,NP,BD
+Ektara; একতারা; एकतारा | 300 | 1500 | IN,BD
+Shruti box; श्रुति बॉक्स | 2500 | 8000 | IN,US,GB
+Shehnai; शहनाई | 1500 | 6000 | IN,PK
+Conch shell for puja; shankh; शंख | 300 | 2500 | IN,NP,BD,LK
+Western flute; concert flute; पश्चिमी बांसुरी | 7000 | 35000 |
+Clarinet; clarinete; क्लैरिनेट | 8000 | 35000 |
+Saxophone; सैक्सोफोन | 18000 | 80000 |
+Trumpet; ट्रम्पेट | 6000 | 35000 |
+Trombone | 10000 | 45000 |
+Recorder; school recorder; blockflöte; flûte à bec | 200 | 1500 |
+Harmonica; mouth harp; माउथ हारमोनिका | 250 | 3000 |
+Melodica; मेलोडिका | 1200 | 4000 |
+Accordion; akkordeon; acordeón; баян | 20000 | 90000 | DE,FR,IT,RU,CO,MX,BR,PL,IN
+Cajon; box drum; कजोन | 2500 | 9000 |
+Djembe; tam tam; जेम्बे | 2500 | 10000 |
+Bongos; bongo drums; बोंगो | 1500 | 7000 |
+Conga drums; congas; tumbadora | 8000 | 35000 |
+Tambourine; daf; pandeiro; डफली | 250 | 2000 |
+Maracas; shaker; egg shaker | 150 | 800 |
+Xylophone; glockenspiel; ज़ाइलोफोन | 400 | 4000 |
+Kalimba; mbira; thumb piano; कलिंबा | 700 | 3000 |
+Handpan; steel tongue drum; हैंडपैन | 3000 | 40000 |
+Oud; عود | - | - | EG,LB,SY,IQ,TR,SA,KW,JO,MA
+Darbuka; doumbek; دربكة | 2500 | 10000 | EG,TR,LB,MA,TN,IL
+Qanun; kanun; قانون آلة | - | - | TR,EG,SY,LB,IQ,AM
+Saz; baglama; bağlama | - | - | TR,DE,AZ
+Ney flute; ناي | - | - | TR,EG,IR
+Bouzouki; μπουζούκι | - | - | GR,CY
+Kora; african harp lute | - | - | SN,GM,ML,GN
+Balafon; west african xylophone | - | - | ML,GN,BF,CI
+Talking drum; gangan; tama | - | - | NG,GH,SN
+Vuvuzela; stadium horn | 100 | 400 | ZA,IN
+Marimba | - | - | GT,MX,ZW,ZA
+Charango | - | - | BO,PE,AR,CL
+Pan flute; zampoña; siku; nai | - | - | PE,BO,EC,CL,AR,RO
+Quena; andean flute | - | - | PE,BO,EC,AR
+Cavaquinho; brazilian ukulele | - | - | BR,PT,CV
+Banjo | 7000 | 30000 | US,IE,GB,CA
+Mandolin; मैंडोलिन | 3500 | 15000 |
+Bagpipes; gaita; dudelsack | 8000 | 40000 | GB,IE,ES,CA,IN
+Tin whistle; irish whistle | 400 | 1500 | IE,GB,US
+Guzheng; 古筝 | - | - | CN,TW,SG,MY
+Erhu; 二胡 | - | - | CN,TW,SG
+Pipa; chinese lute; 琵琶 | - | - | CN,TW
+Koto; 琴; 箏 | - | - | JP
+Shamisen; 三味線 | - | - | JP
+Taiko drum; 太鼓 | - | - | JP,US
+Gayageum; 가야금 | - | - | KR
+Dan bau; đàn bầu; vietnamese monochord | - | - | VN
+Angklung; angklung bambu | - | - | ID,MY
+Didgeridoo; yidaki | 2500 | 12000 | AU
+Tibetan singing bowl; himalayan bowl; सिंगिंग बाउल | 1000 | 6000 | NP,IN,CN,US,DE
+Gong; ฆ้อง | 2000 | 20000 |
+Children's music set; toy instruments set; बच्चों का म्यूज़िक सेट | 400 | 2000 |
+
+## Accessories for musicians | fun | goods | piece | 1,2 | musical_instrument_store;guitar_store;pro_audio_store;dj_equipment_store | goods
+Guitar strings set; cuerdas de guitarra; गिटार के तार | 150 | 1200 |
+Violin strings set; वायलिन के तार | 300 | 2500 |
+Guitar pick; plectrum; गिटार पिक | 10 | 60 |
+Guitar capo; कैपो | 150 | 900 |
+Guitar tuner; clip on tuner; ट्यूनर | 250 | 1200 |
+Metronome; मेट्रोनोम | 500 | 2500 |
+Guitar bag; guitar case; गिटार बैग | 400 | 3000 |
+Guitar strap; गिटार स्ट्रैप | 150 | 900 |
+Guitar stand; instrument stand; गिटार स्टैंड | 350 | 1500 |
+Keyboard stand; कीबोर्ड स्टैंड | 800 | 3000 |
+Music stand; sheet music stand; नोटेशन स्टैंड | 400 | 1800 |
+Drumsticks pair; baquetas; ड्रम स्टिक | 150 | 900 |
+Drum practice pad | 700 | 3000 |
+Guitar amplifier; guitar amp; गिटार एम्प | 4000 | 25000 |
+Guitar effects pedal; processor for guitar | 2500 | 20000 |
+Instrument cable; guitar lead; गिटार केबल | 250 | 1500 |
+Violin bow; वायलिन बो | 500 | 4000 |
+Rosin for the violin bow; bow resin | 80 | 500 |
+Reeds for saxophone and clarinet; clarinet reed | 100 | 400 |
+Piano bench; keyboard stool; पियानो स्टूल | 1800 | 9000 |
+DJ controller; DJ mixer; डीजे कंट्रोलर | 15000 | 80000 |
+Audio interface; recording sound card; ऑडियो इंटरफेस | 6000 | 25000 |
+Studio microphone; condenser microphone; कंडेंसर माइक | 2000 | 15000 |
+Studio monitor speakers | 8000 | 40000 |
+Tabla cover and rings; gaddi; तबला गद्दी | 200 | 900 | IN,PK,BD
+Drum skin; drumhead | 400 | 2500 |
+
+## Repair and tuning of instruments and sports goods | fun | service | job | 1 | musical_instrument_service;piano_service;musical_instrument_store;sporting_goods_store | service
+Guitar repair; गिटार रिपेयर | 300 | 2500 |
+Guitar string change; guitar setup; गिटार के तार बदलना | 150 | 900 |
+Piano tuning; klavierstimmer; पियानो ट्यूनिंग | 2000 | 6000 |
+Piano moving; piano transport; पियानो शिफ्टिंग | 5000 | 20000 |
+Harmonium repair and tuning; हारमोनियम रिपेयर | 800 | 4000 | IN,PK,BD,NP
+Tabla repair; tabla skin change; pudi change; तबला रिपेयर | 500 | 2000 | IN,PK,BD,NP
+Keyboard repair; electronic piano repair; कीबोर्ड रिपेयर | 500 | 3500 |
+Violin repair | 500 | 4000 |
+Drum tuning and repair | 500 | 2500 |
+Wind instrument repair; saxophone repair | 1000 | 6000 |
+Racket stringing; badminton racket gutting; रैकेट गटिंग | 200 | 1200 |
+Cricket bat repair; bat knocking; बैट रिपेयर | 200 | 1200 | IN,PK,BD,LK,GB,AU,ZA
+Treadmill repair; gym machine repair; ट्रेडमिल रिपेयर | 500 | 3500 |
+Pool table cloth change; snooker table recovering | 5000 | 20000 |
+Skate wheel and bearing change; स्केट व्हील बदलना | 200 | 900 |
+Ice skate sharpening | - | - | CA,US,FI,SE,RU,CZ
+Ski service; ski waxing; skiservice | - | - | CH,AT,FR,CA,US,IT,NO
+Tent repair; टेंट रिपेयर | 200 | 1200 |
+Toy repair; doll repair; खिलौना रिपेयर | 100 | 800 |
+Game console repair; controller repair; गेम कंसोल रिपेयर | 500 | 5000 |
+
+## Toys | fun | goods | piece | 1,2,5 | toy_store;toys_and_games_store;gift_shop;department_store | goods
+Doll; muñeca; गुड़िया | 200 | 1500 |
+Teddy bear; soft toy; stuffed animal; peluche; टेडी बियर | 200 | 1800 |
+Toy car; खिलौना कार | 50 | 600 |
+Remote control car; RC car; रिमोट वाली कार | 400 | 3500 |
+Remote control helicopter; खिलौना हेलीकॉप्टर | 700 | 3000 |
+Toy drone; mini drone for children; खिलौना ड्रोन | 1200 | 6000 |
+Toy train set; खिलौना ट्रेन | 300 | 3000 |
+Building blocks; plastic bricks; bausteine; बिल्डिंग ब्लॉक | 250 | 2500 |
+Wooden blocks; wooden building set; लकड़ी के ब्लॉक | 300 | 1500 |
+Magnetic tiles; magnetic building set | 700 | 3500 |
+Kitchen play set; toy kitchen; किचन सेट | 300 | 2500 |
+Doctor play set; डॉक्टर सेट | 200 | 1000 |
+Doll house; casa de muñecas; गुड़िया घर | 600 | 5000 |
+Action figure; superhero toy; सुपरहीरो खिलौना | 200 | 1500 |
+Toy animals set; dinosaur toys; डायनासोर खिलौना | 200 | 1200 |
+Toy truck; construction vehicle toy; खिलौना ट्रक | 200 | 1200 |
+Toy robot; खिलौना रोबोट | 500 | 3000 |
+Play dough; modelling dough; plastilina; प्ले डो | 100 | 700 |
+Slime; स्लाइम | 60 | 400 |
+Play sand; kinetic sand; खेलने की रेत | 200 | 1000 |
+Bubble maker toy; soap bubbles; साबुन के बुलबुले | 30 | 400 |
+Spinning top; lattu; trompo; peonza; लट्टू | 20 | 400 |
+Battle top; fighting spinner; 陀螺 | 150 | 900 |
+Yo-yo; योयो | 50 | 500 |
+Marbles pack; kancha; canicas; कंचे | 40 | 200 |
+Fidget toy; stress ball; pop it; फिजेट खिलौना | 40 | 350 |
+Puzzle cube; speed cube; क्यूब पहेली | 80 | 900 |
+Hand puppet; finger puppets; marioneta; कठपुतली खिलौना | 100 | 800 |
+Dress-up costume for play; princess dress; superhero costume | 350 | 1800 |
+Water balloons pack; होली के गुब्बारे | 30 | 250 |
+Magic set; magic tricks kit; जादू का सेट | 300 | 1500 |
+Science kit for children; experiment kit; साइंस किट | 400 | 2500 |
+Robot building kit; electronics kit for children; रोबोट किट | 800 | 6000 |
+Walking and talking toy; musical toy; म्यूज़िकल खिलौना | 200 | 1500 |
+Traditional wooden toy; channapatna toy; लकड़ी का खिलौना | 150 | 1200 |
+Russian nesting doll; matryoshka; матрёшка | 400 | 2500 | RU,UA,IN,DE,US
+Collectible trading card pack; sobre de cartas; ट्रेडिंग कार्ड | 50 | 600 |
+Trampoline for the garden; children's trampoline; बच्चों का ट्रैम्पोलिन | 4000 | 25000 |
+
+## Toys for babies and outdoor play | fun | goods | piece | 1,2 | toy_store;baby_gear_and_nursery_store;playground_equipment_supplier;department_store | goods
+Baby rattle; झुनझुना | 40 | 400 |
+Teether; teething toy; टीथर | 80 | 500 |
+Baby play mat; play gym; बेबी प्ले मैट | 500 | 3000 |
+Cot mobile; musical cot toy; झूमर खिलौना | 300 | 1800 |
+Stacking rings; stacking cups; स्टैकिंग रिंग | 120 | 700 |
+Shape sorter; शेप सॉर्टर | 200 | 900 |
+Bath toys; rubber duck; नहाने के खिलौने | 100 | 700 |
+Activity table; busy board; एक्टिविटी टेबल | 700 | 4000 |
+Push along walker toy; walking trolley for babies | 600 | 3000 |
+Rocking horse; झूलने वाला घोड़ा | 900 | 5000 |
+Tricycle; बच्चों की तीन पहिया साइकिल | 1000 | 4500 |
+Balance bike; laufrad; बैलेंस बाइक | 1500 | 6000 |
+Battery ride-on car; electric car for children; बैटरी वाली कार | 5000 | 20000 |
+Ride-on push car; swing car; twister car; मैजिक कार | 900 | 3000 |
+Garden swing for children; झूला बच्चों का | 700 | 6000 |
+Slide for children; toboggan enfant; फिसलपट्टी | 1500 | 9000 |
+Seesaw; see saw; सी सॉ | 1200 | 8000 |
+Sandpit; sandbox; sand and water table | 1500 | 8000 |
+Beach sand toys; bucket and spade; रेत के खिलौने | 100 | 600 |
+Play tent; teepee; tent house for kids; बच्चों का टेंट | 500 | 3500 |
+Playhouse for the garden | 6000 | 40000 |
+Climbing frame; jungle gym; क्लाइंबिंग फ्रेम | 5000 | 45000 |
+Playground set for a park; society playground equipment; पार्क के झूले | 40000 | 300000 |
+
+## Board games, cards and puzzles | fun | goods | piece | 1,2 | tabletop_games_store;toys_and_games_store;toy_store;hobby_shop | goods
+Chess set; ajedrez; шахматы; शतरंज | 200 | 2500 |
+Carrom board; carrom; कैरम बोर्ड | 900 | 6000 | IN,PK,BD,LK,NP,AE
+Carrom coins and striker; कैरम गोटी | 120 | 600 | IN,PK,BD,LK,NP
+Ludo board; parcheesi; parchís; लूडो | 80 | 600 |
+Snakes and ladders; सांप सीढ़ी | 80 | 400 |
+Draughts; checkers; damas; шашки | 150 | 900 |
+Backgammon set; tavla; نرد; طاولة | 700 | 5000 | TR,LB,IR,GR,IL,SY,IQ,EG,AM
+Dominoes; dominó; डोमिनो | 200 | 1200 |
+Mahjong set; 麻将; 麻雀 | 2500 | 12000 | CN,HK,TW,JP,SG,MY
+Go game set; weiqi; baduk; 囲碁 | 1500 | 8000 | JP,KR,CN,TW
+Shogi set; 将棋 | - | - | JP
+Xiangqi set; chinese chess; 象棋; cờ tướng | - | - | CN,VN,TW,HK
+Mancala board; oware; ayo; pallanguzhi; பல்லாங்குழி | 400 | 2500 | GH,NG,KE,TZ,CI,IN,LK
+Playing cards; deck of cards; baraja; ताश | 50 | 400 |
+Property trading board game; business game; बिज़नेस गेम | 200 | 1800 |
+Word building board game; crossword board game; letras cruzadas | 300 | 2000 |
+Strategy board game; juego de mesa; brettspiel | 800 | 4500 |
+Family card game; कार्ड गेम | 100 | 800 |
+Party game for adults and family; guessing game | 400 | 2500 |
+Memory card game; matching game for children | 150 | 700 |
+Wooden block tower game; tumbling tower | 200 | 1000 |
+Jigsaw puzzle; puzle; जिगसॉ पज़ल | 150 | 1800 |
+Wooden puzzle for small children; लकड़ी की पज़ल | 150 | 700 |
+3D puzzle; wooden mechanical model | 400 | 3000 |
+Tambola set; housie; बच्चों का तंबोला | 100 | 600 | IN,PK,NP
+Role playing game book; dice set for games | 400 | 3500 |
+Educational flash cards; फ्लैश कार्ड | 100 | 600 |
+
+## Art materials | fun | goods | piece | 1,2,5 | art_supply_store;craft_store;office_supply_store;hobby_shop | goods
+Acrylic paint set; एक्रिलिक रंग | 200 | 1500 |
+Watercolour set; acuarelas; वॉटर कलर | 80 | 1200 |
+Oil paint set; ऑयल पेंट | 300 | 2500 |
+Poster colour set; पोस्टर कलर | 100 | 500 |
+Colour pencils; lápices de colores; रंगीन पेंसिल | 80 | 1200 |
+Wax crayons; oil pastels; क्रेयॉन | 40 | 400 |
+Sketch pens; felt tip pens; स्केच पेन | 40 | 400 |
+Art markers; brush pens; ब्रश पेन | 250 | 1800 |
+Drawing pencils set; sketching pencils; charcoal pencils | 100 | 900 |
+Paint brush set for art; पेंटिंग ब्रश | 80 | 900 |
+Stretched canvas; canvas board; lienzo; कैनवास | 80 | 900 |
+Easel; caballete; पेंटिंग स्टैंड | 500 | 4000 |
+Paint palette; रंग की प्लेट | 40 | 300 |
+Sketchbook; drawing book; cuaderno de dibujo; ड्रॉइंग बुक | 60 | 700 |
+Paint by numbers kit; पेंट बाय नंबर | 350 | 1500 |
+Diamond painting kit; डायमंड पेंटिंग | 300 | 1500 |
+Fabric paint set; फैब्रिक कलर | 120 | 700 |
+Glass paint set; ceramic paint set | 150 | 800 |
+Calligraphy pen set; 毛笔; कैलीग्राफी पेन | 200 | 1500 |
+Spray paint can for art; स्प्रे पेंट कैन | 200 | 500 |
+Mandala stencil set; stencils; स्टेंसिल | 60 | 400 |
+
+## Craft and hobby kits | fun | goods | piece | 1,2,5 | craft_store;hobby_shop;arts_crafts_and_hobby_store;knitting_supply_store | goods
+Knitting yarn ball; wool ball; lana para tejer; ऊन का गोला | 60 | 500 |
+Knitting needles; agujas de tejer; सलाई | 60 | 400 |
+Crochet hook set; ganchillo; क्रोशिया | 60 | 500 |
+Embroidery kit; embroidery hoop and threads; कढ़ाई किट | 150 | 1000 |
+Cross stitch kit; punto de cruz | 300 | 1500 |
+Macrame cord; मैक्रेमे धागा | 150 | 700 |
+Beads for jewellery making; bead kit; perles; मोती किट | 100 | 900 |
+Origami paper; craft paper pack; 折り紙; ओरिगामी पेपर | 60 | 400 |
+Scrapbook kit; स्क्रैपबुक | 200 | 1200 |
+Hot glue tool and glue sticks; hot melt glue; ग्लू स्टिक | 200 | 900 |
+Air dry clay; polymer clay; मॉडलिंग क्ले | 80 | 800 |
+Pottery clay; potter's clay bag; मिट्टी बर्तन बनाने की | 100 | 600 |
+Pottery wheel; tabletop potter's wheel; चाक | 5000 | 45000 |
+Candle making kit; wax and wicks; मोमबत्ती बनाने की किट | 400 | 2000 |
+Soap making kit; soap base; साबुन बनाने की किट | 400 | 1800 |
+Resin art kit; epoxy kit for craft; रेज़िन किट | 500 | 2500 |
+Leather craft kit | 900 | 4000 |
+Wood carving tools set; लकड़ी नक्काशी औज़ार | 400 | 3000 |
+Plastic model kit; scale model aeroplane; プラモデル | 600 | 5000 |
+Model train; modelleisenbahn; 鉄道模型 | 3000 | 25000 | DE,GB,US,JP,CH,FR
+Die cast model car; collectible model car | 200 | 3000 |
+Hobby paint for models; miniature paint | 150 | 700 |
+Stamp album; philately album; टिकट संग्रह एल्बम | 200 | 1500 |
+Coin album; coin collecting folder; सिक्का संग्रह एल्बम | 200 | 1200 |
+Photo album; scrap photo album; फोटो एल्बम | 200 | 1500 |
+Telescope; telescopio; टेलीस्कोप | 2500 | 30000 |
+Binoculars; binoculares; दूरबीन | 800 | 8000 |
+Microscope for hobby; children's microscope; माइक्रोस्कोप | 600 | 6000 |
+Metal detector for hobby | 4000 | 30000 |
+Kite reel; charkhi; firki; चरखी | 80 | 600 | IN,PK,BD,AF
+Stunt kite; big flying kite; 风筝 | 300 | 2500 |
+Fountain pen; stylo plume; फाउंटेन पेन | 150 | 3000 |
+Bonsai tools and pot | 300 | 2500 |
+
+## Camping and outdoor gear | fun | goods | piece | 1,2,4 | outdoor_store;sporting_goods_store;hunting_and_fishing_store | goods
+Camping tent; carpa; tienda de campaña; कैंपिंग टेंट | 1500 | 12000 |
+Sleeping bag; saco de dormir; स्लीपिंग बैग | 800 | 5000 |
+Sleeping mat; camping mattress; isomatte; स्लीपिंग मैट | 300 | 3000 |
+Trekking backpack; rucksack; mochila de montaña; ट्रेकिंग बैग | 1200 | 7000 |
+Day pack; hiking bag; छोटा पिट्ठू बैग | 500 | 2500 |
+Trekking pole; hiking stick; ट्रेकिंग पोल | 350 | 2000 |
+Headlamp; head torch; stirnlampe; हेड लैंप | 200 | 1800 |
+Camping lantern; लालटेन कैंपिंग | 250 | 1800 |
+Camping stove; portable gas stove; hornillo; कैंपिंग स्टोव | 700 | 4000 |
+Camping cookware set; mess tin; कैंपिंग बर्तन | 500 | 2500 |
+Folding camping chair; फोल्डिंग कैंप कुर्सी | 500 | 3000 |
+Folding camping table; फोल्डिंग कैंप टेबल | 900 | 4000 |
+Hammock; hamaca; rede de dormir; झूला हैमक | 400 | 3000 |
+Cool box; ice cooler; nevera portátil; आइस कूलर बॉक्स | 700 | 6000 |
+Water bladder; hydration pack; हाइड्रेशन बैग | 400 | 2000 |
+Portable water filter for hiking; water purifier bottle | 1200 | 5000 |
+Dry bag; waterproof bag; वाटरप्रूफ बैग | 250 | 1500 |
+Tarpaulin for camping; groundsheet; तिरपाल कैंपिंग | 300 | 2000 |
+Rain poncho; रेन पोंचो | 150 | 900 |
+Gaiters; snow gaiters; गेटर्स | 350 | 1500 |
+Crampons; shoe spikes for ice; क्रैम्पॉन | 600 | 6000 |
+Compass; brújula; कंपास | 100 | 1200 |
+Emergency blanket; foil blanket; space blanket | 60 | 350 |
+Multi tool; pocket multi tool; मल्टी टूल | 300 | 2500 |
+Climbing rope; क्लाइंबिंग रस्सी | 2500 | 12000 |
+Climbing harness; क्लाइंबिंग हार्नेस | 1200 | 6000 |
+Carabiner; कैराबिनर | 80 | 900 |
+Climbing helmet; mountaineering helmet | 1000 | 5000 |
+Mosquito net for camping; hammock net | 300 | 1500 |
+Beach umbrella; sombrilla de playa; बीच छाता | 700 | 4000 |
+Beach mat; picnic blanket; पिकनिक चटाई | 200 | 1200 |
+Picnic basket set; पिकनिक बास्केट | 600 | 3500 |
+Portable barbecue; charcoal grill; angeethi for barbecue; बारबेक्यू ग्रिल | 700 | 6000 |
+Camping shower; solar shower bag | 400 | 2500 |
+Portable camping toilet; travel toilet | 1200 | 6000 |
+Roof tent for a car | 45000 | 150000 | ZA,AU,US,NA,DE,IN
+Pop-up beach tent; sun shelter | 800 | 4000 |
+
+## Fishing goods | fun | goods | piece | 1,2,5 | hunting_and_fishing_store;outdoor_store;sporting_goods_store | goods
+Fishing rod; caña de pescar; मछली पकड़ने की छड़ी | 400 | 4000 |
+Fishing reel; carrete de pesca; फिशिंग रील | 400 | 5000 |
+Fishing line; मछली की डोर | 80 | 700 |
+Fishing hooks pack; anzuelos; मछली का कांटा | 30 | 250 |
+Fishing lures; artificial bait; señuelos | 60 | 600 |
+Tackle box; फिशिंग बॉक्स | 300 | 2000 |
+Landing net; hand net for fish; मछली जाल छोटा | 200 | 1200 |
+Fishing float; bobber | 20 | 150 |
+Ice fishing auger | - | - | CA,US,FI,SE,RU
+Folding fishing stool | 250 | 1000 |
+
+## Books and reading for leisure | fun | goods | piece | 1,2,5,10 | bookstore;used_bookstore;comic_books_store;newspaper_and_magazines_store | goods
+Novel; fiction book; novela; उपन्यास | 200 | 600 |
+Crime novel; thriller book; जासूसी उपन्यास | 200 | 600 |
+Love story book; romance novel; प्रेम कहानी किताब | 180 | 500 |
+Science fiction and fantasy book | 250 | 800 |
+Second hand book; used book; libro usado; पुरानी किताब | 50 | 300 |
+Children's story book; cuentos infantiles; बच्चों की कहानी की किताब | 60 | 400 |
+Picture book; board book for babies; चित्रों वाली किताब | 80 | 500 |
+Children's activity book; sticker book; एक्टिविटी बुक | 60 | 350 |
+Colouring book; libro para colorear; रंग भरने की किताब | 30 | 300 |
+Colouring book for adults; mandala colouring book | 120 | 500 |
+Comic book; bande dessinée; कॉमिक्स | 60 | 500 |
+Manga; 漫画; मंगा | 300 | 700 |
+Graphic novel | 350 | 1200 |
+Poetry book; shayari book; कविता की किताब | 120 | 500 |
+Biography; life story book; जीवनी | 200 | 700 |
+Self-help book; motivational book; मोटिवेशनल किताब | 150 | 500 |
+History book; इतिहास की किताब | 250 | 900 |
+Cookbook; recipe book; libro de cocina; रेसिपी बुक | 200 | 1200 |
+Travel guide book; ट्रैवल गाइड किताब | 350 | 1500 |
+Atlas; एटलस | 150 | 900 |
+World map; wall map; mapa del mundo; दुनिया का नक्शा | 80 | 700 |
+Crossword and sudoku book; puzzle book; पहेली की किताब | 60 | 300 |
+Encyclopedia for children; ज्ञानकोश | 250 | 1500 |
+Bhagavad Gita book; श्रीमद्भगवद्गीता | 50 | 600 | IN,NP
+Ramcharitmanas book; ramayana; रामचरितमानस | 150 | 900 | IN,NP
+Quran; mushaf; القرآن الكريم; क़ुरान शरीफ़ | 150 | 1200 |
+Bible; biblia; बाइबिल | 100 | 900 |
+Guru Granth stories and gutka sahib; ਗੁਟਕਾ ਸਾਹਿਬ | 30 | 250 | IN,CA,GB
+Prayer book; hymn book; bhajan book; भजन की किताब | 30 | 400 |
+Magazine; revista; मैगज़ीन | 40 | 250 |
+Diary for writing; journal; डायरी | 100 | 800 |
+Reading lamp clip; book light | 200 | 900 |
+
+## Reading and listening by subscription | fun | monthly | month | 1,3,12 | newspaper_and_magazines_store;bookstore;library | goods
+Newspaper delivery; daily newspaper; akhbar; अखबार | 150 | 400 |
+Magazine subscription; मैगज़ीन सब्सक्रिप्शन | 80 | 400 |
+Children's magazine subscription; बच्चों की मैगज़ीन | 60 | 350 |
+Audiobook subscription; ऑडियोबुक | 100 | 300 |
+E-book subscription; ई बुक सब्सक्रिप्शन | 120 | 250 |
+Book box for children; monthly story book box | 400 | 1500 |
+Craft box for children; monthly activity box; एक्टिविटी बॉक्स | 600 | 1800 |
+
+## Music, films and video games | fun | goods | piece | 1,2 | music_and_dvd_store;vinyl_record_store;video_game_store;electronics_store | goods
+Vinyl record; LP; vinilo; schallplatte; विनाइल रिकॉर्ड | 1200 | 4000 |
+Music CD; ऑडियो सीडी | 150 | 900 |
+Film DVD; movie disc; डीवीडी | 100 | 900 |
+Video game disc; console game; वीडियो गेम | 1000 | 5500 |
+Second hand video game; पुराना वीडियो गेम | 400 | 2500 |
+Sheet music book; song book with chords; गाने की नोटेशन बुक | 150 | 900 |
+Karaoke microphone; bluetooth singing mic; कराओके माइक | 500 | 2500 |
+Film poster; music poster; पोस्टर | 80 | 500 |

@@ -69,7 +69,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge(SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT), SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT))
-        web = WebView(this).apply { setBackgroundColor(getColor(R.color.pink)) }
+        web = WebView(this).apply { setBackgroundColor(getColor(R.color.green)) }
         val frame = FrameLayout(this).apply { addView(web, MATCH_PARENT, MATCH_PARENT) }
         setContentView(frame)
         setUpPage()

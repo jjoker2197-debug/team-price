@@ -16,7 +16,7 @@ from pathlib import Path
 
 from .deal import exponent
 from .know.amounts import parse_amount
-from .know.guide import default_scale, load_fx, load_guide
+from .know.guide import SCALE, default_scale, load_fx, load_guide
 from .know.taxonomy import Catalogue, Item, _similar, _split_no_space, normalise
 from .know.textnorm import has_no_space_script, norm
 from .places import clean
@@ -113,7 +113,7 @@ _CONTAINER = re.compile(r"^(?:(packs?|packets?|pkts?|pieces?|pcs|pc|nos?|units?|
 _NOT_HERE = re.compile(r"\b(?:(?:hand|shot)?guns?|pistols?|rifles?|weapons?|ammunition|ammo|bullets?|grenades?|explosives?|fireworks?|cigarettes?|cigars?|tobacco|vapes?|vaping|e cigarettes?|"
                        r"gutkha|hookah|alcohol|whisky|whiskey|vodka|rum|beer|wine|liquor|daru|sharab|drugs?|cannabis|weed|marijuana|ganja|cocaine|heroin|opium|steroids?|"
                        r"antibiotics?|prescription|medicines?|tablets for|viagra|sex|escorts?|porn|gambling|betting|casino|lottery|loans?|insurance|mediclaim|crypto|bitcoins?|forex|"
-                       r"puppy|puppies|kittens?|parrots?|ivory|kidneys?|organs?|passports?|fake|counterfeit|first copy|replica|stolen|hack(?:ed|ing)?)\b"
+                       r"(?:puppy|puppies|kittens?|parrots?)(?! (?:food|milk|cage|toys?|bed|bowls?|litter|shampoo|pads?|treats?|collar|leash|training|vaccin\w*|grooming|clothes|carrier|pellets|seeds?)\b)|ivory|kidneys?|organs?|passports?(?! (?:size|photos?|covers?|holders?)\b)|fake|counterfeit|first copy|replica|stolen|hack(?:ed|ing)?)\b"
                        r"|शराब|सिगरेट|तंबाकू|बंदूक|दवाई|दवा|बीमा")
 
 
@@ -128,7 +128,9 @@ class Thing:
     sizes: list[str]
     shops: list[str]
     names: dict[str, str]
-    known: bool    # from the hand-made list
+    known: bool    # from the hand-made list needs.txt
+    group: str = ""  # the heading it stands under
+    where: tuple[str, ...] = ()  # countries where it is mostly wanted; nothing = everywhere
 
 
 @dataclass
@@ -174,7 +176,11 @@ class Needs:
         self.things: dict[str, Thing] = {}
         self.price_of: dict[str, str] = {}          # thing -> item whose usual price it has
         self._phrases: dict[str, list[tuple[frozenset, str, bool]]] = {}  # word -> (all words of the phrase, thing, hand-made)
+        self.words_of: dict[str, list[str]] = {}    # thing -> everything it is called
+        group = ""
         for no, raw in enumerate((data / "needs.txt").read_text(encoding="utf-8").splitlines(), 1):
+            if raw.startswith("## "):
+                group = raw[3:].strip()
             if not raw.strip() or raw.startswith("#"):
                 continue
             title, kind, theme, unit, sizes, shops, item, words = (c.strip() for c in raw.split(" | "))
@@ -193,16 +199,53 @@ class Needs:
             hindi = next((p for p in phrases if re.search("[\u0900-\u097f]", p)), None)
             if hindi and "hi" not in names:
                 names["hi"] = hindi
-            self.things[code] = Thing(code, title, kind, theme, unit, sizes.split(","), shops.split(";"), names, True)
+            self.things[code] = Thing(code, title, kind, theme, unit, sizes.split(","), shops.split(";"), names, True, group)
             for p in [title, *phrases]:
                 self._learn(p, code, True)
         for i in cat.items:
-            if i.unit == "percent" or i.category in ("any", "health") or i.name_en in _SKIP:
+            if i.unit == "percent" or i.category in ("any", "health") or i.name_en in _SKIP or not self.allowed(i.name_en):
                 continue
-            self.things[i.code] = Thing(i.code, i.name_en, kind_of(i), i.theme, i.unit, ["1"], [], _names(i), False)
+            self.things[i.code] = Thing(i.code, i.name_en, kind_of(i), i.theme, i.unit, ["1"], [], _names(i), False, i.subcategory.replace("_", " ").capitalize())
             self.price_of[i.code] = i.code
             for name in i.names:
                 self._learn(name, i.code, False)
+        self._read_more(data / "things")
+
+    def _read_more(self, folder: Path) -> None:
+        """The long lists: thousands of things of every kind and country (checked by tools/check_things.py)."""
+        by_title = {norm(t.title): c for c, t in reversed(self.things.items())}
+        head: list[str] = []
+        for path in sorted(folder.glob("*.txt")):
+            for raw in path.read_text(encoding="utf-8").splitlines():
+                line = raw.strip()
+                if not line or line.startswith("# "):
+                    continue
+                cells = [c.strip() for c in line.removeprefix("##").split("|")]
+                if line.startswith("##"):
+                    head = cells
+                    continue
+                group, theme, kind, unit, sizes, shops, scale = head
+                names, low, high, where = cells
+                title, *others = [n.strip() for n in names.split(";") if n.strip()]
+                if not self.allowed(title):
+                    continue
+                code = by_title.get(norm(title))
+                if not code:
+                    code = "M-" + re.sub(r"[^a-z0-9]+", "-", norm(title)).strip("-")
+                    if code in self.things:
+                        continue
+                    hindi = next((n for n in others if re.search("[\u0900-\u097f]", n)), None)
+                    self.things[code] = Thing(code, title, kind, theme, unit, [s.strip() for s in sizes.split(",")], [s.strip() for s in shops.split(";")],
+                                              {"hi": hindi} if hindi else {}, False, group, tuple(w.strip() for w in where.split(",") if w.strip()))
+                    by_title[norm(title)] = code
+                if code not in self.price_of and low != "-":
+                    self.item_prices.setdefault(code, (float(low), float(high), SCALE[scale], []))
+                    self.price_of[code] = code
+                self._same |= {w for n in others if not n.isascii() for w in _words(n)}
+                known = {norm(w) for w in self.words_of.get(code, [])}
+                for n in [title, *others]:
+                    if norm(n) not in known and self.allowed(n):
+                        self._learn(n, code, False)
 
     def _read_real(self, path: Path, cat: Catalogue) -> None:
         """Prices collected in India with their source. They take the place of the written guide there."""
@@ -217,6 +260,7 @@ class Needs:
                                           [{"name": r["source"], "url": r["url"], "on": r["checked_on"]} for r in rs])
 
     def _learn(self, phrase: str, code: str, known: bool) -> None:
+        self.words_of.setdefault(code, []).append(phrase)
         words = frozenset(w for w in _words(phrase) if w not in _QUIET)
         for w in words:
             self._phrases.setdefault(w, []).append((words, code, known))
@@ -375,10 +419,9 @@ class Needs:
         spelled = {}
         for w in have:  # one wrong letter in a longer word is forgiven, if no known word is spelled like that
             if w not in self._phrases and len(w) >= 5 and not w.isdigit():
-                near = [(k, _similar(w, k)) for k in self._phrases if abs(len(k) - len(w)) <= 1 and k[0] == w[0]]
-                best = max(near, key=lambda x: x[1], default=None)
-                if best and best[1] >= 0.85:
-                    spelled[best[0]] = w
+                near = {k: _similar(w, k) for k in self._phrases if abs(len(k) - len(w)) <= 1 and k[0] == w[0]}
+                top = max(near.values(), default=0)
+                spelled |= {k: w for k, v in near.items() if v >= 0.85 and v >= top - 0.07}  # "mashine" may be "machine" or "mahine"
         known_words = have | set(spelled)
         best: dict[str, tuple] = {}
         for w in known_words:
@@ -387,10 +430,10 @@ class Needs:
                     used = {spelled.get(p, p) for p in phrase}
                     left = [x for x in have if x not in used and x not in _HARMLESS and not x[0].isdigit()]
                     # "cement" with the brand "ultratech" is still one word that says what it is
-                    rank = (max(1, len(phrase - _BRANDS)) - 0.6 * len(left) + 0.7 * known, sum(map(len, phrase)))
+                    rank = (max(1, len(phrase - _BRANDS)) - 0.6 * len(left) + 0.7 * known, sum(map(len, phrase)), -len(self.things[code].title), code)
                     if code not in best or rank > best[code][0]:
                         best[code] = (rank, used, left, known, len(phrase))
-        order = sorted(best, key=lambda c: best[c][0], reverse=True)
+        order = sorted(best, key=lambda c: (round(best[c][0][0], 6), *best[c][0][1:]), reverse=True)
         maybe = [self.things[c] for c in order]
         for c in order:
             _, used, left, known, n = best[c]
@@ -403,7 +446,7 @@ class Needs:
         wider = {c for w in have if len(w) > 1 for phrase, c, known in self._phrases.get(w, ()) if known and len(phrase) <= 3}
         named = lambda t: not have & set(_words(t.title))  # things with the word in their title first
         maybe = [t for t in maybe if best[t.code][1] <= have]
-        maybe += sorted((t for c, t in self.things.items() if c in wider and t not in maybe), key=named)
+        maybe += sorted((t for c, t in self.things.items() if c in wider and t not in maybe), key=lambda t: (named(t), t.code))
         return None, set(), self._different(maybe, None)[:6]
 
     def _different(self, things: list[Thing], but: Thing | None) -> list[Thing]:

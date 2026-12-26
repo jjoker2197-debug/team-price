@@ -3,9 +3,13 @@ import { call, del, fail, get, getKept, link, post, signedIn, store } from "../a
 import { fair, online } from "../fair.js";
 import { ago, left, lang, nameOf, num, t, tn } from "../i18n.js";
 import { money, parseMoney, plain } from "../money.js";
-import { chart, crowd, film, prices, scene, sticker } from "../scene.js";
+import { chart, film, prices, scene, thumb } from "../scene.js";
 import { calendar, copy, friendText, poster, qrPath, sharePoster, shareText, shopText, slotText, slotTimes, teamLink, what, whatsapp } from "../share.js";
-import { needMe, S, waiting } from "../state.js";
+import { shopKinds } from "../needs.js";
+import { ready, wiki } from "../research.js";
+import { among, around, look, second } from "../shops.js";
+import { needMe, needPlace, S, waiting } from "../state.js";
+import { tip, tipActs } from "./guide.js";
 import { $, ask, busy, chips, empty, head, html, icon, raw, sheet, stars, stepper, toast } from "../ui.js";
 
 let id = null, x = null, timer = null, quietFor = 0, skew = 0, web = null, shops = null, pick = {}, tel = null, gone = null, rate = {};
@@ -71,8 +75,8 @@ function top() {
   if (["booked", "done"].includes(x.state) && x.me?.state === "booked") return ticket();
   if (["failed", "cancelled"].includes(x.state) || (["booked", "done"].includes(x.state) && !x.shop?.customers))
     return html`<section class="over">${film(x.theme)}<div><h2>${x.state === "failed" || x.state === "cancelled" ? t("This team has ended") : x.me ? t("You are not in this deal") : t("This team has made its deal")}</h2><p>${why()[x.why] || (x.me?.state === "out" ? t("You said no, did not answer, or the price went over what you agreed to.") : t("Start your own for the same thing."))}</p><a class="btn sun" href="#again/${x.id}">${t("Start it again")}</a></div></section>`;
-  const share = Math.min(1, x.qty / x.goal), price = b ? m(b.mine) : t("No offer yet");
-  return html`${scene({ theme: x.theme, people: x.people, goal: x.goal, share, price, small: b ? (myQty() > 1 ? t("you pay now for {n}", { n: myQty() }) : x.in_it ? t("you pay now, all in") : selling() ? (open || x.state === "deciding" ? t("one costs now, all in") : t("agreed for one, all in")) : t("you would pay now, all in")) : t("shops can offer") })}
+  const price = b ? m(b.mine) : t("No offer yet");
+  return html`${scene({ theme: x.theme, photo: wiki(x, S.draw), people: x.people, goal: x.goal, price, small: b ? (myQty() > 1 ? t("you pay now for {n}", { n: myQty() }) : x.in_it ? t("you pay now, all in") : selling() ? (open || x.state === "deciding" ? t("one costs now, all in") : t("agreed for one, all in")) : t("you would pay now, all in")) : t("shops can offer") })}
     <div class="pad countline"><p class="count"><b class="num">${num(x.qty)}</b><span>${x.qty !== x.people ? t("of {goal} wanted, by {n} people", { goal: num(x.goal), n: num(x.people) }) : t("of {goal} people", { goal: num(x.goal) })}</span></p>
     ${!open && x.state !== "deciding" ? "" : html`<p class="time">${icon.clock}<span>${open ? t("{time} left", { time: left(x.ends_at - nowSec()) }) : t("Answer within {time}", { time: left(x.decide_until - nowSec()) })}</span></p>`}
     ${x.next && open ? html`<p class="nextstep">${tn(x.next.more, "1 more and one costs {price}", "{n} more and one costs {price}", { price: m(x.next.unit) })}</p>` : ""}</div>`;
@@ -95,11 +99,11 @@ function decide() {
 function ticket() {
   const o = best(), y = x.me, saved = y.normal_minor != null ? y.normal_minor - y.pay_minor : 0, slot = y.slot && slotTimes(y.slot);
   return html`<section class="won"><h2>${y.served_at ? t("Done") : t("Booked")}${saved > 0 ? html`. ${t("You save {money}", { money: m(saved) })}` : ""}</h2><p>${tn(x.people, "You are the only buyer.", "{n} people buy together.")}</p>
-    <div class="ticket">${sticker(x.theme)}<h3>${nameOf(x)}</h3><p>${[what(x), y.qty > 1 ? t("{n} of them", { n: y.qty }) : ""].filter(Boolean).join(", ")}</p><dl><dt>${t("Shop")}</dt><dd>${o.shop.name}</dd>${y.slot ? html`<dt>${t("When")}</dt><dd>${slotText(y.slot)}</dd>` : ""}<dt>${t("You pay")}</dt><dd>${m(y.pay_minor)}</dd></dl>
+    <div class="ticket">${thumb(x.theme, 78)}<h3>${nameOf(x)}</h3><p>${[what(x), y.qty > 1 ? t("{n} of them", { n: y.qty }) : ""].filter(Boolean).join(", ")}</p><dl><dt>${t("Shop")}</dt><dd>${o.shop.name}</dd>${y.slot ? html`<dt>${t("When")}</dt><dd>${slotText(y.slot)}</dd>` : ""}<dt>${t("You pay")}</dt><dd>${m(y.pay_minor)}</dd></dl>
       ${y.served_at ? "" : html`<p class="q">${t("Show this code when you get it")}</p><b class="code">${y.code.split("").join(" ")}</b>`}</div><p class="small">${PAY()[o.pay_when]}. ${t("Never pay anybody who is not the shop.")}</p>
     ${tel && !y.served_at ? html`<div class="grid2"><a class="btn sun" href="tel:${tel.phone}">${icon.phone}${t("Call the shop")}</a><a class="btn sun" target="_blank" rel="noopener" href="${whatsapp(t("Hello {shop}, I am from the Team Price team for {thing}.", { shop: tel.name, thing: nameOf(x) }), tel.phone.replace(/\D/g, ""))}">${icon.chat}WhatsApp</a>
       <a class="btn dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${tel.name} ${tel.place}`)}">${icon.route}${t("Find on the map")}</a>${slot ? html`<button class="btn dark" data-do="calendar">${icon.date}${t("Add to calendar")}</button>` : ""}</div>` : ""}
-    ${!y.served_at && !y.missed_at ? html`<button class="link light" data-do="giveup">${t("I cannot take it after all")}</button>` : ""}${y.missed_at ? html`<p class="small">${t("The shop says you did not come. If that is wrong, show your code there or write in the chat.")}</p>` : ""}${crowd(Math.min(9, Math.max(1, x.people)), [x.theme], 9)}</section>
+    ${!y.served_at && !y.missed_at ? html`<button class="link light" data-do="giveup">${t("I cannot take it after all")}</button>` : ""}${y.missed_at ? html`<p class="small">${t("The shop says you did not come. If that is wrong, show your code there or write in the chat.")}</p>` : ""}</section>
     ${y.served_at || nowSec() > x.booked_at + 86400 ? review(y, o) : ""}`;
 }
 const review = (y, o) => html`<section class="pad"><h2>${y.stars ? t("Your rating") : t("How was {shop}?", { shop: o.shop.name })}</h2><div class="rate" role="radiogroup" aria-label="${t("Stars")}">${[1, 2, 3, 4, 5].map((n) => html`<button data-do="star" data-v="${n}" role="radio" aria-checked="${(rate.stars ?? y.stars) === n}" class="${n <= (rate.stars ?? y.stars ?? 0) ? "on" : ""}" aria-label="${tn(n, "1 star", "{n} stars")}">${icon.star}</button>`)}</div>
@@ -135,8 +139,8 @@ function side() {
 export const team = {
   nav: "teams",
   render() {
-    if (!x || x.id !== id) return gone ? html`${head("")}${empty(crowd(5, ["any"]), t("This team is not here"), t("The link may be wrong, or the team was removed."), html`<a class="btn" href="#">${t("Go to the start")}</a>`)}` : html`${head("")}${link.trouble ? "" : html`<div class="scene wait"></div>`}<div class="pad">${waiting(2)}</div>`;
-    return html`${head(nameOf(x), [what(x), x.place].filter(Boolean).join(", "), html`<button class="round" data-do="menu" aria-label="${t("More")}">${icon.more}</button>`)}<div class="wide two"><div class="left">${top()}</div><div class="right">${side()}${main()}</div></div>`;
+    if (!x || x.id !== id) return gone ? html`${head("")}${empty(film("together"), t("This team is not here"), t("The link may be wrong, or the team was removed."), html`<a class="btn" href="#">${t("Go to the start")}</a>`)}` : html`${head("")}${link.trouble ? "" : html`<div class="scene wait"></div>`}<div class="pad">${waiting(2)}</div>`;
+    return html`${head(nameOf(x), [what(x), x.place].filter(Boolean).join(", "), html`<button class="round" data-do="menu" aria-label="${t("More")}">${icon.more}</button>`)}<div class="wide two"><div class="left">${top()}</div><div class="right">${x.started_by_me && x.state === "open" ? tip("team") : ""}${side()}${main()}</div></div>`;
   },
   async enter(p) {
     if (id !== p[0]) { x = null; web = null; tel = null; rate = {}; pick = {}; }
@@ -146,7 +150,7 @@ export const team = {
   },
   leave() { clearTimeout(timer); },
   acts: {
-    menu: () => sheet.open(() => html`<h2>${nameOf(x)}</h2><div class="list">
+    ...tipActs, menu: () => sheet.open(() => html`<h2>${nameOf(x)}</h2><div class="list">
       <button class="row2" data-do="m-share">${icon.share}<b>${t("Share this team")}</b></button>
       ${x.in_it && x.state === "open" ? html`<button class="row2" data-do="m-mine">${icon.edit}<b>${t("Change my quantity or wish price")}</b></button>` : ""}
       ${x.in_it ? html`<button class="row2" data-do="m-repeat">${icon.again}<b>${t("Remind me to buy it again")}</b></button>` : html`<a class="row2" href="#again/${x.id}">${icon.again}<b>${t("Start my own team for this")}</b></a>`}
@@ -215,15 +219,24 @@ export const askShops = {
   render() {
     if (!x || x.id !== id) return html`${head(t("Ask shops"))}<div class="pad"><div class="wait"></div></div>`;
     const asked = new Map(x.asked?.map((a) => [a.shop_key, a]));
-    return html`${head(t("Ask shops near you"), nameOf(x))}<div class="pad"><p>${t("These are real shops from OpenStreetMap around {place}. One tap opens a message that is already written. The shop can answer with an offer in your team, free and without an app.", { place: x.place })}</p>
+    return html`${head(t("Ask shops near you"), nameOf(x))}<div class="pad"><p>${t("These are real shops from open maps around {place}. One tap opens a message that is already written. The shop can answer with an offer in your team, free and without an app.", { place: x.place })}</p>
       <div class="grid2"><button class="btn plain" data-do="any-shop">${icon.share}${t("A shop I know")}</button><button class="btn plain" data-do="copy-shop">${icon.copy}${t("Copy the message")}</button></div>
       ${shops === null ? html`${link.trouble ? "" : html`<p class="q" role="status">${t("Looking for shops around you")}<span class="dots"><i></i><i></i><i></i></span></p>`}${waiting(2)}` : shops.length ? html`<ul class="shops">${shops.map((s) => { const a = asked.get(s.key), text = shopText(x, s.name); return html`<li data-k="${s.key}"><div class="line"><b>${s.name}</b><span class="q">${t("{km} km", { km: num(s.km) })}</span></div>${s.address ? html`<p class="q">${s.address}</p>` : ""}${a ? html`<p class="v good">${icon.tick}<b>${t("Asked by {name}", { name: a.who })}</b></p>` : ""}
-        <div class="acts">${s.whatsapp ? html`<a data-do="asked" data-how="whatsapp" data-v="${s.key}" target="_blank" rel="noopener" href="${whatsapp(text, s.whatsapp)}">${icon.chat}WhatsApp</a>` : ""}${s.phone ? html`<a data-do="asked" data-how="call" data-v="${s.key}" href="tel:${s.phone}">${icon.phone}${t("Call")}</a>` : ""}${s.email ? html`<a data-do="asked" data-how="email" data-v="${s.key}" href="mailto:${s.email}?subject=${encodeURIComponent(nameOf(x))}&body=${encodeURIComponent(text)}">${t("Email")}</a>` : ""}${s.website ? html`<a target="_blank" rel="noopener noreferrer" href="${s.website}">${icon.web}${t("Website")}</a>` : ""}<a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${s.lat}&mlon=${s.lon}#map=18/${s.lat}/${s.lon}">${icon.route}${t("Map")}</a>${!a && !s.phone && !s.email ? html`<button data-do="asked" data-how="visit" data-v="${s.key}">${icon.tick}${t("I went there")}</button>` : ""}</div></li>`; })}</ul><p class="q">${t("Shop details: © OpenStreetMap contributors. They can be old; the app does not check them.")}</p>` : html`<p class="note">${t("The free map knows no such shop here. Send the message to a shop you know.")}</p>`}</div>`;
+        <div class="acts">${s.whatsapp ? html`<a data-do="asked" data-how="whatsapp" data-v="${s.key}" target="_blank" rel="noopener" href="${whatsapp(text, s.whatsapp)}">${icon.chat}WhatsApp</a>` : ""}${s.phone ? html`<a data-do="asked" data-how="call" data-v="${s.key}" href="tel:${s.phone}">${icon.phone}${t("Call")}</a>` : ""}${s.email ? html`<a data-do="asked" data-how="email" data-v="${s.key}" href="mailto:${s.email}?subject=${encodeURIComponent(nameOf(x))}&body=${encodeURIComponent(text)}">${t("Email")}</a>` : ""}${s.website ? html`<a target="_blank" rel="noopener noreferrer" href="${s.website}">${icon.web}${t("Website")}</a>` : ""}<a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${s.lat}&mlon=${s.lon}#map=18/${s.lat}/${s.lon}">${icon.route}${t("Map")}</a>${!a && !s.phone && !s.email ? html`<button data-do="asked" data-how="visit" data-v="${s.key}">${icon.tick}${t("I went there")}</button>` : ""}</div></li>`; })}</ul><p class="q">${t("Details can be old. The app does not check them.")} Overture Maps, © OpenStreetMap</p>` : html`<p class="note">${t("The free map knows no such shop here. Send the message to a shop you know.")}</p>`}</div>`;
   },
   async enter(p) {
     if (id !== p[0] || !x) { id = p[0]; x = null; try { await getKept("/v1/teams/" + id, null, {}, (r) => { x = r; S.draw(); }); } catch (e) { fail(e); return void (location.hash = "#"); } }
     shops = null; S.draw();
-    try { await getKept(`/v1/teams/${id}/shops`, null, { wait: 60 }, (r) => { shops = r.shops; S.draw(); }); } catch (e) { S.draw(); fail(e); }
+    try { await ready(); } catch (e) { return fail(e); }
+    const codes = shopKinds(x.code, x.theme), at = { lat: x.lat ?? S.place?.lat, lon: x.lon ?? S.place?.lon };
+    if (at.lat == null) return void (await needPlace() && askShops.enter([id]));
+    const go = (km) => look(at, km, () => { // the circle grows until there are enough shops to compare
+      const hits = among(codes, km); shops = hits.slice(0, 60).map((s) => ({ ...s, key: s.id.slice(0, 60), whatsapp: /^\+\d{9,15}$/.test(s.phone) ? s.phone.slice(1) : "", website: s.web }));
+      if (around.busy) { if (!shops.length) shops = null; return S.draw(); }
+      if (hits.length < 8 && km < 25 && !around.trouble) return go(km < 5 ? 5 : km < 10 ? 10 : 25);
+      S.draw(); if (hits.length < 8) second(codes.slice(0, 12), at, 15).then((n) => n && go(km + .01));
+    }, 7e6);
+    go(3);
   },
   acts: {
     asked: (el) => { const s = shops.find((k) => k.key === el.dataset.v); post(`/v1/teams/${id}/asked`, { key: s.key, name: s.name, how: el.dataset.how }).then(take).catch(() => {}); return true; },

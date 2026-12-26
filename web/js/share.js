@@ -3,7 +3,7 @@ import { config } from "./api.js";
 import { clock, day, nameOf, t, tn } from "./i18n.js";
 import { money } from "./money.js";
 import { qr } from "./qr.js";
-import { crowd, themeOf } from "./scene.js";
+import { themeOf } from "./scene.js";
 import { inApp, tellPhone } from "./speech.js";
 import { toast } from "./ui.js";
 import { lang } from "./i18n.js";
@@ -47,39 +47,35 @@ export const qrPath = (text) => { const m = qr(text); let d = ""; m.forEach((r, 
 
 /** A picture (1080 x 1350) for WhatsApp status, groups, or to print and hang up in the hallway. */
 export async function poster(team, saved = null) {
-  await Promise.all(["800 90px 'Baloo 2'", "500 40px Mukta", "700 40px Mukta"].map((f) => document.fonts.load(f, "Aक₹"))).catch(() => {});
-  const c = document.createElement("canvas"), g = c.getContext("2d"), W = c.width = 1080, H = c.height = 1350;
+  await Promise.all(["700 90px Anek", "500 40px Anek"].map((f) => document.fonts.load(f, "Aक₹"))).catch(() => {});
+  const c = document.createElement("canvas"), g = c.getContext("2d"), W = c.width = 1080, H = c.height = 1350, INK = "#10231d", GREEN = "#0a6b4f";
   const pic = await load(`media/${themeOf(team.theme)}.webp`).catch(() => null);
-  g.fillStyle = "#d3125c"; g.fillRect(0, 0, W, H);
+  g.fillStyle = "#f3f6f4"; g.fillRect(0, 0, W, H); g.fillStyle = "#0c1a15"; g.fillRect(0, 0, W, 830);
   if (pic) {
-    const k = Math.max(W / pic.width, 820 / pic.height), w = pic.width * k, h = pic.height * k;
-    g.save(); g.beginPath(); g.rect(0, 0, W, 820); g.clip(); g.drawImage(pic, (W - w) / 2, (820 - h) * .35, w, h); g.restore();
-    const shade = g.createLinearGradient(0, 0, 0, 820); shade.addColorStop(0, "#d3125cf2"); shade.addColorStop(.42, "#d3125c99"); shade.addColorStop(.75, "#d3125c26");
-    g.fillStyle = shade; g.fillRect(0, 0, W, 820);
+    const k = Math.max(W / pic.width, 830 / pic.height), w = pic.width * k, h = pic.height * k;
+    g.save(); g.beginPath(); g.rect(0, 0, W, 830); g.clip(); g.drawImage(pic, (W - w) / 2, (830 - h) / 2, w, h); g.restore();
+    const shade = g.createLinearGradient(0, 0, 0, 830); shade.addColorStop(0, "#0c1a1500"); shade.addColorStop(.38, "#0c1a1526"); shade.addColorStop(1, "#0c1a15ee");
+    g.fillStyle = shade; g.fillRect(0, 0, W, 830);
   }
-  g.fillStyle = "#ffd335"; g.beginPath(); g.moveTo(0, 770); g.quadraticCurveTo(W / 2, 700, W, 770); g.lineTo(W, H); g.lineTo(0, H); g.fill();
-  const people = await load("data:image/svg+xml," + encodeURIComponent(String(crowd(9)).replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="198"')));
-  g.drawImage(people, 0, 628, 1080, 198);
   const write = (text, x, y, max, size, weight, face, color, lines = 2) => {
     g.fillStyle = color; g.textAlign = "left"; g.textBaseline = "alphabetic";
     for (; size > 28; size -= 4) { g.font = `${weight} ${size}px ${face}, sans-serif`; if (wrap(g, text, max).length <= lines) break; }
     wrap(g, text, max).slice(0, lines).forEach((l, i) => g.fillText(l, x, y + i * size * 1.04));
     return y + (Math.min(lines, wrap(g, text, max).length) - 1) * size * 1.04;
   };
-  let y = write(saved ? t("I saved {money}", { money: saved.money }) : nameOf(team), 64, 170, 950, 118, 800, "'Baloo 2'", "#fff");
-  write(saved ? t("with my team: {thing}", { thing: nameOf(team) }) : [what(team), team.place].filter(Boolean).join(", "), 64, y + 66, 950, 46, 500, "Mukta", "#fff");
-  g.fillStyle = "#2a0b22";
+  let y = write(saved ? t("I saved {money}", { money: saved.money }) : nameOf(team), 64, 640, 950, 112, 700, "Anek", "#fff");
+  write(saved ? t("with my team: {thing}", { thing: nameOf(team) }) : [what(team), team.place].filter(Boolean).join(", "), 64, y + 66, 950, 46, 500, "Anek", "#fff");
   const link = teamLink(team.id), code = qr(link), box = 372, one = Math.floor((box - 32) / code.length), inset = (box - one * code.length) / 2;
   const qx = W - box - 60, qy = 900;
   g.fillStyle = "#fff"; g.beginPath(); g.roundRect(qx, qy, box, box, 28); g.fill();
-  g.fillStyle = "#2a0b22"; code.forEach((r, yy) => r.forEach((on, xx) => { if (on) g.fillRect(qx + inset + xx * one, qy + inset + yy * one, one, one); }));
+  g.fillStyle = INK; code.forEach((r, yy) => r.forEach((on, xx) => { if (on) g.fillRect(qx + inset + xx * one, qy + inset + yy * one, one, one); }));
   const best = team.offers?.[0] && ["open", "won"].includes(team.offers[0].state) ? team.offers[0] : null;
   const room = qx - 64 - 40;
-  if (saved) y = write(t("Everybody pays less when we buy together."), 64, 985, room, 62, 800, "'Baloo 2'", "#2a0b22", 4);
-  else if (best) { write(t("Price now"), 64, 950, room, 40, 500, "Mukta", "#2a0b22", 1); y = write(money(Math.ceil(best.total / team.qty), team.currency, lang()), 64, 1062, room, 130, 800, "'Baloo 2'", "#d3125c", 1); write(tn(team.people, "1 person so far. Every new one can make it cheaper.", "{n} people so far. Every new one can make it cheaper."), 64, y + 62, room, 42, 500, "Mukta", "#2a0b22", 4); }
-  else { y = write(tn(team.people, "1 person wants this. You too?", "{n} people want this. You too?"), 64, 985, room, 72, 800, "'Baloo 2'", "#2a0b22", 3); write(t("The more we are, the less each of us pays."), 64, y + 66, room, 42, 500, "Mukta", "#2a0b22", 3); }
-  write(saved ? t("Try it: scan the code") : t("Scan to join. Free."), 64, 1295, 640, 42, 700, "Mukta", "#2a0b22", 1);
-  g.font = "800 48px 'Baloo 2', sans-serif"; g.textAlign = "right"; g.fillText("Team Price", W - 60, 1322);
+  if (saved) y = write(t("Everybody pays less when we buy together."), 64, 985, room, 62, 700, "Anek", INK, 4);
+  else if (best) { write(t("Price now"), 64, 950, room, 40, 500, "Anek", INK, 1); y = write(money(Math.ceil(best.total / team.qty), team.currency, lang()), 64, 1062, room, 130, 700, "Anek", GREEN, 1); write(tn(team.people, "1 person so far. Every new one can make it cheaper.", "{n} people so far. Every new one can make it cheaper."), 64, y + 62, room, 42, 500, "Anek", INK, 4); }
+  else { y = write(tn(team.people, "1 person wants this. You too?", "{n} people want this. You too?"), 64, 985, room, 72, 700, "Anek", INK, 3); write(t("The more we are, the less each of us pays."), 64, y + 66, room, 42, 500, "Anek", INK, 3); }
+  write(saved ? t("Try it: scan the code") : t("Scan to join. Free."), 64, 1295, 640, 42, 700, "Anek", INK, 1);
+  g.font = "700 48px Anek, sans-serif"; g.textAlign = "right"; g.fillStyle = GREEN; g.fillText("Team Price", W - 60, 1322);
   return c;
 }
 function wrap(g, text, max) {

@@ -73,7 +73,7 @@ def test_keeps_what_the_person_said(things):
 
 
 @pytest.mark.parametrize("text, details", [
-    ("toor dal 2 kg", "Toor dal"), ("sona masoori rice 25 kg", "Sona masoori rice"), ("cement ultratech", "Cement ultratech"), ("atta aashirvaad 10 kg", "Atta aashirvaad"), ("leaking tap", "Leaking tap"),
+    ("toor dal 2 kg", "Toor dal"), ("sona masoori rice 25 kg", ""), ("cement ultratech", "Cement ultratech"), ("atta aashirvaad 10 kg", "Atta aashirvaad"), ("leaking tap", "Leaking tap"),
     ("sunflower oil 5 litre", "Sunflower oil"), ("clean my water tank 1000 litre", "Clean water tank, 1000 litre"), ("washing machine 7 kg LG", "Washing machine LG, 7 kg"), ("2 split ac daikin", "Split ac daikin"),
     ("honda activa service", "Honda activa service"), ("gst filing", "Gst filing"), ("dog food 10 kg", "Dog food"),
     # and nothing is said twice when it means just the title

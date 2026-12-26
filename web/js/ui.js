@@ -11,6 +11,7 @@ export const html = (parts, ...v) => new Safe(parts.reduce((a, p, i) => a + show
 
 const line = (d, more = "") => raw(`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ${more}>${d}</svg>`);
 export const icon = {
+  logo: raw('<svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 7.500A4.500 4.500 0 0 1 7.500 3H14l9 9a3.200 3.200 0 0 1 0 4.500L16.500 23a3.200 3.200 0 0 1-4.500 0L3 14z" fill="#ffb224"/><g fill="#10231d"><circle cx="8.500" cy="8.500" r="1.800"/><circle cx="13" cy="13" r="1.800"/><circle cx="17.500" cy="13" r="1.800"/><circle cx="13" cy="17.500" r="1.800"/></g></svg>'),
   back: line('<path d="M15 5l-7 7 7 7"/>'), go: line('<path d="M5 12h14M13 6l6 6-6 6"/>', 'stroke-width="2.8"'), next: line('<path d="M9 5l7 7-7 7"/>'),
   mic: line('<rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/>'),
   pin: raw('<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg>'),
@@ -25,6 +26,7 @@ export const icon = {
   route: line('<path d="M21 3L3 10.500l7.500 3L13.500 21z"/>'), trash: line('<path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/>'), edit: line('<path d="M4 20l1-4L16 5l3 3L8 19z"/>'), search: line('<circle cx="11" cy="11" r="6.500"/><path d="M16 16l5 5"/>'),
   web: line('<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c3 3 3 14 0 17M12 3.500c-3 3-3 14 0 17"/>'), scale: line('<path d="M12 4v16M7 20h10M5 7h14M5 7l-2.500 6h5zM19 7l-2.500 6h5z"/>'), again: line('<path d="M20 11a8 8 0 0 0-14.500-3M4 4v4h4M4 13a8 8 0 0 0 14.500 3M20 20v-4h-4"/>'),
   lock: line('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'), image: line('<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 16l5-5 4 4 2-2 5 5"/><circle cx="15" cy="9" r="1.500"/>'), copy: line('<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/>'),
+  bulb: line('<path d="M9 17c0-2-3.500-3.500-3.500-7.500a6.500 6.500 0 0 1 13 0C18.500 13.500 15 15 15 17zM9.500 20.500h5"/>'),
   saved: line('<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.500" cy="8.500" r="1.300" fill="currentColor"/>'), warn: line('<path d="M12 4l9 16H3zM12 10v4M12 17h.01"/>'), play: raw('<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>'),
 };
 
