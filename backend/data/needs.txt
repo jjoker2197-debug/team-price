@@ -3,24 +3,25 @@
 # All words of a phrase must be said (in any order). Longer phrases win. Titles in other languages come from world_names.txt.
 
 ## Home services
-AC service | service | appliance | job | 1 | ac | AC service and cleaning | ac service;ac servicing;ac cleaning;clean ac;ac wash;air conditioner service;air conditioning service;aircon service;split ac service;एसी सर्विस;एसी की सर्विस
+AC service | service | appliance | job | 1 | ac | AC service and cleaning | ac service;ac thanda nahi;ac servicing;ac cleaning;clean ac;ac wash;air conditioner service;air conditioning service;aircon service;split ac service;एसी सर्विस;एसी की सर्विस
 AC repair | service | appliance | job | 1 | ac | - | ac repair;ac cooling;ac not cooling;air conditioner repair;aircon repair;repair ac;ac leaking;एसी रिपेयर;एसी ठीक
 AC gas refill | service | appliance | job | 1 | ac | AC gas refill | ac gas;ac gas refill;ac gas filling;ac refrigerant;एसी गैस
 AC installation | service | appliance | job | 1 | ac | AC installation | ac installation;install ac;ac fitting;split ac installation;एसी लगवाना
-Fridge repair | service | appliance | job | 1 | repair | Fridge service | fridge repair;refrigerator repair;repair fridge;fridge cooling;fridge gas;freezer repair;फ्रिज रिपेयर
+Fridge repair | service | appliance | job | 1 | repair | Fridge service | fridge repair;fridge thanda nahi;fridge not cooling;refrigerator repair;repair fridge;fridge cooling;fridge gas;freezer repair;फ्रिज रिपेयर
 Washing machine repair | service | appliance | job | 1 | repair | Washing machine service | washing machine repair;washing machine service;repair washing machine;washer repair;वॉशिंग मशीन रिपेयर
 Water purifier service | service | appliance | job | 1 | repair | RO service | ro service;water purifier service;water filter service;ro filter change;ro repair;purifier filter;आरओ सर्विस
+Water heater | goods | appliance | piece | 1 | electronics;repair | New geyser | water heater;geyser;new geyser;instant geyser;गीज़र;गीजर
 Geyser service | service | appliance | job | 1 | repair;plumber | Geyser service | geyser service;geyser repair;water heater repair;water heater service;गीजर सर्विस
 TV repair | service | appliance | job | 1 | repair | TV repair | tv repair;repair tv;television repair
 Boiler service | service | home | job | 1 | heating | Boiler service | boiler service;boiler servicing;gas boiler check;boiler yearly service;boiler check;boiler inspection;बॉयलर सर्विस
 Boiler repair | service | home | job | 1 | heating | Boiler repair | boiler repair;repair boiler;बॉयलर मरम्मत
 Furnace service | service | home | job | 1 | heating | Furnace service | furnace service;furnace tune up;heating service;heat pump service;भट्ठी सर्विस
 Chimney sweep | service | home | job | 1 | heating;clean | Chimney sweep | chimney sweep;chimney cleaning;kitchen chimney cleaning;चिमनी सफाई
-House cleaning | service | home | job | 1 | clean | Full home deep cleaning | house cleaning;home cleaning;deep cleaning;clean house;flat cleaning;apartment cleaning;maid service;cleaner;cleaning service;घर की सफाई;limpieza de casa
+House cleaning | service | home | job | 1 | clean | Full home deep cleaning | house cleaning;ghar safai;safai;maid;home cleaning;deep cleaning;clean house;flat cleaning;apartment cleaning;maid service;cleaner;cleaning service;घर की सफाई;limpieza de casa
 Sofa cleaning | service | home | job | 1 | clean | Sofa cleaning | sofa cleaning;clean sofa;couch cleaning;sofa shampoo;upholstery cleaning;सोफा सफाई
 Carpet cleaning | service | home | job | 1 | clean | Carpet cleaning | carpet cleaning;clean carpet;rug cleaning;कालीन सफाई
 Window cleaning | service | home | job | 1 | clean | Window cleaning | window cleaning;clean windows;window washing;windows cleaned;खिड़की की सफाई
-Water tank cleaning | service | home | job | 1 | clean;plumber | Water tank cleaning | water tank cleaning;tank cleaning;clean water tank;overhead tank;पानी की टंकी सफाई;टंकी की सफाई
+Water tank cleaning | service | home | job | 1 | clean;plumber | Water tank cleaning | water tank cleaning;pani tanki;tanki saaf;tank cleaning;clean water tank;overhead tank;पानी की टंकी सफाई;टंकी की सफाई
 Gutter cleaning | service | home | job | 1 | clean;roof | Gutter cleaning | gutter cleaning;clean gutters;नाली की सफाई
 Pressure washing | service | home | job | 1 | clean | Pressure washing | pressure washing;power washing;jet wash driveway;driveway cleaning;प्रेशर वॉश
 Pest control | service | home | job | 1 | pest | - | pest control;cockroach treatment;termite treatment;termite control;bed bugs;ants;kill cockroaches;exterminator;fumigation;पेस्ट कंट्रोल;दीमक
@@ -28,13 +29,13 @@ Rat and mouse control | service | home | job | 1 | pest | Rodent control | roden
 Plumber | service | home | job | 1 | plumber | Plumber visit charge | plumber;plumbing;leaking tap;tap repair;pipe leak;blocked drain;drain cleaning;toilet repair;water leak;प्लंबर;नल ठीक;fontanero;plombier;klempner;encanador
 Electrician | service | home | job | 1 | electrician | Electrician visit charge | electrician;electrical work;wiring;fan installation;switch repair;light fitting;power socket;बिजली मिस्त्री;इलेक्ट्रीशियन;electricista;electricien;elektriker;eletricista
 Carpenter | service | home | job | 1 | carpenter | - | carpenter;carpentry;wood work;door repair;furniture repair;बढ़ई;कारपेंटर;carpintero;menuisier
-House painting | service | build | job | 1 | painter | - | house painting;home painting;painter;paint house;paint room;room painting;wall painting;painting walls;whitewash;घर की पुताई;पेंटर;pintor
+House painting | service | build | job | 1 | painter | - | house painting;ghar paint;home painting;painter;paint house;paint room;room painting;wall painting;painting walls;whitewash;घर की पुताई;पेंटर;pintor
 Septic tank cleaning | service | home | job | 1 | plumber | Septic tank cleaning | septic tank;septic tank cleaning;septic pumping;सेप्टिक टैंक की सफाई
 Garden care | service | home | job | 1 | garden | Gardening | gardener;gardening;garden care;lawn mowing;lawn care;mow lawn;grass cutting;hedge trimming;माली;jardinero
 Tree cutting | service | home | job | 1 | garden | Tree removal | tree cutting;tree removal;cut tree;tree trimming;tree pruning;पेड़ कटाई
 Snow clearing | service | home | job | 1 | garden | Snow removal | snow removal;snow clearing;snow plowing;snow shovelling;बर्फ हटाना
 Junk removal | service | home | job | 1 | mover | Junk removal | junk removal;rubbish removal;waste removal;trash removal;old furniture pickup;skip hire;clear rubbish;कबाड़ हटाना
-House moving | service | courier | job | 1 | mover | Packers and movers (local) | packers and movers;packers movers;packers;movers;house shifting;moving house;house move;home shifting;moving company;घर शिफ्ट;mudanza;umzug
+House moving | service | courier | job | 1 | mover | Packers and movers (local) | packers and movers;movers from;packers movers;packers;movers;house shifting;moving house;house move;home shifting;moving company;घर शिफ्ट;mudanza;umzug
 Locksmith | service | home | job | 1 | locksmith | Locksmith | locksmith;lock change;change locks;duplicate key;key maker;चाबी वाला
 Mosquito net fitting | service | home | job | 1 | carpenter;hardware | Mosquito net installation | mosquito net;mosquito mesh;window net;fly screen;insect screen;मच्छर जाली
 CCTV cameras fitted | service | electronics | job | 1 | security | CCTV installation | cctv;cctv camera;cctv camera installation;cctv installation;security camera;security cameras;surveillance camera;सीसीटीवी
@@ -52,7 +53,7 @@ Building repair and mason | service | build | day | 1 | builder | - | mason;bric
 Car wash | service | car | job | 1 | carwash | Car wash | car wash;wash car;car cleaning;car detailing;कार वॉश
 Car service | service | car | job | 1 | garage | Car full service package | car service;car servicing;car maintenance;car check;mot;car full service;कार सर्विस
 Car AC service | service | car | job | 1 | garage | Car AC service | car ac;car ac service;car ac gas;car air conditioning
-Bike service | service | bike | job | 1 | motorcycle | General service labour | bike service;bike servicing;motorcycle service;scooter service;scooty service;motorbike service;two wheeler service;बाइक सर्विस;स्कूटी सर्विस
+Bike service | service | bike | job | 1 | motorcycle | General service labour | bike service;bike servicing;motorcycle service;activa service;splendor service;pulsar service;jupiter service;apache service;scooter service;scooty service;motorbike service;two wheeler service;बाइक सर्विस;स्कूटी सर्विस
 Bicycle service | service | bike | job | 1 | bicycle | - | bicycle service;bicycle repair;cycle repair;bike tune up;साइकिल सर्विस
 Car tyres | goods | car | piece | 4,2,1 | tyre | Car tyre | car tyre;car tyres;car tire;car tires;new tyres;winter tyres;winter tires;tyre change;कार टायर
 Bike tyres | goods | bike | piece | 1,2 | tyre;motorcycle | Tyre rear | bike tyre;bike tyres;motorcycle tyre;scooter tyre;बाइक टायर
@@ -64,18 +65,18 @@ School van | monthly | education | month | 1 | taxi | School bus fee | school va
 Daily office ride | monthly | travel | month | 1 | taxi | - | office cab;daily cab;carpool;car pool;monthly cab;shared cab;office ride;रोज़ की ऑफिस गाड़ी
 
 ## Food and groceries
-Rice | goods | grocery | kg | 25,10,5,50 | grocer | Rice | rice;sona masoori;ponni rice
+Rice | goods | grocery | kg | 25,10,5,50 | grocer | Rice | rice;chawal;sona masoori;ponni rice
 Basmati rice | goods | grocery | kg | 10,5,25 | grocer | Basmati rice | basmati rice;basmati;बासमती चावल
 Wheat flour | goods | grocery | kg | 10,5,25 | grocer;mill | Wheat flour | wheat flour;atta;flour;chakki atta;aata
 Maize flour | goods | grocery | kg | 24,12,2 | grocer;mill | - | maize flour;unga;corn flour;ugali flour;mealie meal;मक्के का आटा
 Sugar | goods | grocery | kg | 5,10,25 | grocer | Sugar | sugar;cheeni;chini
 Lentils (dal) | goods | grocery | kg | 5,10,2 | grocer | Toor dal | dal;daal;lentils;toor dal;arhar dal;tur dal;moong dal;masoor dal;chana dal;urad dal;pulses;दाल
 Cooking oil | goods | grocery | litre | 15,5,1 | grocer | Sunflower oil | cooking oil;sunflower oil;edible oil;vegetable oil;refined oil;soybean oil;soya oil;oil tin;khane ka tel;tel;तेल;खाने का तेल;aceite de cocina;aceite
-Mustard oil | goods | grocery | litre | 15,5,1 | grocer | Mustard oil | mustard oil;sarson ka tel;सरसों का तेल
+Mustard oil | goods | grocery | litre | 15,5,1 | grocer | Mustard oil | mustard oil;sarson tel;sarson;सरसों का तेल
 Olive oil | goods | grocery | litre | 5,1 | grocer | Olive oil | olive oil;aceite de oliva;जैतून का तेल
 Coconut oil | goods | grocery | litre | 5,1 | grocer | Coconut oil | coconut oil;नारियल तेल
 Ghee | goods | grocery | kg | 5,1,2 | grocer;dairy | Ghee | ghee;desi ghee;घी
-Milk every day | monthly | grocery | month | 1 | dairy | - | daily milk;milk daily;milk every day;milk delivery;monthly milk;रोज दूध;दूध रोज
+Milk every day | monthly | grocery | month | 1 | dairy | - | doodh roz;daily milk;milk daily;milk every day;milk delivery;monthly milk;रोज दूध;दूध रोज
 Milk | goods | grocery | litre | 5,10,1 | dairy | Milk | milk;fresh milk;doodh
 Paneer | goods | grocery | kg | 1,2,5 | dairy | Paneer | paneer;cottage cheese;पनीर
 Vegetable box | goods | grocery | kg | 10,5 | veg | - | vegetables;fresh vegetables;vegetable box;veg box;sabzi;sabji;सब्जी;सब्ज़ी;verduras
@@ -95,6 +96,7 @@ Coffee | goods | grocery | kg | 1,2 | grocer | Coffee powder | coffee powder;cof
 Tea | goods | grocery | kg | 1,2,5 | grocer | Tea powder | tea powder;tea leaves;chai patti;tea;चाय पत्ती
 Monthly groceries | goods | grocery | job | 1 | grocer | - | groceries;grocery;monthly groceries;ration;monthly ration;kirana;provisions;राशन;किराना;supermarket shopping
 Drinking water cans | goods | grocery | piece | 10,20,5 | water | - | drinking water;water can;water cans;20 litre water;mineral water;water jar;water bottles;पानी की बोतल;पानी का कैन
+Cook at home | monthly | food | month | 1 | caterer | - | cook;cook for home;home cook;maharaj;रसोइया
 Tiffin meals | monthly | food | month | 1 | restaurant | - | tiffin;tiffin service;dabba;meal subscription;lunch box service;home food;daily meals;mess food;टिफिन
 Party food | goods | food | person | 1 | restaurant | - | party food;office lunch;team lunch;food for party;bulk food order;group lunch;पार्टी का खाना
 Pizza | goods | food | piece | 1,2 | pizza | - | pizza;pizzas;पिज़्ज़ा
@@ -114,7 +116,7 @@ Inverter and battery | goods | appliance | piece | 1 | electrician;electronics |
 Generator hire | service | event | day | 1,2 | hire | - | generator;generator rent;generator hire;genset;जनरेटर
 
 ## Internet, phone and screens
-Home internet | monthly | utility | month | 1 | internet | Broadband | home internet;internet;broadband;wifi;wi fi;fibre;fiber internet;internet connection;faster internet;इंटरनेट;वाईफाई;internet en casa
+Home internet | monthly | utility | month | 1 | internet | Broadband | home internet;internet;internet mbps;broadband;wifi;wi fi;fibre;fiber internet;internet connection;faster internet;इंटरनेट;वाईफाई;internet en casa
 Mobile plan | monthly | utility | month | 1 | phone | - | mobile plan;phone plan;sim plan;sim only;postpaid plan;mobile recharge;family plan;रिचार्ज
 TV channels | monthly | utility | month | 1 | internet | DTH recharge | dth;cable tv;tv channels;dish tv;satellite tv;टीवी चैनल
 Mobile phone | goods | electronics | piece | 1 | phone | - | mobile phone;smartphone;new phone;android phone;iphone;samsung phone;galaxy phone;redmi;oneplus;phone;मोबाइल फोन;नया फोन
@@ -143,10 +145,10 @@ Air purifier | goods | appliance | piece | 1 | electronics | Air purifier | air 
 ## Furniture and house things
 Sofa | goods | furniture | piece | 1 | furniture | Sofa set | sofa;sofa set;couch;l shape sofa;सोफा
 Bed | goods | furniture | piece | 1 | furniture | Double bed | bed;double bed;king bed;queen bed;cot;पलंग;cama
-Mattress | goods | furniture | piece | 1 | furniture;bed | Mattress | mattress;foam mattress;गद्दा;colchon;matelas;matratze
+Mattress | goods | furniture | piece | 1 | furniture;bed | Mattress | mattress;queen mattress;king mattress;foam mattress;गद्दा;colchon;matelas;matratze
 Wardrobe | goods | furniture | piece | 1 | furniture | Wardrobe | wardrobe;almirah;cupboard;closet;अलमारी
 Study table | goods | furniture | piece | 1 | furniture | Study table | study table;study desk;computer table;desk;पढ़ाई की मेज
-Office chair | goods | furniture | piece | 1 | furniture | Office chair | office chair;chair;gaming chair;ergonomic chair;कुर्सी
+Office chair | goods | furniture | piece | 1 | furniture | Office chair | office chair;gaming chair;ergonomic chair;ऑफिस की कुर्सी
 Dining table | goods | furniture | piece | 1 | furniture | Dining table | dining table;डाइनिंग टेबल
 Curtains and bed sheets | goods | furniture | piece | 1,2,4 | homegoods | Bed sheet | bed sheet;bed sheets;bedsheet;bedsheets;ready curtains;चादर
 
@@ -182,6 +184,9 @@ Mehndi artist | service | beauty | job | 1 | beauty | Mehndi | mehndi;mehendi;he
 Bridal makeup | service | beauty | job | 1 | beauty | Bridal makeup | bridal makeup;makeup artist;party makeup;मेकअप
 
 ## Looks and health
+Full body health check-up | service | health | job | 1 | lab | Full body checkup | full body checkup;full body check up;health checkup;health check up;health checkup full body;body checkup;फुल बॉडी चेकअप;हेल्थ चेकअप
+Eye test | service | health | job | 1 | optician | - | eye test;eye check;eye checkup;eye check up;आंखों की जांच
+Teeth cleaning | service | health | job | 1 | dentist | - | teeth cleaning;dental cleaning;teeth scaling;clean teeth;दांतों की सफाई
 Haircut | service | beauty | job | 1 | hair | Haircut (men) | haircut;hair cut;barber;hairdresser;बाल कटवाना;corte de pelo
 Salon at home | service | beauty | job | 1 | beauty | - | facial;waxing;manicure;pedicure;salon;beauty salon;home salon;beauty parlour;spa;massage;पार्लर
 Gym membership | monthly | fun | month | 1,3,6,12 | gym | Gym membership | gym;gym membership;fitness;fitness club;जिम;gimnasio
@@ -198,7 +203,7 @@ Tailoring | service | fashion | piece | 1 | tailor | Suit or salwar kameez stitc
 ## Travel and trips
 Taxi for a trip | service | travel | day | 1,2 | taxi | Taxi for full day | taxi;cab;taxi for trip;outstation cab;car hire;car rental;driver;टैक्सी
 Bus for a group | service | travel | day | 1,2 | taxi;travel | - | bus hire;hire bus;bus;tempo traveller;minibus;coach hire;bus for group;बस बुकिंग
-Holiday trip | service | travel | person | 1 | travel | Holiday package per person | holiday;holiday package;tour package;trip;group trip;tour;vacation;pilgrimage;यात्रा;tour packages
+Holiday trip | service | travel | person | 1 | travel | Holiday package per person | holiday;flight to;flight ticket;hotel;hotel booking;holiday package;tour package;trip;group trip;tour;vacation;pilgrimage;यात्रा;tour packages
 Airport ride | service | travel | job | 1 | taxi | Airport transfer | airport taxi;airport ride;airport transfer;airport cab;airport drop;एयरपोर्ट गाड़ी
 
 ## Pets, garden and farm
@@ -213,6 +218,6 @@ Tractor work | service | farm | hour | 5,2,10 | farm | - | tractor;tractor rent;
 Harvesting | service | farm | acre | 5,2,10 | farm | - | harvesting;harvester;combine harvester;crop cutting;कटाई
 
 ## Papers and business
-Tax return | service | office | job | 1 | accountant | Income tax return filing | tax return;income tax;itr;itr filing;tax filing;accountant;इनकम टैक्स
+Tax return | service | office | job | 1 | accountant | Income tax return filing | tax return;gst filing;gst return;income tax;itr;itr filing;tax filing;accountant;इनकम टैक्स
 Printing | service | office | job | 1 | printing | - | printing;visiting cards;business cards;flyers;banner;posters;brochures;छपाई
 Website | service | office | job | 1 | web | Website design | website;website design;make website;web design;online shop website;वेबसाइट

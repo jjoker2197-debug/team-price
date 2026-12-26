@@ -37,6 +37,21 @@ def one(things, text, currency="INR"):
     ("cctv camera installation", "CCTV cameras fitted", "1", "job", 1),
     ("tutor for maths", "Home tuition", "1", "month", 1),
     ("milk 1 litre daily", "Milk every day", "1", "month", 1),
+    ("2 packs 5 litres of cooking oil", "Cooking oil", "5", "litre", 2),
+    ("two cylinders of gas", "Cooking gas refill", "1", "piece", 2),
+    ("do kilo chawal", "Rice", "2", "kg", 1),
+    ("दो किलो प्याज", "Onions", "2", "kg", 1),
+    ("half kg paneer", "Paneer", "0.5", "kg", 1),
+    ("a dozen eggs", "Eggs", "1", "dozen", 1),
+    ("clean my water tank 1000 litre", "Water tank cleaning", "1", "job", 1),
+    ("washing machine 7 kg lg", "Washing machine", "1", "piece", 1),
+    ("two wheeler service", "Bike service", "1", "job", 1),
+    ("honda activa service", "Bike service", "1", "job", 1),
+    ("100 mbps internet", "Home internet", "1", "month", 1),
+    ("nike shoes size 9", "Shoes", "1", "pair", 1),
+    ("fridge thanda nahi kar raha", "Fridge repair", "1", "job", 1),
+    ("fifteen chairs", "Chair", "1", "piece", 15),
+    ("full body health checkup", "Full body health check-up", "1", "job", 1),
 ])
 def test_understands(things, text, title, size, unit, qty):
     n = one(things, text)
@@ -55,6 +70,23 @@ def test_keeps_what_the_person_said(things):
     n = one(things, "Handmade Diwali lamps")
     assert n["code"] is None and n["title"] == "Handmade Diwali lamps"
     assert {"AC service", "New AC"} <= {o["title"] for o in one(things, "ac")["others"]}
+
+
+@pytest.mark.parametrize("text, details", [
+    ("toor dal 2 kg", "Toor dal"), ("sona masoori rice 25 kg", "Sona masoori rice"), ("cement ultratech", "Cement ultratech"), ("atta aashirvaad 10 kg", "Atta aashirvaad"), ("leaking tap", "Leaking tap"),
+    ("sunflower oil 5 litre", "Sunflower oil"), ("clean my water tank 1000 litre", "Clean water tank, 1000 litre"), ("washing machine 7 kg LG", "Washing machine LG, 7 kg"), ("2 split ac daikin", "Split ac daikin"),
+    ("honda activa service", "Honda activa service"), ("gst filing", "Gst filing"), ("dog food 10 kg", "Dog food"),
+    # and nothing is said twice when it means just the title
+    ("My AC needs a service", ""), ("air conditioner service", ""), ("aloo 5 kg", ""), ("gas cylinder", ""), ("chawal 25 kg", ""), ("limpieza de casa", ""), ("5 kg arroz", ""), ("एसी की सर्विस", "")])
+def test_special_kinds_are_kept(things, text, details):
+    assert one(things, text)["details"] == details
+
+
+def test_not_sold_here(things):
+    for text in ("car insurance", "whisky", "home loan", "medicine for fever", "बीमा"):
+        assert not things.allowed(text), text
+    for text in ("full body health checkup", "eye test", "teeth cleaning", "rummy cards", "weeding the garden"):
+        assert things.allowed(text), text
 
 
 def test_several_at_once(things):

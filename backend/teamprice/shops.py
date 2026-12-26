@@ -44,7 +44,7 @@ TAGS: dict[str, str] = {
     "books": "shop=books shop=stationery", "clothes": "shop=clothes shop=boutique shop=fabric", "shoes": "shop=shoes", "tuition": "amenity=prep_school amenity=language_school office=educational_institution",
     "dance": "amenity=music_school leisure=dance amenity=dancing_school", "toys": "shop=toys", "photo": "craft=photographer shop=photo", "caterer": "craft=caterer amenity=restaurant",
     "party": "shop=party shop=florist office=event_management", "beauty": "shop=beauty", "hair": "shop=hairdresser", "gym": "leisure=fitness_centre",
-    "swim": "leisure=swimming_pool sport=swimming", "optician": "shop=optician", "printing": "shop=copyshop craft=printer shop=printing", "travel": "shop=travel_agency",
+    "swim": "leisure=swimming_pool sport=swimming", "optician": "shop=optician", "lab": "healthcare=laboratory amenity=clinic", "dentist": "amenity=dentist healthcare=dentist", "printing": "shop=copyshop craft=printer shop=printing", "travel": "shop=travel_agency",
     "pet": "shop=pet shop=pet_grooming", "vet": "amenity=veterinary", "farm": "shop=agrarian shop=farm", "accountant": "office=accountant office=tax_advisor",
     "web": "office=it office=advertising_agency",
 }

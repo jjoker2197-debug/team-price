@@ -59,12 +59,51 @@ quality good pure natural white black red blue green yellow brown silver gold gr
 flat apartment villa office shop room rooms bhk floor two one three four five six star ton set pair piece pieces pack packs packet packets box boxes
 tin tins bottle bottles nos no pcs of for with in on at by the and samsung lg sony apple whirlpool bosch daikin voltas haier godrej xiaomi mi
 nike adidas bata tata fortune aashirvaad india gate amul hero honda bajaj tvs yamaha suzuki hyundai toyota maruti ford bmw""".split())
+# Names of makers and models. They never change what a thing is, but the person means exactly this one, so they are always kept.
+_BRANDS_SAID = """samsung lg sony whirlpool bosch daikin voltas haier godrej xiaomi redmi realme oppo vivo oneplus nokia motorola iphone galaxy pixel macbook ipad dell hp lenovo asus acer
+nike adidas puma reebok bata skechers crocs campus titan casio fastrack rolex hero honda bajaj tvs yamaha suzuki hyundai toyota maruti tata mahindra kia ford bmw audi mercedes skoda volkswagen renault nissan
+activa jupiter splendor pulsar apache scooty ntorq fascino swift baleno creta alto wagonr innova fortuner nexon
+aashirvaad pillsbury fortune saffola dhara sundrop patanjali daawat kohinoor amul nandini aavin britannia parle nestle maggi haldiram bikaji mdh everest catch bisleri aquafina kinley pepsi coca
+surf ariel tide rin vim harpic lizol colgate pepsodent dove lux pampers huggies mamypoko cerelac pedigree whiskas drools
+ultratech ambuja acc dalmia birla ramco jsw asian berger dulux nerolac fevicol fevikwik jaquar cera hindware kohler parryware supreme astral finolex havells polycab anchor philips syska crompton orient usha
+kent aquaguard eureka livpure prestige hawkins pigeon butterfly bluestar carrier hitachi panasonic toshiba onida ifb luminous exide amaron mrf ceat apollo michelin bridgestone jio airtel vodafone bsnl
+hp indane ikea nilkamal sleepwell wakefit duroflex kurlon ncert cbse icse""".split()
+_BRAND_NAMES = re.compile(r"\b(?:india gate|royal enfield|blue star|act fibernet|asian paints|coca cola)\b")
+_NUMBERS = {"half": "0.5", "आधा": "0.5", "one": "1", "ek": "1", "एक": "1", "two": "2", "do": "2", "दो": "2", "three": "3", "teen": "3", "तीन": "3", "four": "4", "char": "4", "चार": "4",
+            "five": "5", "paanch": "5", "panch": "5", "पांच": "5", "पाँच": "5", "six": "6", "छह": "6", "seven": "7", "सात": "7", "eight": "8", "आठ": "8", "nine": "9", "नौ": "9", "ten": "10", "das": "10", "दस": "10",
+            "twelve": "12", "fifteen": "15", "twenty": "20", "बीस": "20", "fifty": "50", "पचास": "50", "hundred": "100", "सौ": "100"}
+# "two kg": a number word in front of a measure. ("do" and "teen" are also English words, so alone they are no numbers.)
+_NUMBER_OF = re.compile(r"(?<!\S)(" + "|".join(sorted(_NUMBERS, key=len, reverse=True)) + r")\s+(?=(?:" + "|".join(sorted((re.escape(w) for w in _UNIT_OF if len(w) > 1), key=len, reverse=True)) + r")(?!\S))")
+_A_UNIT = re.compile(r"(?<!\S)an?\s+(?=(?:kilo|kilogram|litre|liter|dozen|bag|sack|metre|meter)(?!\S))")
+# Other words for the same thing. Whatever a person says beyond these and the title is kept as a detail: "toor dal" is not
+# just "dal", and a "leaking tap" is what the plumber has to know.
+_SAME_SAID = """ac air conditioner conditioning aircon service services servicing repair repairs repairing fix fixing fit fitting fitted installation install refill filling
+refrigerator fridge washer purifier filter ro television tv heater geyser house home flat apartment clean cleaning cleaner cleaned wash washing couch sofa carpet rug rodent rat mouse mice
+plumber plumbing electrician electrical carpenter carpentry gardener gardening garden painter paint painting junk rubbish waste trash removal packer mover shifting moving move company locksmith
+cctv camera cameras security surveillance laundry dry curtain stitching made make solar system power panel rooftop borewell bore well drilling elevator lift maintenance mason bricklayer
+car bike motorcycle motorbike bicycle cycle tyre tire driving drive lesson lessons learn school class classes cab van transport office daily monthly every day
+rice atta aata chakki flour wheat sugar cheeni chini chawal dal daal lentils pulses oil edible cooking khane tel ghee milk doodh roz delivery paneer cottage cheese vegetables vegetable veg sabzi sabji box fresh
+fruit fruits onion onions pyaz pyaaz potato potatoes aloo aaloo tomato tomatoes tamatar mango mangoes aam apples seb egg eggs anda ande tray chicken meat mutton goat fish machli spices masala coffee tea chai patti powder
+groceries grocery ration kirana provisions drinking water can cans jar tiffin dabba pizza pizzas cake birthday sweets mithai diapers diaper nappies nappy baby detergent toilet roll rolls paper
+lpg cylinder bottle electricity energy plan tariff inverter battery generator genset internet broadband wifi wi fi connection mobile phone smartphone laptop notebook computer printer ink cartridge
+cooler fan fans stove cooktop hob mixer bed mattress wardrobe almirah cupboard closet desk table chair sheet sheets bedsheet bedsheets cement steel bar bars rod rods tmt rebar saria brick bricks tile tiles tank led bulb bulbs light
+books book textbooks text course uniform dress bag stationery supplies tuition tutor coaching exam preparation language toy toys photographer photography photo catering caterer halwai decoration decorator tent shamiana dj sound
+mehndi mehendi henna artist makeup haircut hair cut barber hairdresser gym fitness club membership yoga teacher swimming swim clothes shoes tailor tailoring taxi trip hire rent bus holiday tour package vacation airport ride drop transfer
+pet plants plant fertiliser fertilizer seeds seed animal cattle feed tractor harvesting harvester tax return itr filing income accountant printing print website web design glasses eyeglasses spectacles specs eye body full health check up checkup
+fontanero plombier klempner encanador electricista electricien elektriker eletricista carpintero menuisier pintor jardinero mudanza umzug limpieza casa aceite cocina oliva bombona garrafa gas mitungi gesi heizol aire acondicionado nevera
+lavadora televisor cama colchon matelas matratze cemento ladrillos varilla libros escolares vitabu uniforme escolar utiles nachhilfe fotografo corte pelo gimnasio zapatos gafas semillas mbegu mbolea fertilizante verduras frutas pastel
+cumpleanos autoescuela casco albanil paneles solares unga""".split()
+_COUNT_WORD = re.compile(r"(" + "|".join(sorted((w for w in _NUMBERS if w not in ("half", "आधा", "do", "teen", "das", "char", "one", "ek", "एक")), key=len, reverse=True)) + r")(?=\s)")
+# "2 lamps" are two of them; in "3 phase motor" or "100 mbps internet" the number says what it is.
+_COUNT = re.compile(r"(\d{1,3})\s+(?!(?:inch(?:es)?|bhk|tons?|star|seater|doors?|burner|wheeler|phase|layer|ply|hp|kw|kva|kwh|watts?|w|v|volts?|amps?|ah|mah|mbps|gbps|gb|tb|mp|mm|cm|ft|feet|foot|"
+                    r"hours?|hrs?|days?|nights?|weeks?|months?|years?|yrs?|minutes?|mins?|rooms?|floors?|persons?|people|guests?|kids|children|adults|th|st|nd|rd)(?!\w))(?=\D)")
+_CONTAINER = re.compile(r"^(?:packs?|packets?|pkts?|pieces?|pcs|pc|nos?|units?|box|boxes|cans?|jars?|tins?|bottles?|sets?|pairs?)\s+of\s+(?=\S)")
 # Nothing here is sold through a team: the law treats these differently in every country, and app stores do not allow them.
 _NOT_HERE = re.compile(r"\b(?:(?:hand|shot)?guns?|pistols?|rifles?|weapons?|ammunition|ammo|bullets?|grenades?|explosives?|fireworks?|cigarettes?|cigars?|tobacco|vapes?|vaping|e cigarettes?|"
                        r"gutkha|hookah|alcohol|whisky|whiskey|vodka|rum|beer|wine|liquor|daru|sharab|drugs?|cannabis|weed|marijuana|ganja|cocaine|heroin|opium|steroids?|"
-                       r"antibiotics?|prescription|medicines?|tablets for|viagra|sex|escorts?|porn|gambling|betting|casino|lottery|loans?|crypto|bitcoins?|forex|"
+                       r"antibiotics?|prescription|medicines?|tablets for|viagra|sex|escorts?|porn|gambling|betting|casino|lottery|loans?|insurance|mediclaim|crypto|bitcoins?|forex|"
                        r"puppy|puppies|kittens?|parrots?|ivory|kidneys?|organs?|passports?|fake|counterfeit|first copy|replica|stolen|hack(?:ed|ing)?)\b"
-                       r"|शराब|सिगरेट|तंबाकू|बंदूक|दवाई|दवा")
+                       r"|शराब|सिगरेट|तंबाकू|बंदूक|दवाई|दवा|बीमा")
 
 
 @dataclass
@@ -100,6 +139,9 @@ def _words(text: str) -> list[str]:
     return out
 
 
+_BRANDS = {w for b in _BRANDS_SAID for w in _words(b)}
+_SAME = {w for s in _SAME_SAID for w in _words(s)} | {"of", "for", "with", "in", "on", "at", "by", "the", "and", "from", "piece", "pack", "packet", "set", "pair", "no"}
+_HARMLESS |= _BRANDS | set("size gb tb ram inch mbps gbps kw hp model colour color number no. litre kg".split())
 _QUIET = {"a", "an", "the", "of", "for", "and", "to", "in", "on", "at", "by", "with", "per", "no"}
 
 
@@ -117,6 +159,7 @@ class Needs:
             for r in csv.DictReader(line for line in f if not line.startswith("#")):
                 self.level[r["country_code"]] = (r["currency"], float(r["per_rupee"]))
 
+        self._same = set(_SAME)                     # and the names of all things in other languages
         self.things: dict[str, Thing] = {}
         self.price_of: dict[str, str] = {}          # thing -> item whose usual price it has
         self._phrases: dict[str, list[tuple[frozenset, str, bool]]] = {}  # word -> (all words of the phrase, thing, hand-made)
@@ -134,6 +177,8 @@ class Needs:
                 if norm(by_name[item].name_en) == norm(title):
                     names = _names(by_name[item])
                     phrases += [n for ns in by_name[item].names_by_lang.values() for n in ns]
+                    self._same |= {w for ns in by_name[item].names_by_lang.values() for n in ns for w in _words(n)}
+            self._same |= {w for p in phrases if not p.isascii() for w in _words(p)}
             hindi = next((p for p in phrases if re.search("[\u0900-\u097f]", p)), None)
             if hindi and "hi" not in names:
                 names["hi"] = hindi
@@ -214,12 +259,13 @@ class Needs:
                 continue
             for key in ("details", "title", "said"):
                 if key != "title" or not need["code"]:
-                    again = " ".join(written.get(w.casefold(), w) for w in need[key].split(" "))
+                    again = " ".join(written[w[:-1].casefold()] + "," if w.endswith(",") and w[:-1].casefold() in written else written.get(w.casefold(), w) for w in need[key].split(" "))
                     need[key] = again[:1].upper() + again[1:] if again.split(" ")[0].islower() else again
             out.append({**need, "budget_minor": budget if len(found) == 1 else None, "ends_at": ends})
         return out
 
     def _one(self, part: str) -> dict | None:
+        part = _A_UNIT.sub("1 ", _NUMBER_OF.sub(lambda n: _NUMBERS[n.group(1)] + " ", part))
         size, unit, qty, rest = None, "", 1, part
         m = _AMOUNT.search(part)
         if m:
@@ -228,9 +274,12 @@ class Needs:
             rest = part[:m.start()] + " " + part[m.end():]
         said = re.sub(r"\s+", " ", _FILLER.sub(" ", re.sub(r"[?!।.,]+(?=\s|$)", " ", rest))).strip(" ,-'")
         # A number before the thing is how many ("2 lamps"); after it, it is part of the name ("iPhone 15", "class 5").
-        c = re.match(r"(\d{1,3})\s+(?!inch|bhk|ton|star|seater|door|burner)(?=\D)", said)
+        counted = _COUNT_WORD.sub(lambda n: _NUMBERS[n.group(1)], said, count=1) if _COUNT_WORD.match(said) else said
+        c = _COUNT.match(counted)
         if c and 1 <= int(c.group(1)) <= 500:
-            qty, said = int(c.group(1)), said[c.end():]
+            qty, said = int(c.group(1)), counted[c.end():]
+        if c or m:
+            said = _CONTAINER.sub("", said)
         said = re.sub(r"^(?:(?:for|of|with|in|on|at)\s+)+|(?:\s+(?:for|of|with|from|in|by|on|at))+$", "", said)
         words = [w for w in _words(said) if w not in _QUIET]
         if not words:
@@ -246,6 +295,9 @@ class Needs:
             unit, size = "litre", size / 1000
         plain = clean(said, 60)
         plain = plain[:1].upper() + plain[1:]
+        if thing and size is not None and unit in ("kg", "g", "litre", "ml", "bag") and (thing.unit == "job" or thing.unit == "piece" and thing.theme not in ("grocery", "food", "farm")):
+            # "clean my 1000 litre tank", "a 7 kg washing machine": how big the thing is, not how much of it.
+            plain, unit, size = f"{plain}, {_plain(size)} {unit}", "", None
         if thing and unit and unit not in (thing.unit, {"kg": "g", "litre": "ml"}.get(thing.unit)):
             # "cement 50 bags" fits the list; "1 litre paneer" does not: then the person's own measure counts.
             unit_out, sizes = unit, []
@@ -253,10 +305,11 @@ class Needs:
             unit_out, sizes = unit or (thing.unit if thing else "piece"), thing.sizes if thing else []
         if thing and thing.kind == "monthly" and unit_out != thing.unit:  # "1 litre of milk a day": paid by the month
             plain, unit_out, sizes, size = f"{plain}, {_plain(size)} {unit}", thing.unit, thing.sizes, None
-        extra = bool(thing) and (any(w not in used for w in words) or any(ch.isdigit() for ch in plain))
+        named = set(_words(thing.title)) if thing else set()
+        extra = bool(thing) and (any(w not in named and (w not in used or w in _BRANDS or w not in self._same) for w in words) or any(ch.isdigit() for ch in plain) or bool(_BRAND_NAMES.search(plain.lower())))
         return {"code": thing.code if thing else None, "title": thing.title if thing else plain, "names": thing.names if thing else {},
                 "details": plain if extra else "", "said": plain, "words_used": len(used), "asked_size": size is not None,
-                "kind": thing.kind if thing else "goods", "theme": thing.theme if thing else "home", "unit": unit_out,
+                "kind": thing.kind if thing else "goods", "theme": thing.theme if thing else maybe[0].theme if maybe else "home", "unit": unit_out,
                 "size": _plain(size) if size is not None else (thing.sizes[0] if thing else "1"), "sizes": sizes, "qty": qty,
                 "others": [{"code": t.code, "title": t.title, "names": t.names} for t in maybe]}
 
@@ -277,7 +330,8 @@ class Needs:
                 if phrase <= known_words:
                     used = {spelled.get(p, p) for p in phrase}
                     left = [x for x in have if x not in used and x not in _HARMLESS and not x[0].isdigit()]
-                    rank = (len(phrase) - 0.6 * len(left) + 0.7 * known, sum(map(len, phrase)))
+                    # "cement" with the brand "ultratech" is still one word that says what it is
+                    rank = (max(1, len(phrase - _BRANDS)) - 0.6 * len(left) + 0.7 * known, sum(map(len, phrase)))
                     if code not in best or rank > best[code][0]:
                         best[code] = (rank, used, left, known, len(phrase))
         order = sorted(best, key=lambda c: best[c][0], reverse=True)

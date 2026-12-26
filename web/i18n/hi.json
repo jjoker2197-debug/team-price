@@ -791,5 +791,6 @@
 "{name} cancelled their order.": "{name} ने अपना ऑर्डर रद्द किया।",
 "A buyer rated you with {stars} stars.": "एक खरीदार ने आपको {stars} स्टार दिए।",
 "size {n}": "साइज़ {n}",
-"one costs now, all in": "अभी एक का दाम, सब मिलाकर"
+"one costs now, all in": "अभी एक का दाम, सब मिलाकर",
+"Your price for one: {price}": "एक के लिए आपका दाम: {price}"
 }
