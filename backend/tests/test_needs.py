@@ -129,3 +129,34 @@ def test_every_line_of_the_list_is_sound(things):
         assert t.theme in THEMES and t.unit in UNITS and t.kind in ("goods", "service", "monthly") and t.shops and set(t.shops) <= set(TAGS), t.title
         assert all(Decimal(s) > 0 for s in t.sizes) and things.allowed(t.title), t.title
         assert any(n["code"] == t.code for n in things.understand(t.title, "INR", NOW)), t.title  # its own name leads to it
+
+
+@pytest.mark.parametrize("text, title, size, unit, qty", [
+    ("4 winter tyres 205/55 R16", "Car tyres", "4", "piece", 1), ("3 winter tyres", "Car tyres", "1", "piece", 3), ("30 eggs", "Eggs", "30", "piece", 1), ("60 eggs", "Eggs", "5", "dozen", 1),
+    ("2 trays of eggs", "Eggs", "30", "piece", 2), ("2000 bricks", "Bricks", "2000", "piece", 1), ("10 led bulbs", "LED bulbs", "10", "piece", 1), ("3 led bulbs", "LED bulbs", "3", "piece", 1),
+    ("catering for 80 people", "Catering", "80", "person", 1), ("80 लोगों का खाना", "Catering", "80", "person", 1), ("veg thali for 10 people", "Veg thali", "1", "plate", 10),
+    ("gym membership 6 months", "Gym membership", "6", "month", 1), ("taxi for 3 days", "Taxi for a trip", "3", "day", 1), ("harvest 5 acres wheat", "Harvesting", "5", "acre", 1),
+    ("3 mangoes", "Mangoes", "1", "piece", 3), ("6 bottles olive oil", "Olive oil", "1", "bottle", 6), ("48 diapers", "Baby diapers", "48", "piece", 1), ("2 packs of diapers", "Baby diapers", "1", "pack", 2),
+    ("3 bags of 25 kg rice", "Rice", "25", "kg", 3), ("25 kg rice 2 bags", "Rice", "25", "kg", 2), ("2 x 25 kg rice", "Rice", "25", "kg", 2), ("drinking water 20 litre 10 cans", "Drinking water cans", "20", "litre", 10),
+    ("400 thread count bed sheets", "Curtains and bed sheets", "1", "piece", 1), ("2 boxes of tiles", "Floor tiles", "1", "piece", 2),
+])
+def test_numbers_mean_what_was_said(things, text, title, size, unit, qty):
+    n = one(things, text)
+    assert (n["title"], n["size"], n["unit"], n["qty"]) == (title, size, unit, qty)
+
+
+def test_a_box_stays_a_box(things):
+    assert one(things, "2 boxes of tiles")["details"] == "Boxes of tiles"
+
+
+def test_any_number_of_anything_stays_that_number(things):
+    """n of a thing are together exactly n of it: no size may be multiplied in silently."""
+    for thing in things.things.values():
+        for n in (1, 2, 3, 4, 5, 7, 10, 12, 24, 30, 100, 144, 500, 750, 2000):
+            unit, size, sizes, qty = things.counted(thing, n)
+            assert Decimal(size) * qty * (12 if unit == "dozen" else 1) == n and 1 <= qty <= 500, (thing.title, n, unit, size, qty)
+
+
+def test_price_of_eggs_by_the_piece(things):
+    dozen, tray = things.usual("T-eggs", "dozen", "5", "IN", "INR"), things.usual("T-eggs", "piece", "60", "IN", "INR")
+    assert dozen and vars(dozen) == vars(tray)

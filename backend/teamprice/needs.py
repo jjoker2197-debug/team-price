@@ -95,9 +95,20 @@ lavadora televisor cama colchon matelas matratze cemento ladrillos varilla libro
 cumpleanos autoescuela casco albanil paneles solares unga""".split()
 _COUNT_WORD = re.compile(r"(" + "|".join(sorted((w for w in _NUMBERS if w not in ("half", "आधा", "do", "teen", "das", "char", "one", "ek", "एक")), key=len, reverse=True)) + r")(?=\s)")
 # "2 lamps" are two of them; in "3 phase motor" or "100 mbps internet" the number says what it is.
-_COUNT = re.compile(r"(\d{1,3})\s+(?!(?:inch(?:es)?|bhk|tons?|star|seater|doors?|burner|wheeler|phase|layer|ply|hp|kw|kva|kwh|watts?|w|v|volts?|amps?|ah|mah|mbps|gbps|gb|tb|mp|mm|cm|ft|feet|foot|"
+_COUNT = re.compile(r"(\d{1,5})\s+(?!(?:btu|rpm|psi|cc|lumens?|thread|karats?|carats?|channel|pin|blade|core|stroke|way|speed|class|grade|std|standard|percent|km|kms|miles?|am|pm|acres?|trips?|x|inch(?:es)?|bhk|tons?|star|seater|doors?|burner|wheeler|phase|layer|ply|hp|kw|kva|kwh|watts?|w|v|volts?|amps?|ah|mah|mbps|gbps|gb|tb|mp|mm|cm|ft|feet|foot|"
                     r"hours?|hrs?|days?|nights?|weeks?|months?|years?|yrs?|minutes?|mins?|rooms?|floors?|persons?|people|guests?|kids|children|adults|th|st|nd|rd)(?!\w))(?=\D)")
-_CONTAINER = re.compile(r"^(?:packs?|packets?|pkts?|pieces?|pcs|pc|nos?|units?|box|boxes|cans?|jars?|tins?|bottles?|sets?|pairs?)\s+of\s+(?=\S)")
+# "3 bags of 25 kg", "20 litre water 10 cans", "2 x 5 kg": how many of them, and how big each one is.
+_EACH = r"(?:bags?|sacks?|cans?|bottles?|packets?|pkts?|packs?|tins?|jars?|box(?:es)?|drums?|cylinders?|pieces?|pcs|pc|units?|nos?|बोरी|बोरे|पैकेट|डिब्बे|बोतल)"
+_TIMES = re.compile(rf"(?<!\S)(\d{{1,3}})\s*(?:x|×|\*|{_EACH}(?:\s+of)?)\s*(?=\d)|(?<=\s)(?:x|×|\*)\s*(\d{{1,3}})(?!\S)|(?<=\s)(\d{{1,3}})\s*{_EACH}(?!\S)")
+# What a thing is sold by, said with a number: "catering for 80 people", "gym 6 months", "taxi for 3 days".
+_SOLD_BY = {unit: re.compile(rf"(?:(?<!\S)(?:for|के लिए)\s+)?(?<!\S)(\d{{1,5}})\s*(?:{words})(?!\S)") for unit, words in {
+    "person": "people|persons?|guests?|pax|heads?|kids|children|adults|plates?|log|logon|mehman|लोग|लोगों|मेहमान|मेहमानों|बच्चे|बच्चों|personas|personnes|personen|pessoas|watu",
+    "month": "months?|mahine|mahina|महीने|महीना|meses|mois|monate", "day": "days?|din|दिन|dias|jours|tage|siku", "hour": "hours?|hrs?|ghante|ghanta|घंटे|घंटा|horas|heures|stunden",
+    "acre": "acres?|ekad|एकड़|एकड"}.items()}
+_SOLD_BY["plate"] = _SOLD_BY["person"]
+_TRAY = re.compile(r"(?<!\S)(?:trays?|crates?|ट्रे)(?!\S)")
+_WEIGHED = ("kg", "g", "litre", "ml", "metre", "sq_ft")
+_CONTAINER = re.compile(r"^(?:(packs?|packets?|pkts?|pieces?|pcs|pc|nos?|units?|box|boxes|cans?|jars?|tins?|bottles?|sets?|pairs?)\s+of|(packs|packets|pkts|pieces|pcs|nos|units|boxes|cans|jars|tins|bottles|sets|pairs))\s+(?=\S)")
 # Nothing here is sold through a team: the law treats these differently in every country, and app stores do not allow them.
 _NOT_HERE = re.compile(r"\b(?:(?:hand|shot)?guns?|pistols?|rifles?|weapons?|ammunition|ammo|bullets?|grenades?|explosives?|fireworks?|cigarettes?|cigars?|tobacco|vapes?|vaping|e cigarettes?|"
                        r"gutkha|hookah|alcohol|whisky|whiskey|vodka|rum|beer|wine|liquor|daru|sharab|drugs?|cannabis|weed|marijuana|ganja|cocaine|heroin|opium|steroids?|"
@@ -228,6 +239,8 @@ class Needs:
         amount = Decimal(size)
         if unit in ("g", "ml"):
             unit, amount = {"g": "kg", "ml": "litre"}[unit], amount / 1000
+        if {unit, thing.unit} == {"dozen", "piece"}:
+            unit, amount = thing.unit, amount / 12 if unit == "piece" else amount * 12
         if unit != thing.unit:
             return None
         low, high, scale, sources = row
@@ -267,7 +280,14 @@ class Needs:
     def _one(self, part: str) -> dict | None:
         part = _A_UNIT.sub("1 ", _NUMBER_OF.sub(lambda n: _NUMBERS[n.group(1)] + " ", part))
         size, unit, qty, rest = None, "", 1, part
-        m = _AMOUNT.search(part)
+        amounts = list(_AMOUNT.finditer(part))
+        weighed = next((a for a in amounts if _UNIT_OF.get(a.group(2)) in _WEIGHED), None)
+        times = _TIMES.search(part) if weighed else None
+        if times and (times.end() <= weighed.start() or times.start() >= weighed.end()):
+            qty = max(1, int(next(filter(None, times.groups()))))
+            part = part[:times.start()] + " " * (times.end() - times.start()) + part[times.end():]
+            weighed = _AMOUNT.search(part)
+        m = weighed if qty > 1 else amounts[0] if amounts else None
         if m:
             size, word = parse_amount(m.group(1), "."), m.group(2)
             unit = "sq_ft" if word.startswith("sq") else _UNIT_OF[word]
@@ -276,12 +296,16 @@ class Needs:
         # A number before the thing is how many ("2 lamps"); after it, it is part of the name ("iPhone 15", "class 5").
         counted = _COUNT_WORD.sub(lambda n: _NUMBERS[n.group(1)], said, count=1) if _COUNT_WORD.match(said) else said
         c = _COUNT.match(counted)
-        if c and 1 <= int(c.group(1)) <= 500:
-            qty, said = int(c.group(1)), counted[c.end():]
-        if c or m:
+        count = int(c.group(1)) if c else 0
+        if qty == 1 and count and (count <= 500 or count % 50 == 0):
+            said = counted[c.end():]
+        else:
+            c, count = None, 0
+        boxed = bool(c and re.match(r"(?:box|can|jar|tin)[a-z]*\s", said) and _CONTAINER.match(said))  # "2 boxes of tiles" are not two tiles: the word stays as a detail
+        if (c or m) and not boxed:
             said = _CONTAINER.sub("", said)
         said = re.sub(r"^(?:(?:for|of|with|in|on|at)\s+)+|(?:\s+(?:for|of|with|from|in|by|on|at))+$", "", said)
-        words = [w for w in _words(said) if w not in _QUIET]
+        words = [w for w in _words(_CONTAINER.sub("", said) if boxed else said) if w not in _QUIET]
         if not words:
             return None
         thing, used, maybe = self._match(words)
@@ -289,6 +313,20 @@ class Needs:
             bought = self._match(["new", *words])
             if bought[0] and "new" in bought[1]:
                 thing, used, maybe = bought
+        sizes = thing.sizes if thing else []
+        if not unit and thing and (by := _SOLD_BY.get(thing.unit)) and (n := by.search(said)) and int(n.group(1)):
+            said = re.sub(r"\s+", " ", said[:n.start()] + " " + said[n.end():]).strip(" ,-") or said
+            words = [w for w in _words(said) if w not in _QUIET]
+            if thing.sizes[0] == "1" and thing.unit in ("person", "plate") and int(n.group(1)) <= 500:
+                qty = int(n.group(1))
+            else:
+                size, unit = Decimal(n.group(1)), thing.unit
+        if count and size is not None:  # "2 25 kg rice"
+            qty = min(count, 500)
+        elif count:
+            packed = _CONTAINER.match(counted[c.end():])
+            unit, each, sizes, qty = self.counted(thing, count, (packed.group(1) or packed.group(2)) if packed else "", bool(_TRAY.search(said)))
+            size = Decimal(each)
         if unit == "g" and size and size >= 1000:
             unit, size = "kg", size / 1000
         if unit == "ml" and size and size >= 1000:
@@ -298,20 +336,38 @@ class Needs:
         if thing and size is not None and unit in ("kg", "g", "litre", "ml", "bag") and (thing.unit == "job" or thing.unit == "piece" and thing.theme not in ("grocery", "food", "farm")):
             # "clean my 1000 litre tank", "a 7 kg washing machine": how big the thing is, not how much of it.
             plain, unit, size = f"{plain}, {_plain(size)} {unit}", "", None
-        if thing and unit and unit not in (thing.unit, {"kg": "g", "litre": "ml"}.get(thing.unit)):
-            # "cement 50 bags" fits the list; "1 litre paneer" does not: then the person's own measure counts.
-            unit_out, sizes = unit, []
-        else:
-            unit_out, sizes = unit or (thing.unit if thing else "piece"), thing.sizes if thing else []
+        unit_out = unit or (thing.unit if thing else "piece")
+        if thing and unit_out not in (thing.unit, {"kg": "g", "litre": "ml"}.get(thing.unit)):
+            sizes = []  # "cement 50 bags" fits the list; "1 litre paneer" does not: then the person's own measure counts
         if thing and thing.kind == "monthly" and unit_out != thing.unit:  # "1 litre of milk a day": paid by the month
             plain, unit_out, sizes, size = f"{plain}, {_plain(size)} {unit}", thing.unit, thing.sizes, None
-        named = set(_words(thing.title)) if thing else set()
-        extra = bool(thing) and (any(w not in named and (w not in used or w in _BRANDS or w not in self._same) for w in words) or any(ch.isdigit() for ch in plain) or bool(_BRAND_NAMES.search(plain.lower())))
+        named = {w for t in _words(thing.title) for w in (t, t + "s")} if thing else set()
+        extra = bool(thing) and (boxed or any(w not in named and (w not in used or w in _BRANDS or w not in self._same) for w in words) or any(ch.isdigit() for ch in plain) or bool(_BRAND_NAMES.search(plain.lower())))
         return {"code": thing.code if thing else None, "title": thing.title if thing else plain, "names": thing.names if thing else {},
                 "details": plain if extra else "", "said": plain, "words_used": len(used), "asked_size": size is not None,
                 "kind": thing.kind if thing else "goods", "theme": thing.theme if thing else maybe[0].theme if maybe else "home", "unit": unit_out,
                 "size": _plain(size) if size is not None else (thing.sizes[0] if thing else "1"), "sizes": sizes, "qty": qty,
                 "others": [{"code": t.code, "title": t.title, "names": t.names} for t in maybe]}
+
+    def counted(self, thing: Thing | None, n: int, packed: str = "", tray: bool = False) -> tuple[str, str, list[str], int]:
+        """(unit, size of one, sizes to choose, how many): together exactly the n that was said. "30 eggs" are 30 eggs, not 30 trays."""
+        unit, sizes = (thing.unit, thing.sizes) if thing else ("piece", ["1"])
+        if tray and unit == "dozen":
+            return "piece", "30", [], min(n, 500)
+        if unit == "dozen":
+            return ("dozen", str(n // 12), sizes, 1) if n % 12 == 0 else ("piece", str(n), [], 1)
+        if unit == "pack" and not packed and n > 6:  # 48 diapers are not 48 packs
+            return "piece", str(n), [], 1
+        if unit in _WEIGHED and thing.kind == "goods":  # "3 mangoes": nobody said how heavy
+            one = "bottle" if packed.startswith("bottle") else "pack" if packed.startswith(("pack", "pkt")) else "piece"
+            return (one, "1", [], n) if n <= 12 else (one, str(n), [], 1)
+        if n > 500:
+            return (unit if unit not in _WEIGHED + ("job", "month") else "piece"), str(n), sizes, 1
+        if sizes[0] == "1":
+            return unit, "1", sizes, n
+        if str(n) in sizes:
+            return unit, str(n), sizes, 1
+        return (unit, "1", sizes, n) if "1" in sizes else (unit, str(n), sizes, 1)
 
     def _match(self, words: list[str]) -> tuple[Thing | None, set, list[Thing]]:
         """(the thing these words clearly name or None, the words that named it, things they may mean)."""

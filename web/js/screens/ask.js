@@ -61,7 +61,7 @@ export const ask = {
     near = null;
     if (route === "new") {
       said = ""; const x = thing(p[0]); needs = null; S.draw();
-      try { const r = await get("/v1/things/" + encodeURIComponent(p[0]), { cc: S.place.cc }); needs = [{ ...r, title: r.title || x?.title, qty: 1, others: [] }]; } catch (e) { fail(e); return history.back(); }
+      try { const r = await get("/v1/things/" + encodeURIComponent(p[0]), { cc: S.place.cc }); needs = [{ ...r, title: r.title || x?.title, others: [] }]; } catch (e) { fail(e); return history.back(); }
     } else if (route === "again") {
       needs = null; S.draw();
       try { const o = await get("/v1/teams/" + p[0]); needs = [{ code: o.code, title: o.title, names: o.names, details: o.details, theme: o.theme, kind: o.kind, unit: o.unit, size: o.size, sizes: o.sizes, qty: o.me?.qty || 1, others: [], usual: o.usual, copied: o.id }]; } catch (e) { fail(e); return history.back(); }
@@ -75,7 +75,7 @@ export const ask = {
     need: (el) => { read(); choose(+el.dataset.v); },
     other: async (el) => {
       read(); const o = f.others[el.dataset.v];
-      try { const r = await get("/v1/things/" + encodeURIComponent(o.code), { cc: S.place.cc }); needs[i] = { ...r, qty: f.qty, others: [], details: "", budget_minor: needs[i].budget_minor, ends_at: needs[i].ends_at }; choose(i); } catch (e) { fail(e); }
+      try { const r = await get("/v1/things/" + encodeURIComponent(o.code), { cc: S.place.cc, count: f.qty > 1 ? f.qty : null }); needs[i] = { ...r, others: [], details: "", budget_minor: needs[i].budget_minor, ends_at: needs[i].ends_at }; choose(i); } catch (e) { fail(e); }
     },
     size: (el) => { read(); f.size = el.dataset.v; S.draw(); refresh(); },
     "size-in": (el) => { const v = el.value.replace(",", "."); if (/^\d{1,6}(\.\d{1,3})?$/.test(v) && Number(v) > 0) { read(); f.size = v; clearTimeout(ask.w); ask.w = setTimeout(() => { S.draw(); refresh(); }, 500); } },

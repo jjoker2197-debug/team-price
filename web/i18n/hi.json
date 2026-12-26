@@ -787,7 +787,6 @@
 "The team ended without a deal.": "टीम बिना सौदे के खत्म हो गई।",
 "{name} cancelled their order.": "{name} ने अपना ऑर्डर रद्द किया।",
 "A buyer rated you with {stars} stars.": "एक खरीदार ने आपको {stars} स्टार दिए।",
-"size {n}": "साइज़ {n}",
 "one costs now, all in": "अभी एक का दाम, सब मिलाकर",
 "Your price for one: {price}": "एक के लिए आपका दाम: {price}",
 "From {a} to {b} in 1 step": "{a} से {b}, 1 कदम में",
@@ -795,5 +794,6 @@
 "You won. Buyers: {people}, {total} in all. See your customers.": "आप जीत गए। खरीदार: {people}, कुल {total}। अपने ग्राहक देखें।",
 "agreed for one, all in": "एक का तय दाम, सब मिलाकर",
 "No answer from the server. Last answer: {time}.": "सर्वर से जवाब नहीं मिला। पिछला जवाब: {time}।",
-"No shop has offered yet. If a shop near you uses Team Price, it gets a message. You can also ask real shops around you: it takes one tap each.": "अभी किसी दुकान ने दाम नहीं दिया। अगर आपके पास की कोई दुकान Team Price चलाती है, तो उसे संदेश जाता है। आप आसपास की असली दुकानों से भी पूछ सकते हैं: हर एक के लिए बस एक टैप।"
+"No shop has offered yet. If a shop near you uses Team Price, it gets a message. You can also ask real shops around you: it takes one tap each.": "अभी किसी दुकान ने दाम नहीं दिया। अगर आपके पास की कोई दुकान Team Price चलाती है, तो उसे संदेश जाता है। आप आसपास की असली दुकानों से भी पूछ सकते हैं: हर एक के लिए बस एक टैप।",
+"{n} pieces": "{n} पीस"
 }

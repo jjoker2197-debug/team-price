@@ -21,7 +21,7 @@ House cleaning | service | home | job | 1 | clean | Full home deep cleaning | ho
 Sofa cleaning | service | home | job | 1 | clean | Sofa cleaning | sofa cleaning;clean sofa;couch cleaning;sofa shampoo;upholstery cleaning;सोफा सफाई
 Carpet cleaning | service | home | job | 1 | clean | Carpet cleaning | carpet cleaning;clean carpet;rug cleaning;कालीन सफाई
 Window cleaning | service | home | job | 1 | clean | Window cleaning | window cleaning;clean windows;window washing;windows cleaned;खिड़की की सफाई
-Water tank cleaning | service | home | job | 1 | clean;plumber | Water tank cleaning | water tank cleaning;pani tanki;tanki saaf;tank cleaning;clean water tank;overhead tank;पानी की टंकी सफाई;टंकी की सफाई
+Water tank cleaning | service | home | job | 1 | clean;plumber | Water tank cleaning | water tank cleaning;pani tanki;tanki saaf;tank cleaning;clean water tank;overhead tank;clean tank;tank clean;पानी की टंकी सफाई;टंकी की सफाई
 Gutter cleaning | service | home | job | 1 | clean;roof | Gutter cleaning | gutter cleaning;clean gutters;नाली की सफाई
 Pressure washing | service | home | job | 1 | clean | Pressure washing | pressure washing;power washing;jet wash driveway;driveway cleaning;प्रेशर वॉश
 Pest control | service | home | job | 1 | pest | - | pest control;cockroach treatment;termite treatment;termite control;bed bugs;ants;kill cockroaches;exterminator;fumigation;पेस्ट कंट्रोल;दीमक
@@ -176,7 +176,7 @@ Toys | goods | fun | piece | 1 | toys | Toy | toy;toys;खिलौने
 
 ## Events
 Wedding photographer | service | event | job | 1 | photo | Wedding photography | wedding photographer;wedding photography;photographer;photo shoot;photography;event photographer;फोटोग्राफर;fotografo
-Catering | service | event | person | 100,50,200 | caterer | Catering per plate | catering;caterer;wedding food;halwai;catering per plate;कैटरिंग
+Catering | service | event | person | 100,50,200 | caterer | Catering per plate | catering;caterer;food for people;food for guests;लोगों का खाना;लोगों खाना;wedding food;halwai;catering per plate;कैटरिंग
 Party and wedding decoration | service | event | job | 1 | party | Wedding decoration | decoration;wedding decoration;birthday decoration;flower decoration;balloon decoration;decorator;सजावट
 Tent and chairs | service | event | job | 1 | party;hire | Tent house | tent house;tent;chair rental;chairs rent;shamiana;marquee hire;table hire;टेंट
 DJ and sound | service | event | job | 1 | party | DJ | dj;sound system;speaker hire;live band;डीजे
@@ -215,7 +215,7 @@ Fertiliser | goods | farm | bag | 10,20,50 | farm | - | fertiliser;fertilizer;ur
 Seeds | goods | farm | kg | 5,10,20 | farm | - | seeds;wheat seed;paddy seed;maize seed;hybrid seeds;बीज;semillas;mbegu
 Animal feed | goods | farm | bag | 10,20 | farm | Cattle feed bag | cattle feed;animal feed;cow feed;chicken feed;poultry feed;पशु आहार
 Tractor work | service | farm | hour | 5,2,10 | farm | - | tractor;tractor rent;ploughing;tractor hire;ट्रैक्टर;जुताई
-Harvesting | service | farm | acre | 5,2,10 | farm | - | harvesting;harvester;combine harvester;crop cutting;कटाई
+Harvesting | service | farm | acre | 5,2,10 | farm | - | harvesting;harvester;combine harvester;crop cutting;harvest;wheat harvest;harvest wheat;rice harvest;harvest rice;कटाई
 
 ## Papers and business
 Tax return | service | office | job | 1 | accountant | Income tax return filing | tax return;gst filing;gst return;income tax;itr;itr filing;tax filing;accountant;इनकम टैक्स

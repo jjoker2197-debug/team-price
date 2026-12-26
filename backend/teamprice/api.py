@@ -237,13 +237,17 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return out
 
     @app.get("/v1/things/{code}")
-    def thing(code: str, cc: str = Query(pattern=r"^[A-Z]{2}$"), unit: str = Query(default="", max_length=12), size: str = Query(default="", pattern=r"^(\d{1,6}(\.\d{1,3})?)?$")) -> dict:
+    def thing(code: str, cc: str = Query(pattern=r"^[A-Z]{2}$"), unit: str = Query(default="", max_length=12), size: str = Query(default="", pattern=r"^(\d{1,6}(\.\d{1,3})?)?$"),
+              count: int | None = Query(default=None, ge=1, le=99_999)) -> dict:
+        """What is known about one thing. With count: that many of it, as the right size and number."""
         found = needs.thing(code)
         if not found:
             raise Refused("gone", 404)
-        unit, size = unit or found.unit, size or found.sizes[0]
+        unit, size, sizes, qty = unit or found.unit, size or found.sizes[0], found.sizes, 1
+        if count:
+            unit, size, sizes, qty = needs.counted(found, count)
         usual = needs.usual(code, unit, size, cc, CURRENCY.get(cc, "USD"))
-        return {"code": code, "title": found.title, "names": found.names, "kind": found.kind, "theme": found.theme, "unit": unit, "size": size, "sizes": found.sizes,
+        return {"code": code, "title": found.title, "names": found.names, "kind": found.kind, "theme": found.theme, "unit": unit, "size": size, "sizes": sizes, "qty": qty,
                 "usual": vars(usual) if usual else None}
 
     @app.get("/v1/suggest")
