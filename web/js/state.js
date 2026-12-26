@@ -1,9 +1,11 @@
 // What this phone knows: the person, their place, the list of things. And the two questions the app may have to ask first.
-import { fail, get, post, put, setToken, signedIn, store } from "./api.js";
+import { fail, get, link, post, put, sayProblem, setToken, signedIn, store } from "./api.js";
 import { lang, t } from "./i18n.js";
 import { $, busy, esc, html, icon, raw, sheet, toast } from "./ui.js";
 
 export const S = { me: store.get("me"), place: store.get("place"), things: { themes: [], things: [] }, start: null, draw: () => {} };
+/** Grey bars while the server is asked. When it does not answer: say so, never "there is nothing". */
+export const waiting = (n = 3) => link.trouble ? html`<div class="note"><p>${sayProblem(link.trouble)}</p><button class="btn plain" data-do="retry">${icon.again}${t("Try again")}</button></div>` : html`${Array.from({ length: n }, () => html`<div class="wait"></div>`)}`;
 export const cur = () => S.place?.currency || "INR";
 export const setMe = (me) => { S.me = me; store.set("me", me); if (me?.place && !S.place) setPlace(me.place); };
 export const setPlace = (p) => { S.place = p; store.set("place", p); };
@@ -51,7 +53,7 @@ export async function needMe() {
     "me-save": async (form) => {
       busy($(".btn", form), true);
       try {
-        const r = await post("/v1/me", null, { name: $("#me-name").value.trim(), lang: lang(), place: S.place, accept_rules: true });
+        const r = await post("/v1/me", { name: $("#me-name").value.trim(), lang: lang(), place: S.place, accept_rules: true });
         setToken(r.token); store.set("recovery", r.recovery); setMe(r.me); sheet.close(true);
       } catch (e) { busy($(".btn", form), false); fail(e); }
     },

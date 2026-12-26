@@ -7,6 +7,7 @@ from pathlib import Path
 BACK = Path(__file__).resolve().parent.parent / "backend"
 sys.path.insert(0, str(BACK))
 os.environ.setdefault("TEAMPRICE_DB", str(BACK / "dev.db"))
+os.environ.setdefault("ADMIN_KEY", "only-for-this-computer")  # opens #admin here; the real server has its own
 os.environ.setdefault("PRICEFAIR_API", "https://pricefair-api.onrender.com")
 
 import uvicorn

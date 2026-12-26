@@ -18,7 +18,7 @@ export const num = (n) => new Intl.NumberFormat(now === "hi" ? "en-IN" : "en", {
 export const nameOf = (x) => x.names?.[now] || x.title;
 
 const loc = () => (now === "hi" ? "hi-IN-u-nu-latn" : "en-GB");
-export const day = (sec) => new Intl.DateTimeFormat(loc(), { weekday: "short", day: "numeric", month: "short" }).format(sec * 1000);
+export const day = (sec) => new Intl.DateTimeFormat(loc(), { weekday: "short", day: "numeric", month: "short", ...(new Date(sec * 1000).getFullYear() !== new Date().getFullYear() && { year: "numeric" }) }).format(sec * 1000);
 export const clock = (sec) => new Intl.DateTimeFormat(loc(), { hour: "numeric", minute: "2-digit" }).format(sec * 1000);
 export const dayClock = (sec) => `${day(sec)}, ${clock(sec)}`;
 /** Time left in words: the two biggest parts, never rounded up. */

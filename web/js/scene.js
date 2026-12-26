@@ -29,15 +29,16 @@ export const quiet = () => matchMedia("(prefers-reduced-motion: reduce)").matche
 /** A silent loop of the theme; people who asked for less movement or less data get the photo. */
 export const film = (theme, cls = "film") => { const m = FILMS.includes(theme) ? theme : themeOf(theme); return html`<div class="${cls}" data-k="film-${m}" data-same="${m}">${quiet() ? "" : html`<video src="media/${m}.mp4" poster="media/${m}.webp" muted loop playsinline autoplay disablepictureinpicture tabindex="-1" aria-hidden="true"></video>`}<img src="media/${m}.webp" alt=""></div>`; };
 /** People with raised arms. What they buy together can stand on their hands: one thing for every two people, or a big one in the middle. */
-export const crowd = (n = 9, lift = []) => raw(`<svg class="crowd" viewBox="0 ${lift.length ? -64 : 0} ${n * 40} ${lift.length ? 130 : 66}" aria-hidden="true">${lift.map((x, i) => {
+export const crowd = (n = 9, lift = [], room = 5) => raw(`<svg class="crowd" viewBox="${Math.min(0, (n - room) * 20)} ${lift.length ? -64 : 0} ${Math.max(n, room) * 40} ${lift.length ? 130 : 66}" aria-hidden="true">${lift.map((x, i) => {
   const w = lift.length === 1 ? 104 : 74, at = lift.length === 1 ? n * 20 : [40, 122, 238, 320][i];
   return `<image class="lift" style="animation-delay:${-i * .7}s" href="media/c/${themeOf(x)}.webp" x="${at - w / 2}" y="-62" width="${w}" height="70" preserveAspectRatio="xMidYMax meet"/>`; }).join("")}${Array.from({ length: n }, (_, i) => person(20 + i * 40, i % 2 ? 72 : 66, i + 1, CLOTH[[1, 2, 3, 4, 1, 5, 2, 3, 1][i % 9]])).join("")}</svg>`);
 
 /** How the best price for the whole team moved: only prices that were really offered. */
+export const prices = (moves) => moves.filter((m) => m.total != null && m.qty).map((m) => m.total / m.qty).filter((v, i, all) => !i || v !== all[i - 1]);
 export function chart(moves, label) {
-  const pts = moves.filter((m) => m.total != null && m.qty);
-  if (pts.length < 2) return "";
-  const v = pts.map((m) => m.total / m.qty), hi = Math.max(...v), lo = Math.min(...v), W = 320, H = 92, x = (i) => 6 + i * (W - 12) / (pts.length - 1), y = (n) => 10 + (hi === lo ? .5 : (hi - n) / (hi - lo)) * (H - 24);
+  const v = prices(moves);
+  if (v.length < 2) return "";
+  const hi = Math.max(...v), lo = Math.min(...v), W = 320, H = 92, x = (i) => 6 + i * (W - 12) / (v.length - 1), y = (n) => 10 + (hi === lo ? .5 : (hi - n) / (hi - lo)) * (H - 24);
   let d = `M${x(0)} ${y(v[0]).toFixed(1)}`;
   v.forEach((n, i) => { if (i) d += `H${x(i).toFixed(1)}V${y(n).toFixed(1)}`; });
   return html`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}"><path d="${d}V${H}H6Z" class="fill"/><path d="${d}" class="line"/><circle cx="${x(v.length - 1)}" cy="${y(v.at(-1)).toFixed(1)}" r="5" class="dot"/></svg>`;

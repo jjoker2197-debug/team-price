@@ -14,7 +14,7 @@ export class Problem extends Error { constructor(code, status) { super(code); th
 let token = store.get("token");
 export const signedIn = () => !!token;
 export const myToken = () => token;
-export function setToken(v) { token = v; store.set("token", v); }
+export function setToken(v) { token = v; store.set("token", v); store.set("kept", null); }
 
 export async function call(method, path, { query, body, admin, wait = 75 } = {}) {
   const q = query ? "?" + new URLSearchParams(Object.entries(query).filter(([, v]) => v != null && v !== "")) : "";
@@ -30,7 +30,34 @@ export async function call(method, path, { query, body, admin, wait = 75 } = {})
   throw new Problem(data?.error || (r.status === 422 ? "check_input" : r.status === 429 ? "slow_down" : "server"), r.status);
 }
 export const get = (path, query, more) => call("GET", path, { query, ...more });
-export const post = (path, query, body) => call("POST", path, { query, body });
+
+// ---- without a connection: the last answer stays on this phone for a week, and is always shown with its age
+export const link = { old: 0, trouble: null, turn: 0 };
+const kept = () => Object.fromEntries(Object.entries(store.get("kept") || {}).filter(([, k]) => k.at > Date.now() / 1000 - 7 * 86400));
+export const tidy = () => store.set("kept", kept());
+function keep(key, r) {
+  const all = { ...kept(), [key]: { at: Date.now() / 1000, r } };
+  store.set("kept", Object.fromEntries(Object.entries(all).sort((a, b) => b[1].at - a[1].at).slice(0, 25)));
+}
+/** Asks the server and hands the answer to show(). When it is slow or does not answer, show() gets the kept answer first and link.old says how old it is. */
+export async function getKept(path, query, more, show) {
+  const key = path + "?" + new URLSearchParams(Object.entries(query || {}).filter(([k, x]) => k !== "v" && x != null)), had = kept()[key], turn = link.turn;
+  const fall = () => { if (turn !== link.turn) return; link.old = had.at; show(had.r); };
+  const early = had && setTimeout(fall, 2500);
+  try {
+    const r = await get(path, query, more);
+    if (!r.same) keep(key, r);
+    if (turn === link.turn) { link.old = 0; link.trouble = null; }
+    clearTimeout(early); show(r);
+  } catch (e) {
+    clearTimeout(early);
+    if (had && (!e.status || e.status >= 500)) return fall();
+    if (turn === link.turn) link.trouble = e;
+    throw e;
+  }
+}
+/** What is sent goes in the body, never in the address: addresses can end up in log files. */
+export const post = (path, body = {}) => call("POST", path, { body });
 export const put = (path, body) => call("PUT", path, { body });
 export const del = (path) => call("DELETE", path);
 

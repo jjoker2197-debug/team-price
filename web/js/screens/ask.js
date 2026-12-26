@@ -1,11 +1,11 @@
 // From words to a team: check that the app understood, see teams that exist already, start a new one.
-import { fail, get, post, store } from "../api.js";
+import { fail, get, link, post, store } from "../api.js";
 import { fair } from "../fair.js";
 import { nameOf, num, t, tn } from "../i18n.js";
 import { parseMoney, plain } from "../money.js";
 import { film, sticker } from "../scene.js";
 import { sizeText } from "../share.js";
-import { cur, needMe, needPlace, S, thing } from "../state.js";
+import { cur, needMe, needPlace, S, thing, waiting } from "../state.js";
 import { $, busy, chips, empty, head, html, raw, stepper, toast } from "../ui.js";
 import { teamRow, THEME_NAMES } from "./home.js";
 
@@ -14,7 +14,7 @@ export const UNITS = () => ({ piece: t("piece"), job: t("job"), kg: "kg", g: "g"
 
 function form(n) {
   const h = n.ends_at ? Math.max(1, Math.round((n.ends_at - Date.now() / 1000) / 3600)) : 72;
-  return { code: n.code, title: n.title, names: n.names, details: n.details || "", theme: n.theme, kind: n.kind, unit: n.unit, size: n.size, sizes: n.sizes || [], qty: n.qty || 1, others: n.others || [], want: n.budget_minor ? plain(n.budget_minor, cur()) : "", alone: "",
+  return { code: n.code, title: n.title, names: n.names, details: n.details || "", theme: n.theme, kind: n.kind, unit: n.unit, size: n.size, sizes: [...(n.sizes || [])].sort((a, b) => a - b), qty: n.qty || 1, others: n.others || [], want: n.budget_minor ? plain(n.budget_minor, cur()) : "", alone: "",
     goal: 20, reach: S.place.cc === "IN" || n.kind !== "goods" ? 5 : 10, hours: h, fixed: n.ends_at ? h : null, private: false, usual: n.usual, copied: n.copied || null, sure: !!n.code };
 }
 async function choose(k) {
@@ -33,7 +33,7 @@ const read = () => { for (const k of ["title", "details", "want", "alone"]) { co
 export const ask = {
   nav: "home",
   render() {
-    if (!needs) return html`${head(t("Is this right?"))}<div class="pad chat"><p class="mine">${said}</p><p class="theirs" role="status">${t("Understanding what you need")}<span class="dots"><i></i><i></i><i></i></span></p></div>`;
+    if (!needs) return html`${head(t("Is this right?"))}<div class="pad chat"><p class="mine">${said}</p>${link.trouble ? waiting() : html`<p class="theirs" role="status">${t("Understanding what you need")}<span class="dots"><i></i><i></i><i></i></span></p>`}</div>`;
     if (!needs.length) return html`${head(t("Is this right?"))}${empty("", t("Tell me a little more"), t("Say what you want to buy or have done, for example: 25 kg rice, or AC service."), html`<a class="btn" href="#">${t("Try again")}</a>`)}`;
     const u = UNITS(), size = sizeText(f.unit, f.size), usualOne = f.usual && !f.alone ? f.usual : null;
     return html`<div class="wide two"><div class="left">${head(t("Is this right?"), S.place.name)}
@@ -67,7 +67,7 @@ export const ask = {
       try { const o = await get("/v1/teams/" + p[0]); needs = [{ code: o.code, title: o.title, names: o.names, details: o.details, theme: o.theme, kind: o.kind, unit: o.unit, size: o.size, sizes: o.sizes, qty: o.me?.qty || 1, others: [], usual: o.usual, copied: o.id }]; } catch (e) { fail(e); return history.back(); }
     } else {
       said = p.join("/"); needs = null; S.draw();
-      try { needs = await get("/v1/understand", { text: said, cc: S.place.cc, tz: -new Date().getTimezoneOffset() }); } catch (e) { fail(e); needs = []; if (e.code === "not_here") return void (location.hash = "#"); }
+      try { needs = await get("/v1/understand", { text: said, cc: S.place.cc, tz: -new Date().getTimezoneOffset() }); } catch (e) { fail(e); if (e.code === "not_here") return void (location.hash = "#"); if (e.code === "need") needs = []; else { link.trouble = e; return S.draw(); } }
     }
     if (needs.length) choose(0); else S.draw();
   },
@@ -91,7 +91,7 @@ export const ask = {
       if (!(await needMe())) return;
       busy($(".foot .btn", form), true);
       try {
-        const r = await post("/v1/teams", null, { code: f.code, title: f.title, details: f.details, theme: f.theme, kind: f.kind, unit: f.unit, size: f.size, qty: f.qty, alone_minor: alone, want_minor: want, goal: f.goal, reach_km: f.reach, hours: f.hours, private: f.private,
+        const r = await post("/v1/teams", { code: f.code, title: f.title, details: f.details, theme: f.theme, kind: f.kind, unit: f.unit, size: f.size, qty: f.qty, alone_minor: alone, want_minor: want, goal: f.goal, reach_km: f.reach, hours: f.hours, private: f.private,
           place: { name: S.place.name, label: S.place.label, cc: S.place.cc, lat: S.place.lat, lon: S.place.lon }, copied_from: f.copied });
         needs[i].done = r.id; store.set("fresh", r.id);
         const rest = needs.findIndex((n) => !n.done);

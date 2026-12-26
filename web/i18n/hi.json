@@ -619,8 +619,6 @@
 "Ask shops": "दुकानों से पूछें",
 "Offers": "दाम",
 "How the price for one moved": "एक का दाम कैसे बदला",
-"From {a} to {b}, in {n} steps": "{a} से {b}, {n} कदमों में",
-"No shop has offered yet. Shops with Team Price near you got a message. You can also ask real shops around you: it takes one tap each.": "अभी किसी दुकान ने दाम नहीं दिया। पास की Team Price वाली दुकानों को संदेश गया है। आप आसपास की असली दुकानों से भी पूछ सकते हैं: हर एक पर बस एक टैप।",
 "No shop has offered yet.": "अभी किसी दुकान ने दाम नहीं दिया।",
 "Is it a good price?": "क्या यह अच्छा दाम है?",
 "Searching the internet. This can take a minute.": "इंटरनेट पर खोज रहे हैं। एक मिनट लग सकता है।",
@@ -786,11 +784,16 @@
 "Neighbours want this. Make an offer.": "पड़ोसियों को यह चाहिए। दाम दें।",
 "Another shop is cheaper now. Can you go lower?": "अब दूसरी दुकान सस्ती है। क्या आप और घटा सकते हैं?",
 "Your offer is the best. The team decides now.": "आपका दाम सबसे अच्छा है। टीम अभी फैसला कर रही है।",
-"You won: {people} buyers, {total} in all. See your customers.": "आप जीते: {people} खरीदार, कुल {total}। अपने ग्राहक देखें।",
 "The team ended without a deal.": "टीम बिना सौदे के खत्म हो गई।",
 "{name} cancelled their order.": "{name} ने अपना ऑर्डर रद्द किया।",
 "A buyer rated you with {stars} stars.": "एक खरीदार ने आपको {stars} स्टार दिए।",
 "size {n}": "साइज़ {n}",
 "one costs now, all in": "अभी एक का दाम, सब मिलाकर",
-"Your price for one: {price}": "एक के लिए आपका दाम: {price}"
+"Your price for one: {price}": "एक के लिए आपका दाम: {price}",
+"From {a} to {b} in 1 step": "{a} से {b}, 1 कदम में",
+"From {a} to {b} in {n} steps": "{a} से {b}, {n} कदमों में",
+"You won. Buyers: {people}, {total} in all. See your customers.": "आप जीत गए। खरीदार: {people}, कुल {total}। अपने ग्राहक देखें।",
+"agreed for one, all in": "एक का तय दाम, सब मिलाकर",
+"No answer from the server. Last answer: {time}.": "सर्वर से जवाब नहीं मिला। पिछला जवाब: {time}।",
+"No shop has offered yet. If a shop near you uses Team Price, it gets a message. You can also ask real shops around you: it takes one tap each.": "अभी किसी दुकान ने दाम नहीं दिया। अगर आपके पास की कोई दुकान Team Price चलाती है, तो उसे संदेश जाता है। आप आसपास की असली दुकानों से भी पूछ सकते हैं: हर एक के लिए बस एक टैप।"
 }

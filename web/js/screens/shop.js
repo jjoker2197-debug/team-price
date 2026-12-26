@@ -1,10 +1,10 @@
 // The shop's side: a page, teams to offer to, the offer form with exact sums, offers that come by themselves.
-import { call, del, fail, get, put, signedIn } from "../api.js";
+import { call, del, fail, get, getKept, put, signedIn } from "../api.js";
 import { ago, clock, day, lang, nameOf, num, t, tn } from "../i18n.js";
 import { money, parseMoney, plain, quote } from "../money.js";
 import { crowd, film } from "../scene.js";
 import { sizeText, slotText, what } from "../share.js";
-import { choosePlace, needMe, S, setMe, thing } from "../state.js";
+import { choosePlace, needMe, S, setMe, thing, waiting } from "../state.js";
 import { $, ask, busy, chips, empty, head, html, icon, raw, stars, toast } from "../ui.js";
 import { UNITS } from "./ask.js";
 import { teamRow, THEME_NAMES } from "./home.js";
@@ -19,7 +19,7 @@ export const shop = {
   render() {
     if (!S.me?.shop) return html`<div class="wide two"><section class="cover tall">${film("shop")}<div><h1 tabindex="-1">${t("Get many customers at once")}</h1><p>${t("Teams of neighbours ask for one price. You offer once, serve them together, and get paid directly by them.")}</p></div></section>
       <div class="pad"><ul class="ok"><li>${icon.tick}<span>${t("Free: no fee, no commission, no contract")}</span></li><li>${icon.tick}<span>${t("You set the price for 5, 10 or 50 people")}</span></li><li>${icon.tick}<span>${t("Keep a secret lowest price: the app bids for you, never below it")}</span></li><li>${icon.tick}<span>${t("Customers come with a code, so you know they are real")}</span></li></ul><div class="foot"><a class="btn" href="#shop/edit">${t("Add my shop")}</a></div></div></div>`;
-    if (!data) return html`${head(S.me.shop.name)}<div class="pad"><div class="wait"></div><div class="wait"></div></div>`;
+    if (!data) return html`${head(S.me.shop.name)}<div class="pad">${waiting(2)}</div>`;
     const s = data.shop, act = data.offered.filter((o) => ["open", "deciding"].includes(o.state) || o.to_serve), old = data.offered.filter((o) => !act.includes(o));
     return html`<header class="top"><div><h1 tabindex="-1">${s.name}</h1><p>${[s.reviews ? t("{stars} stars from {n} buyers", { stars: s.stars, n: s.reviews }) : t("No ratings yet"), s.place].join(", ")}</p></div><a class="round" href="#shop/edit" aria-label="${t("Change my shop")}">${icon.edit}</a></header>
       <div class="wide two"><div class="left pad">${data.orders ? html`<div class="facts"><p><b class="num">${num(data.orders)}</b> ${t("orders served")}</p><p><b class="num">${money(data.money, s.currency, lang())}</b> ${t("earned with teams")}</p></div>` : ""}
@@ -28,7 +28,7 @@ export const shop = {
       <div class="right pad"><h2>${t("Teams looking for you")}</h2>${data.fresh.length ? html`<div class="list">${data.fresh.map((x) => html`${teamRow(x)}<a class="btn sun small" href="#t/${x.id}/offer">${t("Make an offer")}</a>`)}</div>` : empty(crowd(5), t("No new team right now"), t("You get a message when neighbours want something you sell. Tell your customers to start a team."))}
       ${old.length ? html`<h2>${t("Earlier")}</h2><div class="list">${old.slice(0, 20).map((x) => html`<a class="row2" href="#t/${x.id}"><span class="grow"><b>${nameOf(x)}</b><span class="q">${x.offer_state === "won" ? t("You won this one") : x.offer_state === "withdrawn" ? t("Taken back") : t("Another shop won, or the team ended")}</span></span>${icon.next}</a>`)}</div>` : ""}</div></div>`;
   },
-  async enter() { data = null; S.draw(); if (signedIn() && (!S.me || S.me.shop)) try { data = await get("/v1/shop"); setMe({ ...S.me, shop: data.shop }); } catch (x) { if (x.code === "no_shop") setMe({ ...S.me, shop: null }); else fail(x); } S.draw(); },
+  async enter() { data = null; S.draw(); if (signedIn() && (!S.me || S.me.shop)) try { await getKept("/v1/shop", null, {}, (r) => { data = r; setMe({ ...S.me, shop: data.shop }); S.draw(); }); return; } catch (x) { if (x.code === "no_shop") setMe({ ...S.me, shop: null }); else fail(x); } S.draw(); },
   acts: { drop: async (el) => { if (await ask(t("Remove these team prices?"), t("Offers you already made stay as they are."), t("Remove"))) try { data = await del("/v1/shop/usual/" + el.dataset.v); S.draw(); } catch (x) { fail(x); } } },
 };
 
@@ -143,8 +143,8 @@ const sayWhy = (c) => ({ own_team: t("You are a buyer in this team, so your shop
 let seen = null;
 export const shopPage = {
   nav: "home",
-  render: () => !seen ? html`${head(t("Shop"))}<div class="pad"><div class="wait"></div></div>` : html`${head(seen.name, seen.place)}<div class="cover">${film(seen.kinds[0])}</div><div class="pad"><div class="facts"><p>${seen.reviews ? html`<b class="num">${seen.stars.toFixed(1)}</b> ${tn(seen.reviews, "star average, 1 buyer", "stars, {n} buyers")}` : html`<b class="num">0</b> ${t("ratings so far")}`}</p>${seen.reviews ? html`<p><b class="num">${seen.as_agreed}/${seen.reviews}</b> ${t("say the price was exactly as agreed")}</p>` : ""}<p><b class="num">${num(seen.served)}</b> ${t("team orders served")}</p></div>
+  render: () => !seen ? html`${head(t("Shop"))}<div class="pad">${waiting(1)}</div>` : html`${head(seen.name, seen.place)}<div class="cover">${film(seen.kinds[0])}</div><div class="pad"><div class="facts"><p>${seen.reviews ? html`<b class="num">${seen.stars.toFixed(1)}</b> ${tn(seen.reviews, "star average, 1 buyer", "stars, {n} buyers")}` : html`<b class="num">0</b> ${t("ratings so far")}`}</p>${seen.reviews ? html`<p><b class="num">${seen.as_agreed}/${seen.reviews}</b> ${t("say the price was exactly as agreed")}</p>` : ""}<p><b class="num">${num(seen.served)}</b> ${t("team orders served")}</p></div>
     ${seen.about ? html`<p>${seen.about}</p>` : ""}<p class="q">${t("Here since {date}. Ratings come only from people who really bought here.", { date: day(seen.since) })}</p>${seen.words.length ? html`<h2>${t("What buyers say")}</h2><ul class="people">${seen.words.map((w) => html`<li><div class="line"><b>${w.name}</b>${stars(w.stars)}</div>${w.words ? html`<p>${w.words}</p>` : ""}<p class="q">${w.title}, ${ago(Date.now() / 1000 - w.reviewed_at)}${w.as_agreed ? "" : html`. <b>${t("Price not as agreed")}</b>`}</p></li>`)}</ul>` : ""}</div>`,
-  async enter(p) { seen = null; S.draw(); try { seen = await get("/v1/shops/" + p[0]); S.draw(); } catch (z) { fail(z); history.back(); } },
+  async enter(p) { seen = null; S.draw(); try { await getKept("/v1/shops/" + p[0], null, {}, (r) => { seen = r; S.draw(); }); } catch (z) { fail(z); if (z.status === 404) history.back(); else S.draw(); } },
   acts: {},
 };

@@ -1,11 +1,11 @@
 // One team, from the first member to the review. The server sends every number; this file only shows them.
-import { call, del, fail, get, post, signedIn, store } from "../api.js";
+import { call, del, fail, get, getKept, link, post, signedIn, store } from "../api.js";
 import { fair, online } from "../fair.js";
 import { ago, left, lang, nameOf, num, t, tn } from "../i18n.js";
 import { money, parseMoney, plain } from "../money.js";
-import { chart, crowd, film, scene, sticker } from "../scene.js";
+import { chart, crowd, film, prices, scene, sticker } from "../scene.js";
 import { calendar, copy, friendText, poster, qrPath, sharePoster, shareText, shopText, slotText, slotTimes, teamLink, what, whatsapp } from "../share.js";
-import { needMe, S } from "../state.js";
+import { needMe, S, waiting } from "../state.js";
 import { $, ask, busy, chips, empty, head, html, icon, raw, sheet, stars, stepper, toast } from "../ui.js";
 
 let id = null, x = null, timer = null, quietFor = 0, skew = 0, web = null, shops = null, pick = {}, tel = null, gone = null, rate = {};
@@ -22,12 +22,14 @@ function take(r) {
   const before = x; x = r;
   if (before?.id === x.id && before.offers.length && x.offers.length && best()?.total < before.offers.find((o) => o.id === before.best)?.total && x.qty === before.qty) toast(t("The price just fell to {price}", { price: m(best().mine) }));
   if (x.state === "deciding" && pick.for !== x.best) pick = { for: x.best, most: x.me?.answer === "yes" ? x.me.most_minor : x.me?.choices?.[0]?.pay, slot: x.me?.slot || best()?.slots[0] || "", contact: x.me?.contact || store.get("contact") || "" };
-  if (x.in_it && ["booked", "done"].includes(x.state) && x.me.state === "booked" && !tel) get(`/v1/teams/${id}/contact`).then((r) => { tel = r; S.draw(); }).catch(() => {});
+  if (x.in_it && ["booked", "done"].includes(x.state) && x.me.state === "booked" && !tel) getKept(`/v1/teams/${id}/contact`, null, {}, (r) => { tel = r; S.draw(); }).catch(() => {});
   S.draw();
+  if (before?.id === x.id && before.state !== x.state) scrollTo({ top: 0 }); // the deciding or the ticket is up there
 }
 async function load() {
-  try { const r = await get("/v1/teams/" + id, { v: x?.id === id ? x.version : null }, { wait: x ? 20 : 75 }); quietFor = r.same ? quietFor + 1 : 0; take(r); }
-  catch (e) { if (!x) { gone = e.code; S.draw(); if (e.status !== 404) fail(e); } }
+  const asked = id;
+  try { await getKept("/v1/teams/" + id, { v: x?.id === id ? x.version : null }, { wait: x ? 20 : 75 }, (r) => { if (asked !== id) return; quietFor = r.same ? quietFor + 1 : 0; take(r); S.draw(); }); }
+  catch (e) { if (!x && asked === id) { if (e.status === 404) gone = e.code; S.draw(); if (!gone) fail(e); } }
 }
 function again() {
   clearTimeout(timer);
@@ -70,9 +72,9 @@ function top() {
   if (["failed", "cancelled"].includes(x.state) || (["booked", "done"].includes(x.state) && !x.shop?.customers))
     return html`<section class="over">${film(x.theme)}<div><h2>${x.state === "failed" || x.state === "cancelled" ? t("This team has ended") : x.me ? t("You are not in this deal") : t("This team has made its deal")}</h2><p>${why()[x.why] || (x.me?.state === "out" ? t("You said no, did not answer, or the price went over what you agreed to.") : t("Start your own for the same thing."))}</p><a class="btn sun" href="#again/${x.id}">${t("Start it again")}</a></div></section>`;
   const share = Math.min(1, x.qty / x.goal), price = b ? m(b.mine) : t("No offer yet");
-  return html`${scene({ theme: x.theme, people: x.people, goal: x.goal, share, price, small: b ? (myQty() > 1 ? t("you pay now for {n}", { n: myQty() }) : x.in_it ? t("you pay now, all in") : selling() ? t("one costs now, all in") : t("you would pay now, all in")) : t("shops can offer") })}
+  return html`${scene({ theme: x.theme, people: x.people, goal: x.goal, share, price, small: b ? (myQty() > 1 ? t("you pay now for {n}", { n: myQty() }) : x.in_it ? t("you pay now, all in") : selling() ? (open || x.state === "deciding" ? t("one costs now, all in") : t("agreed for one, all in")) : t("you would pay now, all in")) : t("shops can offer") })}
     <div class="pad countline"><p class="count"><b class="num">${num(x.qty)}</b><span>${x.qty !== x.people ? t("of {goal} wanted, by {n} people", { goal: num(x.goal), n: num(x.people) }) : t("of {goal} people", { goal: num(x.goal) })}</span></p>
-    <p class="time">${icon.clock}<span>${open ? t("{time} left", { time: left(x.ends_at - nowSec()) }) : t("Answer within {time}", { time: left(x.decide_until - nowSec()) })}</span></p>
+    ${!open && x.state !== "deciding" ? "" : html`<p class="time">${icon.clock}<span>${open ? t("{time} left", { time: left(x.ends_at - nowSec()) }) : t("Answer within {time}", { time: left(x.decide_until - nowSec()) })}</span></p>`}
     ${x.next && open ? html`<p class="nextstep">${tn(x.next.more, "1 more and one costs {price}", "{n} more and one costs {price}", { price: m(x.next.unit) })}</p>` : ""}</div>`;
 }
 function main() {
@@ -97,13 +99,13 @@ function ticket() {
       ${y.served_at ? "" : html`<p class="q">${t("Show this code when you get it")}</p><b class="code">${y.code.split("").join(" ")}</b>`}</div><p class="small">${PAY()[o.pay_when]}. ${t("Never pay anybody who is not the shop.")}</p>
     ${tel && !y.served_at ? html`<div class="grid2"><a class="btn sun" href="tel:${tel.phone}">${icon.phone}${t("Call the shop")}</a><a class="btn sun" target="_blank" rel="noopener" href="${whatsapp(t("Hello {shop}, I am from the Team Price team for {thing}.", { shop: tel.name, thing: nameOf(x) }), tel.phone.replace(/\D/g, ""))}">${icon.chat}WhatsApp</a>
       <a class="btn dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${tel.name} ${tel.place}`)}">${icon.route}${t("Find on the map")}</a>${slot ? html`<button class="btn dark" data-do="calendar">${icon.date}${t("Add to calendar")}</button>` : ""}</div>` : ""}
-    ${!y.served_at && !y.missed_at ? html`<button class="link light" data-do="giveup">${t("I cannot take it after all")}</button>` : ""}${y.missed_at ? html`<p class="small">${t("The shop says you did not come. If that is wrong, show your code there or write in the chat.")}</p>` : ""}${crowd(9, [x.theme])}</section>
+    ${!y.served_at && !y.missed_at ? html`<button class="link light" data-do="giveup">${t("I cannot take it after all")}</button>` : ""}${y.missed_at ? html`<p class="small">${t("The shop says you did not come. If that is wrong, show your code there or write in the chat.")}</p>` : ""}${crowd(Math.min(9, Math.max(1, x.people)), [x.theme], 9)}</section>
     ${y.served_at || nowSec() > x.booked_at + 86400 ? review(y, o) : ""}`;
 }
 const review = (y, o) => html`<section class="pad"><h2>${y.stars ? t("Your rating") : t("How was {shop}?", { shop: o.shop.name })}</h2><div class="rate" role="radiogroup" aria-label="${t("Stars")}">${[1, 2, 3, 4, 5].map((n) => html`<button data-do="star" data-v="${n}" role="radio" aria-checked="${(rate.stars ?? y.stars) === n}" class="${n <= (rate.stars ?? y.stars ?? 0) ? "on" : ""}" aria-label="${tn(n, "1 star", "{n} stars")}">${icon.star}</button>`)}</div>
   <p class="lab">${t("Was the price exactly as agreed?")}</p>${chips("agreed", [["yes", t("Yes")], ["no", t("No")]], (rate.agreed ?? (y.as_agreed == null ? null : y.as_agreed ? "yes" : "no")))}
   <div class="field"><label for="words">${t("A few words for others")}</label><input id="words" maxlength="300" value="${y.words || ""}"></div><button class="btn" data-do="review">${y.stars ? t("Change my rating") : t("Send my rating")}</button>
-  <div class="grid2"><button class="btn plain" data-do="poster-saved">${icon.image}${t("Share my saving")}</button><a class="btn plain" href="#again/${x.id}">${icon.again}${t("Buy it again")}</a></div></section>`;
+  <div class="grid2">${(y.normal_minor ?? 0) > y.pay_minor ? html`<button class="btn plain" data-do="poster-saved">${icon.image}${t("Share my saving")}</button>` : ""}<a class="btn plain" href="#again/${x.id}">${icon.again}${t("Buy it again")}</a></div></section>`;
 
 function shopSide() {
   const s = x.shop;
@@ -121,11 +123,11 @@ const chat = () => !x.messages ? "" : html`<section class="pad" id="chat"><h2>${
 const members = () => !x.members ? "" : html`<section class="pad"><h2>${t("Who is in")}</h2><ul class="faces">${x.members.map((p) => html`<li data-k="m${p.id}"><i style="--h:${parseInt(p.id.slice(0, 2), 16) % 6}">${[...p.name][0]?.toUpperCase()}</i>${p.me ? t("You") : p.name}${p.qty > 1 ? ` × ${p.qty}` : ""}${x.state === "deciding" && p.answered ? html`<span class="${p.yes ? "yes" : "no"}">${p.yes ? icon.tick : icon.close}</span>` : ""}</li>`)}</ul></section>`;
 
 function side() {
-  const b = best(), open = x.state === "open";
+  const b = best(), open = x.state === "open", steps = prices(x.moves);
   return html`${decide()}${shopSide()}
     ${x.in_it && open ? html`<section class="pad"><div class="grid2"><button class="btn" data-do="share">${icon.share}${t("Bring people")}</button><a class="btn sun" href="#t/${x.id}/shops">${icon.shop}${t("Ask shops")}</a></div>${x.asked.length ? html`<p class="q">${tn(x.asked.length, "1 shop was asked: {names}", "{n} shops were asked: {names}", { names: x.asked.slice(0, 3).map((a) => a.name).join(", ") })}</p>` : ""}</section>` : ""}
-    <section class="pad"><h2>${x.offers.length > 1 && x.state === "open" ? t("Shops compete") : t("Offers")}</h2>${x.offers.length ? html`<ul class="offers">${x.offers.map(offer)}</ul>${chart(x.moves, t("How the price for one moved")) ? html`<h3>${t("How the price for one moved")}</h3>${chart(x.moves, t("How the price for one moved"))}<p class="q">${t("From {a} to {b}, in {n} steps", { a: m(Math.ceil(x.moves[0].total / x.moves[0].qty)), b: m(Math.ceil(x.moves.at(-1).total / x.moves.at(-1).qty)), n: x.moves.length - 1 })}</p>` : ""}`
-      : html`<p>${x.in_it ? t("No shop has offered yet. Shops with Team Price near you got a message. You can also ask real shops around you: it takes one tap each.") : t("No shop has offered yet.")}</p>`}</section>
+    <section class="pad"><h2>${x.offers.length > 1 && x.state === "open" ? t("Shops compete") : t("Offers")}</h2>${x.offers.length ? html`<ul class="offers">${x.offers.map(offer)}</ul>${steps.length > 1 ? html`<h3>${t("How the price for one moved")}</h3>${chart(x.moves, t("How the price for one moved"))}<p class="q">${tn(steps.length - 1, "From {a} to {b} in 1 step", "From {a} to {b} in {n} steps", { a: m(Math.ceil(steps[0])), b: m(Math.ceil(steps.at(-1))) })}</p>` : ""}`
+      : html`<p>${x.in_it ? t("No shop has offered yet. If a shop near you uses Team Price, it gets a message. You can also ask real shops around you: it takes one tap each.") : t("No shop has offered yet.")}</p>`}</section>
     ${["open", "deciding"].includes(x.state) ? html`<section class="pad"><h2>${t("Is it a good price?")}</h2>${fair(x.usual, b ? Math.ceil(b.total / x.qty) : null, x.currency)}${web ? (web === "wait" ? html`<p class="q" role="status">${t("Searching the internet. This can take a minute.")}<span class="dots"><i></i><i></i><i></i></span></p>` : online(web, b ? Math.ceil(b.total / x.qty) : null, x.currency)) : S.start?.online_prices && x.in_it ? html`<button class="btn plain small" data-do="web">${icon.web}${t("Look on the internet")}</button>` : ""}</section>` : ""}
     ${members()}${chat()}`;
 }
@@ -133,7 +135,7 @@ function side() {
 export const team = {
   nav: "teams",
   render() {
-    if (!x || x.id !== id) return gone ? html`${head("")}${empty(crowd(5, ["any"]), t("This team is not here"), t("The link may be wrong, or the team was removed."), html`<a class="btn" href="#">${t("Go to the start")}</a>`)}` : html`${head("")}<div class="scene wait"></div><div class="pad"><div class="wait"></div><div class="wait"></div></div>`;
+    if (!x || x.id !== id) return gone ? html`${head("")}${empty(crowd(5, ["any"]), t("This team is not here"), t("The link may be wrong, or the team was removed."), html`<a class="btn" href="#">${t("Go to the start")}</a>`)}` : html`${head("")}${link.trouble ? "" : html`<div class="scene wait"></div>`}<div class="pad">${waiting(2)}</div>`;
     return html`${head(nameOf(x), [what(x), x.place].filter(Boolean).join(", "), html`<button class="round" data-do="menu" aria-label="${t("More")}">${icon.more}</button>`)}<div class="wide two"><div class="left">${top()}</div><div class="right">${side()}${main()}</div></div>`;
   },
   async enter(p) {
@@ -215,14 +217,13 @@ export const askShops = {
     const asked = new Map(x.asked?.map((a) => [a.shop_key, a]));
     return html`${head(t("Ask shops near you"), nameOf(x))}<div class="pad"><p>${t("These are real shops from OpenStreetMap around {place}. One tap opens a message that is already written. The shop can answer with an offer in your team, free and without an app.", { place: x.place })}</p>
       <div class="grid2"><button class="btn plain" data-do="any-shop">${icon.share}${t("A shop I know")}</button><button class="btn plain" data-do="copy-shop">${icon.copy}${t("Copy the message")}</button></div>
-      ${shops === null ? html`<p class="q" role="status">${t("Looking for shops around you")}<span class="dots"><i></i><i></i><i></i></span></p><div class="wait"></div><div class="wait"></div>` : shops.length ? html`<ul class="shops">${shops.map((s) => { const a = asked.get(s.key), text = shopText(x, s.name); return html`<li data-k="${s.key}"><div class="line"><b>${s.name}</b><span class="q">${t("{km} km", { km: num(s.km) })}</span></div>${s.address ? html`<p class="q">${s.address}</p>` : ""}${a ? html`<p class="v good">${icon.tick}<b>${t("Asked by {name}", { name: a.who })}</b></p>` : ""}
+      ${shops === null ? html`${link.trouble ? "" : html`<p class="q" role="status">${t("Looking for shops around you")}<span class="dots"><i></i><i></i><i></i></span></p>`}${waiting(2)}` : shops.length ? html`<ul class="shops">${shops.map((s) => { const a = asked.get(s.key), text = shopText(x, s.name); return html`<li data-k="${s.key}"><div class="line"><b>${s.name}</b><span class="q">${t("{km} km", { km: num(s.km) })}</span></div>${s.address ? html`<p class="q">${s.address}</p>` : ""}${a ? html`<p class="v good">${icon.tick}<b>${t("Asked by {name}", { name: a.who })}</b></p>` : ""}
         <div class="acts">${s.whatsapp ? html`<a data-do="asked" data-how="whatsapp" data-v="${s.key}" target="_blank" rel="noopener" href="${whatsapp(text, s.whatsapp)}">${icon.chat}WhatsApp</a>` : ""}${s.phone ? html`<a data-do="asked" data-how="call" data-v="${s.key}" href="tel:${s.phone}">${icon.phone}${t("Call")}</a>` : ""}${s.email ? html`<a data-do="asked" data-how="email" data-v="${s.key}" href="mailto:${s.email}?subject=${encodeURIComponent(nameOf(x))}&body=${encodeURIComponent(text)}">${t("Email")}</a>` : ""}${s.website ? html`<a target="_blank" rel="noopener noreferrer" href="${s.website}">${icon.web}${t("Website")}</a>` : ""}<a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${s.lat}&mlon=${s.lon}#map=18/${s.lat}/${s.lon}">${icon.route}${t("Map")}</a>${!a && !s.phone && !s.email ? html`<button data-do="asked" data-how="visit" data-v="${s.key}">${icon.tick}${t("I went there")}</button>` : ""}</div></li>`; })}</ul><p class="q">${t("Shop details: © OpenStreetMap contributors. They can be old; the app does not check them.")}</p>` : html`<p class="note">${t("The free map knows no such shop here. Send the message to a shop you know.")}</p>`}</div>`;
   },
   async enter(p) {
-    if (id !== p[0] || !x) { id = p[0]; x = null; try { x = await get("/v1/teams/" + id); } catch (e) { fail(e); return void (location.hash = "#"); } }
+    if (id !== p[0] || !x) { id = p[0]; x = null; try { await getKept("/v1/teams/" + id, null, {}, (r) => { x = r; S.draw(); }); } catch (e) { fail(e); return void (location.hash = "#"); } }
     shops = null; S.draw();
-    try { shops = (await get(`/v1/teams/${id}/shops`, null, { wait: 60 })).shops; } catch (e) { shops = []; fail(e); }
-    S.draw();
+    try { await getKept(`/v1/teams/${id}/shops`, null, { wait: 60 }, (r) => { shops = r.shops; S.draw(); }); } catch (e) { S.draw(); fail(e); }
   },
   acts: {
     asked: (el) => { const s = shops.find((k) => k.key === el.dataset.v); post(`/v1/teams/${id}/asked`, { key: s.key, name: s.name, how: el.dataset.how }).then(take).catch(() => {}); return true; },

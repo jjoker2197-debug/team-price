@@ -1,6 +1,7 @@
 import os
 import sys
 from pathlib import Path
+from urllib.parse import parse_qsl
 
 os.environ["TEAMPRICE_NO_AUTOCREATE"] = "1"
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -34,6 +35,9 @@ class World:
 
     def call(self, method, path, who=None, status=200, **more):
         head = {"Authorization": f"Bearer {who}"} if who else {}
+        if method == "POST" and "?" in path and "json" not in more:  # short to write here; the app itself sends it in the body
+            path, _, rest = path.partition("?")
+            more["json"] = dict(parse_qsl(rest))
         r = self.http.request(method, path, headers={**head, **more.pop("headers", {})}, **more)
         assert r.status_code == status, (method, path, r.status_code, r.text[:400])
         return r.json()

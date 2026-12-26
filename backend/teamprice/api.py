@@ -16,7 +16,7 @@ from collections import defaultdict, deque
 from pathlib import Path
 from typing import Annotated, Literal
 
-from fastapi import Depends, FastAPI, Header, Query, Request
+from fastapi import Body, Depends, FastAPI, Header, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse
@@ -258,7 +258,7 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return {**made, "me": service.me(made["id"])}
 
     @app.post("/v1/recover")
-    def recover(request: Request, code: str = Query(min_length=10, max_length=40)) -> dict:
+    def recover(request: Request, code: str = Body(embed=True, min_length=10, max_length=40)) -> dict:
         limit.check(address(request), "recover", 10, 3600)
         made = service.recover(code)
         return {**made, "me": service.me(made["id"])}
@@ -281,7 +281,7 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return views.news(pid)
 
     @app.post("/v1/news/read")
-    def read_news(pid: Me, team: str | None = Query(default=None, max_length=12)) -> dict:
+    def read_news(pid: Me, team: str | None = Body(default=None, embed=True, max_length=12)) -> dict:
         views.read_news(pid, team)
         return {"ok": True}
 
@@ -294,8 +294,8 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return views.saved(pid)
 
     @app.post("/v1/push")
-    def subscribe(pid: Me, endpoint: Annotated[str, Query(max_length=1000)], p256dh: Annotated[str, Query(pattern=r"^[\w-]{80,100}=*$")],
-                  auth: Annotated[str, Query(pattern=r"^[\w-]{16,40}=*$")]) -> dict:
+    def subscribe(pid: Me, endpoint: Annotated[str, Body(max_length=1000)], p256dh: Annotated[str, Body(pattern=r"^[\w-]{80,100}=*$")],
+                  auth: Annotated[str, Body(pattern=r"^[\w-]{16,40}=*$")]) -> dict:
         if not PUSH_HOSTS.match(endpoint):  # the server writes only to the browsers' own message services
             raise Refused("push_host", 422)
         with db.tx() as t:
@@ -310,8 +310,8 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return {"ok": True}
 
     @app.post("/v1/watches")
-    def watch(pid: Me, place: PlaceIn, code: str | None = Query(default=None, max_length=80), title: str = Query(default="", max_length=80), theme: str = Query(default="home", max_length=20),
-              reach_km: int = Query(default=10, ge=0, le=100)) -> dict:
+    def watch(pid: Me, place: PlaceIn, code: str | None = Body(default=None, max_length=80), title: str = Body(default="", max_length=80), theme: str = Body(default="home", max_length=20),
+              reach_km: int = Body(default=10, ge=0, le=100)) -> dict:
         return {"id": service.watch(pid, code, title, theme, place.out(), reach_km)}
 
     @app.delete("/v1/watches/{wid}")
@@ -350,7 +350,7 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return act(service.leave, pid, tid)
 
     @app.post("/v1/teams/{tid}/vote")
-    def vote(tid: TeamId, pid: Me, offer: str | None = Query(default=None, max_length=20)) -> dict:
+    def vote(tid: TeamId, pid: Me, offer: str | None = Body(default=None, embed=True, max_length=20)) -> dict:
         return act(service.vote, pid, tid, offer)
 
     @app.post("/v1/teams/{tid}/close")
@@ -366,7 +366,7 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return act(service.answer, pid, tid, body.yes, body.most_minor, body.slot, body.contact)
 
     @app.post("/v1/teams/{tid}/say")
-    def say(tid: TeamId, pid: Me, text: Annotated[str, Query(min_length=1, max_length=500)]) -> dict:
+    def say(tid: TeamId, pid: Me, text: Annotated[str, Body(embed=True, min_length=1, max_length=500)]) -> dict:
         limit.check(pid, "say", 30, 600)
         return act(service.say, pid, tid, text)
 
@@ -375,11 +375,11 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return views.contact(pid, tid)
 
     @app.post("/v1/teams/{tid}/review")
-    def review(tid: TeamId, pid: Me, stars: int = Query(ge=1, le=5), as_agreed: bool = Query(), words: str = Query(default="", max_length=400)) -> dict:
+    def review(tid: TeamId, pid: Me, stars: int = Body(ge=1, le=5), as_agreed: bool = Body(), words: str = Body(default="", max_length=400)) -> dict:
         return act(service.review, pid, tid, stars, as_agreed, words)
 
     @app.post("/v1/teams/{tid}/repeat")
-    def repeat(tid: TeamId, pid: Me, days: int = Query(ge=0, le=400)) -> dict:
+    def repeat(tid: TeamId, pid: Me, days: int = Body(embed=True, ge=0, le=400)) -> dict:
         return act(service.repeat, pid, tid, days)
 
     @app.get("/v1/teams/{tid}/shops")
@@ -397,7 +397,7 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
             raise Refused("map_busy", 503)
 
     @app.post("/v1/teams/{tid}/asked")
-    def asked(tid: TeamId, pid: Me, key: str = Query(max_length=40), name: str = Query(max_length=100), how: Literal["whatsapp", "call", "sms", "email", "website", "visit"] = "whatsapp") -> dict:
+    def asked(tid: TeamId, pid: Me, key: str = Body(max_length=40), name: str = Body(max_length=100), how: Literal["whatsapp", "call", "sms", "email", "website", "visit"] = Body(default="whatsapp")) -> dict:
         return act(service.asked, pid, tid, key, name, how)
 
     @app.get("/v1/teams/{tid}/online")
@@ -423,13 +423,13 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return market.look(asked, needs.usual(code, unit, size, cc, currency), service.now())
 
     @app.post("/v1/report")
-    def report(pid: Me, kind: Literal["message", "team", "shop"], target: str = Query(max_length=40), why: str = Query(default="", max_length=300)) -> dict:
+    def report(pid: Me, kind: Literal["message", "team", "shop"] = Body(), target: str = Body(max_length=40), why: str = Body(default="", max_length=300)) -> dict:
         limit.check(pid, "report", 20, 86400)
         service.report(pid, kind, target, why)
         return {"ok": True}
 
     @app.post("/v1/teams/{tid}/block")
-    def block(tid: TeamId, pid: Me, member: str = Query(max_length=12), on: bool = True) -> dict:
+    def block(tid: TeamId, pid: Me, member: str = Body(max_length=12), on: bool = Body(default=True)) -> dict:
         return act(service.block, pid, tid, member, on)
 
     # ---------------------------------------------------------------- shops
@@ -461,13 +461,13 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return act(service.withdraw, pid, tid)
 
     @app.post("/v1/teams/{tid}/served")
-    def served(tid: TeamId, pid: Me, code: str = Query(max_length=8)) -> dict:
+    def served(tid: TeamId, pid: Me, code: str = Body(embed=True, max_length=8)) -> dict:
         limit.check(pid, f"served-{tid}", 40, 600)  # a shop cannot try all codes
         who = service.served(pid, tid, code)
         return {"who": who, "team": views.team(pid, tid)}
 
     @app.post("/v1/teams/{tid}/missed")
-    def missed(tid: TeamId, pid: Me, member: str = Query(max_length=12)) -> dict:
+    def missed(tid: TeamId, pid: Me, member: str = Body(embed=True, max_length=12)) -> dict:
         return act(service.missed, pid, tid, member)
 
     @app.post("/v1/shop/usual")
@@ -492,7 +492,7 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         return service.reports()
 
     @app.post("/v1/admin/judge", dependencies=[Depends(owner)])
-    def judge(kind: Literal["message", "team", "shop"], target: str, keep: bool) -> dict:
+    def judge(kind: Literal["message", "team", "shop"] = Body(), target: str = Body(max_length=40), keep: bool = Body()) -> dict:
         service.judge(kind, target, keep)
         return {"ok": True}
 

@@ -267,7 +267,7 @@ def test_giving_up_a_booking(world):
 def test_alerts(world):
     w = world
     a, b = w.person("A"), w.person("B")
-    w.call("POST", "/v1/watches?code=T-ac-service&reach_km=10", b, json=NOIDA)
+    w.call("POST", "/v1/watches", b, json={"code": "T-ac-service", "reach_km": 10, "place": NOIDA})
     tid = w.start(a, want_minor=50000)["id"]
     assert w.news(b) == ["watch"]
     s = w.shop("Shop S")
@@ -364,3 +364,15 @@ def test_other_money(world):
     assert t["currency"] == "JPY" and t["offers"][0]["total"] == 28000 and t["offers"][0]["mine"] in (9333, 9334)
     delhi = w.shop("Shop D")
     assert w.offer(delhi, tid, [[1, 100]], 409)["error"] == "other_currency"
+
+
+def test_nothing_private_in_addresses(world):
+    """Addresses end up in log files, so codes and words only count when they are in the body."""
+    w = world
+    a = w.person("A")
+    tid = w.start(a)["id"]
+    head = {"Authorization": f"Bearer {a}"}
+    for path in ("/v1/recover?code=aaaa-bbbb-cccc-dddd-eeee", f"/v1/teams/{tid}/say?text=hello", f"/v1/teams/{tid}/served?code=1234", f"/v1/report?kind=team&target={tid}", f"/v1/teams/{tid}/review?stars=5&as_agreed=true"):
+        assert w.http.post(path, headers=head, json={}).status_code == 422, path
+    w.call("POST", f"/v1/teams/{tid}/say", a, json={"text": "Is Sunday ok?"})
+    assert w.team(a, tid)["messages"][-1]["body"] == "Is Sunday ok?"

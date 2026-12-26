@@ -1,15 +1,16 @@
 // First screen: say what you need, see the teams around you, look through everything people buy together.
-import { fail, get } from "../api.js";
+import { fail, getKept } from "../api.js";
 import { left, nameOf, num, t, tn } from "../i18n.js";
 import { money } from "../money.js";
 import { crowd, film, sticker } from "../scene.js";
 import { what } from "../share.js";
 import { canListen, listen, stopListening } from "../speech.js";
-import { choosePlace, needPlace, S, things } from "../state.js";
+import { choosePlace, needPlace, S, things, waiting } from "../state.js";
 import { $, chips, empty, head, html, icon, toast } from "../ui.js";
 import { lang } from "../i18n.js";
 
 let near = null, theme = null, hearing = false, km = 10, picked = null, poll;
+const seen = (r) => { near = r.filter((x) => x.ends_at > Date.now() / 1000 - 60); S.draw(); };  // a kept answer may name teams that have ended
 
 export const THEME_NAMES = () => ({ grocery: t("Groceries"), food: t("Food"), home: t("Home help"), appliance: t("Machines and AC"), electronics: t("Phones and TV"), build: t("Building"), furniture: t("Furniture"), utility: t("Internet and power"), fuel: t("Gas and fuel"),
   education: t("School"), fashion: t("Clothes"), beauty: t("Beauty"), health: t("Health"), car: t("Car"), bike: t("Bike"), travel: t("Travel"), hotel: t("Hotels"), event: t("Events"), fun: t("Fun"), pets: t("Pets"), farm: t("Farm"), office: t("Office"), courier: t("Moving"),
@@ -34,7 +35,7 @@ export const home = {
     <div class="say">${examples().map((x) => html`<button data-do="say" data-v="${x}">${x}</button>`)}</div>${crowd(9, ["appliance", "grocery", "bike", "fuel"])}</section>
     <section class="pad"><div class="line"><h2>${t("Teams near you")}</h2>${S.place ? html`<a class="link" href="#near">${t("See all")}</a>` : ""}</div>
       ${!S.place ? html`<p class="q">${t("Choose your area to see who is already buying together.")}</p><button class="btn plain" data-do="place">${icon.pin}${t("Choose your area")}</button>`
-      : near === null ? html`<div class="wait"></div><div class="wait"></div>` : near.length ? html`<div class="list">${near.slice(0, 5).map(teamRow)}</div>`
+      : near === null ? waiting(2) : near.length ? html`<div class="list">${near.slice(0, 5).map(teamRow)}</div>`
       : html`<div class="note">${t("No open team within {km} km yet. Start the first one: ask for something above, then share it with your neighbours and with shops.", { km })}</div>`}</section>
     <section class="pad"><h2>${t("What people buy together")}</h2><div class="tiles">${S.things.themes.map((x) => html`<a href="#list/${x}"><img src="media/s/${x}.webp" alt="" width="96" height="96" loading="lazy"><b>${THEME_NAMES()[x]}</b></a>`)}</div></section>
     <section class="pad"><a class="film-card" href="#how">${film("how", "film duo")}<span>${icon.play}</span><b>${t("See how it works")}</b></a></section>
@@ -43,7 +44,7 @@ export const home = {
     this.load(); poll = setInterval(() => document.hidden || this.load(), 60000);
   },
   async load() {
-    if (S.place) try { near = await get("/v1/near", { lat: S.place.lat, lon: S.place.lon, cc: S.place.cc, km }); S.draw(); } catch (e) { if (near === null) { near = []; S.draw(); fail(e); } }
+    if (S.place) try { await getKept("/v1/near", { lat: S.place.lat, lon: S.place.lon, cc: S.place.cc, km }, {}, seen); } catch (e) { if (near === null) { S.draw(); fail(e); } }
   },
   leave() { clearInterval(poll); if (hearing) stopListening(); },
   acts: {
@@ -75,7 +76,7 @@ export const nearby = {
   nav: "home",
   render: () => html`${head(t("Teams near you"), S.place?.name || "")}<div class="pad">${chips("km", [[2, t("{km} km", { km: 2 })], [5, t("{km} km", { km: 5 })], [10, t("{km} km", { km: 10 })], [25, t("{km} km", { km: 25 })], [100, t("{km} km", { km: 100 })]], km)}
     <div class="scrollx">${chips("theme", [["", t("Everything")], ...S.things.themes.map((x) => [x, THEME_NAMES()[x]])], picked || "")}</div>
-    ${near === null ? html`<div class="wait"></div><div class="wait"></div><div class="wait"></div>` : near.length ? html`<div class="list">${near.map(teamRow)}</div>` : empty(crowd(5), t("Nobody yet"), t("Start a team and be the first. Or get an alert when somebody else does."), html`<a class="btn" href="#">${t("Ask for something")}</a><a class="btn plain" href="#alerts">${t("Set an alert")}</a>`)}</div>`,
-  async enter() { near = null; S.draw(); if (!(await needPlace())) return void (location.hash = "#"); try { near = await get("/v1/near", { lat: S.place.lat, lon: S.place.lon, cc: S.place.cc, km, theme: picked }); } catch (e) { near = []; fail(e); } S.draw(); },
+    ${near === null ? waiting() : near.length ? html`<div class="list">${near.map(teamRow)}</div>` : empty(crowd(5), t("Nobody yet"), t("Start a team and be the first. Or get an alert when somebody else does."), html`<a class="btn" href="#">${t("Ask for something")}</a><a class="btn plain" href="#alerts">${t("Set an alert")}</a>`)}</div>`,
+  async enter() { near = null; S.draw(); if (!(await needPlace())) return void (location.hash = "#"); try { await getKept("/v1/near", { lat: S.place.lat, lon: S.place.lon, cc: S.place.cc, km, theme: picked }, {}, seen); } catch (e) { S.draw(); fail(e); } },
   acts: { km: (el) => { km = +el.dataset.v; nearby.enter(); }, theme: (el) => { picked = el.dataset.v || null; nearby.enter(); } },
 };

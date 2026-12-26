@@ -1,6 +1,6 @@
 // Starts the app and shows the right screen for the address after "#".
-import { get, loadConfig, signedIn, store } from "./api.js";
-import { t, useLang } from "./i18n.js";
+import { get, link, loadConfig, signedIn, store, tidy } from "./api.js";
+import { ago, t, useLang } from "./i18n.js";
 import { S, setMe } from "./state.js";
 import { $, html, icon, patch, sheet, toast } from "./ui.js";
 import { home, list, nearby } from "./screens/home.js";
@@ -13,7 +13,7 @@ import { admin, credits, how, me, recover, rules } from "./screens/me.js";
 
 const ROUTES = { "": home, near: nearby, list, ask, new: ask, again: ask, teams, saved: savings, news: newsScreen, alerts, tools, shop, s: shopPage, me, how, rules, credits, admin, t: team };
 const SUB = { "t/offer": offer, "t/shops": askShops, "shop/edit": editShop, "shop/usual": offer, "me/recover": recover, "tools/price": price, "tools/pack": pack, "tools/split": bill, "tools/bulk": bulk, "tools/trip": trip };
-let screen = null, shown = "", steps = 0;
+let screen = null, shown = "", steps = 0, with_ = [];
 
 function find() {
   const parts = location.hash.slice(1).split("/").map((x) => { try { return decodeURIComponent(x); } catch { return x; } }), [name, ...p] = parts;
@@ -23,6 +23,8 @@ function find() {
 }
 const NAV = () => [["", "home", t("Home"), icon.home], ["teams", "teams", t("My teams"), icon.teams], ["tools", "tools", t("Tools"), icon.tools], ["shop", "shop", t("My shop"), icon.shop], ["me", "me", t("Me"), icon.me]];
 function draw() {
+  $("#old").hidden = !link.old;
+  if (link.old) patch($("#old"), html`${t("No answer from the server. Last answer: {time}.", { time: ago(Date.now() / 1000 - link.old) })} <button data-do="retry">${t("Try again")}</button>`);
   patch($("#view"), screen.render());
   patch($("#nav"), html`<a class="logo" href="#">Team Price</a>${NAV().map(([to, k, label, pic]) => html`<a href="#${to}" ${screen.nav === k ? html`aria-current="page"` : ""}>${pic}<span>${label}</span></a>`)}`);
 }
@@ -33,7 +35,8 @@ async function go() {
   const [next, p, name] = find(), here = location.hash;
   if (screen) { screen.leave?.(); steps++; }
   const other = shown.split("/").slice(0, 2).join() !== here.split("/").slice(0, 2).join() || next !== screen;
-  screen = next; shown = here;
+  screen = next; shown = here; with_ = [p, name];
+  link.old = 0; link.trouble = null; link.turn++;
   if (other) $("#view").textContent = "";
   document.body.dataset.nav = next.nav;
   await Promise.resolve(next.enter(p, name)).catch((e) => { console.error(e); toast(t("Something went wrong. Try again."), true); });
@@ -42,7 +45,8 @@ async function go() {
 const back = () => { if (steps > 0) { steps -= 2; history.back(); } else location.replace("#"); };
 
 // ---- one place for every press, form and field: the element says which action it wants
-const common = { back, "sheet-close": () => sheet.close() };
+const retry = () => { link.trouble = null; screen.draw?.(); return screen.enter(...with_); };
+const common = { back, retry, "sheet-close": () => sheet.close() };
 function run(name, el, e) {
   const fn = $("#sheet").contains(el) ? sheet.acts[name] || common[name] : screen.acts[name] || common[name];
   if (!fn) return console.warn("no action", name);
@@ -63,12 +67,13 @@ async function news() {
   try {
     const m = await get("/v1/me", null, { wait: 20 }), more = count !== null && m.unread > count;
     count = m.unread; setMe(m); S.draw();
+    if (link.old || link.trouble) retry(); // the server is there again
     if (more && screen !== newsScreen) { const n = (await get("/v1/news", null, { wait: 20 })).find((x) => !x.read); if (n && !(screen === team && location.hash === "#t/" + n.team_id)) toast(`${n.names?.[document.documentElement.lang] || n.title || "Team Price"}: ${newsText(n)}`); }
   } catch { /* the next round tries again */ }
 }
 
 async function start() {
-  document.documentElement.dataset.theme = store.get("look") || "";
+  document.documentElement.dataset.theme = store.get("look") || ""; tidy();
   const like = store.get("lang") || (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2)).find((l) => l === "hi" || l === "en");
   const [, , list] = await Promise.all([loadConfig(), useLang(like), fetch("data/things.json").then((r) => r.json()).catch(() => null)]);
   if (list) S.things = list;
@@ -76,7 +81,7 @@ async function start() {
   if (location.search) history.replaceState(null, "", location.pathname + (said ? "#ask/" + encodeURIComponent(said.slice(0, 300)) : location.hash));  // text shared from another app
   addEventListener("hashchange", go); await go();
   $("#boot")?.remove();
-  addEventListener("online", () => toast(t("Connected again."))); addEventListener("offline", () => toast(t("No internet right now. What you see may be old."), true));
+  addEventListener("online", () => { toast(t("Connected again.")); if (link.old || link.trouble) retry(); }); addEventListener("offline", () => toast(t("No internet right now. What you see may be old."), true));
   addEventListener("signed-in", () => { count = 0; news(); });
   document.addEventListener("visibilitychange", () => { if (!document.hidden) news(); });
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(() => {});

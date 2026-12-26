@@ -7,5 +7,5 @@ self.TP_NEWS = {
   left_out: ["You were not booked: the price went over what you agreed to."], failed: ["No deal this time. Start it again with one tap."], cancelled: ["The team was ended."],
   rate: ["How was it? Rate the shop."], marked_missed: ["The shop says you did not come."], again: ["Time to buy it again?"], watch: ["A new team near you wants this."], you_lead: ["The starter left. You lead this team now."],
   message: ["{name} wrote in the team."], shop_new_team: ["Neighbours want this. Make an offer."], outbid: ["Another shop is cheaper now. Can you go lower?"], shop_chosen: ["Your offer is the best. The team decides now."],
-  shop_not_chosen: ["The team chose another offer."], shop_won: ["You won: {people} buyers, {total} in all. See your customers."], shop_ended: ["The team ended without a deal."], customer_cancelled: ["{name} cancelled their order."], reviewed: ["A buyer rated you with {stars} stars."],
+  shop_not_chosen: ["The team chose another offer."], shop_won: ["You won. Buyers: {people}, {total} in all. See your customers."], shop_ended: ["The team ended without a deal."], customer_cancelled: ["{name} cancelled their order."], reviewed: ["A buyer rated you with {stars} stars."],
 };
