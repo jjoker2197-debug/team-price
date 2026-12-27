@@ -52,13 +52,13 @@ class AppTest {
     fun thePhoneFindsPlacesAndShops() {
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             waitFor(scenario, "!!document.querySelector('#q')", "true")
-            ask(scenario, "import('./js/world.js').then(w => w.search('Reykjavik')).then(x => { window.tpPlace = x[0].cc }).catch(e => { window.tpPlace = String(e) }); 1")
+            ask(scenario, "import(new URL('js/world.js', location).href).then(w => w.search('Reykjavik')).then(x => { window.tpPlace = x[0].cc }).catch(e => { window.tpPlace = String(e) }); 1")
             waitFor(scenario, "window.tpPlace", "\"IS\"", 180)
-            ask(scenario, "import('./js/state.js').then(m => { m.setPlace({name:'Jaipur',label:'Rajasthan, India',cc:'IN',currency:'INR',lat:26.92,lon:75.82}); location.hash='shops' })")
-            waitFor(scenario, "import('./js/shops.js').then(m => { window.tpShops = m.around.shops.size }), (window.tpShops || 0) > 300", "true", 180)
+            ask(scenario, "import(new URL('js/state.js', location).href).then(m => { m.setPlace({name:'Jaipur',label:'Rajasthan, India',cc:'IN',currency:'INR',lat:26.92,lon:75.82}); location.hash='shops' })")
+            waitFor(scenario, "import(new URL('js/shops.js', location).href).then(m => { window.tpShops = m.around.shops.size }), (window.tpShops || 0) > 300", "true", 180)
             Thread.sleep(3000)
             picture("5-shops")
-            ask(scenario, "import('./js/i18n.js').then(m => m.useLang('hi')).then(() => { location.hash='item/T-rice' })")
+            ask(scenario, "import(new URL('js/i18n.js', location).href).then(m => m.useLang('hi')).then(() => { location.hash='item/T-rice' })")
             waitFor(scenario, "document.documentElement.lang === 'hi' && document.querySelectorAll('.pad').length > 0", "true")
             Thread.sleep(6000)
             picture("6-rice-in-hindi")

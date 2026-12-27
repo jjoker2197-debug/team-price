@@ -77,3 +77,10 @@ def test_no_square_of_the_map_is_lost():
     x = json.loads(r.stdout)
     assert (x["failed"], x["left"]) == (0, 0) and x["done"] > 9
     assert x["ranges"].count("bytes=0-16383") == 1 and not [k for k in x["ranges"] if "NaN" in k]
+
+
+def test_old_phones_load_the_whole_file_of_a_country():
+    r = subprocess.run(["node", str(Path(__file__).parent / "places.mjs")], capture_output=True, timeout=60)
+    assert r.returncode == 0, r.stderr.decode("utf-8")[-800:]
+    x = json.loads(r.stdout)
+    assert x["found"] == x["wanted"] > 3 and x["asked"][-2:] == [["places/IS.pack", True], ["places/IS.pack", False]]

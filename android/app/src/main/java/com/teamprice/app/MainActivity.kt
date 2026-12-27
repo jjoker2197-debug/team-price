@@ -102,8 +102,8 @@ class MainActivity : ComponentActivity() {
     private fun tellBars() {
         val d = resources.displayMetrics.density
         web.evaluateJavascript(
-            "document.documentElement.style.setProperty('--safe-t','${bars.top / d}px');" +
-                "document.documentElement.style.setProperty('--safe-b','${bars.bottom / d}px')", null)
+            "document.documentElement?.style.setProperty('--safe-t','${bars.top / d}px');" +
+                "document.documentElement?.style.setProperty('--safe-b','${bars.bottom / d}px')", null)
     }
 
     @SuppressLint("SetJavaScriptEnabled")

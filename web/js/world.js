@@ -20,10 +20,15 @@ const tidy = (cc, name) => (MARKS.has(cc) ? name.normalize("NFD").replace(/[\u03
 export const states = (cc) => once("s" + cc, () => json(`${base()}${cc}.json`, 30)).then((all) => all.map(([name, n, lat, lon, parts]) => ({ name: tidy(cc, name), n, lat, lon, parts: parts.map(([name, n, at, len]) => ({ name: tidy(cc, name), n, at, len })) })));
 /** The places of one district, from a few kilobytes of the country's file: [{name, lat, lon, pop, kind}] */
 export const placesIn = (cc, part) => once(`${cc}@${part.at}`, async () => {
-  const r = await fetch(`${base()}${cc}.pack`, { headers: { Range: `bytes=${part.at}-${part.at + part.len - 1}` }, signal: AbortSignal.timeout(30000) });
+  const url = `${base()}${cc}.pack`, end = part.at + part.len;
+  let r;
+  try { r = await fetch(url, { headers: { Range: `bytes=${part.at}-${end - 1}` }, signal: AbortSignal.timeout(30000) }); } catch (e) {
+    if (e.name !== "TypeError") throw e;
+    r = await fetch(url, { signal: AbortSignal.timeout(60000) });  // old phones may not ask another address for a piece: they load the country once
+  }
   if (!r.ok) throw new Error(r.status);
   let b = await r.arrayBuffer();
-  if (r.status === 200) b = b.slice(part.at, part.at + part.len);  // a server that does not know pieces sends everything
+  if (r.status === 200) b = b.slice(part.at, end);  // everything came, not only the piece
   const text = await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
   return text.split("\n").map((line) => { const [name, lat, lon, pop, kind] = line.split("\t"); return { name: tidy(cc, name), lat: lat / 100, lon: lon / 100, pop: +pop || 0, kind: kind || "" }; });
 });

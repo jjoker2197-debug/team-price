@@ -34,7 +34,7 @@ jobs:
       - name: Build and unit tests
         working-directory: android
         run: |
-          mkdir -p ../out
+          mkdir -p ../out && echo "not tested yet" > ../out/no-result
           chmod +x gradlew
           ./gradlew testDebugUnitTest assembleDebug assembleDebugAndroidTest --console=plain
       - name: Let the virtual phone use the computer's processor
@@ -42,6 +42,8 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Test on a virtual phone
+        id: first
+        continue-on-error: true
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
@@ -50,8 +52,24 @@ jobs:
           profile: pixel_6
           cores: 4
           ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none -feature -HardwareDecoder
           disable-animations: ${{ matrix.still }}
           script: sh tools/phone-ci.sh ${{ matrix.test }}
+      - name: Once more, only when the virtual phone itself stopped without a result
+        if: steps.first.outcome == 'failure' && hashFiles('out/no-result') != ''
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          cores: 4
+          ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none -feature -HardwareDecoder
+          disable-animations: ${{ matrix.still }}
+          script: sh tools/phone-ci.sh ${{ matrix.test }}
+      - name: The result
+        run: cat out/test.log && grep -q "^OK (" out/test.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
