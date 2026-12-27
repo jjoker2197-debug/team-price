@@ -93,6 +93,8 @@ guide), `check_things.py`, `make_pictures.py` (photos, films, credits), `make_ic
 - Android on a virtual phone: GitHub > Actions > Android test > Run workflow (or push to a `feat/...` branch). Two phones run at the same time,
   one with films and one with movement switched off; screenshots are under Artifacts of that run. A phone that stops without a result gets one
   more try, a failed check never. It has not been tried on a real phone by us.
+  On 27 December 2026 these virtual phones stopped often ("device offline"), with the old app as well as with the new one: compare both versions side by
+  side on a `feat/...` branch before looking for a fault in the app. `live-*.txt` in the result is the phone's diary up to the last second.
 - The design must work in old browser engines (Android 14 without updates has Chromium 113, many iPhones stop at iOS 16). Colours for light and dark
   are written `var(--L,light) var(--D,dark)`, never `light-dark()`; `test_web.py` checks it. Look at the screenshots in the branches
   `ci-screens-...` after every change of the design.

@@ -29,6 +29,7 @@ class AppTest {
             picture("1-home")
             ask(scenario, "location.hash='tools'")
             waitFor(scenario, "document.querySelectorAll('.toolgrid a').length > 4", "true")
+            Thread.sleep(2500)  // a slow phone needs a moment to draw it
             picture("2-tools")
             ask(scenario, "location.hash='list/grocery'")
             waitFor(scenario, "document.querySelectorAll('.list > *').length > 20", "true")

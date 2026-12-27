@@ -6,6 +6,9 @@ adb shell settings put global hide_error_dialogs 1   # the slow virtual phone's 
 adb install -r $A/debug/app-debug.apk
 adb install -r $A/androidTest/debug/app-debug-androidTest.apk
 adb logcat -c
+# A diary written while it happens: it stays when the virtual phone stops.
+N=$(ls out/live-*.txt 2>/dev/null | wc -l)
+adb logcat -v time 2>/dev/null | grep -E --line-buffered "chromium|AndroidRuntime|teamprice|TestRunner|DEBUG|lowmemorykiller|ActivityManager|Watchdog" > "out/live-$N.txt" &
 timeout 600 adb shell am instrument -w -e class com.teamprice.app.AppTest#$1 com.teamprice.app.test/androidx.test.runner.AndroidJUnitRunner 2>&1 | tee out/test.log
 timeout 60 adb pull /sdcard/Android/data/com.teamprice.app/files/screens/. out/
 timeout 60 adb logcat -d | grep -E " chromium|AndroidRuntime: |WebViewAssetLoader" | tail -n 60 > out/logcat.txt
