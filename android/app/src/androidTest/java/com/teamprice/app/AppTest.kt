@@ -35,10 +35,11 @@ class AppTest {
             Thread.sleep(2500)
             picture("3-groceries")
             ask(scenario, "location.hash='how'")
-            waitFor(scenario, "!!document.querySelector('video')", "true")
+            waitFor(scenario, "document.querySelectorAll('.story .film').length > 2", "true")
             Thread.sleep(2500)
             picture("4-how")
             assertEquals("true", ask(scenario, "window.tpBack()"))   // the Back button goes back
+            waitFor(scenario, "location.hash", "\"#list/grocery\"")
             ask(scenario, "location.hash=''")
             waitFor(scenario, "!!document.querySelector('#q')", "true")
             assertEquals("false", ask(scenario, "window.tpBack()"))  // and from the first screen leaves the app
@@ -50,7 +51,7 @@ class AppTest {
     fun thePhoneFindsPlacesAndShops() {
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             waitFor(scenario, "!!document.querySelector('#q')", "true")
-            ask(scenario, "import('./js/world.js').then(w => w.search('Reykjavik')).then(x => { window.tpPlace = x[0].cc })")
+            ask(scenario, "import('./js/world.js').then(w => w.search('Reykjavik')).then(x => { window.tpPlace = x[0].cc }).catch(e => { window.tpPlace = String(e) }); 1")
             waitFor(scenario, "window.tpPlace", "\"IS\"", 180)
             ask(scenario, "import('./js/state.js').then(m => { m.setPlace({name:'Jaipur',label:'Rajasthan, India',cc:'IN',currency:'INR',lat:26.92,lon:75.82}); location.hash='shops' })")
             waitFor(scenario, "import('./js/shops.js').then(m => { window.tpShops = m.around.shops.size }), (window.tpShops || 0) > 300", "true", 180)

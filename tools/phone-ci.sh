@@ -8,4 +8,5 @@ adb logcat -c
 adb shell am instrument -w com.teamprice.app.test/androidx.test.runner.AndroidJUnitRunner 2>&1 | tee out/test.log
 adb pull /sdcard/Android/data/com.teamprice.app/files/screens/. out/
 adb logcat -d | grep -E "chromium|AndroidRuntime|WebViewAssetLoader: Unable|FileNotFound" | tail -n 60 > out/logcat.txt
+cat out/logcat.txt
 grep -q "^OK (" out/test.log
