@@ -1,7 +1,7 @@
 // First screen: say what you need, see the teams around you, look through everything people buy together.
 import { fail, getKept, link } from "../api.js";
 import { range } from "../fair.js";
-import { lang, left, nameOf, num, t, tn } from "../i18n.js";
+import { lang, left, nameOf, num, own, t, THEME_NAMES, tn } from "../i18n.js";
 import { money } from "../money.js";
 import { all, suggest, usual } from "../needs.js";
 import { ready } from "../research.js";
@@ -11,14 +11,12 @@ import { canListen, listen, stopListening } from "../speech.js";
 import { kindName, kindNames, kinds } from "../shops.js";
 import { choosePlace, needPlace, S, waiting } from "../state.js";
 import { $, chips, empty, head, html, icon, raw, toast } from "../ui.js";
+import { countryName } from "../world.js";
 import { tip, tipActs } from "./guide.js";
 
 let near = null, theme = null, hearing = false, km = 10, picked = null, poll, hints = [], KINDS = null;
 const seen = (r) => { near = r.filter((x) => x.ends_at > Date.now() / 1000 - 60); S.draw(); };  // a kept answer may name teams that have ended
 
-export const THEME_NAMES = () => ({ grocery: t("Groceries"), food: t("Food"), home: t("Home help"), appliance: t("Machines and AC"), electronics: t("Phones and TV"), build: t("Building"), furniture: t("Furniture"), utility: t("Internet and power"), fuel: t("Gas and fuel"),
-  education: t("School"), fashion: t("Clothes"), beauty: t("Beauty"), health: t("Health"), car: t("Car"), bike: t("Bike"), travel: t("Travel"), hotel: t("Hotels"), event: t("Events"), fun: t("Fun"), pets: t("Pets"), farm: t("Farm"), office: t("Office"), courier: t("Moving"),
-  jewellery: t("Jewellery"), rent: t("Renting") });
 
 /** One team in a list. `one` is what one costs now, every fee shared in. */
 export const teamRow = (x) => html`<a class="team" href="#t/${x.id}" data-k="${x.id}"><img src="media/s/${x.theme}.webp" alt="" width="68" height="68" loading="lazy">
@@ -44,7 +42,7 @@ export const home = {
       ${canListen() ? html`<button type="button" data-do="mic" class="${hearing ? "on" : ""}" aria-label="${hearing ? t("Stop listening") : t("Speak")}">${icon.mic}</button>` : ""}<button class="go" aria-label="${t("Find my team")}">${icon.go}</button></form>
     ${hints.length ? html`<div class="sugg">${hints.map((h) => html`<button data-do="hint" data-v="${h.to}">${h.name}<span>${h.more}</span></button>`)}</div>` : html`<div class="say">${examples().map((x) => html`<button data-do="say" data-v="${x}">${x}</button>`)}</div>`}</section>
     ${tip("home")}
-    <section class="pad"><div class="bento"><a class="film-card" href="#shops">${film("shop")}<b>${t("Every shop and service around you")}</b><span>${t("From A to Z, with phone number and way. Your phone looks for them itself.")}</span></a>
+    <section class="pad"><div class="bento"><a class="film-card" href="#shops">${film("shop")}<b>${t("Shops and services around you")}</b><span>${t("From A to Z, with phone number and the way there")}</span></a>
       <a class="film-card" href="#guide">${film("ask")}<b>${t("How to use the app")}</b><span>${t("Step by step, with pictures")}</span></a><a class="film-card" href="#how">${film("how2")}<b>${t("Buy together, pay less")}</b><span>${t("How a team works, in one minute")}</span></a></div></section>
     <section class="pad"><div class="line"><h2>${t("Teams near you")}</h2>${S.place ? html`<a class="link" href="#near">${t("See all")}</a>` : ""}</div>
       ${!S.place ? html`<p class="q">${t("Choose your area to see who is already buying together.")}</p><button class="btn plain" data-do="place">${icon.pin}${t("Choose your area")}</button>`
@@ -84,9 +82,9 @@ export const list = {
     const here = all().filter((x) => x.theme === theme), cc = S.place?.cc, groups = new Map(), rank = (x) => (x.where.includes(cc) ? 0 : x.where.length ? 2 : 1) - (x.known ? .5 : 0);
     const row = (x) => html`<a class="row2" href="#item/${x.code}" data-k="${x.code}"><b>${nameOf(x)}</b><span class="q end">${usualText(x)}</span></a>`;
     const hits = filter.length > 1 ? suggest(filter, lang(), cc, 60).filter((x) => x.theme === theme) : null;
-    for (const x of here) { const g = x.group || t("Other things"); if (!groups.has(g)) groups.set(g, []); groups.get(g).push(x); }
-    const order = [...groups].map(([g, xs]) => [g, xs.sort((a, b) => rank(a) - rank(b))]).sort((a, b) => Math.min(...a[1].map(rank)) - Math.min(...b[1].map(rank)));
-    return html`${head(THEME_NAMES()[theme] || "")}<div class="cover">${film(theme)}<div><h2>${here.length ? tn(here.length, "1 thing", "{n} things and services") : ""}</h2><p>${S.place ? t("Usual prices for {country}. Estimates, where no real price is known.", { country: S.place.label.split(", ").at(-1) }) : ""}</p></div></div>
+    for (const x of here) { const g = lang() !== "en" && (x.names?.[lang()] || own(x.title)) ? t("Things and services") : x.group || t("Other things"); if (!groups.has(g)) groups.set(g, []); groups.get(g).push(x); }
+    const order = [...groups].map(([g, xs]) => [g, xs.sort((a, b) => rank(a) - rank(b) || nameOf(a).localeCompare(nameOf(b), lang()))]).sort((a, b) => (b[0] === t("Things and services")) - (a[0] === t("Things and services")) || Math.min(...a[1].map(rank)) - Math.min(...b[1].map(rank)));
+    return html`${head(THEME_NAMES()[theme] || "")}<div class="cover">${film(theme)}<div><h2>${here.length ? tn(here.length, "1 thing", "{n} things and services") : ""}</h2><p>${S.place ? t("Usual prices for {country}. Estimates, where no real price is known.", { country: countryName(S.place.cc) }) : ""}</p></div></div>
       <div class="pad"><div class="find">${icon.search}<input id="list-q" data-in="filter" autocomplete="off" placeholder="${t("Search in this list")}" aria-label="${t("Search in this list")}"></div>
       ${!here.length ? waiting() : hits ? html`<div class="list">${hits.map(row)}</div>${hits.length ? "" : html`<p class="q">${t("Nothing found with this word.")}</p>`}` : order.map(([g, xs], i) => html`<details data-k="g-${g}" data-change="" ${raw(open.has(g) || (!i && !open.size) ? "open" : "")}><summary data-do="group" data-v="${g}">${g}<span class="q">${num(xs.length)}</span></summary>${open.has(g) || (!i && !open.size) ? html`<div class="list">${xs.map(row)}</div>` : ""}</details>`)}
       <button class="row2" data-do="other"><b>${t("Something else")}</b>${icon.next}</button></div>`;

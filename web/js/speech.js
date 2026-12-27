@@ -4,7 +4,14 @@ import { lang } from "./i18n.js";
 const phone = window.TeamPriceNative;
 const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
 export const canListen = () => !!(phone || Rec);
-const speech = () => (lang() === "hi" ? "hi-IN" : navigator.languages?.find((l) => l.startsWith("en-")) || "en-IN");
+/** The language to listen for, as it is spoken where the person lives: "en-IN", "es-MX", "ta-LK". */
+const SPOKEN = { en: "IN GB AU US NG KE ZA PH NZ CA IE SG GH TZ PK HK", es: "ES MX AR CO CL PE VE US EC GT BO CU DO HN PY SV NI CR PA UY PR", pt: "BR PT", fr: "FR CA BE CH", ar: "EG SA AE MA DZ TN IQ JO KW LB OM QA BH YE", de: "DE AT CH", bn: "BD IN", ur: "PK IN", ta: "IN LK SG MY", zh: "CN TW HK", it: "IT CH", nl: "NL BE", sw: "KE TZ" };
+function speech() {
+  let cc = ""; try { cc = JSON.parse(localStorage.getItem("tp.place"))?.cc; } catch { /* no place yet */ }
+  if (SPOKEN[lang()]?.split(" ").includes(cc)) return `${lang()}-${cc}`;
+  if (lang() === "en") return navigator.languages?.find((l) => l.startsWith("en-")) || "en-IN";
+  try { const l = new Intl.Locale(lang()).maximize(); return lang() === "pa" ? "pa-Guru-IN" : `${l.language}-${l.region}`; } catch { return lang(); }
+}
 let now = null;
 
 /** onText(text, finished); resolves when it stopped. Rejects with "denied" or "nothing". */

@@ -77,7 +77,7 @@ export const rules = {
 const DATA = () => [[t("Shops and services:"), [["Overture Maps Foundation", "https://overturemaps.org", "CDLA-Permissive-2.0"], ["OpenStreetMap contributors", "https://www.openstreetmap.org/copyright", "ODbL"], ["Overpass", "https://overpass-api.de", ""]]],
   [t("Places:"), [["GeoNames", "https://www.geonames.org", "CC BY 4.0"], ["Photon", "https://photon.komoot.io", ""], ["Open-Meteo", "https://open-meteo.com", "CC BY 4.0"], ["Nominatim", "https://nominatim.openstreetmap.org", ""]]],
   [t("Prices:"), [["World Food Programme", "https://data.humdata.org/dataset/global-wfp-food-prices", "CC BY-IGO"], ["Open Prices", "https://prices.openfoodfacts.org", "ODbL"], ["ExchangeRate-API", "https://www.exchangerate-api.com", ""]]],
-  [t("Facts and photos of things:"), [["Wikipedia", "https://www.wikipedia.org", "CC BY-SA 4.0"]]], [t("Letters:"), [["Anek, Ek Type", "https://github.com/EkType/Anek", "SIL OFL 1.1"]]]];
+  [t("Facts and photos of things:"), [["Wikipedia", "https://www.wikipedia.org", "CC BY-SA 4.0"], ["Wikidata", "https://www.wikidata.org", "CC0"], ["Open Food Facts", "https://world.openfoodfacts.org", "ODbL"]]], [t("Letters:"), [["Anek, Ek Type", "https://github.com/EkType/Anek", "SIL OFL 1.1"]]]];
 let who = null;
 export const credits = {
   nav: "me",

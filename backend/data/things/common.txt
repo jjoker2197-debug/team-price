@@ -1,0 +1,117 @@
+# Usual prices for the well-known things of needs.txt that have none in the guide or the catalogue. Written by hand for this app.
+# Prices: usual range in India in rupees, late 2026, for one unit. Estimates, and the app says so.
+
+## Common repairs and work at home | home | service | job | 1 | handyman | service
+AC repair | 500 | 2500 |
+AC installation | 1200 | 2500 |
+Fridge repair | 500 | 2500 |
+Washing machine repair | 400 | 2000 |
+TV repair | 500 | 3500 |
+Sofa cleaning | 600 | 1800 |
+Water tank cleaning | 600 | 1800 |
+Pest control | 800 | 2500 |
+Plumber | 250 | 800 |
+Electrician | 200 | 700 |
+Carpenter | 300 | 1000 |
+House painting | 15000 | 45000 |
+House moving | 5000 | 18000 |
+Lift service | 2500 | 8000 |
+Bicycle service | 150 | 500 |
+Haircut | 80 | 400 |
+Salon at home | 500 | 2000 |
+Pet vaccination | 400 | 1500 |
+Eye test | 200 | 800 |
+Printing | 300 | 2500 |
+
+## Common courses | education | service | job | 1 | private_tutor | service
+Driving lessons | 3500 | 8000 |
+Exam coaching | 15000 | 90000 |
+Language class | 4000 | 18000 |
+
+## Common work by the day | build | service | day | 1 | contractor | service
+Building repair and mason | 900 | 2000 |
+
+## Common hire by the day | travel | service | day | 1 | bus_rental | ride
+Bus for a group | 8000 | 20000 |
+
+## Common work on the farm by the hour | farm | service | hour | 1 | farm | service
+Tractor work | 700 | 1300 |
+
+## Common work on the farm by the acre | farm | service | acre | 1 | farm | service
+Harvesting | 1500 | 3000 |
+
+## Common laundry | fashion | service | kg | 5 | laundry_service | service
+Laundry and dry cleaning | 60 | 150 |
+
+## Common big building work | build | service | job | 1 | contractor | parts
+Solar power for home | 150000 | 220000 |
+Borewell | 60000 | 200000 |
+Sand and gravel | 3500 | 9000 |
+
+## Common monthly | home | monthly | month | 1 | handyman | service
+Daily office ride | 2500 | 7000 |
+Cook at home | 3500 | 9000 |
+Tiffin meals | 2500 | 5500 |
+
+## Common monthly supply | utility | monthly | month | 1 | grocery_store | energy
+Milk every day | 1700 | 2400 |
+Electricity plan | 800 | 3500 |
+Mobile plan | 200 | 450 |
+
+## Common food by weight | grocery | goods | kg | 1 | grocery_store | grocery
+Vegetable box | 30 | 90 |
+Fruit box | 80 | 260 |
+Spices | 250 | 900 |
+Seeds | 100 | 900 |
+Pet food | 150 | 500 |
+
+## Common groceries | grocery | goods | job | 1 | grocery_store | grocery
+Monthly groceries | 3000 | 9000 |
+Cleaning supplies | 500 | 1500 |
+
+## Common water | grocery | goods | piece | 1 | grocery_store | grocery
+Drinking water cans | 30 | 90 |
+
+## Common ready food | food | goods | piece | 1 | restaurant | dining
+Pizza | 150 | 600 |
+
+## Common ready food by weight | food | goods | kg | 1 | restaurant | dining
+Birthday cake | 500 | 1400 |
+Sweets | 400 | 1200 |
+
+## Common food for guests | food | service | person | 10 | caterer | dining
+Party food | 250 | 800 |
+
+## Common fuel | fuel | goods | piece | 1 | grocery_store | fuel
+Cooking gas refill | 850 | 1100 |
+
+## Common fuel by the litre | fuel | goods | litre | 100 | grocery_store | fuel
+Heating oil | 80 | 110 |
+
+## Common fuel by the bag | fuel | goods | bag | 1 | grocery_store | energy
+Firewood | 150 | 400 |
+
+## Common electronics | electronics | goods | piece | 1 | electronics_store | goods
+Mobile phone | 8000 | 35000 |
+Television | 12000 | 50000 |
+
+## Common building material | build | goods | bag | 50 | building_supply_store | parts
+Cement | 340 | 480 |
+Fertiliser | 270 | 1400 |
+
+## Common tiles | build | goods | sq_ft | 500 | building_supply_store | parts
+Floor tiles | 35 | 150 |
+
+## Common paint | build | goods | litre | 20 | paint_store | parts
+Paint | 180 | 600 |
+
+## Common for school | education | goods | set | 1 | bookstore | clothes
+School books | 2000 | 6000 |
+School uniform | 700 | 2200 |
+School bag and stationery | 800 | 2500 |
+
+## Common to wear | fashion | goods | piece | 1 | clothing_store | clothes
+Curtains made | 300 | 1200 |
+Glasses | 800 | 4500 |
+Clothes | 300 | 1800 |
+Printed team shirts | 200 | 500 |

@@ -1,7 +1,7 @@
 // One thing: what it usually costs here and elsewhere, who sells it nearby, and the way to buy it together.
 import { fail, store } from "../api.js";
 import { range } from "../fair.js";
-import { day, lang, month, nameOf, num, t, tn } from "../i18n.js";
+import { day, groupOf, lang, month, nameOf, num, t, tn } from "../i18n.js";
 import { money } from "../money.js";
 import { facts, shopKinds, thing } from "../needs.js";
 import * as research from "../research.js";
@@ -24,7 +24,7 @@ export const item = {
   render() {
     if (!f) return html`${head("")}<div class="pad">${waiting()}</div>`;
     const u = f.usual, w = r.wiki, sold = x.shops.length || x.theme ? among(shopKinds(x.code, x.theme), Math.max(5, around.reach)) : [], top = Math.max(1, ...(r.abroad || []).map((c) => c.minor)), c = cur();
-    return html`${head(nameOf(x), x.group)}${tip("item")}<div class="wide two"><div class="left"><section class="need">${view(x.theme, w)}<div><p>${forOne()}</p>${u ? html`<h2>${range(u, c)}</h2><p>${t("usual price in {country}", { country: S.place.label.split(", ").at(-1) || S.place.name })}</p>` : html`<h2>${nameOf(x)}</h2>`}</div></section>
+    return html`${head(nameOf(x), groupOf(x))}${tip("item")}<div class="wide two"><div class="left"><section class="need">${view(x.theme, w)}<div><p>${forOne()}</p>${u ? html`<h2>${range(u, c)}</h2><p>${t("usual price in {country}", { country: countryName(S.place.cc) })}</p>` : html`<h2>${nameOf(x)}</h2>`}</div></section>
       <div class="pad">${f.sizes.length > 1 ? html`<div class="scrollx">${chips("size", [...f.sizes].sort((a, b) => a - b).map((s) => [s, sizeText(f.unit, s) || s]), f.size)}</div>` : ""}
       <p class="q">${u ? (u.basis === "real" ? t("From prices written on websites of sellers, checked by us.") : t("A careful estimate for your country, not a live price. The real prices found are below.")) : t("No usual price is known for this yet. Ask several shops and compare.")}</p>
       <a class="btn" href="#new/${x.code}/${f.size}">${icon.teams}${t("Buy it together, pay less")}</a>

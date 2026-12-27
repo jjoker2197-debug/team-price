@@ -10,15 +10,24 @@ export const lang = () => now;
 export async function useLang(code) {
   now = LANGS[code] ? code : "en";
   words = now === "en" ? {} : await fetch(`i18n/${now}.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  units = OWN_UNITS.has(now) ? Object.fromEntries(Object.entries(UNITS).map(([u, unit]) => [u, new Intl.NumberFormat(loc(), { style: "unit", unit }).formatToParts(5).find((p) => p.type === "unit")?.value || u])) : null;
   document.documentElement.lang = now; document.documentElement.dir = RTL.has(now) ? "rtl" : "ltr";
 }
 /** t("{n} of {goal} people", {n: 3, goal: 20}) */
-export const t = (text, v) => (words[text] || text).replace(/\{(\w+)\}/g, (all, k) => (v && v[k] != null ? v[k] : all));
+export const t = (text, v) => measures((words[text] || text).replace(/\{(\w+)\}/g, (all, k) => (v && v[k] != null ? v[k] : all)));
+/** "25 kg" is written "25 кг" or "25 كغم" where people have their own letters for it. */
+const OWN_UNITS = new Set("ru uk ar fa he el am th kk".split(" ")), UNITS = { km: "kilometer", kg: "kilogram", m: "meter", g: "gram", l: "liter", ml: "milliliter", MB: "megabyte" };
+let units = null;
+export const measures = (s) => ltr(units ? s.replace(/(\d) (km|kg|ml|MB|[mgl])(?![\p{L}\d])/gu, (all, d, u) => `${d}\u00a0${units[u]}`) : s);
+/** "5 km" keeps its order inside a page that runs from right to left. */
+const ltr = (s) => (RTL.has(now) && /\d/.test(s) && !/[\u0590-\u08ff]/.test(s) ? `\u2066${s}\u2069` : s);
 /** One or many: tn(n, "1 person", "{n} people") */
 export const tn = (n, one, many, v) => t(n === 1 ? one : many, { n: num(n), ...v });
 export const num = (n) => new Intl.NumberFormat(loc(), { maximumFractionDigits: 1 }).format(n);
 /** Name of a thing from the list in the person's language. */
-export const nameOf = (x) => x?.names?.[now] || x?.title || "";
+export const nameOf = (x) => { const n = words[x?.title] || x?.names?.[now] || x?.title || ""; return n.charAt(0).toLocaleUpperCase(now) + n.slice(1); };
+/** The sentence or name in the person's language, or "" where there is none. */
+export const own = (text) => words[text] || "";
 
 /** Language for numbers and dates; always with the digits 0 to 9, so that prices are read the same way everywhere. */
 export const loc = () => (now === "en" ? "en-GB" : now + "-u-nu-latn");
@@ -41,3 +50,8 @@ export const ago = (sec) => {
   if (sec < 86400) return t("{h} h ago", { h: Math.floor(sec / 3600) });
   return t("{d} d ago", { d: Math.floor(sec / 86400) });
 };
+export const THEME_NAMES = () => ({ grocery: t("Groceries"), food: t("Food"), home: t("Home help"), appliance: t("Machines and AC"), electronics: t("Phones and TV"), build: t("Building"), furniture: t("Furniture"), utility: t("Internet and power"), fuel: t("Gas and fuel"),
+  education: t("School"), fashion: t("Clothes"), beauty: t("Beauty"), health: t("Health"), car: t("Car"), bike: t("Bike"), travel: t("Travel"), hotel: t("Hotels"), event: t("Events"), fun: t("Fun"), pets: t("Pets"), farm: t("Farm"), office: t("Office"), courier: t("Moving"),
+  jewellery: t("Jewellery"), rent: t("Renting") });
+/** The heading a thing stands under. The fine headings are only in English; other languages get the big group. */
+export const groupOf = (x) => (now === "en" && x.group) || THEME_NAMES()[x.theme] || "";

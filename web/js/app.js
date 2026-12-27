@@ -30,7 +30,7 @@ function draw() {
   $("#old").hidden = !link.old;
   if (link.old) patch($("#old"), html`${t("No answer from the server. Last answer: {time}.", { time: ago(Date.now() / 1000 - link.old) })} <button data-do="retry">${t("Try again")}</button>`);
   patch($("#view"), screen.render());
-  patch($("#nav"), html`<a class="logo" href="#">${icon.logo}Team Price</a>${NAV().map(([to, k, label, pic]) => html`<a href="#${to}" ${screen.nav === k ? html`aria-current="page"` : ""}>${pic}<span>${label}</span></a>`)}`);
+  patch($("#nav"), html`<a class="logo" href="#">${icon.logo}Team Price</a>${NAV().map(([to, k, label, pic]) => html`<a href="#${to}" class="${label.length > 8 ? "long" : ""}" ${screen.nav === k ? html`aria-current="page"` : ""}>${pic}<span>${label}</span></a>`)}`);
 }
 S.draw = () => { if (screen) { draw(); bars(); } };
 guideDraw(() => S.draw());

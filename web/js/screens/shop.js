@@ -1,6 +1,6 @@
 // The shop's side: a page, teams to offer to, the offer form with exact sums, offers that come by themselves.
 import { call, del, fail, get, getKept, put, signedIn } from "../api.js";
-import { ago, clock, day, lang, nameOf, num, t, tn } from "../i18n.js";
+import { ago, clock, day, lang, nameOf, num, t, THEME_NAMES, tn } from "../i18n.js";
 import { money, parseMoney, plain, quote } from "../money.js";
 import { ready } from "../research.js";
 import { film } from "../scene.js";
@@ -8,7 +8,7 @@ import { sizeText, slotText, what } from "../share.js";
 import { choosePlace, needMe, S, setMe, pickThing, thing, waiting } from "../state.js";
 import { $, ask, busy, chips, empty, head, html, icon, raw, stars, toast } from "../ui.js";
 import { UNITS } from "./ask.js";
-import { teamRow, THEME_NAMES } from "./home.js";
+import { teamRow } from "./home.js";
 import * as teamScreen from "./team.js";
 
 // ---------------------------------------------------------------- the page of my shop

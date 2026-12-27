@@ -48,3 +48,12 @@ def test_same_usual_price(things):
 def test_same_things_refused(things):
     words = ["a gun", "whisky 1 bottle", "rice", "life insurance", "AC service", "शराब", "gunny bags", "drugstore soap", "fake shoes", "tabletop"]
     assert phone(said=[], allowed=words)["allowed"] == [things.allowed(w) for w in words]
+
+
+def test_every_language_is_understood():
+    """What the first screen proposes to say, and the names of the best-known things."""
+    r = subprocess.run(["node", str(ROOT / "tools/say.mjs")], capture_output=True, timeout=120)
+    assert r.returncode == 0, r.stderr.decode("utf-8")[-800:]
+    for lang, x in json.loads(r.stdout.decode("utf-8")).items():
+        good, many = map(int, x["names"].split(" of "))
+        assert not x["wrong"] and good >= .94 * many, (lang, x)

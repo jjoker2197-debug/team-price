@@ -1,11 +1,11 @@
 // My teams, my savings, my news, my alerts.
 import { del, fail, getKept, link, post, signedIn } from "../api.js";
-import { ago, day, lang, nameOf, t, tn } from "../i18n.js";
+import { ago, day, lang, nameOf, t, THEME_NAMES, tn } from "../i18n.js";
 import { money } from "../money.js";
 import { film } from "../scene.js";
 import { needMe, needPlace, S, setMe, pickThing, thing, waiting } from "../state.js";
 import { chips, empty, head, html, icon, raw, toast } from "../ui.js";
-import { teamRow, THEME_NAMES } from "./home.js";
+import { teamRow } from "./home.js";
 
 let mine = null, saved = null, news = null, pick = { theme: "grocery", code: "", km: 10 };
 const waits = () => html`<div class="pad">${waiting()}</div>`;

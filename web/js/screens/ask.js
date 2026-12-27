@@ -3,14 +3,14 @@ import { fail, get, link, post, store } from "../api.js";
 import { allowed, facts, read as understood } from "../needs.js";
 import { ready, wiki } from "../research.js";
 import { fair } from "../fair.js";
-import { nameOf, num, t, tn } from "../i18n.js";
+import { nameOf, num, t, THEME_NAMES, tn } from "../i18n.js";
 import { parseMoney, plain } from "../money.js";
 import { view } from "../scene.js";
 import { sizeText } from "../share.js";
 import { cur, needMe, needPlace, S, waiting } from "../state.js";
 import { tip, tipActs } from "./guide.js";
 import { $, busy, chips, empty, head, html, icon, raw, stepper, toast } from "../ui.js";
-import { teamRow, THEME_NAMES } from "./home.js";
+import { teamRow } from "./home.js";
 
 let said = "", needs = null, i = 0, f = null, near = null, looking = 0;
 export const UNITS = () => ({ piece: t("piece"), job: t("job"), kg: "kg", g: "g", litre: t("litre"), ml: "ml", bag: t("bag"), dozen: t("dozen"), pack: t("pack"), set: t("set"), pair: t("pair"), metre: t("metre"), sq_ft: t("sq ft"), person: t("person"), month: t("month"), year: t("year"), day: t("day"), hour: t("hour"), trip: t("trip"), plate: t("plate"), bottle: t("bottle"), acre: t("acre") });

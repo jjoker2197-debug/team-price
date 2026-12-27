@@ -41,7 +41,7 @@ const CHAPTERS = () => [
   ], [t("Start a team now"), "#"]],
   ["people", "together", t("Bring neighbours and shops"), t("More people, lower price"), [
     [t("Tap “Bring people”"), t("Send the link to your family, your building or your WhatsApp group. Nobody has to install anything."), shot(btn(icon.share, t("Bring people")))],
-    [t("Hang up the poster"), t("The app makes a picture with a code. Print it for the hallway or put it in your status. People scan it and are in.")],
+    [t("Hang up the poster"), t("Tap “Picture to share”. The app makes a picture with a code. Print it for the hallway or put it in your status. People scan it and are in.")],
     [t("Tap “Ask shops”"), t("You see real shops for this thing around you. One tap opens a message that is already written."), shot(btn(icon.shop, t("Ask shops"), "sun"))],
     [t("Watch the price"), t("Each shop makes one offer with every cost in it. Shops see the best price and can go lower. An offer can never go up.")],
   ], [t("My teams"), "#teams"]],

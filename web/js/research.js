@@ -1,7 +1,7 @@
 // Looks up prices and facts for one thing and one place, with the phone's own internet. Every number says where it comes from.
 import { config, store } from "./api.js";
-import { lang } from "./i18n.js";
-import { ready as listReady, rate, rates, thing, understand, usual } from "./needs.js";
+import { lang, own } from "./i18n.js";
+import { EXAMPLES, names, ready as listReady, rate, rates, thing, understand, usual } from "./needs.js";
 import { exponent } from "./money.js";
 import { inApp } from "./speech.js";
 import { countries, km } from "./world.js";
@@ -10,8 +10,15 @@ const json = async (url, wait = 12) => { const r = await fetch(url, { signal: Ab
 const kept = new Map(), once = (key, make) => { if (!kept.has(key)) kept.set(key, make().catch((e) => { kept.delete(key); throw e; })); return kept.get(key); };
 
 /** The list of things and today's exchange rates (once a day; without internet the rates inside the app are used). */
-let preparing = null;
-export const ready = () => (preparing ??= listReady().then(async () => {
+let preparing = null, named = "en";
+export const ready = () => start().then(async () => {
+  const l = lang();
+  if (l === named) return;
+  named = l;
+  const have = await fetch(`i18n/things/${l}.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  names(l, (x) => [x.known && own(x.title), have[x.code]], EXAMPLES.map(([sentence, code]) => [own(sentence), code]));
+});
+const start = () => (preparing ??= listReady().then(async () => {
   let fx = store.get("fx");
   if (!fx || Date.now() - fx.at > 864e5) try { const r = await json("https://open.er-api.com/v6/latest/INR", 6); if (r.rates?.USD) store.set("fx", fx = { at: Date.now(), rates: r.rates }); } catch { /* the kept ones */ }
   if (fx) rates(fx.rates);
@@ -75,8 +82,14 @@ export function wiki(x, draw) {
 }
 /** A real photo and two sentences from Wikipedia, only when the article is clearly about this thing. */
 export async function facts(x) {
-  const l = x.names?.[lang()] ? lang() : "en", name = (x.names?.[l] || x.title).replace(/\s*\(.*\)/, "");
-  return once("w" + l + name, async () => {
+  const l = lang(), short = (s) => s.replace(/\s*\(.*\)/, ""), name = own(x.title) || x.names?.[l];
+  const [mine, english] = await Promise.all([l !== "en" && name ? article(l, short(name)) : null, article("en", short(x.title))]), said = mine || english;
+  return said && { ...said, photo: (!UNFIT.has(x.code) && english?.photo) || "", file: english?.file || "" };
+}
+// Looked at one by one: diagrams, a radio tower for "microwave", old costumes for "clothes". The app's own photo of the group is shown instead.
+const UNFIT = new Set(["water-heater", "mustard-oil", "water-purifier", "air-cooler", "microwave", "cement", "floor-tiles", "clothes"].map((x) => "T-" + x));
+function article(l, name) {
+  return once("a" + l + name, async () => {
     const p = Object.values((await json(`https://${l}.wikipedia.org/w/api.php?${new URLSearchParams({ action: "query", format: "json", origin: "*", redirects: 1, titles: name, prop: "pageimages|extracts|info|pageprops", exintro: 1, explaintext: 1, exsentences: 2, piprop: "thumbnail|name", pithumbsize: 960, inprop: "url" })}`)).query?.pages || {})[0];
     if (!p || p.missing != null || p.pageprops?.disambiguation != null || !p.extract) return null;
     const text = p.extract.replace(/\s*\([^()]*(?::\s*[,;)]|\(\s*[,;])[^()]*\)/g, "").replace(/\s+([,.;])/g, "$1");  // empty places of sounds that cannot be shown

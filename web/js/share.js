@@ -6,14 +6,14 @@ import { qr } from "./qr.js";
 import { themeOf } from "./scene.js";
 import { inApp, tellPhone } from "./speech.js";
 import { toast } from "./ui.js";
-import { lang } from "./i18n.js";
+import { lang, measures } from "./i18n.js";
 
 export const teamLink = (id, more = "") => `${config.site.replace(/#.*$/, "")}#t/${id}${more}`;
 const PER = { kg: "kg", g: "g", litre: "l", ml: "ml", metre: "m", sq_ft: "sq ft" };
 /** "25 kg", "13 kg cylinder" or nothing when it is simply one piece or job. */
 export function sizeText(unit, size) {
   const n = Number(size);
-  if (PER[unit]) return `${size} ${PER[unit]}`;
+  if (PER[unit]) return measures(`${size} ${PER[unit]}`);
   if (["job", "piece", "visit"].includes(unit)) return n === 1 ? "" : unit === "piece" ? t("{n} pieces", { n: size }) : `${size} ×`;
   const many = { bag: tn(n, "1 bag", "{n} bags"), dozen: tn(n, "1 dozen", "{n} dozen"), pack: tn(n, "1 pack", "{n} packs"), set: tn(n, "1 set", "{n} sets"), pair: tn(n, "1 pair", "{n} pairs"), person: tn(n, "1 person", "{n} people"),
     month: n === 1 ? t("per month") : tn(n, "1 month", "{n} months"), year: n === 1 ? t("per year") : tn(n, "1 year", "{n} years"), day: tn(n, "1 day", "{n} days"), hour: tn(n, "1 hour", "{n} hours"), night: tn(n, "1 night", "{n} nights"), bottle: tn(n, "1 bottle", "{n} bottles"),

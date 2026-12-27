@@ -27,6 +27,8 @@ def js(pattern: str) -> str:
                 out.append(f"(?:(?<=[{LETTER}])(?![{LETTER}])|(?<![{LETTER}])(?=[{LETTER}]))")
             elif n in "dDsSn" or n in r"\^$.*+?()[]{}|/":
                 out.append("\\" + n)
+            elif n == "u":
+                raise ValueError("write the letter itself, not \\u....: " + pattern[max(0, i - 20):i + 10])
             elif n == "-" and inside:
                 out.append("\\-")
             else:
@@ -60,7 +62,7 @@ def make() -> tuple[str, str]:
             if sources:
                 real[item] = [[s["name"], s["url"], s["on"]] for s in sources[:3]]
         rows.append([t.code, t.title, "gsm"["goods service monthly".split().index(t.kind)], themes.index(t.theme), t.unit, ",".join(t.sizes), int(t.known), t.group, all_.words_of.get(t.code, []), t.names, codes(t.shops), item or 0, ",".join(t.where)])
-    rules = {k.strip("_").lower(): js(getattr(n, k).pattern) for k in "_AMOUNT _MONEY_SIGN _BUDGET _FILLER _SPLIT _WHEN _TO_BUY _BRAND_NAMES _NUMBER_OF _A_UNIT _COUNT_WORD _COUNT _TIMES _TRAY _CONTAINER _NOT_HERE".split()}
+    rules = {k.strip("_").lower(): js(getattr(n, k).pattern) for k in "_AMOUNT _MONEY_SIGN _BUDGET _LIMIT _LIMIT_AFTER _FILLER _SPLIT _WHEN _TO_BUY _BRAND_NAMES _NUMBER_OF _A_UNIT _COUNT_WORD _COUNT _TIMES _TRAY _CONTAINER _NOT_HERE".split()}
     big = {"rules": rules, "sold_by": {u: js(p.pattern) for u, p in n._SOLD_BY.items()}, "units": n._UNIT_OF, "numbers": n._NUMBERS, "days": n._DAYS, "weighed": list(n._WEIGHED),
            "harmless": sorted(n._HARMLESS), "brands": sorted(n._BRANDS), "same": sorted(all_._same), "quiet": sorted(n._QUIET),
            "themes": themes, "by_theme": {k: codes(v.split()) for k, v in BY_THEME.items()}, "things": rows, "prices": prices, "real": real,

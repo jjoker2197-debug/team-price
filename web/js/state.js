@@ -1,6 +1,6 @@
 // What this phone knows: the person, their place, the list of things. And the two questions the app may have to ask first.
 import { fail, link, post, put, sayProblem, setToken, signedIn, store } from "./api.js";
-import { lang, nameOf, num, t, tn } from "./i18n.js";
+import { groupOf, lang, nameOf, num, t, tn } from "./i18n.js";
 import { all, suggest, thing as fromAll } from "./needs.js";
 import { ready } from "./research.js";
 import { $, busy, esc, html, icon, raw, sheet, toast } from "./ui.js";
@@ -21,7 +21,7 @@ export async function pickThing(themes, title = t("For what?")) {
   const fits = (x) => !themes?.length || themes.includes(x.theme);
   return sheet.open(() => { const hits = q.length > 1 ? suggest(q, lang(), S.place?.cc, 200).filter(fits).slice(0, 40) : all().filter((x) => x.known && fits(x)).slice(0, 80);
     return html`<h2>${title}</h2><div class="find">${icon.search}<input id="pick-q" data-in="pick-q" autocomplete="off" placeholder="${t("Search a thing or a service")}" aria-label="${t("Search a thing or a service")}"></div>
-    <div class="list">${hits.map((x) => html`<button class="row2" data-do="pick-it" data-v="${x.code}"><b>${nameOf(x)}</b><span class="q">${x.group}</span></button>`)}</div>${hits.length ? "" : html`<p class="q">${t("Nothing found with this word.")}</p>`}`; },
+    <div class="list">${hits.map((x) => html`<button class="row2" data-do="pick-it" data-v="${x.code}"><b>${nameOf(x)}</b><span class="q">${groupOf(x)}</span></button>`)}</div>${hits.length ? "" : html`<p class="q">${t("Nothing found with this word.")}</p>`}`; },
   { "pick-q": (el) => { q = el.value.trim(); sheet.draw(); }, "pick-it": (el) => sheet.close(el.dataset.v) });
 }
 

@@ -13,8 +13,11 @@ const json = async (url, wait = 12) => { const r = await fetch(url, { signal: Ab
 export const countries = () => once("world", () => json(base() + "world.json", 30)).then((all) => all.map(([cc, name, n, lat, lon, currency, langs]) => ({ cc, name: countryName(cc, name), n, lat, lon, currency, langs: langs.split(",") })).sort((a, b) => a.name.localeCompare(b.name, lang())));
 export const country = async (cc) => (await countries()).find((c) => c.cc === cc);
 export function countryName(cc, or = cc) { try { return new Intl.DisplayNames([lang(), "en"], { type: "region" }).of(cc) || or; } catch { return or; } }
+/** The map writes "Āgra" where people write "Agra": without the marks of scholars, in the countries where they are not letters. */
+const MARKS = new Set("IN PK BD NP LK BT AF IR IQ SA AE OM YE KW QA BH JO SY LB EG SD LY TN DZ MA MM TH LA KH JP".split(" "));
+const tidy = (cc, name) => (MARKS.has(cc) ? name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[‘’ʻʼ`]/g, "'").normalize("NFC") : name);
 /** States of a country: [{name, n, lat, lon, parts: [{name, n, at, len}]}] */
-export const states = (cc) => once("s" + cc, () => json(`${base()}${cc}.json`, 30)).then((all) => all.map(([name, n, lat, lon, parts]) => ({ name, n, lat, lon, parts: parts.map(([name, n, at, len]) => ({ name, n, at, len })) })));
+export const states = (cc) => once("s" + cc, () => json(`${base()}${cc}.json`, 30)).then((all) => all.map(([name, n, lat, lon, parts]) => ({ name: tidy(cc, name), n, lat, lon, parts: parts.map(([name, n, at, len]) => ({ name: tidy(cc, name), n, at, len })) })));
 /** The places of one district, from a few kilobytes of the country's file: [{name, lat, lon, pop, kind}] */
 export const placesIn = (cc, part) => once(`${cc}@${part.at}`, async () => {
   const r = await fetch(`${base()}${cc}.pack`, { headers: { Range: `bytes=${part.at}-${part.at + part.len - 1}` }, signal: AbortSignal.timeout(30000) });
@@ -22,12 +25,12 @@ export const placesIn = (cc, part) => once(`${cc}@${part.at}`, async () => {
   let b = await r.arrayBuffer();
   if (r.status === 200) b = b.slice(part.at, part.at + part.len);  // a server that does not know pieces sends everything
   const text = await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
-  return text.split("\n").map((line) => { const [name, lat, lon, pop, kind] = line.split("\t"); return { name, lat: lat / 100, lon: lon / 100, pop: +pop || 0, kind: kind || "" }; });
+  return text.split("\n").map((line) => { const [name, lat, lon, pop, kind] = line.split("\t"); return { name: tidy(cc, name), lat: lat / 100, lon: lon / 100, pop: +pop || 0, kind: kind || "" }; });
 });
 
 const plain = (s) => s.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
 export const has = (name, typed) => { const n = plain(name), q = plain(typed); return n.startsWith(q) || n.includes(" " + q) || n.includes("-" + q); };
-const cities = () => once("cities", async () => (await (await fetch(base() + "cities.txt")).text()).split("\n").map((l) => { const [name, state, cc, lat, lon] = l.split("\t"); return { name, state, cc, lat: lat / 100, lon: lon / 100, key: plain(name) }; }));
+const cities = () => once("cities", async () => (await (await fetch(base() + "cities.txt")).text()).split("\n").map((l) => { const [name, state, cc, lat, lon] = l.split("\t"); return { name: tidy(cc, name), state: tidy(cc, state), cc, lat: lat / 100, lon: lon / 100, key: plain(name) }; }));
 
 export async function make(name, around, cc, lat, lon) {
   const c = await country(cc), seen = new Set([name.toLowerCase()]);

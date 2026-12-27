@@ -48,7 +48,7 @@ class Unavailable(RuntimeError):
 
 
 def clean(text, most: int = 60) -> str:
-    text = "".join(c for c in unicodedata.normalize("NFC", str(text or "")) if unicodedata.category(c)[0] != "C")
+    text = "".join(c for c in unicodedata.normalize("NFC", str(text or "")) if unicodedata.category(c)[0] != "C" or c in "\u200c\u200d")  # these two join letters in Persian and Indian scripts
     return re.sub(r"\s+", " ", text).strip()[:most].strip()
 
 

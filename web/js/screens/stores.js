@@ -1,6 +1,6 @@
 // Shops and services from A to Z around a place, found by the phone itself in open world maps.
 import { store } from "../api.js";
-import { nameOf as _n, num, t, tn } from "../i18n.js";
+import { lang, nameOf as _n, num, t, tn } from "../i18n.js";
 import { all, ready, shopKinds, thing } from "../needs.js";
 import { film } from "../scene.js";
 import { whatsapp } from "../share.js";
@@ -57,11 +57,11 @@ export const stores = {
         ${alike.length ? html`<div class="pick">${alike.map((k) => html`<a href="#shops/k/${k.code}">${kindName(k)}</a>`)}</div>` : ""}${status}
         ${hits.length ? html`<div class="line"><p class="q">${tn(hits.length, "1 found within {km} km", "{n} found within {km} km", { km: wide() })}</p><button class="link" data-do="phone-only" aria-pressed="${String(sure)}">${sure ? icon.tick : icon.phone}${t("With phone number")}</button></div><div class="list">${hits.slice(0, most).map(shopRow)}</div>${hits.length > most ? html`<button class="btn plain" data-do="more">${t("Show more")}</button>` : ""}` : around.busy ? "" : empty("", t("Nothing found in this circle"), t("Try a bigger circle, or look on Google Maps."), html`<a class="btn plain" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${title || typed} ${S.place?.name}, ${S.place?.label}`)}">${icon.route}Google Maps</a>`)}${left}${used}</div>`;
     }
-    const c = counts(), list = K ? [...K.values()].filter((k) => everyKind || c.has(k.code)).map((k) => [kindName(k), k, c.get(k.code) || 0]).sort((a, b) => a[0].localeCompare(b[0])) : [];
+    const c = counts(), list = K ? [...K.values()].filter((k) => everyKind || c.has(k.code)).map((k) => [kindName(k), k, c.get(k.code) || 0]).sort((a, b) => a[0].localeCompare(b[0], lang())) : [];
     let letter = "";
     return html`<header class="top"><div><h1 tabindex="-1">${t("Shops and services")}</h1></div>${place}</header><div class="pad"><div class="find">${icon.search}<input id="shop-q" data-in="type" value="${typed}" autocomplete="off" enterkeyhint="search" placeholder="${t("Name of a shop or a service")}" aria-label="${t("Name of a shop or a service")}"></div>${kmChips}${status}
       ${tip("shops")}
-      <div class="tiles">${FAST().map(([theme, name, k]) => html`<a href="#shops/f/${theme}"><img src="media/s/${theme}.webp" alt="" width="120" height="120"><b>${name}</b><span class="q">${around.shops.size ? num(among(k.split(" "), wide()).length) : ""}</span></a>`)}</div>
+      <div class="tiles nine">${FAST().map(([theme, name, k]) => html`<a href="#shops/f/${theme}"><img src="media/s/${theme}.webp" alt="" width="120" height="120"><b>${name}</b><span class="q">${around.shops.size ? ((n) => (n || !around.busy ? num(n) : ""))(among(k.split(" "), wide()).length) : ""}</span></a>`)}</div>
       <h2>${t("Everything from A to Z")}</h2><p class="q">${around.shops.size ? tn([...c.values()].reduce((a, b) => a + b, 0), "1 shop or service within {km} km", "{n} shops and services within {km} km", { km: wide() }) : t("Looking for shops around you")}</p>
       <div class="seg"><button data-do="kinds" data-v="" aria-pressed="${String(!everyKind)}">${t("Here now")}</button><button data-do="kinds" data-v="1" aria-pressed="${String(everyKind)}">${t("Every kind in the world")}</button></div>
       <div class="list">${list.map(([name, k, n]) => { const l = [...name.normalize("NFD")][0]?.toUpperCase(), first = l !== letter; letter = l; return html`${first ? html`<p class="letter" id="abc-${l}" data-k="l-${l}">${l}</p>` : ""}<a class="row2" href="#shops/k/${k.code}" data-k="k-${k.code}"><b>${name}</b><span class="q">${n ? num(n) : ""}</span></a>`; })}</div>${left}${used}

@@ -20,9 +20,21 @@ def text(p):
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="needs Node")
-def test_every_sentence_in_hindi():
-    r = subprocess.run(["node", str(ROOT / "tools/words.mjs"), "hi"], capture_output=True, timeout=60)
+def test_every_sentence_in_every_language():
+    langs = json.loads((WEB / "i18n/languages.json").read_text("utf-8"))
+    assert next(iter(langs)) == "en" and {p.stem for p in (WEB / "i18n").glob("*.json")} == {*langs, "languages"} - {"en"}
+    r = subprocess.run(["node", str(ROOT / "tools/words.mjs"), *[x for x in langs if x != "en"]], capture_output=True, timeout=60)
     assert r.returncode == 0, r.stdout.decode("utf-8")[:2000]
+
+
+def test_names_belong_to_something():
+    kinds = {r[0] for r in json.loads((WEB / "data/kinds.json").read_text("utf-8"))}
+    things = {r[0] for r in json.loads((WEB / "data/needs.json").read_text("utf-8"))["things"]}
+    for folder, known in (("kinds", kinds), ("things", things)):
+        for p in (WEB / "i18n" / folder).glob("*.json"):
+            names = json.loads(p.read_text("utf-8"))
+            assert set(names) <= known, p
+            assert all(v.strip() and "<" not in v and "|" not in v for v in names.values()), p
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="needs Node")

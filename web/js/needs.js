@@ -5,23 +5,51 @@ import { exponent } from "./money.js";
 
 let D = null, loading = null;
 const L = "\\p{L}\\p{N}_", R = {}, SOLD = {}, set = {};
-const phrases = new Map(), byCode = new Map();
+const phrases = new Map(), byCode = new Map(), own = new Set();
 
 export const ready = () => (loading ??= fetch("data/needs.json").then((r) => r.json()).then(use).catch((e) => { loading = null; throw e; }));
 export function use(data) {
-  D = data;
+  D = data; phrases.clear(); byCode.clear(); own.clear();
   for (const [k, v] of Object.entries(D.rules)) R[k] = new RegExp(v, "u");
   for (const [k, v] of Object.entries(D.sold_by)) SOLD[k] = new RegExp(v, "u");
   for (const k of ["harmless", "brands", "same", "quiet", "weighed"]) set[k] = new Set(D[k]);
   for (const [code, title, kind, theme, unit, sizes, known, group, words, names, shops, item, where] of D.things) {
     const x = { code, title, kind: { g: "goods", s: "service", m: "monthly" }[kind], theme: D.themes[theme], unit, sizes: sizes.split(","), known: !!known, group, words, names, shops, item: item || null, where: where ? where.split(",") : [] };
     byCode.set(code, x);
-    for (const p of words) {
-      const all = new Set(wordsOf(p).filter((w) => !set.quiet.has(w)));
-      for (const w of all) { if (!phrases.has(w)) phrases.set(w, []); phrases.get(w).push([all, code, x.known]); }
-    }
+    for (const p of words) learn(p, x);
   }
   return D;
+}
+function learn(phrase, x) {
+  const all = new Set(wordsOf(phrase).filter((w) => !set.quiet.has(w)));
+  for (const w of all) { if (!phrases.has(w)) phrases.set(w, []); phrases.get(w).push([all, x.code, x.known]); }
+}
+/** What the first screen proposes to say, and what it means: understood in every language. */
+export const EXAMPLES = [["My AC needs a service", "T-ac-service"], ["25 kg rice", "T-rice"], ["Clean my water tank", "T-water-tank-cleaning"], ["School books for class 5", "T-school-books"], ["Clean my carpets", "T-carpet-cleaning"],
+  ["Faster internet at home", "T-home-internet"], ["4 car tyres", "T-car-tyres"], ["Paint my house", "T-house-painting"]];
+/** Names in the person's language: they are shown, found while typing, and understood. of(thing): its names, the best first. examples: [[sentence, code]] that must be understood. */
+export function names(lang, of, examples = []) {
+  own.clear();
+  for (const x of byCode.values()) {
+    for (const n of of(x)) if (n) {
+      if (x.names[lang] !== n) learn(n, x);
+      if (!x.names[lang]) x.names = { ...x.names, [lang]: n };
+    }
+    if (x.names[lang]) for (const w of wordsOf(x.names[lang])) if (w.length > 2 && !set.quiet.has(w)) own.add(w);
+  }
+  for (const [sentence, code] of examples) if (sentence && byCode.has(code)) learn(all_(R.filler, all_(R.amount, norm(sentence), " ").replace(/^\s*\d+(?=\s)/, " "), " "), byCode.get(code));
+}
+/** Many languages change the end of a word: "рис, риса", "தொட்டி, தொட்டியை". The nearest name with the same beginning. */
+function sameStart(w) {
+  let best = 0, out = [];
+  for (const k of own) {
+    let n = 0; while (n < k.length && k[n] === w[n]) n++;
+    const less = k.length - n, more = w.length - n;
+    if (n < 3 || less > 2 || more > 4 || less + more > n) continue;
+    const s = n - less - more / 2;
+    if (s > best) { best = s; out = [k]; } else if (s === best) out.push(k);
+  }
+  return out;
 }
 export const all = () => [...byCode.values()];
 export const thing = (code) => byCode.get(code || "");
@@ -31,7 +59,7 @@ export const shopKinds = (code, theme) => { const s = thing(code)?.shops; return
 const all_ = (re, s, f) => s.replace(new RegExp(re.source, "gu"), f);
 const digits = (s) => s.replace(/\p{Nd}/gu, (c) => { if (c >= "0" && c <= "9") return c; let p = c.codePointAt(0), n = 0; while (n < 10 && /\p{Nd}/u.test(String.fromCodePoint(p - n - 1))) n++; return String(n % 10); }).replace(/\u066b/g, ".").replace(/\u066c/g, ",");
 const norm = (s) => digits(s.normalize("NFKC").toLowerCase());
-const clean = (s, most = 60) => s.normalize("NFC").replace(/\p{C}/gu, "").replace(/\s+/g, " ").trim().slice(0, most).trim();
+const clean = (s, most = 60) => s.normalize("NFC").replace(/(?![\u200c\u200d])\p{C}/gu, "").replace(/\s+/g, " ").trim().slice(0, most).trim();
 const NOSPACE = /[\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\u{20000}-\u{2fa1f}]/u;
 const normalise = (s) => norm(s).replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ").replace(new RegExp(`(?<![${L}])(\\d)\\s*(?:bhk|rk)(?![${L}])`, "gu"), "$1bhk").replace(new RegExp(`(?<![${L}])(\\d{1,3})\\s*inch(?:es)?(?![${L}])`, "gu"), "$1inch").replace(/\s+/g, " ").trim();
 function pieces(tok) {
@@ -171,10 +199,11 @@ export function howMany(x, n, packed = "", tray = false) {
 }
 function match(words) {
   const have = new Set(words), spelled = new Map();
-  for (const w of have) if (!phrases.has(w) && w.length >= 5 && !/^\d+$/.test(w)) {  // one wrong letter in a longer word is forgiven
+  for (const w of have) if (!phrases.has(w) && w.length >= (own.size ? 4 : 5) && !/^\d+$/.test(w)) {  // one wrong letter in a longer word is forgiven
     const near = [];
-    for (const k of phrases.keys()) if (Math.abs(k.length - w.length) <= 1 && k[0] === w[0]) { const s = alike(w, k); if (s >= .85) near.push([k, s]); }
+    if (w.length >= 5) for (const k of phrases.keys()) if (Math.abs(k.length - w.length) <= 1 && k[0] === w[0]) { const s = alike(w, k); if (s >= .85) near.push([k, s]); }
     const top = Math.max(0, ...near.map((n) => n[1]));
+    if (!near.length) for (const k of sameStart(w)) spelled.set(k, w);
     for (const [k, s] of near) if (s >= top - .07) spelled.set(k, w);  // "mashine" may be "machine" or "mahine"
   }
   const known = new Set([...have, ...spelled.keys()]), best = new Map();
@@ -216,7 +245,7 @@ function money(said, exp) {
     const m = re.exec(said);
     if (!m) continue;
     const i = m.findIndex((g, k) => k % 2 === 1 && g), v = amount(m[i].replace(/^[ .,]+|[ .,]+$/g, ""));
-    if (v) return [said.slice(0, m.index).trimEnd().replace(new RegExp(`(?<![${L}])(?:under|below|less than|up to|upto|max(?:imum)?|within|budget(?: of| is)?|not more than|for|at|around|about)\\s*$`, "u"), "") + " " + said.slice(m.index + m[0].length), Math.trunc(+((m[i + 1] ? v * 1000 : v) * 10 ** exp).toFixed(3))];
+    if (v) return [said.slice(0, m.index).trimEnd().replace(R.limit, "") + " " + said.slice(m.index + m[0].length).replace(R.limit_after, ""), Math.trunc(+((m[i + 1] ? v * 1000 : v) * 10 ** exp).toFixed(3))];
   }
   return [said, null];
 }

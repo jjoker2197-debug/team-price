@@ -35,17 +35,22 @@ UNIT_WORDS = {
     "dozen": "dozen dozens दर्जन",
 }
 _UNIT_OF = {w: unit for unit, line in UNIT_WORDS.items() for w in line.split()}
-_AMOUNT = re.compile(r"(?<![\w.,])(\d{1,5}(?:[.,]\d{1,3})?)\s*(sq\.?\s?ft|square\s?f(?:ee|oo)?t|" + "|".join(
-    sorted(map(re.escape, _UNIT_OF), key=len, reverse=True)) + r")(?!\w)")
-_MONEY_SIGN = re.compile(r"(?:rs\.?|inr|₹|\$|€|£|¥|₦|৳|₱|₩|฿|₫|₺|₽|kes|ksh|ngn|usd|eur|gbp|aed|sar|rp|rm|r\$)\s?(\d[\d,. ]*\d|\d)\s*(k\b)?"
+_AMOUNT = re.compile(r"(?:(?<![\w.,])|(?<=[฀-໿က-႟ក-៿぀-ヿ㐀-鿿가-힯]))(\d{1,5}(?:[.,]\d{1,3})?)\s*(sq\.?\s?ft|square\s?f(?:ee|oo)?t|" + "|".join(
+    sorted(map(re.escape, _UNIT_OF), key=len, reverse=True)) + r")(?:(?!\w)|(?=[฀-໿က-႟ក-៿぀-ヿ㐀-鿿가-힯]))")  # "25kg大米": no space there
+_MONEY_SIGN = re.compile(r"(?:₹|\$|€|£|¥|₦|৳|₱|₩|฿|₫|₺|₽|\b(?:rs\.?|inr|kes|ksh|ngn|usd|eur|gbp|aed|sar|rp|rm|r\$))\s?(\d[\d,. ]*\d|\d)\s*(k\b)?"
                          r"|(\d[\d,.]*\d|\d)\s*(k\b)?\s?(?:rs\b|rupees?\b|rupaye\b|रुपये|रुपए|रु\b|₹|€|£|₽|₫|dollars?\b|euros?\b|pounds?\b|inr\b|usd\b|eur\b|gbp\b|naira\b|shillings?\b|taka\b|टाका)")
 _BUDGET = re.compile(r"(?:under|below|less than|up to|upto|max(?:imum)?|within|budget(?: of| is)?|not more than|menos de|moins de|unter)\s+(\d[\d,.]*\d|\d)\s*(k\b)?")
+# what is left of "under 80 rupees", "unter 30 €", "500 रुपये से कम" when the money is taken out
+_LIMIT = re.compile(r"\b(?:under|below|less than|up to|upto|max(?:imum)?|within|budget(?: of| is)?|not more than|for|at|around|about|unter|bis zu|bis|höchstens|menos de|por menos de|hasta|máximo|"
+                    r"moins de|jusqu à|jusqu a|maximum|meno di|sotto|fino a|até|abaixo de|minder dan|onder|tot|poniżej|do|sub|până la|под|до|меньше|менее|не дороже|нижче|under|upp till|"
+                    r"di bawah|hingga|maksimal|dưới|chini ya|κάτω από|έως|تحت|أقل من|حتى|زیر|تا|अधिकतम|ไม่เกิน)\s*$")
+_LIMIT_AFTER = re.compile(r"^\s*(?:से कम|के अंदर|के नीचे|तक|में|se kam|ke andar|ke niche|tak|या पेक्षा कमी|च्या आत|এর নিচে|এর মধ্যে|থেকে কম|altında|altı|kadar|alatt|ig|以下|以内|以下の|以内の|이하|미만|سے کم|تک)(?!\w)")
 _FILLER = re.compile(r"\b(?:hi|hello|hey|please|pls|i|we|you|need|needs|needed|want|wants|wanted|would like|like to|looking|look for|find me|get me|buy|purchase|order|"
                      r"book|some|my|our|your|his|her|is|are|am|the|a|an|at home|for home|at my home|to|yearly|its|it|have|has|gets|get|done|cheap|cheaper|best|good|new|price|"
                      r"near me|nearby|in my area|asap|urgent|urgently|broken|not working|mujhe|mereko|muje|chahiye|chaiye|karwana|karwani|karana|hai|ka|ki|ke|mera|meri|"
                      r"necesito|quiero|busco|un|una|je veux|j ai besoin de|ich brauche|preciso de|quero|nahitaji|saya butuh|saya perlu)\b"
-                     r"|मुझे|मेरे|मेरा|मेरी|हमें|चाहिए|चाहिये|करवाना|करवानी|कराना|है|हैं|का|की|के|को|लिए|আমার|লাগবে|চাই|எனக்கு|வேண்டும்|నాకు|కావాలి|أريد|أحتاج")
-_SPLIT = re.compile(r"\s*(?:[;\n+]|,(?!\d)|\band\b|&|\baur\b|\bor\b|और|तथा|এবং|\by\b|\bet\b|\bund\b|\be\b| و )\s*")
+                     r"|(?<!\S)(?:मुझे|मेरे|मेरा|मेरी|हमें|चाहिए|चाहिये|करवाना|करवानी|कराना|है|हैं|का|की|के|को|लिए|আমার|লাগবে|চাই|எனக்கு|வேண்டும்|నాకు|కావాలి|أريد|أحتاج)(?!\S)")  # whole words only: "टंकी" ends like "की"
+_SPLIT = re.compile(r"\s*(?:[;\n+]|,(?!\d)|\band\b|&|\baur\b|\bor\b|(?<!\S)(?:और|तथा|এবং)(?!\S)|\by\b|\bet\b|\bund\b|\be\b| و )\s*")
 _DAYS = {"monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5, "sunday": 6,
          "सोमवार": 0, "मंगलवार": 1, "बुधवार": 2, "गुरुवार": 3, "शुक्रवार": 4, "शनिवार": 5, "रविवार": 6}
 _WHEN = re.compile(r"\b(?:(?:by|on|before|this|next|until|till)\s+)?(today|tonight|now|immediately|tomorrow|day after tomorrow|weekend|"
@@ -109,6 +114,15 @@ _SOLD_BY["plate"] = _SOLD_BY["person"]
 _TRAY = re.compile(r"(?<!\S)(?:trays?|crates?|ट्रे)(?!\S)")
 _WEIGHED = ("kg", "g", "litre", "ml", "metre", "sq_ft")
 _CONTAINER = re.compile(r"^(?:(packs?|packets?|pkts?|pieces?|pcs|pc|nos?|units?|box|boxes|cans?|jars?|tins?|bottles?|sets?|pairs?)\s+of|(packs|packets|pkts|pieces|pcs|nos|units|boxes|cans|jars|tins|bottles|sets|pairs))\s+(?=\S)")
+# The price guide's short words for its groups -> headings people understand
+_HEADINGS = {"car": "Cars and car care", "tractor": "Tractor repair", "pump": "Pump repair", "phone": "Phone repair and care", "laptop": "Laptop repair", "fridge": "Fridge repair", "any": "Visits and checks", "tv": "TV repair", "microwave": "Microwave repair",
+             "inverter": "Inverter repair", "main": "Main dishes", "snack": "Snacks", "sweet": "Sweets", "drink": "Drinks", "charges": "Extra charges", "staples": "Rice, flour, sugar and other basics", "liquid": "Oil, milk and other liquids", "produce": "Fruit and vegetables",
+             "packaged": "Packaged food", "gas": "Gas for vehicles", "cylinder": "Cooking gas by the cylinder", "ev": "Charging electric vehicles", "station": "At the fuel station", "ride": "Rides by distance", "trip": "Trips and fares", "flight": "Flights", "rental": "Vehicles for hire",
+             "room": "Hotel rooms", "service": "Services and repairs", "device": "Phones, computers and other devices", "repair": "Repairs and fitting", "buy": "Machines for the home", "contract": "Yearly care contracts", "staff": "Help at home by month", "hourly": "Help by the hour",
+             "material": "Building material", "piece": "Building material by the piece", "weight": "By weight", "bulk": "Sand, stone and other loads", "area": "By area", "work": "Building work", "job": "Workers and jobs", "fixed": "Fixed monthly charges", "telecom": "Phone and internet",
+             "once": "New connections and one-time charges", "accessory": "Bags, belts and accessories", "stitching": "Stitching and tailoring", "treatment": "Hair, skin and care", "product": "Beauty products", "metal": "Gold and silver", "item": "Furniture and pieces", "fee": "Fees",
+             "term": "Fees by term", "supplies": "Paper, pens and supplies", "ticket": "Tickets", "member": "Memberships", "goods": "Goods", "care": "Care and visits", "input": "Seeds and fertiliser", "supply": "Farm supplies", "parcel": "Parcels", "legal": "Lawyers and papers",
+             "government": "Government papers", "business": "Business services", "finance": "Bank services", "small": "Small machines", "gear": "Sports and riding gear", "world": "Dishes of the world", "more": "More", "hire": "Machines for hire", "words": "Translation and writing"}
 # Nothing here is sold through a team: the law treats these differently in every country, and app stores do not allow them.
 _NOT_HERE = re.compile(r"\b(?:(?:hand|shot)?guns?|pistols?|rifles?|weapons?|ammunition|ammo|bullets?|grenades?|explosives?|fireworks?|cigarettes?|cigars?|tobacco|vapes?|vaping|e cigarettes?|"
                        r"gutkha|hookah|alcohol|whisky|whiskey|vodka|rum|beer|wine|liquor|daru|sharab|drugs?|cannabis|weed|marijuana|ganja|cocaine|heroin|opium|steroids?|"
@@ -155,7 +169,8 @@ def _words(text: str) -> list[str]:
 _BRANDS = {w for b in _BRANDS_SAID for w in _words(b)}
 _SAME = {w for s in _SAME_SAID for w in _words(s)} | {"of", "for", "with", "in", "on", "at", "by", "the", "and", "from", "piece", "pack", "packet", "set", "pair", "no"}
 _HARMLESS |= _BRANDS | set("size gb tb ram inch mbps gbps kw hp model colour color number no. litre kg".split())
-_QUIET = {"a", "an", "the", "of", "for", "and", "to", "in", "on", "at", "by", "with", "per", "no"}
+_QUIET = set("""a an the of for and to in on at by with per no de di del da dos das du des la le el los las les il lo gli una uma un une der die den dem ein eine einen het een van von voor für mein meine meinen mijn mi mis mon ma mes meu
+minha mio mia para pour por na dla для на мой мою мне из від для мій ang ng sa ko i y и та und et का की के को है हैं में से और लिए""".split())
 
 
 class Needs:
@@ -205,7 +220,7 @@ class Needs:
         for i in cat.items:
             if i.unit == "percent" or i.category in ("any", "health") or i.name_en in _SKIP or not self.allowed(i.name_en):
                 continue
-            self.things[i.code] = Thing(i.code, i.name_en, kind_of(i), i.theme, i.unit, ["1"], [], _names(i), False, i.subcategory.replace("_", " ").capitalize())
+            self.things[i.code] = Thing(i.code, i.name_en, kind_of(i), i.theme, i.unit, ["1"], [], _names(i), False, _HEADINGS.get(i.subcategory, i.subcategory.replace("_", " ").capitalize()))
             self.price_of[i.code] = i.code
             for name in i.names:
                 self._learn(name, i.code, False)
@@ -238,7 +253,7 @@ class Needs:
                     self.things[code] = Thing(code, title, kind, theme, unit, [s.strip() for s in sizes.split(",")], [s.strip() for s in shops.split(";")],
                                               {"hi": hindi} if hindi else {}, False, group, tuple(w.strip() for w in where.split(",") if w.strip()))
                     by_title[norm(title)] = code
-                if code not in self.price_of and low != "-":
+                if self.price_of.get(code) not in self.item_prices and low != "-":
                     self.item_prices.setdefault(code, (float(low), float(high), SCALE[scale], []))
                     self.price_of[code] = code
                 self._same |= {w for n in others if not n.isascii() for w in _words(n)}
@@ -515,9 +530,7 @@ def _money(said: str, currency: str) -> tuple[str, int | None]:
             value = parse_amount(number.strip(" .,"), ".")
             if value:
                 value = value * 1000 if thousand else value
-                rest = re.sub(r"\b(?:under|below|less than|up to|upto|max(?:imum)?|within|budget(?: of| is)?|not more than|for|at|around|about)\s*$", "",
-                              said[:m.start()].rstrip())
-                return rest + " " + said[m.end():], int(value * 10 ** exponent(currency))
+                return _LIMIT.sub("", said[:m.start()].rstrip()) + " " + _LIMIT_AFTER.sub("", said[m.end():]), int(value * 10 ** exponent(currency))
     return said, None
 
 
