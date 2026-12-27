@@ -84,3 +84,10 @@ def test_old_phones_load_the_whole_file_of_a_country():
     assert r.returncode == 0, r.stderr.decode("utf-8")[-800:]
     x = json.loads(r.stdout)
     assert x["found"] == x["wanted"] > 3 and x["asked"][-2:] == [["places/IS.pack", True], ["places/IS.pack", False]]
+
+
+def test_a_new_person_sees_the_first_screen_without_our_server():
+    r = subprocess.run(["node", str(Path(__file__).parent / "first_screen.mjs")], capture_output=True, timeout=60)
+    assert r.returncode == 0, r.stderr.decode("utf-8")[-800:]
+    x = json.loads(r.stdout)
+    assert x["place"] is None and x["drawn"] >= 1 and x["search"]

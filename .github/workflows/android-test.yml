@@ -1,4 +1,4 @@
-# Builds the app and runs it on a virtual phone. The screenshots are kept with the run (Artifacts).
+# Builds the app and runs it on a virtual phone. The screenshots are kept with the run (Artifacts) and in the branches ci-screens-...
 name: Android test
 
 on:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # for the screenshots
 
 concurrency:
   group: android-test-${{ github.ref }}
@@ -70,6 +70,12 @@ jobs:
           script: sh tools/phone-ci.sh ${{ matrix.test }}
       - name: The result
         run: cat out/test.log && grep -q "^OK (" out/test.log
+      - name: Show the screenshots
+        if: always()
+        run: |
+          cd out && git init -q -b screens && git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -qm "Screens of ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "screens:ci-screens-${{ matrix.test }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -99,7 +99,7 @@ export async function needMe() {
         setToken(r.token); store.set("recovery", r.recovery); setMe(r.me); sheet.close(true);
       } catch (e) { busy($(".btn", form), false); fail(e); }
     },
-    "me-old": () => { sheet.close(); location.hash = "#me/recover"; },
+    "me-old": () => { sheet.drop(); location.hash = "#me/recover"; },
   });
   if (made) window.dispatchEvent(new Event("signed-in"));
   return !!made;

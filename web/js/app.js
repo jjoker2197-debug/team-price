@@ -45,7 +45,7 @@ function bars() {
 }
 
 async function go() {
-  sheet.close();
+  sheet.drop();
   const [next, p, name] = find(), here = location.hash;
   if (screen) { screen.leave?.(); steps++; }
   const other = shown.split("/").slice(0, 2).join() !== here.split("/").slice(0, 2).join() || next !== screen;
@@ -54,6 +54,7 @@ async function go() {
   if (other) $("#view").textContent = "";
   document.body.dataset.nav = next.nav;
   await Promise.resolve(next.enter(p, name)).catch((e) => { console.error(e); toast(t("Something went wrong. Try again."), true); });
+  if (shown === here && !$("#view").firstElementChild) S.draw();  // no screen may stay empty, whatever it waits for
   if (other && shown === here) { scrollTo(0, 0); if (steps) $("#view h1")?.focus({ preventScroll: true }); }
 }
 const back = () => { if (steps > 0) { steps -= 2; history.back(); } else location.replace("#"); };

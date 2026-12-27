@@ -77,6 +77,8 @@ export const sheet = {
     return new Promise((done) => { this.done = done; });
   },
   draw() { patch($("#sheet"), html`<button class="x" data-do="sheet-close" aria-label="${t("Close")}">${icon.close}</button>${this.make()}`); },
+  /** The person left the screen: its question is gone, and nothing that waited for the answer goes on. */
+  drop() { this.done = null; this.close(); },
   close(value) { const d = $("#sheet"), done = this.done; this.done = null; this.acts = {}; if (d.open) d.close(); done?.(value); },
 };
 export const ask = (title, text, yes, no = t("No, go back")) => sheet.open(() => html`<h2>${title}</h2><p>${text}</p><div class="col"><button class="btn" data-do="sheet-yes">${yes}</button><button class="btn plain" data-do="sheet-close">${no}</button></div>`,

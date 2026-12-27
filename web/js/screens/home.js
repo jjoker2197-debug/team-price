@@ -51,7 +51,7 @@ export const home = {
     <section class="pad"><h2>${t("Things and services")}</h2><p class="q">${t("{n} things and services, each with its usual price where you live", { n: num(S.things.count || 0) })}</p><div class="tiles">${S.things.themes.map((x) => html`<a href="#list/${x}"><img src="media/s/${x}.webp" alt="" width="160" height="160" loading="lazy"><b>${THEME_NAMES()[x]}</b></a>`)}</div></section>
     ${S.start?.numbers.orders >= 10 ? html`<section class="pad facts"><p><b class="num">${num(S.start.numbers.orders)}</b> ${t("orders really delivered through Team Price")}</p>${Object.entries(S.start.numbers.saved).slice(0, 1).map(([c, v]) => html`<p><b class="num">${money(v, c, lang())}</b> ${t("really saved")}</p>`)}</section>` : ""}</div>`,
   async enter() {
-    hints = []; this.load(); poll = setInterval(() => document.hidden || this.load(), 60000);
+    hints = []; S.draw(); this.load(); poll = setInterval(() => document.hidden || this.load(), 60000);
     ready().then(async () => { KINDS = await kinds(); await kindNames(); }).catch(() => {});
   },
   async load() {
