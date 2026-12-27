@@ -26,7 +26,7 @@ needed for teams. So the first screens also work when the server sleeps.
 - Web, also on iPhone and computers: https://jjoker2197-debug.github.io/team-price/
 - Android: https://github.com/jjoker2197-debug/team-price/releases/latest/download/TeamPrice.apk
 
-This is a test version: until the lasting database is connected, teams can disappear when the server restarts. The app says so on top.
+Teams, offers and chats are kept in a lasting database, so they stay when the server restarts. If that database is ever missing, the app says "Test version" on top.
 
 ## Try it on your own computer
 ```

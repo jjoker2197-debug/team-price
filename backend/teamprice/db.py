@@ -115,6 +115,7 @@ class Tx:
 
 class DB:
     def __init__(self, url: str = ""):
+        self.uses, self._counting = 0, threading.Lock()  # how often people's requests came here, see Service.wanted
         self.postgres = url.startswith(("postgres://", "postgresql://"))
         if self.postgres:
             from psycopg_pool import ConnectionPool
@@ -133,7 +134,17 @@ class DB:
                     t.run(statement)
 
     @contextmanager
-    def tx(self):
+    def tx(self, count: bool = True):
+        try:
+            with self._tx() as t:
+                yield t
+        finally:  # after the end, so that whoever sees the new number also sees what was saved
+            if count:
+                with self._counting:
+                    self.uses += 1
+
+    @contextmanager
+    def _tx(self):
         if self.postgres:
             with self.pool.connection() as raw:  # commits at the end, rolls back on an error
                 yield Tx(raw, True)

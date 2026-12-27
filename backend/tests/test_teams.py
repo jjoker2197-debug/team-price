@@ -387,3 +387,29 @@ def test_guessing_codes_is_stopped(world):
         seen = [http.post("/v1/recover", json={"code": "aaaa-bbbb-cccc-dddd-eeee"}, headers={"cf-connecting-ip": "203.0.113.9", "x-forwarded-for": f"10.0.0.{i}"}).status_code for i in range(12)]
         assert seen[:10] == [404] * 10 and seen[10:] == [429] * 2, seen
         assert http.post("/v1/recover", json={"code": "aaaa-bbbb-cccc-dddd-eeee"}, headers={"cf-connecting-ip": "203.0.113.10"}).status_code == 404
+
+
+def test_the_server_leaves_a_sleeping_database_alone(world):
+    """The free database counts the hours in which it is awake. The look once a minute happens only when somebody used the app or something is due."""
+    w, s = world, world.app.state.service
+
+    def minutes(n):
+        looks = 0
+        for _ in range(n):
+            w.clock.on(0, 60)
+            if s.wanted():
+                s.tick()
+                looks += 1
+        return looks
+    assert minutes(30) == 1  # once after the start
+    w.call("GET", "/health")
+    assert minutes(30) == 0
+    a = w.person("Asha")
+    t = w.start(a)
+    assert minutes(60) == 1  # once after people did something
+    w.clock.on(0, t["ends_at"] - w.clock.t - 2 * 3600 - 600)
+    assert not s.wanted() and minutes(20) == 1 and "ends_soon" in w.news(a)  # exactly when the message "2 hours left" is due
+    assert minutes(60) == 1
+    w.clock.on(0, t["ends_at"] - w.clock.t - 300)
+    assert not s.wanted() and minutes(10) == 1 and "failed" in w.news(a)  # and when the team ends, without anybody opening the app
+    assert minutes(600) == 1

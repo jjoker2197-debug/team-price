@@ -507,7 +507,8 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
             while True:
                 time.sleep(60)
                 try:
-                    service.tick()
+                    if service.wanted():
+                        service.tick()
                 except Exception as e:
                     log.warning("tick: %s", type(e).__name__)
         threading.Thread(target=every_minute, daemon=True, name="tick").start()

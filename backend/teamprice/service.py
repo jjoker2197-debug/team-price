@@ -69,7 +69,7 @@ def _offer(row: dict) -> deal.Offer:
 class Service:
     def __init__(self, db: DB, needs: Needs, clock=time.time, push=None):
         self.db, self.needs, self._clock, self.push = db, needs, clock, push
-        self._ticked = 0
+        self._ticked, self._seen, self._next = 0, -1, 0
 
     def now(self) -> int:
         return int(self._clock())
@@ -341,24 +341,29 @@ class Service:
             team = t.one("SELECT * FROM teams WHERE id = ?", team["id"])
         return team
 
+    def wanted(self) -> bool:
+        """Is there a reason for `tick`: did anybody use the app since the last one, or is something due? A free database counts the
+        hours in which it is awake, and it only falls asleep when nobody asks it anything, not even once a minute."""
+        return self.db.uses != self._seen or self.now() >= self._next
+
     def tick(self) -> int:
         """Everything that is due, for all teams. Safe to call at any time, by anybody."""
         now, done = self.now(), 0
         if now - self._ticked < 20:
             return 0
-        self._ticked = now
-        with self.db.tx() as t:
+        self._ticked, uses = now, self.db.uses
+        with self.db.tx(count=False) as t:
             due = [r["id"] for r in t.all("SELECT id FROM teams WHERE (state = 'open' AND ends_at <= ?) OR (state = 'deciding' AND decide_until <= ?) "
                                           "OR (state = 'booked' AND booked_at <= ?) LIMIT 200", now, now, now - KEEP_CONTACT)]
             soon = [r["id"] for r in t.all("SELECT id FROM teams WHERE told_soon = 0 AND ((state = 'open' AND ends_at <= ? AND ends_at - created_at > ?) "
                                            "OR (state = 'deciding' AND decide_until <= ?)) LIMIT 200", now + 2 * HOUR, 6 * HOUR, now + 4 * HOUR)]
         for tid in due:
-            with self.db.tx() as t:
+            with self.db.tx(count=False) as t:
                 team = t.lock("teams", tid)
                 self._advance(t, team)
                 done += 1
         for tid in soon:
-            with self.db.tx() as t:
+            with self.db.tx(count=False) as t:
                 team = t.lock("teams", tid)
                 if team["told_soon"] or team["state"] not in ("open", "deciding"):
                     continue
@@ -368,13 +373,18 @@ class Service:
                 else:
                     for m in t.all("SELECT person_id FROM members WHERE team_id = ? AND state = 'in' AND answer = ''", tid):
                         self._tell(t, m["person_id"], tid, "answer_soon")
-        with self.db.tx() as t:
+        with self.db.tx(count=False) as t:
             for r in t.all("SELECT * FROM repeats WHERE next_at <= ? LIMIT 200", now):
                 self._tell(t, r["person_id"], r["team_id"], "again")
                 step = r["every_days"] * DAY
                 t.put("repeats", {"person_id": r["person_id"], "team_id": r["team_id"]}, next_at=r["next_at"] + ((now - r["next_at"]) // step + 1) * step)
             t.run("DELETE FROM kept WHERE until < ?", now)
             t.run("DELETE FROM news WHERE at < ?", now - 90 * DAY)
+            times = t.one("SELECT (SELECT MIN(ends_at) FROM teams WHERE state = 'open') AS a, (SELECT MIN(decide_until) FROM teams WHERE state = 'deciding') AS b, "
+                          "(SELECT MIN(booked_at) FROM teams WHERE state = 'booked') + ? AS c, (SELECT MIN(next_at) FROM repeats) AS d, "
+                          "(SELECT MIN(ends_at) FROM teams WHERE state = 'open' AND told_soon = 0 AND ends_at - created_at > ?) - ? AS e, "
+                          "(SELECT MIN(decide_until) FROM teams WHERE state = 'deciding' AND told_soon = 0) - ? AS f", KEEP_CONTACT, 6 * HOUR, 2 * HOUR, 4 * HOUR)
+        self._seen, self._next = uses, min((x for x in times.values() if x is not None), default=now + 365 * DAY)
         return done
 
     def _to_deciding(self, t: Tx, team: dict) -> None:

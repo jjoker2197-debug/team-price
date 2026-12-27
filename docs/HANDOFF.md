@@ -12,7 +12,7 @@ project `team-price` in GitHub > Settings > Applications > Render.)
 | Part | Where | How it updates |
 |---|---|---|
 | Server | Render free web service `teamprice-api`, made from `render.yaml` | By hand in Render, see above |
-| Database | A free PostgreSQL that stays (neon.tech), address in Render as `DATABASE_URL` | - |
+| Database | Neon (console.neon.tech), free project `teamprice`, region Oregon like the server; address in Render as `DATABASE_URL`. Connected on 27 December 2026 | Tables make themselves at the start of the server |
 | Web app | GitHub Pages (Actions) | By itself on every push to `main` that changes `web/` |
 | Android APK | GitHub Releases (Actions) | Push a tag `vX.Y.Z`; raise `versionCode` in `android/app/build.gradle.kts` first |
 
@@ -21,8 +21,10 @@ bookings are on time; GitHub switches it off after 60 days without a change in t
 
 ## What the owner does (never anybody else)
 1. Sign in to GitHub, Render and Neon, and type any codes.
-2. **DATABASE_URL:** make a free database at neon.tech, copy its connection string, paste it in Render > teamprice-api > Environment. Without it
-   every restart loses all teams, and the app says "Test version" on top. `/health` shows `"lasting": true` when it works.
+2. **DATABASE_URL** (done): the address contains the password, so only the owner copies it (Neon > teamprice > Connect > Copy snippet) and pastes it in
+   Render > teamprice-api > Environment. Without it every restart loses all teams, and the app says "Test version" on top. `/health` shows
+   `"lasting": true` when it works. Free plan: 1 GB and 100 computing hours a month; the database sleeps when nobody uses the app and wakes by itself.
+   So nothing may ask it regularly without a reason: the look once a minute asks `Service.wanted()` first (test in `tests/test_teams.py`).
 3. **ADMIN_KEY:** Render makes it. Look it up in Render > Environment, open the app at `#admin`, type it in: there are the reports people sent.
    Look at them often. Three reports hide a message, a team or a shop until you decide.
 4. **Signing key for Android updates** (Java needed; keep file and password safe, they can never be replaced):
