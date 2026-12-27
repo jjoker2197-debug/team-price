@@ -14,22 +14,23 @@ export async function kindNames() {
 }
 export const kindName = (k) => (k ? names?.[k.code] || k.name : "");
 
-let worker = null, turn = 0;
+let worker = null, turn = 0, tell = () => {};
 export const around = { key: "", shops: new Map(), done: 0, left: 0, bytes: 0, busy: false, trouble: false, reach: 0 };
 /** Looks around a place. show() is called whenever something new was found. A second call for a wider circle goes on where the first one stopped. */
 export function look(place, reach, show, most = 6e6) {
   const key = `${place.lat},${place.lon}`;
-  if (key !== around.key) Object.assign(around, { key, shops: new Map(), bytes: 0 });
-  else if (around.reach >= reach && (around.busy || !around.left)) return;
+  tell = show; // also a search that is running already reports to the screen that asked last
+  if (key !== around.key) { Object.assign(around, { key, shops: new Map(), bytes: 0 }); asked.clear(); }
+  else if (!around.trouble && around.reach >= reach && (around.busy || !around.left)) return around.busy ? undefined : show();
   Object.assign(around, { busy: true, trouble: false, reach, done: 0, left: 0 });
   const id = ++turn;
   worker ??= new Worker(new URL("shops-worker.js", import.meta.url));
-  worker.onerror = () => { around.busy = false; around.trouble = true; show(); };
+  worker.onerror = () => { around.busy = false; around.trouble = true; tell(); };
   worker.onmessage = ({ data: m }) => {
     if (m.id !== turn) return;
     for (const [sid, name, kind, path, lat, lon, phone, web, address, sure] of m.shops) add({ id: sid, name, kind, path, lat, lon, phone, web, address, sure, km: km(place.lat, place.lon, lat, lon) });
     Object.assign(around, { done: m.done, left: m.left, bytes: m.bytes, busy: !m.end, trouble: m.failed > 0 && !around.shops.size && !!m.end });
-    show();
+    tell();
   };
   worker.postMessage({ id, lat: place.lat, lon: place.lon, km: reach, most });
 }
@@ -51,20 +52,22 @@ export function among(codes, reach, words = "") {
 const plain = (s) => s.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
 /** A second look in OpenStreetMap for one kind, asked only when the first map knows few. */
-const asked = new Map();
+const asked = new Set();
 export async function second(codes, place, reach) {
   const all = await kinds(), tags = [...new Set(codes.flatMap((c) => (all.get(c)?.osm || "").split(" ")).filter(Boolean))];
   const key = `${tags}|${place.lat},${place.lon}|${reach}`;
   if (!tags.length || asked.has(key)) return 0;
-  asked.set(key, 1);
+  asked.add(key);
   const by = {};
   for (const x of tags) { const [k, v] = x.split("="); (by[k] ??= []).push(v); }
   const q = `[out:json][timeout:15];(${Object.entries(by).map(([k, v]) => `nwr["name"]["${k}"~"^(${v.join("|")})$"](around:${Math.round(Math.min(reach, 15) * 1000)},${place.lat},${place.lon});`).join("")});out tags center 150;`;
   for (const host of ["https://overpass-api.de", "https://overpass.private.coffee"]) try {
     const r = await fetch(host + "/api/interpreter", { method: "POST", body: new URLSearchParams({ data: q }), signal: AbortSignal.timeout(20000) });
     if (!r.ok) continue;
+    const { elements } = await r.json();
     let n = 0;
-    for (const e of (await r.json()).elements) {
+    if (around.key !== `${place.lat},${place.lon}`) return 0; // somebody looks at another place by now
+    for (const e of elements) {
       const g = e.tags, at = e.center || e, name = g["name:" + lang()] || g["name:en"] || g.name, d = km(place.lat, place.lon, at.lat, at.lon);
       if ([...around.shops.values()].some((s) => s.km < d + .15 && s.km > d - .15 && plain(s.name).slice(0, 8) === plain(name).slice(0, 8))) continue;
       const code = codes.find((c) => (all.get(c)?.osm || "").split(" ").some((x) => { const [k, v] = x.split("="); return g[k] === v; })) || codes[0];

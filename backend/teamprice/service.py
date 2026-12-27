@@ -15,21 +15,22 @@ import logging
 import re
 import secrets
 import time
+from decimal import Decimal
 
 from . import deal
 from .db import DB, Tx
 from .needs import Needs
-from .places import box, clean, distance_km
+from .places import box, clean, clean_lines, distance_km
 
 log = logging.getLogger("teamprice")
 
 HOUR, DAY = 3600, 86400
 DECIDE = 24 * HOUR           # time to answer once the best offer is fixed
 LATE, LONGER, MOST_LONGER = 5 * 60, 5 * 60, 12  # an offer in the last 5 minutes adds 5 minutes, at most 12 times
-GRACE = 10 * 60              # a shop may correct a typing mistake upward this long, while it is still alone with it
+GRACE = 10 * 60              # a shop may correct a typing mistake upward this long, while it is still alone with it; until then nobody else goes lower because of it
 KEEP_CONTACT = 30 * DAY      # phone and address given to a shop are erased this long after the booking
 LETTERS = "23456789abcdefghjkmnpqrstuvwxyz"
-MOST_OPEN, MOST_MEMBERS, HIDE_AFTER = 12, 500, 3
+MOST_OPEN, MOST_MEMBERS, HIDE_AFTER, MOST_ASKED = 12, 500, 3, 60
 UNITS = {"piece", "job", "kg", "g", "litre", "ml", "metre", "sq_ft", "bag", "dozen", "pack", "set", "pair", "person", "month", "year", "day", "hour",
          "acre", "plate", "glass", "visit", "bottle", "trip", "km", "night", "gram", "cubic_ft", "strip", "kwh"}
 THEMES = {"food", "grocery", "bike", "car", "fuel", "travel", "hotel", "health", "electronics", "appliance", "home", "build", "utility", "fashion",
@@ -46,6 +47,13 @@ class Refused(Exception):
 
 def _hash(text: str) -> str:
     return hashlib.sha256(text.encode()).hexdigest()
+
+
+def _size(text: str) -> str:
+    """"2.50" and "2.5" are the same size, and must find each other."""
+    if not re.fullmatch(r"\d{1,6}(\.\d{1,3})?", text) or float(text) <= 0:
+        raise Refused("size", 422)
+    return format(Decimal(text).normalize(), "f")
 
 
 def _id() -> str:
@@ -93,6 +101,7 @@ class Service:
             if len(clean_code) != 20 or not row or row["status"] != "ok":
                 raise Refused("wrong_recovery", 404)
             t.put("people", {"id": row["id"]}, token_hash=_hash(token), seen_at=self.now())
+            t.run("DELETE FROM push WHERE person_id = ?", row["id"])
         return {"token": token, "id": row["id"]}
 
     def person(self, token: str) -> dict | None:
@@ -126,6 +135,8 @@ class Service:
     def delete_me(self, pid: str) -> None:
         """Erase the person. Numbers of finished deals stay, without anything that points to them."""
         with self.db.tx() as t:
+            shop = t.one("SELECT * FROM shops WHERE owner = ?", pid)
+            self._hold(t, [r["team_id"] for r in t.all("SELECT team_id FROM members WHERE person_id = ? AND state IN ('in','booked')", pid)] + (self._shop_teams(t, shop) if shop else []))
             for row in t.all("SELECT team_id FROM members WHERE person_id = ? AND state = 'in'", pid):
                 team = self._advance(t, t.lock("teams", row["team_id"]))
                 if team["state"] in ("open", "deciding"):
@@ -134,7 +145,7 @@ class Service:
                 team = self._advance(t, t.lock("teams", row["team_id"]))
                 if team["state"] == "booked":
                     self._cancel_booking(t, team, pid)
-            shop = t.one("SELECT * FROM shops WHERE owner = ?", pid)
+            t.run("UPDATE members SET state = 'left' WHERE person_id = ? AND state = 'in'", pid)  # in teams that are hidden now
             if shop:
                 self._close_shop(t, shop)
             for table in ("news", "watches", "push", "repeats", "messages", "asked"):
@@ -145,7 +156,7 @@ class Service:
 
     def _name(self, name: str) -> str:
         name = clean(name, 30)
-        if not name or not self.needs.allowed(name):
+        if not name or not self.needs.sayable(name):
             raise Refused("name", 422)
         return name
 
@@ -159,10 +170,9 @@ class Service:
         title = clean(title, 60)
         if len(title) < 2 or theme not in THEMES or kind not in ("goods", "service", "monthly") or unit not in UNITS:
             raise Refused("need", 422)
-        if not self.needs.allowed(title, details):
+        if not self.needs.allowed("" if thing else title, details):
             raise Refused("not_here", 422)
-        if not re.fullmatch(r"\d{1,6}(\.\d{1,3})?", size) or float(size) <= 0:
-            raise Refused("size", 422)
+        size = _size(size)
         return {"item_code": thing.code if thing else None, "title": title, "details": details, "theme": theme, "kind": kind, "unit": unit,
                 "size": (size.rstrip("0").rstrip(".") if "." in size else size)}
 
@@ -302,10 +312,12 @@ class Service:
                     mine = t.one("SELECT qty FROM members WHERE team_id = ? AND person_id = ?", tid, pid)["qty"]
                     if taken + mine > row["max_qty"]:
                         raise Refused("shop_full")
-                parts, me = self._parts(t, tid), pid
-                now_minor = deal.quote(_offer(row), parts).each[me]
-                if most_minor is None or most_minor < now_minor:
-                    most_minor = now_minor
+                parts = self._parts(t, tid, pid)
+                least = deal.at_most(_offer(row), next(p.qty for p in parts if p.who == pid), sum(p.qty for p in parts))
+                if most_minor is None:
+                    most_minor = least
+                elif most_minor < least:  # they saw an older price; nobody is ever booked above what they agreed to
+                    raise Refused("price_changed")
             t.put("members", {"team_id": tid, "person_id": pid}, answer="yes" if yes else "no", answered_at=self.now(), most_minor=most_minor if yes else None,
                   slot=slot if yes else "", contact=clean(contact, 200) if yes else "")
             t.put("teams", {"id": tid}, version=team["version"] + 1)
@@ -319,6 +331,21 @@ class Service:
             raise Refused("no_team", 404)
         return self._advance(t, team)
 
+    @staticmethod
+    def _hold(t: Tx, ids) -> None:
+        """Lock several teams, everybody in the same order, so that two requests never wait for each other."""
+        for tid in sorted(set(ids)):
+            t.lock("teams", tid)
+
+    def _fresh(self, t: Tx, ids) -> dict[str, dict]:
+        """Many teams, up to date with the clock. Locks only those where something is due."""
+        now, out = self.now(), {}
+        for tid in sorted(set(ids)):
+            team = t.one("SELECT * FROM teams WHERE id = ?", tid)
+            due = {"open": team["ends_at"], "deciding": team["decide_until"], "booked": (team["booked_at"] or 0) + KEEP_CONTACT}.get(team["state"])
+            out[tid] = self._advance(t, t.lock("teams", tid)) if due is not None and now >= due else team
+        return out
+
     def _open(self, t: Tx, tid: str) -> dict:
         team = self._look(t, tid)
         if team["state"] != "open":
@@ -331,6 +358,8 @@ class Service:
             before = team["state"]
             if team["state"] == "open" and now >= team["ends_at"]:
                 self._to_deciding(t, team)
+            elif team["state"] == "open" and t.run("UPDATE offers SET firm = 1 WHERE team_id = ? AND state = 'open' AND firm = 0 AND updated_at < ?", team["id"], now - GRACE):
+                self._changed(t, team, "auto")
             elif team["state"] == "deciding" and now >= team["decide_until"]:
                 self._settle(t, team)
             elif team["state"] == "booked" and now >= team["booked_at"] + KEEP_CONTACT:
@@ -354,7 +383,8 @@ class Service:
         self._ticked, uses = now, self.db.uses
         with self.db.tx(count=False) as t:
             due = [r["id"] for r in t.all("SELECT id FROM teams WHERE (state = 'open' AND ends_at <= ?) OR (state = 'deciding' AND decide_until <= ?) "
-                                          "OR (state = 'booked' AND booked_at <= ?) LIMIT 200", now, now, now - KEEP_CONTACT)]
+                                          "OR (state = 'booked' AND booked_at <= ?) OR (state = 'open' AND id IN (SELECT team_id FROM offers WHERE state = 'open' AND firm = 0 "
+                                          "AND updated_at < ?)) ORDER BY id LIMIT 200", now, now, now - KEEP_CONTACT, now - GRACE)]
             soon = [r["id"] for r in t.all("SELECT id FROM teams WHERE told_soon = 0 AND ((state = 'open' AND ends_at <= ? AND ends_at - created_at > ?) "
                                            "OR (state = 'deciding' AND decide_until <= ?)) LIMIT 200", now + 2 * HOUR, 6 * HOUR, now + 4 * HOUR)]
         for tid in due:
@@ -383,14 +413,21 @@ class Service:
             times = t.one("SELECT (SELECT MIN(ends_at) FROM teams WHERE state = 'open') AS a, (SELECT MIN(decide_until) FROM teams WHERE state = 'deciding') AS b, "
                           "(SELECT MIN(booked_at) FROM teams WHERE state = 'booked') + ? AS c, (SELECT MIN(next_at) FROM repeats) AS d, "
                           "(SELECT MIN(ends_at) FROM teams WHERE state = 'open' AND told_soon = 0 AND ends_at - created_at > ?) - ? AS e, "
-                          "(SELECT MIN(decide_until) FROM teams WHERE state = 'deciding' AND told_soon = 0) - ? AS f", KEEP_CONTACT, 6 * HOUR, 2 * HOUR, 4 * HOUR)
+                          "(SELECT MIN(decide_until) FROM teams WHERE state = 'deciding' AND told_soon = 0) - ? AS f, "
+                          "(SELECT MIN(o.updated_at) FROM offers o JOIN teams x ON x.id = o.team_id WHERE x.state = 'open' AND o.state = 'open' AND o.firm = 0) + ? AS g",
+                          KEEP_CONTACT, 6 * HOUR, 2 * HOUR, 4 * HOUR, GRACE + 1)
         self._seen, self._next = uses, min((x for x in times.values() if x is not None), default=now + 365 * DAY)
         return done
 
     def _to_deciding(self, t: Tx, team: dict) -> None:
         tid, now = team["id"], self.now()
-        rows = self._offers(t, tid)
         qty, people = self._size(t, tid)
+        t.run("UPDATE offers SET firm = 1 WHERE team_id = ? AND state = 'open'", tid)  # the prices are final now, so everybody may answer the last ones
+        cuts = self._bid(t, team, qty, people)
+        rows = self._offers(t, tid)
+        if cuts:
+            top = deal.rank([_offer(o) for o in rows], qty, people)[0]
+            self._move(t, tid, top.id, "auto", qty, people, deal.unit_price(top, qty), deal.total(top, qty, people))
         votes = {r["vote"]: r["n"] for r in t.all("SELECT vote, COUNT(*) AS n FROM members WHERE team_id = ? AND state = 'in' AND vote IS NOT NULL GROUP BY vote", tid)}
         best = deal.winner([_offer(o) for o in rows], qty, people, votes)
         if best is None:
@@ -409,6 +446,8 @@ class Service:
     def _settle(self, t: Tx, team: dict) -> None:
         tid, now = team["id"], self.now()
         offer = _offer(t.one("SELECT * FROM offers WHERE id = ?", team["winner"]))
+        if t.one("SELECT s.status FROM offers o JOIN shops s ON s.id = o.shop_id WHERE o.id = ?", offer.id)["status"] != "ok":
+            return self._end(t, team, "failed", "shop_left")
         yes = t.all("SELECT * FROM members WHERE team_id = ? AND state = 'in' AND answer = 'yes' ORDER BY answered_at, person_id", tid)
         booked, quote = deal.settle(offer, [deal.Part(m["person_id"], m["qty"], m["most_minor"]) for m in yes])
         if not booked:
@@ -435,7 +474,7 @@ class Service:
 
     def _end(self, t: Tx, team: dict, state: str, why: str) -> None:
         t.put("teams", {"id": team["id"]}, state=state, why=why, done_at=self.now(), version=team["version"] + 1)
-        self._tell_team(t, team["id"], state, why=why)
+        self._tell_team(t, team["id"], "cancelled" if state == "hidden" else state, why=why)
         for r in t.all("SELECT s.owner FROM offers o JOIN shops s ON s.id = o.shop_id WHERE o.team_id = ? AND o.state = 'open'", team["id"]):
             self._tell(t, r["owner"], team["id"], "shop_ended", why=why)
         t.run("UPDATE offers SET state = 'lost' WHERE team_id = ? AND state = 'open'", team["id"])
@@ -450,43 +489,64 @@ class Service:
     # ================================================================ shops
     def save_shop(self, pid: str, *, name: str, about: str, phone: str, kinds: list[str], place: dict, reach_km: int) -> dict:
         name, kinds = clean(name, 60), [k for k in dict.fromkeys(kinds) if k in THEMES]
-        if len(name) < 2 or not kinds or not self.needs.allowed(name, about):
+        if len(name) < 2 or not kinds or not self.needs.allowed(name) or not self.needs.sayable(about):
             raise Refused("shop", 422)
         phone = re.sub(r"[^\d+]", "", phone)
         if not re.fullmatch(r"\+?\d{6,15}", phone):
             raise Refused("phone", 422)
-        values = {"name": name, "about": clean(about, 400), "phone": phone, "kinds": json.dumps(kinds), "place": place["name"], "cc": place["cc"],
+        values = {"name": name, "about": clean_lines(about, 400), "phone": phone, "kinds": json.dumps(kinds), "place": place["name"], "cc": place["cc"],
                   "currency": place["currency"], "lat": place["lat"], "lon": place["lon"], "reach_km": reach_km}
         with self.db.tx() as t:
             shop = t.one("SELECT * FROM shops WHERE owner = ?", pid)
             if shop:
                 if shop["status"] == "held":
                     raise Refused("shop_held", 403)
-                t.put("shops", {"id": shop["id"]}, **values, status="ok")
-            else:
-                t.add("shops", id=_id(), owner=pid, created_at=self.now(), **values)
+                if shop["currency"] != values["currency"]:  # 500 rupees must not become 500 dollars
+                    t.run("DELETE FROM standing WHERE shop_id = ?", shop["id"])
+            new = {"id": _id(), "owner": pid, "created_at": self.now(), "status": "ok", **values}
+            t.run(f"INSERT INTO shops ({', '.join(new)}) VALUES ({', '.join('?' * len(new))}) ON CONFLICT (owner) DO UPDATE SET "
+                  + ", ".join(f"{k} = excluded.{k}" for k in ("status", *values)), *new.values())
             return self._shop_view(t, t.one("SELECT * FROM shops WHERE owner = ?", pid), True)
 
     def close_shop(self, pid: str) -> None:
         with self.db.tx() as t:
-            self._close_shop(t, self._my_shop(t, pid))
+            shop = self._my_shop(t, pid)
+            self._hold(t, self._shop_teams(t, shop))
+            if t.one("SELECT 1 AS x FROM offers o JOIN teams x ON x.winner = o.id JOIN members m ON m.team_id = x.id WHERE o.shop_id = ? AND x.state = 'booked' "
+                     "AND m.state = 'booked' AND m.served_at IS NULL AND m.missed_at IS NULL", shop["id"]):
+                raise Refused("customers_wait")
+            self._close_shop(t, shop)
+
+    def _shop_teams(self, t: Tx, shop: dict) -> list[str]:
+        """The teams that would notice when this shop went away, in the order in which they are locked."""
+        return sorted(r["team_id"] for r in t.all("SELECT o.team_id FROM offers o JOIN teams x ON x.id = o.team_id WHERE o.shop_id = ? AND o.state IN ('open','won') "
+                                                  "AND x.state IN ('open','deciding','booked')", shop["id"]))
 
     def _close_shop(self, t: Tx, shop: dict) -> None:
-        for o in t.all("SELECT * FROM offers WHERE shop_id = ? AND state = 'open'", shop["id"]):
-            team = self._advance(t, t.lock("teams", o["team_id"]))
+        for tid in self._shop_teams(t, shop):
+            team = self._advance(t, t.lock("teams", tid))
+            o = t.one("SELECT * FROM offers WHERE team_id = ? AND shop_id = ?", tid, shop["id"])
             if team["state"] == "open":
                 t.put("offers", {"id": o["id"]}, state="withdrawn")
                 self._changed(t, team, "withdrawn")
             elif team["state"] == "deciding" and team["winner"] == o["id"]:
                 self._end(t, team, "failed", "shop_left")
+            elif team["state"] == "booked" and team["winner"] == o["id"]:  # only when the owner erases the account
+                waiting = "team_id = ? AND state = 'booked' AND served_at IS NULL AND missed_at IS NULL"
+                for m in t.all(f"SELECT person_id FROM members WHERE {waiting}", tid):
+                    self._tell(t, m["person_id"], tid, "failed", why="shop_left")
+                t.run(f"UPDATE members SET state = 'out', contact = '' WHERE {waiting}", tid)
+                some = t.one("SELECT 1 AS x FROM members WHERE team_id = ? AND state = 'booked'", tid)
+                t.put("teams", {"id": tid}, state="done" if some else "failed", why="shop_left", done_at=self.now(), version=team["version"] + 1)
         t.run("DELETE FROM standing WHERE shop_id = ?", shop["id"])
         t.put("shops", {"id": shop["id"]}, status="closed", phone="", about="")
 
-    def _my_shop(self, t: Tx, pid: str) -> dict:
+    def _my_shop(self, t: Tx, pid: str, held: bool = False) -> dict:
+        """held: also a shop that is on hold, which may still look after the customers it has."""
         shop = t.one("SELECT * FROM shops WHERE owner = ? AND status <> 'closed'", pid)
         if not shop:
             raise Refused("no_shop", 403)
-        if shop["status"] == "held":
+        if shop["status"] == "held" and not held:
             raise Refused("shop_held", 403)
         return shop
 
@@ -499,15 +559,16 @@ class Service:
 
     def _checked_offer(self, currency: str, o: dict) -> dict:
         tiers = sorted(([int(q), int(p)] for q, p in o["tiers"]), key=lambda x: x[0])
+        tiers = [x for x in tiers if x[0] <= (o.get("max_qty") or x[0])] or tiers  # nobody can ever get a price for more than the shop takes
         fees = [[clean(label, 40), int(amount), per] for label, amount, per in o.get("fees") or [] if amount]
         slots = [s for s in dict.fromkeys(clean(s, 60) for s in o.get("slots") or []) if s][:8]
         made = deal.Offer("new", tuple(map(tuple, tiers)), tuple(map(tuple, fees)), o.get("min_qty") or 1, o.get("max_qty"), o.get("max_cut") or 0)
         wrong = deal.problem(made)
         if wrong or any(not f[0] for f in fees):
             raise Refused("offer_" + (wrong or "fees"), 422)
-        if not self.needs.allowed(o.get("includes") or "", *slots):
+        if not self.needs.sayable(o.get("includes") or "", *slots, *(f[0] for f in fees)):
             raise Refused("not_here", 422)
-        return {"tiers": json.dumps(tiers), "fees": json.dumps(fees, ensure_ascii=False), "includes": clean(o.get("includes"), 400), "slots": json.dumps(slots, ensure_ascii=False),
+        return {"tiers": json.dumps(tiers), "fees": json.dumps(fees, ensure_ascii=False), "includes": clean_lines(o.get("includes"), 400), "slots": json.dumps(slots, ensure_ascii=False),
                 "pay_when": o.get("pay_when") or "after", "min_qty": made.min_qty, "max_qty": made.max_qty, "max_cut": made.max_cut}
 
     def put_offer(self, pid: str, tid: str, o: dict) -> str:
@@ -529,7 +590,7 @@ class Service:
             alone_with_it = now - old["created_at"] <= GRACE and not t.one("SELECT 1 AS x FROM members WHERE team_id = ? AND vote = ?", tid, old["id"])
             if not alone_with_it and not _only_cheaper(_offer(old), _offer({**old, **new, "cut": 0})):
                 raise Refused("only_cheaper")
-            t.put("offers", {"id": old["id"]}, **new, cut=0, updated_at=now, auto=int(auto),
+            t.put("offers", {"id": old["id"]}, **new, cut=0, updated_at=now, firm=0, auto=int(auto),
                   first_minor=first if alone_with_it else old["first_minor"])
             oid = old["id"]
         else:
@@ -539,7 +600,7 @@ class Service:
             t.add("offers", id=oid, team_id=tid, shop_id=shop["id"], **new, first_minor=first, created_at=now, updated_at=now, auto=int(auto))
         if team["ends_at"] - now < LATE and team["extended"] < MOST_LONGER:  # a last-second offer never wins by surprise
             t.put("teams", {"id": tid}, ends_at=now + LONGER, extended=team["extended"] + 1)
-        self._changed(t, team, "lower" if old else "offer", oid)
+        self._changed(t, team, "lower" if old else "offer")
         if not old:
             self._tell_team(t, tid, "offer", but=shop["owner"], shop=shop["name"])
         return oid
@@ -552,7 +613,7 @@ class Service:
                 raise Refused("offer_gone")
             t.put("offers", {"id": row["id"]}, state="withdrawn", updated_at=self.now())
             t.run("UPDATE members SET vote = NULL WHERE team_id = ? AND vote = ?", tid, row["id"])
-            self._changed(t, team, "withdrawn", row["id"])
+            self._changed(t, team, "withdrawn")
 
     # ---- prices a shop always offers: the app makes the offer by itself for every fitting team
     def save_usual(self, pid: str, code: str, unit: str, size: str, o: dict) -> str:
@@ -561,7 +622,8 @@ class Service:
             raise Refused("need", 422)
         with self.db.tx() as t:
             shop = self._my_shop(t, pid)
-            offer = {**self._checked_offer(shop["currency"], o), "unit": unit, "size": size}
+            offer = {**self._checked_offer(shop["currency"], o), "unit": unit, "size": _size(size)}
+            t.lock("shops", shop["id"])  # one after the other, also when the button was pressed twice
             row = t.one("SELECT id FROM standing WHERE shop_id = ? AND item_code = ?", shop["id"], thing.code)
             sid = row["id"] if row else _id()
             if row:
@@ -601,29 +663,38 @@ class Service:
 
     # ================================================================ prices move
     def _offers(self, t: Tx, tid: str) -> list[dict]:
-        return t.all("SELECT * FROM offers WHERE team_id = ? AND state = 'open' ORDER BY created_at, id", tid)
+        """The offers that count. Those of a shop on hold do not, until the owner of the app has looked."""
+        return t.all("SELECT * FROM offers WHERE team_id = ? AND state = 'open' AND shop_id IN (SELECT id FROM shops WHERE status = 'ok') ORDER BY created_at, id", tid)
 
-    def _parts(self, t: Tx, tid: str) -> list[deal.Part]:
+    def _parts(self, t: Tx, tid: str, pid: str | None = None) -> list[deal.Part]:
+        """Who may still buy: everybody who has not said no. pid: this one counts in any case, they can change their mind."""
         return [deal.Part(m["person_id"], m["qty"]) for m in t.all(
-            "SELECT person_id, qty FROM members WHERE team_id = ? AND state = 'in' ORDER BY joined_at, person_id", tid)]
+            "SELECT person_id, qty FROM members WHERE team_id = ? AND state = 'in' AND (answer <> 'no' OR person_id = ?) ORDER BY joined_at, person_id", tid, pid or "")]
 
     def _size(self, t: Tx, tid: str) -> tuple[int, int]:
-        r = t.one("SELECT COALESCE(SUM(qty), 0) AS q, COUNT(*) AS n FROM members WHERE team_id = ? AND state = 'in'", tid)
+        r = t.one("SELECT COALESCE(SUM(qty), 0) AS q, COUNT(*) AS n FROM members WHERE team_id = ? AND state = 'in' AND answer <> 'no'", tid)
         return int(r["q"]), int(r["n"])
 
-    def _changed(self, t: Tx, team: dict, what: str, offer_id: str | None = None) -> None:
+    def _bid(self, t: Tx, team: dict, qty: int, people: int) -> dict[str, int]:
+        """The shops that allowed it go lower, against offers that stand for good and could really serve this team."""
+        rows = self._offers(t, team["id"])
+        cuts = deal.compete([o for o in map(_offer, rows) if deal.fits(o, qty)], qty, people, team["currency"], {r["id"] for r in rows if r["firm"]})
+        for oid, cut in cuts.items():
+            t.put("offers", {"id": oid}, cut=cut)
+        return cuts
+
+    def _changed(self, t: Tx, team: dict, what: str) -> None:
         """After anything that can move a price: let the shops bid, write down the new best price, tell who should know."""
         tid = team["id"]
+        qty, people = self._size(t, tid)
+        cuts = self._bid(t, team, qty, people) if people and team["state"] == "open" else {}
+        if what == "auto" and not cuts:
+            return
         t.run("UPDATE teams SET version = version + 1 WHERE id = ?", tid)
-        rows, (qty, people) = self._offers(t, tid), self._size(t, tid)
-        if not rows or not people or team["state"] != "open":
+        offers = [_offer(r) for r in self._offers(t, tid)]
+        if not offers or not people or team["state"] != "open":
             return
         old_best = t.one("SELECT * FROM moves WHERE team_id = ? AND total_minor IS NOT NULL ORDER BY at DESC, id DESC LIMIT 1", tid)
-        offers = [_offer(r) for r in rows]
-        cuts = deal.compete(offers, qty, people, team["currency"])
-        for oid, cut in cuts.items():
-            t.put("offers", {"id": oid}, cut=cut, updated_at=self.now())
-        offers = [deal.with_cut(o, cuts.get(o.id, o.cut)) for o in offers]
         best = deal.rank(offers, qty, people)[0]
         unit, whole = deal.unit_price(best, qty), deal.total(best, qty, people)
         self._move(t, tid, best.id, "auto" if cuts and what in ("offer", "lower") else what, qty, people, unit, whole)
@@ -699,7 +770,7 @@ class Service:
                 raise Refused("not_your_deal", 403)
             if not m["served_at"] and self.now() < team["booked_at"] + DAY:
                 raise Refused("too_early")
-            if not self.needs.allowed(words):
+            if not self.needs.sayable(words):
                 raise Refused("not_here", 422)
             t.put("members", {"team_id": tid, "person_id": pid}, stars=stars, as_agreed=int(as_agreed), words=clean(words, 300), reviewed_at=self.now())
             t.put("teams", {"id": tid}, version=team["version"] + 1)
@@ -708,18 +779,20 @@ class Service:
 
     def repeat(self, pid: str, tid: str, every_days: int) -> None:
         with self.db.tx() as t:
-            t.run("DELETE FROM repeats WHERE person_id = ? AND team_id = ?", pid, tid)
-            if every_days:
-                if not t.one("SELECT 1 AS x FROM members WHERE team_id = ? AND person_id = ?", tid, pid):
-                    raise Refused("not_in_team", 403)
-                t.add("repeats", person_id=pid, team_id=tid, every_days=every_days, next_at=self.now() + every_days * DAY)
+            if not every_days:
+                t.run("DELETE FROM repeats WHERE person_id = ? AND team_id = ?", pid, tid)
+            elif not t.one("SELECT 1 AS x FROM members WHERE team_id = ? AND person_id = ?", tid, pid):
+                raise Refused("not_in_team", 403)
+            else:
+                t.run("INSERT INTO repeats (person_id, team_id, every_days, next_at) VALUES (?, ?, ?, ?) ON CONFLICT (person_id, team_id) DO UPDATE SET "
+                      "every_days = excluded.every_days, next_at = excluded.next_at", pid, tid, every_days, self.now() + every_days * DAY)
 
     # ================================================================ talking, reporting, blocking
     def say(self, pid: str, tid: str, body: str) -> None:
         body = clean(body.replace("\n", " "), 500)
         if not body:
             raise Refused("empty", 422)
-        if not self.needs.allowed(body):
+        if not self.needs.sayable(body):
             raise Refused("not_here", 422)
         with self.db.tx() as t:
             team = self._look(t, tid)
@@ -731,36 +804,47 @@ class Service:
             t.add("messages", id=_later(), team_id=tid, person_id=pid, as_shop=shop["name"] if shop else None, body=body, at=self.now())
             t.put("teams", {"id": tid}, version=team["version"] + 1)
             who = shop["name"] if shop else self._first_name(t, pid)
-            self._tell_team(t, tid, "message", but=pid, name=who)
-            for r in t.all("SELECT s.owner FROM offers o JOIN shops s ON s.id = o.shop_id WHERE o.team_id = ? AND o.state IN ('open','won')", tid):
-                self._tell(t, r["owner"], tid, "message", but=pid, name=who)
+            for r in t.all("SELECT person_id AS p FROM members WHERE team_id = ? AND state IN ('in','booked') UNION SELECT s.owner AS p FROM offers o JOIN shops s ON s.id = o.shop_id "
+                           "WHERE o.team_id = ? AND o.state IN ('open','won') ORDER BY p", tid, tid):
+                if not t.one("SELECT 1 AS x FROM blocks WHERE person_id = ? AND blocked = ?", r["p"], pid):
+                    self._tell(t, r["p"], tid, "message", but=pid, name=who)
 
     def report(self, pid: str, kind: str, target: str, why: str) -> None:
-        """Three different people reporting the same thing hides it until the owner of the app has looked."""
+        """Three different people reporting the same thing hides it until the owner of the app has looked. For a team or a shop only
+        people count who have been here for a day or were served before, so nobody can hide one with three quick new names."""
         table = {"message": "messages", "team": "teams", "shop": "shops"}[kind]
         with self.db.tx() as t:
             if not t.one(f"SELECT 1 AS x FROM {table} WHERE id = ?", target):
                 raise Refused("gone", 404)
             t.run("INSERT INTO reports (id, person_id, target_kind, target_id, why, at) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT DO NOTHING",
                   _id(), pid, kind, target, clean(why, 300), self.now())
-            if t.one("SELECT COUNT(*) AS n FROM reports WHERE target_kind = ? AND target_id = ?", kind, target)["n"] >= HIDE_AFTER:
+            if t.one("SELECT COUNT(*) AS n FROM reports r JOIN people p ON p.id = r.person_id WHERE r.target_kind = ? AND r.target_id = ? AND (r.target_kind = 'message' OR p.came > 0 "
+                     "OR p.created_at <= ?)", kind, target, self.now() - DAY)["n"] >= HIDE_AFTER:
                 self._hide(t, kind, target)
 
     def _hide(self, t: Tx, kind: str, target: str) -> None:
+        """Out of sight, and nothing is lost: `judge` brings it back or ends it."""
         if kind == "message":
-            row = t.one("SELECT team_id FROM messages WHERE id = ?", target)
-            t.put("messages", {"id": target}, hidden=1)
-            t.run("UPDATE teams SET version = version + 1 WHERE id = ?", row["team_id"])
+            self._show_message(t, target, 1)
         elif kind == "team":
-            team = t.lock("teams", target)
-            if team["state"] in ("open", "deciding"):
-                self._end(t, team, "hidden", "reported")
+            team = self._advance(t, t.lock("teams", target))
+            if team["state"] in ("open", "deciding"):  # `why` keeps where it was
+                t.put("teams", {"id": target}, state="hidden", why=team["state"], version=team["version"] + 1)
         else:
-            shop = t.one("SELECT * FROM shops WHERE id = ?", target)
-            if shop["status"] == "ok":
-                phone, about = shop["phone"], shop["about"]
-                self._close_shop(t, shop)
-                t.put("shops", {"id": target}, status="held", phone=phone, about=about)
+            self._shop_status(t, target, "ok", "held")
+
+    def _show_message(self, t: Tx, mid: str, hidden: int) -> None:
+        row = t.one("SELECT team_id FROM messages WHERE id = ?", mid)
+        if row:
+            t.put("messages", {"id": mid}, hidden=hidden)
+            t.run("UPDATE teams SET version = version + 1 WHERE id = ?", row["team_id"])
+
+    def _shop_status(self, t: Tx, sid: str, old: str, new: str) -> None:
+        teams = self._shop_teams(t, {"id": sid})
+        self._hold(t, teams)
+        if t.run("UPDATE shops SET status = ? WHERE id = ? AND status = ?", new, sid, old):
+            for tid in teams:  # its offers count again, or not any more
+                self._changed(t, self._advance(t, t.lock("teams", tid)), "offer" if new == "ok" else "withdrawn")
 
     def block(self, pid: str, tid: str, member: str, on: bool) -> None:
         with self.db.tx() as t:
@@ -768,9 +852,10 @@ class Service:
                           if _hash(tid + r["person_id"])[:10] == member), None)
             if not other or other == pid:
                 raise Refused("gone", 404)
-            t.run("DELETE FROM blocks WHERE person_id = ? AND blocked = ?", pid, other)
             if on:
-                t.add("blocks", person_id=pid, blocked=other)
+                t.run("INSERT INTO blocks (person_id, blocked) VALUES (?, ?) ON CONFLICT DO NOTHING", pid, other)
+            else:
+                t.run("DELETE FROM blocks WHERE person_id = ? AND blocked = ?", pid, other)
             t.run("UPDATE teams SET version = version + 1 WHERE id = ?", tid)
 
     def reports(self) -> list[dict]:
@@ -782,13 +867,23 @@ class Service:
             return rows
 
     def judge(self, kind: str, target: str, keep: bool) -> None:
+        """The owner of the app has looked: bring it back as it was, or end it for good."""
         with self.db.tx() as t:
-            if keep and kind == "message":
-                t.put("messages", {"id": target}, hidden=0)
-            elif keep and kind == "shop":
-                t.put("shops", {"id": target}, status="ok")
-            elif not keep:
-                self._hide(t, kind, target)
+            if kind == "message":
+                self._show_message(t, target, int(not keep))
+            elif kind == "team":
+                team, later = t.lock("teams", target), self.now() + DAY
+                if team and team["state"] == "hidden" and team["why"] in ("open", "deciding"):  # with at least a day, because nobody could see it
+                    t.put("teams", {"id": target}, state=team["why"], why="", ends_at=max(team["ends_at"], later) if team["why"] == "open" else team["ends_at"],
+                          decide_until=max(team["decide_until"], later) if team["decide_until"] else None, version=team["version"] + 1)
+                    team = t.one("SELECT * FROM teams WHERE id = ?", target)
+                if team and not keep and team["state"] in ("open", "deciding"):
+                    self._end(t, team, "hidden", "reported")
+            elif keep:
+                self._shop_status(t, target, "held", "ok")
+            else:
+                self._shop_status(t, target, "ok", "held")
+                t.run("UPDATE offers SET state = 'withdrawn' WHERE shop_id = ? AND state = 'open' AND team_id IN (SELECT id FROM teams WHERE state = 'open')", target)
             t.run("DELETE FROM reports WHERE target_kind = ? AND target_id = ?", kind, target)
 
     def asked(self, pid: str, tid: str, key: str, name: str, how: str) -> None:
@@ -796,6 +891,10 @@ class Service:
         with self.db.tx() as t:
             if not t.one("SELECT 1 AS x FROM members WHERE team_id = ? AND person_id = ? AND state = 'in'", tid, pid):
                 raise Refused("not_in_team", 403)
+            if not self.needs.sayable(name):
+                raise Refused("not_here", 422)
+            if t.one("SELECT COUNT(*) AS n FROM asked WHERE team_id = ?", tid)["n"] >= MOST_ASKED:
+                return
             t.run("INSERT INTO asked (team_id, shop_key, name, person_id, how, at) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT DO NOTHING",
                   tid, clean(key, 40), clean(name, 80), pid, how, self.now())
             t.run("UPDATE teams SET version = version + 1 WHERE id = ?", tid)
@@ -827,8 +926,9 @@ class Service:
                 team = t.one("SELECT title, item_code, currency FROM teams WHERE id = ?", tid) or {}
                 person = t.one("SELECT lang FROM people WHERE id = ?", pid)
                 thing = self.needs.thing(team.get("item_code"))
-                self.push.send(subs, {"kind": kind, "team": tid, "title": (thing.names.get(person["lang"]) if thing else None) or team.get("title", ""),
-                                      "currency": team.get("currency"), "exp": deal.exponent(team.get("currency") or ""), "lang": person["lang"], **data})
+                words = {"kind": kind, "team": tid, "title": (thing.names.get(person["lang"]) if thing else None) or team.get("title", ""),
+                         "currency": team.get("currency"), "exp": deal.exponent(team.get("currency") or ""), "lang": person["lang"], **data}
+                t.after.append(lambda: self.push.send(subs, words))
 
     def _tell_team(self, t: Tx, tid: str, kind: str, but: str | None = None, **data) -> None:
         for m in t.all("SELECT person_id FROM members WHERE team_id = ? AND state IN ('in','booked')", tid):

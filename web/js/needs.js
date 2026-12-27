@@ -99,8 +99,7 @@ function amount(t) {
 const show = (n) => String(+n.toFixed(6));
 
 // ---------------------------------------------------------------- understanding
-export const allowed = (...texts) => !texts.some((x) => R.not_here.test(normalise(x)));
-
+export const allowed = (...texts) => !texts.some((x) => R.not_here.test(all_(R.fine, normalise(x), " ")));
 
 /** One or more needs in the order they were said. now: seconds; tz: minutes east of London. */
 export function understand(text, currency, now = Date.now() / 1000, tz = -new Date().getTimezoneOffset(), exp = exponent(currency)) {

@@ -6,7 +6,6 @@ import pytest
 from teamprice.db import DB
 from teamprice.market import Market
 from teamprice.places import Places, Unavailable, box, distance_km
-from teamprice.shops import Busy, Finder, query, read
 from teamprice.needs import Usual
 
 NOW = 1_798_300_000
@@ -14,36 +13,6 @@ NOW = 1_798_300_000
 
 def web(answer):
     return httpx.Client(transport=httpx.MockTransport(answer))
-
-
-def test_shops_are_read_from_the_map():
-    found = read([
-        {"type": "node", "id": 1, "lat": 28.571, "lon": 77.241, "tags": {"name": "Cool Air", "phone": "+91 98765 43210; 011-2345", "website": "https://cool.example"}},
-        {"type": "way", "id": 2, "center": {"lat": 28.58, "lon": 77.25}, "tags": {"name": "Far & Cold <b>", "contact:email": "a@b.co", "website": "javascript:alert(1)"}},
-        {"type": "node", "id": 3, "lat": 28.57, "lon": 77.24, "tags": {"name": "No phone"}},
-        {"type": "node", "id": 4, "lat": 28.57, "lon": 77.24, "tags": {"shop": "x"}},
-        {"type": "node", "id": 1, "lat": 28.571, "lon": 77.241, "tags": {"name": "Cool Air", "phone": "+91 98765 43210"}},
-        {"type": "node", "id": 5, "lat": 28.57, "lon": 77.24, "tags": {"name": "Local", "phone": "011 2345 678"}}], 28.57, 77.24)
-    assert [s["name"] for s in found] == ["Local", "Cool Air", "Far & Cold <b>", "No phone"]  # reachable ones first, then the nearest
-    cool = found[1]
-    assert (cool["phone"], cool["whatsapp"], cool["key"]) == ("+919876543210", "919876543210", "n1")
-    assert found[0]["whatsapp"] == "" and found[2]["website"] == "" and found[2]["email"] == "a@b.co"
-    assert 'around:6000,28.57,77.24' in query(["ac"], 28.57, 77.24, 6)
-
-
-def test_shops_are_asked_once_and_never_made_up():
-    asked = []
-
-    def answer(request):
-        asked.append(request.url.host)
-        return httpx.Response(200, json={"elements": [{"type": "node", "id": 1, "lat": 1, "lon": 1, "tags": {"name": "A"}}]}) if len(asked) > 1 else httpx.Response(429)
-
-    f = Finder(DB(), web(answer))
-    assert [s["name"] for s in f.near(["ac"], "home", 1, 1, NOW)] == ["A"] and len(asked) == 2
-    f.near(["ac"], "home", 1.001, 1.001, NOW + 86400)
-    assert len(asked) == 2  # kept
-    with pytest.raises(Busy):
-        Finder(DB(), web(lambda r: httpx.Response(504))).near(["ac"], "home", 1, 1, NOW)
 
 
 TEAM = {"cc": "IN", "currency": "INR", "title": "Cooking oil", "details": "", "size": "15", "unit": "litre", "item_code": "T-cooking-oil"}

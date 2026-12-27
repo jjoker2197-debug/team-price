@@ -10,7 +10,9 @@ import base64
 import json
 import logging
 import os
+import threading
 from concurrent.futures import ThreadPoolExecutor
+from functools import cached_property
 
 log = logging.getLogger("teamprice.push")
 WAKE = {"goal", "offer", "want", "decide", "answer_soon", "booked", "failed", "left_out", "rate", "again", "watch", "you_lead", "message", "cancelled",
@@ -20,19 +22,27 @@ KEY = "push-key"
 
 class Push:
     def __init__(self, db):
-        from cryptography.hazmat.primitives import serialization as ser
+        import py_vapid  # noqa: F401 - without it there are no phone messages, and the server says so at the start
+        self.db, self.pool, self._one_key = db, ThreadPoolExecutor(max_workers=4, thread_name_prefix="push"), threading.Lock()
+
+    @cached_property
+    def key(self):
+        """Read when it is first needed, so the server also starts while the database is away."""
         from py_vapid import Vapid02
-        self.db, self.pool = db, ThreadPoolExecutor(max_workers=4, thread_name_prefix="push")
-        kept = db.recall(KEY, 0)
-        if kept:
-            self.key = Vapid02.from_raw(kept.encode())
-        else:
-            self.key = Vapid02()
-            self.key.generate_keys()
-            raw = self.key.private_key.private_numbers().private_value.to_bytes(32, "big")
-            db.keep(KEY, base64.urlsafe_b64encode(raw).rstrip(b"=").decode(), 2**62)
+        with self._one_key:
+            kept = self.db.recall(KEY, 0)
+            if not kept:
+                new = Vapid02()
+                new.generate_keys()
+                raw = new.private_key.private_numbers().private_value.to_bytes(32, "big")
+                kept = self.db.keep_first(KEY, base64.urlsafe_b64encode(raw).rstrip(b"=").decode(), 2**62)
+            return Vapid02.from_raw(kept.encode())
+
+    @cached_property
+    def public(self) -> str:
+        from cryptography.hazmat.primitives import serialization as ser
         point = self.key.public_key.public_bytes(ser.Encoding.X962, ser.PublicFormat.UncompressedPoint)
-        self.public = base64.urlsafe_b64encode(point).rstrip(b"=").decode()
+        return base64.urlsafe_b64encode(point).rstrip(b"=").decode()
 
     @staticmethod
     def wanted(kind: str) -> bool:

@@ -9,7 +9,7 @@ import { choosePlace, needPlace, S } from "../state.js";
 import { tip, tipActs } from "./guide.js";
 import { $, chips, empty, head, html, icon, raw, sheet } from "../ui.js";
 
-let K = null, reach = store.get("reach") || 0, view = "", codes = null, title = "", typed = "", most = 40, everyKind = false, sure = false, timer;
+let K = null, reach = store.get("reach") || 0, view = "", codes = null, title = "", typed = "", most = 40, everyKind = false, sure = false, looked = false, timer;
 /** What people look for most, with a photo. */
 const FAST = () => [["grocery", t("Groceries"), "grocery_store convenience_store greengrocer farmers_market market_stall public_market"], ["food", t("Restaurants"), "restaurant cafe fast_food_restaurant"], ["health", t("Doctors"), "doctors_office hospital general_dentistry dental_clinic walk_in_clinic primary_care_or_general_clinic outpatient_care_facility"], ["beauty", t("Hair and beauty"), "hair_salon beauty_salon barber"],
   ["build", t("Builders and repair"), "plumbing electrician carpenter contractor building_contractor handyman painting"], ["car", t("Cars"), "automotive_repair auto_parts_store car_wash tire_shop"], ["fashion", t("Clothes"), "clothing_store tailor shoe_store fashion_and_apparel_store"], ["electronics", t("Phones and TV"), "electronics_store mobile_phone_store it_service_and_computer_repair"], ["education", t("Schools"), "school tutoring_service private_tutor college_university"]];
@@ -33,6 +33,7 @@ function open(id) {
 /** Looks in a small circle first. Where little is found, as in a village, the circle grows by itself. */
 function go(more = 0) {
   const step = reach || [2, 5, 10, 25][more];
+  looked = true;
   look(S.place, step, () => {
     clearTimeout(timer); timer = setTimeout(S.draw, 120);
     if (around.busy) return;
@@ -62,13 +63,13 @@ export const stores = {
     return html`<header class="top"><div><h1 tabindex="-1">${t("Shops and services")}</h1></div>${place}</header><div class="pad"><div class="find">${icon.search}<input id="shop-q" data-in="type" value="${typed}" autocomplete="off" enterkeyhint="search" placeholder="${t("Name of a shop or a service")}" aria-label="${t("Name of a shop or a service")}"></div>${kmChips}${status}
       ${tip("shops")}
       <div class="tiles nine">${FAST().map(([theme, name, k]) => html`<a href="#shops/f/${theme}"><img src="media/s/${theme}.webp" alt="" width="120" height="120"><b>${name}</b><span class="q">${around.shops.size ? ((n) => (n || !around.busy ? num(n) : ""))(among(k.split(" "), wide()).length) : ""}</span></a>`)}</div>
-      <h2>${t("Everything from A to Z")}</h2><p class="q">${around.shops.size ? tn([...c.values()].reduce((a, b) => a + b, 0), "1 shop or service within {km} km", "{n} shops and services within {km} km", { km: wide() }) : t("Looking for shops around you")}</p>
+      <h2>${t("Everything from A to Z")}</h2><p class="q">${around.shops.size ? tn([...c.values()].reduce((a, b) => a + b, 0), "1 shop or service within {km} km", "{n} shops and services within {km} km", { km: wide() }) : !S.place ? t("Choose your area") : around.trouble ? "" : around.busy || !looked ? t("Looking for shops around you") : t("Nothing found in this circle")}</p>
       <div class="seg"><button data-do="kinds" data-v="" aria-pressed="${String(!everyKind)}">${t("Here now")}</button><button data-do="kinds" data-v="1" aria-pressed="${String(everyKind)}">${t("Every kind in the world")}</button></div>
       <div class="list">${list.map(([name, k, n]) => { const l = [...name.normalize("NFD")][0]?.toUpperCase(), first = l !== letter; letter = l; return html`${first ? html`<p class="letter" id="abc-${l}" data-k="l-${l}">${l}</p>` : ""}<a class="row2" href="#shops/k/${k.code}" data-k="k-${k.code}"><b>${name}</b><span class="q">${n ? num(n) : ""}</span></a>`; })}</div>${left}${used}
       <a class="film-card" href="#shop">${film("seller")}<b>${t("Do you have a shop?")}</b><span>${t("Offer once to a whole team of neighbours. Free.")}</span></a></div>`;
   },
   async enter(p) {
-    [view, , title] = [p[0] || "", 0, ""]; typed = ""; most = 40; codes = null; sure = false; S.draw();
+    [view, , title] = [p[0] || "", 0, ""]; typed = ""; most = 40; codes = null; sure = looked = false; S.draw();
     if (!(await needPlace())) return void (location.hash = "#");
     await Promise.all([loadKinds(), view === "t" ? ready() : ready().catch(() => {})]);
     if (view === "k" && K.has(p[1])) { codes = [p[1]]; title = kindName(K.get(p[1])); }

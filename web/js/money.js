@@ -18,11 +18,19 @@ export function money(minor, cur, lang = "en") {
 /** Where the money is used decides how digits are grouped: 1,00,000 in India, 100,000 elsewhere. */
 export const locale = (lang, cur) => ({ INR: "en-IN", PKR: "en-IN", BDT: "en-IN", NPR: "en-IN", LKR: "en-IN" })[cur] || (lang === "hi" ? "en-IN" : lang);
 
-const ZEROS = [0x0966, 0x09e6, 0x0a66, 0x0ae6, 0x0b66, 0x0be6, 0x0c66, 0x0ce6, 0x0d66, 0x0660, 0x06f0, 0x0e50, 0x1040];
+const ZEROS = [0x0966, 0x09e6, 0x0a66, 0x0ae6, 0x0b66, 0x0be6, 0x0c66, 0x0ce6, 0x0d66, 0x0660, 0x06f0, 0x0e50, 0x1040, 0x0ed0, 0x17e0, 0xff10], MARKS = { "\u066b": ".", "\u066c": ",", "\uff0c": ",", "\uff0e": "." };
 export const latin = (s) => [...String(s)].map((c) => {
   const p = c.codePointAt(0), z = ZEROS.find((z) => p >= z && p < z + 10);
-  return z ? String(p - z) : c;
+  return z ? String(p - z) : MARKS[c] || c;
 }).join("");
+/** A size like 2.5, however it was typed -> "2.5", or null when it is none. */
+export const sizeOf = (s) => { const v = latin(s).replace(",", ".").trim(); return /^\d{1,6}(\.\d{1,3})?$/.test(v) && Number(v) > 0 ? String(Number(v)) : null; };
+/** A whole number, however it was typed; NaN when it is none. */
+export const whole = (s) => { const v = latin(s).trim(); return /^\d{1,6}$/.test(v) ? Number(v) : NaN; };
+
+let thousands = ",";
+/** "1,250" is more than a thousand in English and one and a quarter in French. That matters for money with three decimals, as in Tunisia. */
+export const readLike = (loc) => { thousands = new Intl.NumberFormat(loc).formatToParts(1234567).find((p) => p.type === "group")?.value; };
 
 /** What somebody typed -> whole smallest coins, or null. "1,299.50", "1.299,50", "₹ १२९९" and "1299" all work. No floating point. */
 export function parseMoney(text, cur) {
@@ -33,8 +41,8 @@ export function parseMoney(text, cur) {
   let whole = s, part = "";
   if (last >= 0) {
     const mark = s[last], after = s.length - last - 1, once = s.indexOf(mark) === last, other = s.includes(mark === "." ? "," : ".");
-    // Three digits after the only mark are thousands ("1,299"), except in money that has three decimals.
-    if (after && after <= Math.max(e, 2) && once && (after !== 3 || (e === 3 && (other || mark === ".")))) { whole = s.slice(0, last); part = s.slice(last + 1); }
+    // Three digits after the only mark are thousands ("1,299"), except in money that has three decimals and a language that does not write thousands so.
+    if (after && after <= Math.max(e, 2) && once && (after !== 3 || (e === 3 && (other || mark !== thousands)))) { whole = s.slice(0, last); part = s.slice(last + 1); }
   }
   whole = whole.replace(/[.,]/g, "") || "0";
   if (part.length > e) { if (/[1-9]/.test(part.slice(e))) return null; part = part.slice(0, e); }
@@ -45,7 +53,7 @@ export function parseMoney(text, cur) {
 export const plain = (minor, cur) => {
   if (minor == null) return "";
   const e = exponent(cur), s = String(minor).padStart(e + 1, "0");
-  return e && minor % 10 ** e ? s.slice(0, -e) + "." + s.slice(-e) : e ? s.slice(0, -e) : s;
+  return e && minor % 10 ** e ? s.slice(0, -e) + (thousands === "." ? "," : ".") + s.slice(-e) : e ? s.slice(0, -e) : s;
 };
 
 const sum = (fees, per) => fees.reduce((a, [, f, p]) => a + (p === per ? f : 0), 0);

@@ -2,7 +2,7 @@
 import { fail, get } from "../api.js";
 import { fair, online } from "../fair.js";
 import { lang, nameOf, num, t, tn } from "../i18n.js";
-import { cheapest, latin, money, parseMoney, quote, split } from "../money.js";
+import { cheapest, latin, money, parseMoney, quote, split, whole } from "../money.js";
 import { read } from "../needs.js";
 import { ready } from "../research.js";
 import { sizeText, shareText } from "../share.js";
@@ -65,7 +65,7 @@ export const bill = screen(() => t("Share a bill exactly"), () => {
 // ---- what does each pay?
 let b = { tiers: [["1", ""], ["5", ""], ["10", ""]], person: "", team: "", people: 10 };
 export const bulk = screen(() => t("What does each pay?"), () => {
-  const tiers = b.tiers.map(([n, v]) => [Number(n), parseMoney(v, cur())]).filter(([n, v]) => n > 0 && v), okay = tiers.length && tiers[0][0] === 1 && tiers.every((x, i) => !i || (x[0] > tiers[i - 1][0] && x[1] <= tiers[i - 1][1]));
+  const tiers = b.tiers.map(([n, v]) => [whole(n), parseMoney(v, cur())]).filter(([n, v]) => n > 0 && v), okay = tiers.length && tiers[0][0] === 1 && tiers.every((x, i) => !i || (x[0] > tiers[i - 1][0] && x[1] <= tiers[i - 1][1]));
   const fees = [["", parseMoney(b.person, cur()) || 0, "person"], ["", parseMoney(b.team, cur()) || 0, "team"]], at = (n) => quote({ tiers, fees }, Array(n).fill(1)), r = okay && at(b.people), one = okay && at(1);
   return html`<p class="lab">${t("Price for one")}</p>${b.tiers.map(([n, v], i) => html`<div class="stepline" data-k="b${i}"><span>${t("from")}</span><input id="b-n${i}" class="n" inputmode="numeric" value="${n}" ${raw(i ? "" : "readonly")} aria-label="${t("From how many")}"><div class="money"><input id="b-p${i}" inputmode="decimal" value="${v}" aria-label="${t("Price for one")}"><span>${cur()}</span></div></div>`)}
     ${amount("b-person", b.person, t("Cost per person, like a visit"))}${amount("b-team", b.team, t("Cost for all together, like a van"))}<div class="field"><label for="b-people">${tn(b.people, "1 person", "{n} people")}</label><input id="b-people" type="range" min="1" max="100" value="${b.people}"></div>

@@ -6,7 +6,7 @@ import threading
 import pytest
 
 from teamprice import deal
-from teamprice.service import GRACE, Refused, _offer
+from teamprice.service import GRACE, Refused, _hash, _offer
 
 PLACE = {"name": "X", "label": "", "cc": "IN", "currency": "INR", "lat": 28.57, "lon": 77.24}
 
@@ -110,3 +110,41 @@ def test_everybody_at_once(world):
     s.tick()
     team = check(w, tid, {})
     assert team["state"] == "booked"
+
+
+def test_the_same_button_twice_and_lists_at_once(world):
+    """The same request in the same moment, and people looking at the same teams in another order: no fault, no waiting for each other."""
+    s, v, w = world.app.state.service, world.app.state.views, world
+    people = [s.register(f"P{i}", "en", PLACE)["id"] for i in range(6)]
+    owner = s.register("S", "en", PLACE)["id"]
+    teams = [s.start_team(p, code="T-ac-service", unit="job", size="1", place=PLACE, hours=h) for p, h in zip(people, (1, 1, 1, 48, 48, 48))]
+    for i, p in enumerate(people):
+        for tid in (teams if i % 2 else teams[::-1]):
+            w.clock.on(0, 1)
+            s.join(p, tid, 1)
+    faults = []
+
+    def at_once(jobs):
+        def go(job):
+            try:
+                job()
+            except Refused:
+                pass
+            except Exception as e:  # noqa: BLE001 - anything else is a real fault
+                faults.append(repr(e)[:300])
+        threads = [threading.Thread(target=go, args=(j,)) for j in jobs]
+        [t.start() for t in threads]; [t.join(30) for t in threads]
+        assert not any(t.is_alive() for t in threads) and faults == []
+
+    shop = lambda: s.save_shop(owner, name="Shop", about="", phone="+91123456789", kinds=["appliance"], place=PLACE, reach_km=10)
+    at_once([shop] * 5)
+    usual = {"tiers": [(1, 50000), (5, 40000)], "max_cut": 100}
+    at_once([lambda: s.save_usual(owner, "T-ac-service", "job", "1", dict(usual))] * 4)
+    at_once([lambda: s.repeat(people[0], teams[0], 30)] * 4 + [lambda: s.block(people[0], teams[0], _hash(teams[0] + people[1])[:10], True)] * 4
+            + [lambda: s.asked(people[0], teams[3], "k", "Cool Air", "call")] * 3)
+    w.clock.on(2)  # three teams are due, and everybody opens their list in the same moment
+    at_once([lambda p=p: v.mine(p) for p in people] + [lambda: v.shop_teams(owner)] * 3 + [lambda t=t: v.team(people[0], t) for t in teams])
+    w.clock.on(60)
+    at_once([lambda p=p: v.mine(p) for p in people] + [lambda: v.shop_teams(owner)] * 3 + [lambda: s.delete_me(people[2]), lambda: s.delete_me(owner), s.tick])
+    for tid in teams:
+        check(w, tid, {})

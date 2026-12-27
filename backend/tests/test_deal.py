@@ -2,7 +2,7 @@
 
 from hypothesis import given, settings, strategies as st
 
-from teamprice.deal import (Offer, Part, alone, compete, exponent, problem, quote, rank, settle, split, total, unit_price,
+from teamprice.deal import (Offer, Part, alone, at_most, compete, exponent, problem, quote, rank, settle, split, total, unit_price,
                             winner, with_cut)
 
 settings.register_profile("fast", max_examples=1500, deadline=None)
@@ -123,3 +123,27 @@ def test_nobody_pays_more_than_agreed(offer, team, data):
 def test_a_bigger_team_never_pays_more_for_one(offer, a, b):
     low, high = sorted((a, b))
     assert unit_price(offer, high) <= unit_price(offer, low)
+
+
+@given(offers(), teams, st.data())
+def test_at_most_is_a_promise(offer, team, data):
+    """Whoever agrees to the price for q pieces never pays more while at least q are ordered, whoever else buys and in whatever order they answered."""
+    team = data.draw(st.permutations(team))
+    q = quote(offer, team)
+    if offer.max_qty is not None and q.qty > offer.max_qty:
+        return
+    for p in team:
+        least = data.draw(st.integers(p.qty, q.qty))
+        assert q.each[p.who] <= at_most(offer, p.qty, least)
+        assert at_most(offer, p.qty, q.qty) - q.each[p.who] <= 1 + sum(1 for _ in offer.fees)
+
+
+@given(many, teams, st.data())
+def test_new_offers_move_nobody_else(shops, team, data):
+    qty, people = sum(p.qty for p in team), len(team)
+    firm = {o.id for o in shops if data.draw(st.booleans())}
+    new = compete(shops, qty, people, "INR", firm)
+    alone_ = compete([o for o in shops if o.id in firm], qty, people, "INR")
+    assert {i: c for i, c in new.items() if i in firm} == alone_
+    after = [with_cut(o, new.get(o.id, o.cut)) for o in shops]
+    assert all(o.cut <= a.cut <= o.max_cut for o, a in zip(shops, after)) and compete(after, qty, people, "INR", firm) == {}

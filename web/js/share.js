@@ -23,10 +23,17 @@ export function sizeText(unit, size) {
 export const what = (x) => [sizeText(x.unit, x.size), x.details].filter(Boolean).join(", ");
 const full = (x) => { const w = what(x); return nameOf(x) + (w ? ` (${w})` : ""); };
 
+/** Somebody who only looks on, like a shop, or a visitor after the deal: the server does not count them in. Every other visitor sees the price with themselves in the team. */
+export const looksOn = (team) => !team.in_it && team.people > 0 && (!!team.shop?.offer || team.state !== "open");
+/** For how many the sums of the offers are made. */
+export const counted = (team) => team.qty + (team.in_it || looksOn(team) ? 0 : 1);
+/** What one costs in this offer, every cost shared in. */
+export const each = (team, offer) => (counted(team) ? Math.ceil(offer.total / counted(team)) : offer.unit);
+
 export function friendText(team) {
   const best = team.offers?.[0] && ["open", "won"].includes(team.offers[0].state) ? team.offers[0] : null;
   return [tn(team.people, "I want {thing} near {place} and look for others who want it too.", "{n} of us near {place} want {thing}.", { thing: full(team), place: team.place }),
-    best ? t("Best price now: {price} each, everything included. More people make it cheaper.", { price: money(best.mine != null && !team.in_it ? best.mine : Math.ceil(best.total / team.qty), team.currency, lang()) }) : t("Together we get a better price."),
+    best ? t("Best price now: {price} each, everything included. More people make it cheaper.", { price: money(each(team, best), team.currency, lang()) }) : t("Together we get a better price."),
     t("Join free, you decide at the end: {link}", { link: teamLink(team.id) })].join("\n");
 }
 export const shopText = (team, shop) => [shop ? t("Hello {shop}!", { shop }) : t("Hello!"), tn(team.people, "I am near {place} and want to buy: {thing}.", "We are {n} people near {place} and want to buy together: {thing}.", { thing: full(team), place: team.place }),
@@ -72,15 +79,21 @@ export async function poster(team, saved = null) {
   const best = team.offers?.[0] && ["open", "won"].includes(team.offers[0].state) ? team.offers[0] : null;
   const room = qx - 64 - 40;
   if (saved) y = write(t("Everybody pays less when we buy together."), 64, 985, room, 62, 700, "Anek", INK, 4);
-  else if (best) { write(t("Price now"), 64, 950, room, 40, 500, "Anek", INK, 1); y = write(money(Math.ceil(best.total / team.qty), team.currency, lang()), 64, 1062, room, 130, 700, "Anek", GREEN, 1); write(tn(team.people, "1 person so far. Every new one can make it cheaper.", "{n} people so far. Every new one can make it cheaper."), 64, y + 62, room, 42, 500, "Anek", INK, 4); }
+  else if (best) { write(t("Price now"), 64, 950, room, 40, 500, "Anek", INK, 1); y = write(money(each(team, best), team.currency, lang()), 64, 1062, room, 130, 700, "Anek", GREEN, 1); write(tn(team.people, "1 person so far. Every new one can make it cheaper.", "{n} people so far. Every new one can make it cheaper."), 64, y + 62, room, 42, 500, "Anek", INK, 4); }
   else { y = write(tn(team.people, "1 person wants this. You too?", "{n} people want this. You too?"), 64, 985, room, 72, 700, "Anek", INK, 3); write(t("The more we are, the less each of us pays."), 64, y + 66, room, 42, 500, "Anek", INK, 3); }
   write(saved ? t("Try it: scan the code") : t("Scan to join. Free."), 64, 1295, 640, 42, 700, "Anek", INK, 1);
   g.font = "700 48px Anek, sans-serif"; g.textAlign = "right"; g.fillStyle = GREEN; g.fillText("Team Price", W - 60, 1322);
   return c;
 }
 function wrap(g, text, max) {
-  const out = []; let line = "";
-  for (const word of text.split(" ")) { const next = line ? line + " " + word : word; if (line && g.measureText(next).width > max) { out.push(line); line = word; } else line = next; }
+  const out = [], wide = (s) => g.measureText(s).width > max; let line = "";
+  const put = (part, gap) => { const next = line ? line + gap + part : part; if (line && wide(next)) { out.push(line); line = part; } else line = next; };
+  for (const word of text.split(" ")) {
+    if (!wide(word)) { put(word, " "); continue; }
+    // Chinese, Japanese and Thai write whole sentences without a space: they may break between words, and a very long word anywhere.
+    const cut = (s, granularity) => (Intl.Segmenter ? [...new Intl.Segmenter(lang(), { granularity }).segment(s)].map((x) => x.segment) : [...s]);
+    cut(word, "word").flatMap((s) => (wide(s) ? cut(s, "grapheme") : [s])).forEach((s, i) => put(s, i ? "" : " "));
+  }
   return [...out, line];
 }
 export async function sharePoster(canvas, name, text) {

@@ -26,7 +26,8 @@ bookings are on time; GitHub switches it off after 60 days without a change in t
    `"lasting": true` when it works. Free plan: 1 GB and 100 computing hours a month; the database sleeps when nobody uses the app and wakes by itself.
    So nothing may ask it regularly without a reason: the look once a minute asks `Service.wanted()` first (test in `tests/test_teams.py`).
 3. **ADMIN_KEY:** Render makes it. Look it up in Render > Environment, open the app at `#admin`, type it in: there are the reports people sent.
-   Look at them often. Three reports hide a message, a team or a shop until you decide.
+   Look at them often. Three reports hide a message, a team or a shop until you decide; your decision can bring it back. Reports about teams and
+   shops count only from people who are here for a day or were served before, so that new throw-away names cannot shut a shop.
 4. **Signing key for Android updates** (Java needed; keep file and password safe, they can never be replaced):
    `keytool -genkeypair -v -keystore teamprice.jks -alias teamprice -keyalg RSA -keysize 2048 -validity 10000`
    Then GitHub > Settings > Secrets and variables > Actions: `TEAMPRICE_KEYSTORE_BASE64` (the file as base64) and `TEAMPRICE_KEYSTORE_PASSWORD`.
@@ -83,6 +84,10 @@ guide), `check_things.py`, `make_pictures.py` (photos, films, credits), `make_ic
 - Overpass and Photon are free public services with fair-use rules: one question at a time, answers kept for two weeks. With many thousands of users
   a day they will ask us to use our own copy or a paid service.
 - Online prices are asked from the first app's server (`PRICEFAIR_API`), which has its own monthly limit.
+- A shop can correct its price freely for 10 minutes (a typing mistake); after that the price can only go down, and only then other shops' offers react.
+  A person's "yes" always carries the highest price they saw: if it is no longer enough, the server refuses (`price_changed`) and the phone shows the new one.
+- New columns of the database go into `LATER` in `backend/teamprice/db.py`; existing databases get them at the next start.
+- `backend/tests/screens.mjs` runs the real screens on a stand-in page with a slow, late or missing server. Every fault found there becomes a check.
 - Insurance, alcohol, tobacco, medicines on prescription and baby formula are left out on purpose (laws on selling or advertising them).
 - Android on a virtual phone: GitHub > Actions > Android test > Run workflow (or push to a `feat/...` branch). Two phones run at the same time,
   one with films and one with movement switched off; screenshots are under Artifacts of that run. A phone that stops without a result gets one

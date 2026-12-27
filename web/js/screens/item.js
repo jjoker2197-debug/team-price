@@ -9,7 +9,7 @@ import { view } from "../scene.js";
 import { sizeText } from "../share.js";
 import { among, around, look } from "../shops.js";
 import { cur, needPlace, S, waiting } from "../state.js";
-import { chips, head, html, icon } from "../ui.js";
+import { chips, head, html, icon, swap } from "../ui.js";
 import { countryName } from "../world.js";
 import { tip, tipActs } from "./guide.js";
 import { far, loadKinds, shopRow, stores } from "./stores.js";
@@ -44,7 +44,7 @@ export const item = {
     loadKinds().then(() => S.draw(), () => {});
     try { await research.ready(); } catch (e) { return fail(e); }
     x = thing(p[0]);
-    if (!x) return void location.replace("#");
+    if (!x) return void swap("#");
     f = facts(x.code, S.place.cc, cur()); S.draw();
     store.set("seen", [x.code, ...(store.get("seen") || []).filter((k) => k !== x.code)].slice(0, 12));
     const put = (k) => (v) => { if (mine === turn) { r[k] = v; S.draw(); } };

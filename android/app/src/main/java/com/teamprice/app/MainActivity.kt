@@ -211,7 +211,7 @@ class MainActivity : ComponentActivity() {
 
     private fun open(uri: Uri) {
         when (uri.scheme) {
-            "https" -> start(Intent(Intent.ACTION_VIEW, uri))
+            "https", "http" -> start(Intent(Intent.ACTION_VIEW, uri))  // many small shops still have an http address
             "tel" -> start(Intent(Intent.ACTION_DIAL, uri))  // shows the number; the person presses call
             "mailto" -> start(Intent(Intent.ACTION_SENDTO, uri))
         }

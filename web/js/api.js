@@ -33,16 +33,20 @@ export const get = (path, query, more) => call("GET", path, { query, ...more });
 
 // ---- without a connection: the last answer stays on this phone for a week, and is always shown with its age
 export const link = { old: 0, trouble: null, turn: 0 };
+/** Asked before something slow: is the person still on the same screen when the answer comes? */
+export const staying = () => { const mine = link.turn; return () => mine === link.turn; };
 const kept = () => Object.fromEntries(Object.entries(store.get("kept") || {}).filter(([, k]) => k.at > Date.now() / 1000 - 7 * 86400));
 export const tidy = () => store.set("kept", kept());
 function keep(key, r) {
   const all = { ...kept(), [key]: { at: Date.now() / 1000, r } };
   store.set("kept", Object.fromEntries(Object.entries(all).sort((a, b) => b[1].at - a[1].at).slice(0, 25)));
 }
-/** Asks the server and hands the answer to show(). When it is slow or does not answer, show() gets the kept answer first and link.old says how old it is. */
+/** An answer that is newer than the kept one, for example after joining a team. */
+export const remember = (path, r) => keep(path + "?", r);
+/** Asks the server and hands the answer to show(). When it is slow or does not answer, show(answer, true) gets the kept one first and link.old says how old it is. */
 export async function getKept(path, query, more, show) {
   const key = path + "?" + new URLSearchParams(Object.entries(query || {}).filter(([k, x]) => k !== "v" && x != null)), had = kept()[key], turn = link.turn;
-  const fall = () => { if (turn !== link.turn) return; link.old = had.at; show(had.r); };
+  const fall = () => { if (turn !== link.turn) return; link.old = had.at; show(had.r, true); };
   const early = had && setTimeout(fall, 2500);
   try {
     const r = await get(path, query, more);
@@ -72,7 +76,7 @@ export function sayProblem(e) {
     no_offer_yet: t("There is no offer for this team size yet."), pick_slot: t("Choose a time first."), shop_full: t("The shop has no room left for this quantity."), not_in_team: t("Join the team first."), shop: t("Check the shop's name and what you sell."),
     phone: t("Check the phone number."), no_shop: t("Add your shop first."), shop_held: t("This shop is on hold because people reported it."), other_currency: t("This team pays in another currency than your shop."), withdrawn_before: t("You took your offer back. You cannot offer again in this team."),
     only_cheaper: t("A price can only go down. Every number of people must stay the same or get cheaper."), many_offers: t("This team already has 30 offers."), too_many: t("That is the most you can have. Remove one first."), wrong_code: t("No customer has this code. Check the four digits."),
-    already_served: t("This code was used already."), not_your_deal: t("This is not one of your deals."), too_early: t("You can rate the shop after you have been there."), empty: t("Write something first."), wrong_recovery: t("This recovery code does not fit. Check every letter."),
+    already_served: t("This code was used already."), price_changed: t("The price has changed. Look at it again before you say yes."), customers_wait: t("Some customers are still waiting for you. Serve them first."), not_your_deal: t("This is not one of your deals."), too_early: t("You can rate the shop after you have been there."), empty: t("Write something first."), wrong_recovery: t("This recovery code does not fit. Check every letter."),
     places_busy: t("The place search is busy. Try again in a moment."), no_place: t("No place found there. Type the name of your area."), map_busy: t("The free map service is busy. Try again in a minute."), not_owner: t("That key does not fit."),
     offer_tiers_start: t("The first price must start at 1."), offer_tiers_order: t("Every step needs more people than the one before."), offer_tiers_rise: t("The price cannot go up when more people buy."), offer_price: t("Every step needs a price."),
     offer_fees: t("Give every extra cost a name."), offer_cut: t("Your lowest price must be more than zero and not above your best price."), offer_qty: t("The most you can take must not be less than the least."),

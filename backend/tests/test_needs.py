@@ -82,11 +82,30 @@ def test_special_kinds_are_kept(things, text, details):
     assert one(things, text)["details"] == details
 
 
+REFUSED = ["car insurance", "whisky", "home loan", "medicine for fever", "बीमा", "a gun", "handgun", "shotgun", "gun", "water gun and a real gun", "9 mm pistol", "weed", "10 g weed", "red wine", "wine", "beer", "beer crate", "2 crates of beer", "rum", "old monk rum",
+           "alcohol", "cigars", "box of cigars", "cigarettes", "chewing tobacco", "vape", "drugs", "sleeping pills prescription", "antibiotics", "steroids", "personal loan", "sex", "escort", "casino chips", "fake passport", "passport", "fake shoes", "fake rolex",
+           "first copy watch", "replica rolex", "ivory", "ivory statue", "kidney", "organs for sale", "puppy", "parrot", "bullets", "lottery ticket", "health insurance", "दवा", "बुखार की दवा", "शराब की बोतल", "सिगरेट", "बीड़ी और सिगरेट", "no fake but a pistol"]
+FINE = ["full body health checkup", "eye test", "teeth cleaning", "rummy cards", "weeding the garden", "weed killer", "remove weed from garden", "weed control mat", "wine glasses set of 6", "wine colour saree", "gun metal paint", "glue gun", "nail gun", "heat gun", "water gun for holi",
+        "shotgun microphone", "bullet journal", "Royal Enfield Bullet 350 service", "medicine box", "pill organiser", "medicine ball 5 kg", "kidney beans 2 kg", "kidney function test", "lamb kidneys", "mouth organ", "church organ repair", "fake plants", "fake eyelashes",
+        "prescription glasses", "rubbing alcohol for cleaning", "alcohol free hand wash", "alcohol wipes", "beer batter fish", "root beer", "ginger beer", "rum cake", "sex education books", "tobacco free soap", "vape detector for school", "loan of a ladder", "ivory paint", "ivory silk saree",
+        "parrot green saree", "kitten heels", "passport size photos", "passport application form help", "insurance papers holder", "movers with insurance", "antibiotic free chicken", "drug store shelves", "drug test for a job", "cigar box guitar", "casino theme party decoration", "ethical hacking course",
+        "original only, no fake", "catering without alcohol", "Escorts tractor service", "gunny bags", "drugstore soap", "tabletop", "तालाब खुदवाना", "कान छिदवाना", "कॉकरोच की दवा", "पौधों पर दवा छिड़काव", "hacksaw"]
+
+
 def test_not_sold_here(things):
-    for text in ("car insurance", "whisky", "home loan", "medicine for fever", "बीमा"):
-        assert not things.allowed(text), text
-    for text in ("full body health checkup", "eye test", "teeth cleaning", "rummy cards", "weeding the garden"):
-        assert things.allowed(text), text
+    assert [t for t in REFUSED if things.allowed(t)] == [] == [t for t in FINE if not things.allowed(t)]
+
+
+def test_our_own_things_are_allowed_in_every_language(things):
+    assert [(c, n) for c, t in things.things.items() for n in (t.title, *t.names.values()) if not things.allowed(n)] == []
+    assert {"M-kidney-beans", "M-root-beer", "M-passport-application-help"} <= set(things.things)
+
+
+def test_talk_is_free(things):
+    for text in ("Is insurance included?", "Is it fake or original?", "I take my medicine at 9, please come later", "No alcohol please", "He is in Berlin rum um die Uhr", "do you give a loan of the ladder", "the prescription is with me"):
+        assert things.sayable(text), text
+    for text in ("cocaine here", "cheap loans, call me", "I sell a pistol", "sex", "online casino bonus", "शराब भी मिलेगी"):
+        assert not things.sayable(text), text
 
 
 def test_several_at_once(things):

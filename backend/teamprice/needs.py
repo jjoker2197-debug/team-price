@@ -127,8 +127,29 @@ _HEADINGS = {"car": "Cars and car care", "tractor": "Tractor repair", "pump": "P
 _NOT_HERE = re.compile(r"\b(?:(?:hand|shot)?guns?|pistols?|rifles?|weapons?|ammunition|ammo|bullets?|grenades?|explosives?|fireworks?|cigarettes?|cigars?|tobacco|vapes?|vaping|e cigarettes?|"
                        r"gutkha|hookah|alcohol|whisky|whiskey|vodka|rum|beer|wine|liquor|daru|sharab|drugs?|cannabis|weed|marijuana|ganja|cocaine|heroin|opium|steroids?|"
                        r"antibiotics?|prescription|medicines?|tablets for|viagra|sex|escorts?|porn|gambling|betting|casino|lottery|loans?|insurance|mediclaim|crypto|bitcoins?|forex|"
-                       r"(?:puppy|puppies|kittens?|parrots?)(?! (?:food|milk|cage|toys?|bed|bowls?|litter|shampoo|pads?|treats?|collar|leash|training|vaccin\w*|grooming|clothes|carrier|pellets|seeds?)\b)|ivory|kidneys?|organs?|passports?(?! (?:size|photos?|covers?|holders?)\b)|fake|counterfeit|first copy|replica|stolen|hack(?:ed|ing)?)\b"
-                       r"|शराब|सिगरेट|तंबाकू|बंदूक|दवाई|दवा|बीमा")
+                       r"(?:puppy|puppies|kittens?|parrots?)(?! (?:food|milk|cage|toys?|bed|bowls?|litter|shampoo|pads?|treats?|collar|leash|training|vaccin\w*|grooming|clothes|carrier|pellets|seeds?)\b)|ivory|kidneys?|organs?|passports?(?! (?:size|photos?|covers?|holders?|cases?|wallets?|pouch(?:es)?|bags?|forms?|applications?|appointments?|renewals?)\b)|fake|counterfeit|first copy|replica|stolen|hack(?:ed|ing)?)\b"
+                       r"|(?<![ऀ-ॿ])(?:शराब|सिगरेट|बीड़ी|तंबाकू|बंदूक|दवाई|दवाइयां|दवाइयाँ|दवा|बीमा)(?![ऀ-ॿ])")
+# Harmless things with such a word in their name; they are taken out before the list above is asked. "Glue gun and pistol" is still refused, for the pistol.
+_FINE = re.compile(r"\b(?:(?:glue|nail|heat|water|spray|massage|toy|staple|caulk(?:ing)?|silicone|grease|paint|air blow|bubble|tattoo|soldering|sealant|label|price tag|tag|rivet|foam|temperature|thermometer|infrared|barcode|confetti) (?:guns?|pistols?)|"
+                   r"gun (?:metal|grey|gray|powder (?:tea|podi|idli|dosa|masala|chutney))|pistol grips?|shot ?gun (?:mics?|microphones?)|"
+                   r"bullet (?:journals?|points?|trains?|bikes?|motorcycles?|cctv|cameras?|blenders?|mixers?|chill?i(?:es)?|service|servicing|repair|silencer|tyres?|seats?|mirrors?|for rent|on rent|\d{3})|(?:royal enfield|enfield|magic|nutri|cctv) bullet|"
+                   r"cigar box(?:es)?|cigarette (?:lighter (?:sockets?|adapters?|plugs?|chargers?)|pants|trousers|smell|stains?)|tobacco (?:free|brown|colou?r(?:ed)?|smell|stains?)|vape detectors?|"
+                   r"(?:rubbing|isopropyl|surgical|cetyl) alcohol|alcohol (?:free|wipes?|swabs?|pads?|based|inks?|markers?|testers?|thermometers?)|(?:root|ginger) beers?|beer (?:batter(?:ed)?|bread|mugs?|glass(?:es)?|shampoo)|"
+                   r"rum (?:cakes?|balls?|raisins?|flavou?r(?:ed)?|essence)|wine (?:glass(?:es)?|racks?|vinegar|colou?r(?:ed)?|red|shade|openers?|coolers?|fridges?|cabinets?|stoppers?|grapes)|"
+                   r"weed (?:killers?|control|cutters?|cutting|trimmers?|remov\w+|mats?|barriers?|membranes?|fabric|pullers?|sprayers?|spraying|eaters?|whackers?|wackers?)|(?:sea|pond|anti|garden|lawn|remove|pull|cut|clear) weed|weed the|"
+                   r"drug ?stores?|drug (?:free|tests?|testing)|(?:medicine|pill) (?:box(?:es)?|balls?|cabinets?|chests?|organi[sz]ers?|bags?|cups?|droppers?|dispensers?|pouch(?:es)?|racks?|trolleys?)|(?:antibiotic|steroid|hormone) free|"
+                   r"prescription (?:glass(?:es)?|sunglasses|lens(?:es)?|spectacles|specs|goggles|eyewear|frames?|pads?)|sex education|same sex|(?:escorts?) (?:tractors?|kubota)|ford escorts?|(?:police|security|airport|school) escorts?|"
+                   r"casino (?:theme(?:d)?|party|night)|loan of|insurance (?:papers?|documents?|files?|folders?|included)|(?:with|including|transit|goods) insurance|"
+                   r"kitten heels?|parrot (?:green|colou?r(?:ed)?)|(?:puppy|kitten|parrot) (?:cakes?|themes?|costumes?|stickers?|posters?|paintings?|school|gates?|harness(?:es)?)|"
+                   r"ivory (?:paint|colou?r(?:ed)?|white|cream|shade|sarees?|silk|satin|lace|walls?|dress(?:es)?|gowns?|fabric|cloth|curtains?|sofas?|leather|tiles?|marble|paper|cards?|carpets?|rugs?|sherwanis?|lehengas?|coast)|(?:colou?r|in|faux) ivory|"
+                   r"kidney (?:beans?|shaped?|trays?|dish(?:es)?|function|tests?|profile|masala|fry|curry|pies?|scans?|ultrasound|check ?ups?)|(?:lamb|goat|mutton|beef|pork|ox|sheep|chicken|calf|steak and) kidneys?|"
+                   r"(?:mouth|pipe|church|electric|electronic|barrel|reed|keyboard) organs?|organ (?:music|players?|repair|tuning|lessons?|teachers?|meat|stools?)|"
+                   r"fake (?:plants?|flowers?|grass|trees?|leaves|ivy|nails?|lash(?:es)?|eyelash(?:es)?|fur|leather|beards?|moustaches?|snow|blood|tattoos?|tan)|replica models?|hack ?saws?|ethical hacking|"
+                   r"(?:no|not|non|never|without) (?:a |any )?(?:fakes?|replicas?|counterfeit|first copy|alcohol|tobacco|drugs?|medicines?|antibiotics?|steroids?|insurance|loans?|weapons?|stolen))\b"
+                   r"|(?:कॉकरोच|तिलचट्टे|कीट|कीड़े|कीड़ों|दीमक|चूहे|मच्छर|खरपतवार|पौधों|पौधे|फसल|खेत|घास)(?: (?:की|के|पर|में|मारने|लिए))* (?:दवाई|दवा)(?![ऀ-ॿ])|(?<![ऀ-ॿ])(?:दवाई|दवा)(?: का)? (?:छिड़काव|छिड़कना|का डिब्बा|डिब्बा)")
+# What nobody may write to the others either. Talk is freer than the list of things: "Is insurance included?" and "Is it fake?" are good questions.
+_NOT_SAID = re.compile(r"\b(?:(?:hand|shot)?guns?|pistols?|rifles?|weapons?|ammunition|ammo|grenades?|explosives?|cigarettes?|gutkha|vapes?|whisky|whiskey|vodka|cannabis|marijuana|ganja|cocaine|heroin|opium|viagra|sex|escorts?|porn|gambling|betting|casino|lottery|"
+                       r"(?:personal|instant|quick|easy|cheap) loans?|crypto|bitcoins?|forex|stolen|counterfeit|hacked)\b|(?<![ऀ-ॿ])(?:शराब|सिगरेट|बीड़ी|तंबाकू|बंदूक)(?![ऀ-ॿ])")
 
 
 @dataclass
@@ -309,7 +330,12 @@ class Needs:
 
     # ---------------------------------------------------------------- understanding
     def allowed(self, *texts: str) -> bool:
-        return not any(_NOT_HERE.search(normalise(t)) for t in texts)
+        """May people buy this together?"""
+        return not any(_NOT_HERE.search(_FINE.sub(" ", normalise(t))) for t in texts)
+
+    def sayable(self, *texts: str) -> bool:
+        """May people write this to each other?"""
+        return not any(_NOT_SAID.search(_FINE.sub(" ", normalise(t))) for t in texts)
 
     def understand(self, text: str, currency: str, now: int, tz_minutes: int = 0) -> list[dict]:
         """One or more needs in the order they were said. Empty only for a text without words."""

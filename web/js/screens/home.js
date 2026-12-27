@@ -10,11 +10,14 @@ import { what } from "../share.js";
 import { canListen, listen, stopListening } from "../speech.js";
 import { kindName, kindNames, kinds } from "../shops.js";
 import { choosePlace, needPlace, S, waiting } from "../state.js";
-import { $, chips, empty, head, html, icon, raw, toast } from "../ui.js";
+import { $, chips, empty, head, html, icon, raw, swap, toast } from "../ui.js";
 import { countryName } from "../world.js";
 import { tip, tipActs } from "./guide.js";
 
 let near = null, theme = null, hearing = false, km = 10, picked = null, poll, hints = [], KINDS = null;
+let asking = 0;
+/** Two questions can be on the way when the place or the circle changes: only the last one counts. */
+const askNear = (more) => { const mine = ++asking; return getKept("/v1/near", { lat: S.place.lat, lon: S.place.lon, cc: S.place.cc, km, ...more }, {}, (r) => mine === asking && seen(r)); };
 const seen = (r) => { near = r.filter((x) => x.ends_at > Date.now() / 1000 - 60); S.draw(); };  // a kept answer may name teams that have ended
 
 
@@ -34,7 +37,7 @@ export const usualText = (x) => { const u = S.place && usual(x.code, x.unit, x.s
 
 export const home = {
   nav: "home",
-  render: () => html`<div class="home"><section class="hero">${slides(["grocery", "build", "food", "beauty", "travel"])}<div class="bar"><span class="logo">${icon.logo}Team Price</span><button class="place" data-do="place">${icon.pin}${S.place?.name || t("Choose your area")}</button>
+  render: () => html`<div class="home"><section class="hero">${slides(["grocery", "build", "food", "beauty", "travel"])}<div class="bar"><span class="logo">${icon.logo}Team Price</span><button class="place" data-do="place" aria-label="${S.place ? t("My area") + ": " + S.place.name : t("Choose your area")}">${icon.pin}<span>${S.place?.name || t("My area")}</span></button>
       <a class="round" href="#news" aria-label="${t("News")}">${icon.bell}${S.me?.unread ? html`<i class="badge">${Math.min(99, S.me.unread)}</i>` : ""}</a></div>
     <h1 tabindex="-1">${t("What do you need?")}</h1>
     <p class="msg" role="status">${hearing ? t("Listening. Say what you need.") : t("Prices, shops and neighbours to buy with, wherever you live.")}</p>
@@ -51,11 +54,11 @@ export const home = {
     <section class="pad"><h2>${t("Things and services")}</h2><p class="q">${t("{n} things and services, each with its usual price where you live", { n: num(S.things.count || 0) })}</p><div class="tiles">${S.things.themes.map((x) => html`<a href="#list/${x}"><img src="media/s/${x}.webp" alt="" width="160" height="160" loading="lazy"><b>${THEME_NAMES()[x]}</b></a>`)}</div></section>
     ${S.start?.numbers.orders >= 10 ? html`<section class="pad facts"><p><b class="num">${num(S.start.numbers.orders)}</b> ${t("orders really delivered through Team Price")}</p>${Object.entries(S.start.numbers.saved).slice(0, 1).map(([c, v]) => html`<p><b class="num">${money(v, c, lang())}</b> ${t("really saved")}</p>`)}</section>` : ""}</div>`,
   async enter() {
-    hints = []; S.draw(); this.load(); poll = setInterval(() => document.hidden || this.load(), 60000);
+    hints = []; S.draw(); this.load(); clearInterval(poll); poll = setInterval(() => document.hidden || this.load(), 60000);
     ready().then(async () => { KINDS = await kinds(); await kindNames(); }).catch(() => {});
   },
   async load() {
-    if (S.place) try { await getKept("/v1/near", { lat: S.place.lat, lon: S.place.lon, cc: S.place.cc, km }, {}, seen); } catch { S.draw(); }
+    if (S.place) try { await askNear(); } catch { S.draw(); }
   },
   leave() { clearInterval(poll); if (hearing) stopListening(); },
   acts: {
@@ -89,7 +92,7 @@ export const list = {
       ${!here.length ? waiting() : hits ? html`<div class="list">${hits.map(row)}</div>${hits.length ? "" : html`<p class="q">${t("Nothing found with this word.")}</p>`}` : order.map(([g, xs], i) => html`<details data-k="g-${g}" data-change="" ${raw(open.has(g) || (!i && !open.size) ? "open" : "")}><summary data-do="group" data-v="${g}">${g}<span class="q">${num(xs.length)}</span></summary>${open.has(g) || (!i && !open.size) ? html`<div class="list">${xs.map(row)}</div>` : ""}</details>`)}
       <button class="row2" data-do="other"><b>${t("Something else")}</b>${icon.next}</button></div>`;
   },
-  async enter(p) { if (theme !== p[0]) open = new Set(); theme = p[0]; filter = ""; S.draw(); try { await ready(); } catch (e) { fail(e); } S.draw(); },
+  async enter(p) { if (!S.things.themes.includes(p[0])) return swap("#"); if (theme !== p[0]) open = new Set(); theme = p[0]; filter = ""; S.draw(); try { await ready(); } catch (e) { fail(e); } S.draw(); },
   acts: { filter: (el) => { filter = el.value.trim(); S.draw(); }, group: (el) => { const g = el.dataset.v, d = el.closest("details"); if (d.open) { open.delete(g); if (!open.size) open.add(""); } else open.add(g); d.open = !d.open; S.draw(); }, other: () => { location.hash = "#"; setTimeout(() => $("#q")?.focus(), 80); } },
 };
 
@@ -98,6 +101,6 @@ export const nearby = {
   render: () => html`${head(t("Teams near you"), S.place?.name || "")}<div class="pad">${chips("km", [[2, t("{km} km", { km: 2 })], [5, t("{km} km", { km: 5 })], [10, t("{km} km", { km: 10 })], [25, t("{km} km", { km: 25 })], [100, t("{km} km", { km: 100 })]], km)}
     <div class="scrollx">${chips("theme", [["", t("Everything")], ...S.things.themes.map((x) => [x, THEME_NAMES()[x]])], picked || "")}</div>
     ${near === null ? waiting() : near.length ? html`<div class="list">${near.map(teamRow)}</div>` : empty(film("together"), t("Nobody yet"), t("Start a team and be the first. Or get an alert when somebody else does."), html`<a class="btn" href="#">${t("Ask for something")}</a><a class="btn plain" href="#alerts">${t("Set an alert")}</a>`)}</div>`,
-  async enter() { near = null; S.draw(); if (!(await needPlace())) return void (location.hash = "#"); try { await getKept("/v1/near", { lat: S.place.lat, lon: S.place.lon, cc: S.place.cc, km, theme: picked }, {}, seen); } catch (e) { S.draw(); fail(e); } },
+  async enter() { near = null; S.draw(); if (!(await needPlace())) return void (location.hash = "#"); try { await askNear({ theme: picked }); } catch (e) { S.draw(); fail(e); } },
   acts: { km: (el) => { km = +el.dataset.v; nearby.enter(); }, theme: (el) => { picked = el.dataset.v || null; nearby.enter(); } },
 };

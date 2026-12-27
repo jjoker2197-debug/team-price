@@ -15,12 +15,30 @@ def _each(total: int, qty: int) -> int:
     return -(-total // qty)
 
 
+def _one(o: deal.Offer, qty: int, people: int) -> int:
+    """What one costs for this team. When the shop has no room for all of them, the most that one of those who get it pays."""
+    return _each(deal.total(o, qty, people), qty) if deal.room(o, qty) == qty else deal.at_most(o, 1, qty)
+
+
 class Views:
     def __init__(self, service: Service):
         self.s, self.db, self.needs = service, service.db, service.needs
 
     # ---------------------------------------------------------------- lists of teams
-    def _brief(self, t: Tx, team: dict, here: dict | None = None) -> dict:
+    @staticmethod
+    def _load(t: Tx, ids) -> tuple[dict, dict]:
+        """Sizes and offers of many teams with two questions, instead of two for every team."""
+        ids = list(ids)
+        if not ids:
+            return {}, {}
+        marks, offers = ", ".join("?" * len(ids)), {}
+        for r in t.all("SELECT * FROM offers WHERE state = 'open' AND shop_id IN (SELECT id FROM shops WHERE status = 'ok') "
+                       f"AND team_id IN ({marks}) ORDER BY created_at, id", *ids):
+            offers.setdefault(r["team_id"], []).append(r)
+        return {r["team_id"]: (int(r["q"]), int(r["n"])) for r in t.all("SELECT team_id, SUM(qty) AS q, COUNT(*) AS n FROM members WHERE state = 'in' AND answer <> 'no' "
+                                                                       f"AND team_id IN ({marks}) GROUP BY team_id", *ids)}, offers
+
+    def _brief(self, t: Tx, team: dict, ready: tuple[dict, dict], here: dict | None = None) -> dict:
         tid = team["id"]
         if team["state"] in ("booked", "done") and team["winner"]:  # the deal is made: those who are booked, with the shop that won
             # The price was fixed for everybody who said yes, also when one of them cancels later.
@@ -29,14 +47,14 @@ class Views:
             qty, people, booked = int(r["q"]), int(r["n"]), int(r["b"])
             offers = [_offer(o) for o in t.all("SELECT * FROM offers WHERE id = ?", team["winner"])]
         else:
-            qty, people = self.s._size(t, tid)
+            qty, people = ready[0].get(tid, (0, 0))
             booked = people
-            offers = [_offer(o) for o in self.s._offers(t, tid)]
+            offers = [_offer(o) for o in ready[1].get(tid, [])]
         best = deal.rank(offers, qty, people)[0] if offers and people else None
         thing = self.needs.thing(team["item_code"])
         out = {k: team[k] for k in ("id", "title", "details", "theme", "kind", "unit", "size", "currency", "place", "goal", "state", "ends_at", "decide_until", "private", "version")}
         out |= {"code": team["item_code"], "names": thing.names if thing else {}, "qty": qty, "people": booked, "offers": len(offers),
-                "one": _each(deal.total(best, qty, people), qty) if best else None,  # what one costs now, every fee shared in
+                "one": _one(best, qty, people) if best else None,  # what one costs now, every fee shared in
                 "alone": min((deal.alone(o, 1) for o in offers), default=None)}
         if here:
             out["km"] = round(distance_km(here["lat"], here["lon"], team["lat"], team["lon"]), 1)
@@ -53,13 +71,10 @@ class Views:
             rows = t.all("SELECT * FROM teams WHERE state = 'open' AND private = 0 AND cc = ? AND ends_at > ? AND "
                          "(reach_km = 0 OR (lat BETWEEN ? AND ? AND lon BETWEEN ? AND ?)) ORDER BY ends_at LIMIT 400",
                          cc, self.s.now(), south, north, west, east)
-            out = []
-            for r in rows:
-                if r["owner"] in hidden or (code and r["item_code"] != code) or (theme and r["theme"] != theme):
-                    continue
-                if r["reach_km"] and distance_km(lat, lon, r["lat"], r["lon"]) > max(r["reach_km"], km):
-                    continue
-                out.append({**self._brief(t, r, here), "mine": r["id"] in mine})
+            rows = [r for r in rows if r["owner"] not in hidden and (not code or r["item_code"] == code) and (not theme or r["theme"] == theme)
+                    and (not r["reach_km"] or distance_km(lat, lon, r["lat"], r["lon"]) <= max(r["reach_km"], km))]
+            ready = self._load(t, [r["id"] for r in rows])
+            out = [{**self._brief(t, r, ready, here), "mine": r["id"] in mine} for r in rows]
         out.sort(key=lambda b: (b["mine"], -min(1.0, b["qty"] / b["goal"]) + b["km"] / 20))
         return out[:60]
 
@@ -68,11 +83,12 @@ class Views:
         with self.db.tx() as t:
             rows = t.all("SELECT m.team_id, m.state AS m_state, m.answer, m.pay_minor, m.normal_minor, m.served_at, m.stars, m.code FROM members m JOIN teams x ON x.id = m.team_id "
                          "WHERE m.person_id = ? AND m.state <> 'left' AND x.state <> 'hidden' ORDER BY m.joined_at DESC LIMIT 100", pid)
-            now, past = [], []
+            now, past, teams = [], [], self.s._fresh(t, [r["team_id"] for r in rows])
+            ready = self._load(t, teams)
             for r in rows:
-                team = self.s._advance(t, t.lock("teams", r["team_id"]))
+                team = teams[r["team_id"]]
                 r2 = t.one("SELECT state AS m_state, answer, pay_minor, normal_minor, served_at, stars, missed_at FROM members WHERE team_id = ? AND person_id = ?", team["id"], pid)
-                b = {**self._brief(t, team), "me": r2, "started": team["owner"] == pid}
+                b = {**self._brief(t, team, ready), "me": r2, "started": team["owner"] == pid}
                 (now if team["state"] in ("open", "deciding") or (team["state"] == "booked" and r2["m_state"] == "booked" and not r2["served_at"]) else past).append(b)
             watches = t.all("SELECT id, item_code AS code, title, theme, reach_km FROM watches WHERE person_id = ? ORDER BY at DESC", pid)
             repeats = t.all("SELECT r.team_id, r.every_days, r.next_at, x.title FROM repeats r JOIN teams x ON x.id = r.team_id WHERE r.person_id = ?", pid)
@@ -113,10 +129,12 @@ class Views:
                 return {"same": True, "now": s.now()}
             me = t.one("SELECT * FROM members WHERE team_id = ? AND person_id = ?", tid, pid) if pid else None
             in_it = bool(me) and me["state"] in ("in", "booked", "out", "gave_up")
-            shop = t.one("SELECT * FROM shops WHERE owner = ? AND status = 'ok'", pid) if pid else None
-            rows = t.all("SELECT * FROM offers WHERE team_id = ? AND state <> 'withdrawn' ORDER BY created_at, id", tid)
-            own = next((o for o in t.all("SELECT * FROM offers WHERE team_id = ?", tid) if shop and o["shop_id"] == shop["id"]), None)
-            parts = s._parts(t, tid) if team["state"] in ("open", "deciding") else []
+            shop = t.one("SELECT * FROM shops WHERE owner = ? AND status <> 'closed'", pid) if pid else None
+            rows = t.all("SELECT o.* FROM offers o JOIN shops s ON s.id = o.shop_id WHERE o.team_id = ? AND (o.state IN ('won','lost') OR o.id = ? OR (o.state = 'open' AND s.status = 'ok')) "
+                         "ORDER BY o.created_at, o.id", tid, team["winner"] or "")
+            own = t.one("SELECT * FROM offers WHERE team_id = ? AND shop_id = ?", tid, shop["id"]) if shop else None
+            sells = bool(own) and own["state"] != "withdrawn"
+            parts = s._parts(t, tid, pid) if team["state"] in ("open", "deciding") else []
             if team["state"] in ("booked", "done"):
                 parts = [deal.Part(m["person_id"], m["qty"]) for m in t.all("SELECT person_id, qty FROM members WHERE team_id = ? AND state IN ('booked','gave_up') "
                                                                             "ORDER BY answered_at, person_id", tid)]
@@ -129,7 +147,7 @@ class Views:
             out |= {"now": s.now(), "code": team["item_code"], "names": thing.names if thing else {}, "sizes": thing.sizes if thing else [], "private": bool(team["private"]),
                     "qty": qty, "people": people, "started_by_me": team["owner"] == pid, "in_it": in_it, "sees_names": in_it,
                     "usual": vars(usual) if usual else None}
-            out["offers"], out["best"] = self._offers(t, team, rows, parts, pid, in_it, my_qty, bool(own) and own["state"] != "withdrawn"), None
+            out["offers"], out["best"] = self._offers(t, team, rows, parts, pid, in_it, my_qty, sells), None
             open_rows = [o for o in out["offers"] if o["state"] in ("open", "won")]
             if team["winner"]:
                 out["best"] = team["winner"]
@@ -139,13 +157,14 @@ class Views:
             if in_it:
                 out["me"] = self._me(team, me, rows, parts)
                 out["members"] = self._members(t, team, pid)
-            if in_it or own:
+                out |= {"lat": team["lat"], "lon": team["lon"]}  # rounded to about one kilometre; the members' phones look for shops around it
+            if in_it or sells:
                 blocked = {r["blocked"] for r in t.all("SELECT blocked FROM blocks WHERE person_id = ?", pid)}
                 out["messages"] = [{"id": m["id"], "who": m["as_shop"] or m["name"] or "", "shop": bool(m["as_shop"]), "me": m["person_id"] == pid,
                                     "member": _hash(tid + m["person_id"])[:10], "body": m["body"], "at": m["at"]}
                                    for m in t.all("SELECT m.*, p.name FROM messages m JOIN people p ON p.id = m.person_id WHERE m.team_id = ? AND m.hidden = 0 "
                                                   "ORDER BY m.id DESC LIMIT 80", tid) if m["person_id"] not in blocked][::-1]
-                out["asked"] = t.all("SELECT a.shop_key, a.name, a.how, a.at, p.name AS who FROM asked a JOIN people p ON p.id = a.person_id WHERE a.team_id = ? ORDER BY a.at DESC", tid)
+                out["asked"] = t.all("SELECT a.shop_key, a.name, a.how, a.at, p.name AS who FROM asked a JOIN people p ON p.id = a.person_id WHERE a.team_id = ? ORDER BY a.at DESC LIMIT 80", tid)
                 out["repeat"] = (t.one("SELECT every_days FROM repeats WHERE person_id = ? AND team_id = ?", pid, tid) or {}).get("every_days", 0)
             out["moves"] = [{"at": m["at"], "what": m["what"], "qty": m["qty"], "people": m["people"], "unit": m["unit_minor"], "total": m["total_minor"]}
                             for m in t.all("SELECT * FROM moves WHERE team_id = ? ORDER BY at, id", tid)][-60:]
@@ -162,14 +181,16 @@ class Views:
             o = _offer(r)
             shop = t.one("SELECT * FROM shops WHERE id = ?", r["shop_id"])
             # Not in the team yet: show the price with this person added, which is what they would get.
-            # A shop that offers here cannot join: it sees the team as it is, and what one costs now.
-            as_is = in_it or (sells and bool(parts))
+            # A shop that offers here cannot join, and after the end nobody can: they see the team as it is, and what one costs in it.
+            as_is = in_it or (bool(parts) and (sells or team["state"] != "open"))
             with_me = parts if as_is else [*parts, deal.Part(pid or "?", my_qty)]
             q = deal.quote(o, with_me)
-            who = pid if in_it and pid in q.each else (pid or "?")
+            mine = q.each.get(pid or "?")
+            if mine is not None and deal.room(o, q.qty) < q.qty:  # not everybody can buy there: what those pay who can
+                mine = deal.at_most(o, my_qty, q.qty)
             out.append({"id": r["id"], "shop": self.s._shop_view(t, shop), "state": r["state"], "tiers": [[n, p - o.cut] for n, p in o.tiers], "fees": [list(f) for f in o.fees],
                         "includes": r["includes"], "slots": json.loads(r["slots"]), "pay_when": r["pay_when"], "min_qty": o.min_qty, "max_qty": o.max_qty,
-                        "unit": q.unit, "mine": q.each.get(who) if in_it or not as_is else _each(q.total, q.qty), "total": q.total, "alone": deal.alone(_first(r, o), my_qty), "fits": o.min_qty <= q.qty and (o.max_qty is None or q.qty <= o.max_qty),
+                        "unit": q.unit, "mine": mine if in_it or not as_is else _one(o, q.qty, q.people), "total": q.total, "alone": deal.alone(_first(r, o), my_qty), "fits": deal.fits(o, q.qty),
                         "votes": votes.get(r["id"], 0), "lowered": r["cut"], "at": r["created_at"], "auto": bool(r["auto"])})
         return out
 
@@ -198,14 +219,12 @@ class Views:
 
         The amount is the most they could pay while at least `qty` are ordered: fees for the whole team are shared by that few.
         """
-        mine, qty = next(p for p in parts if p.who == who), sum(p.qty for p in parts)
+        mine = next(p.qty for p in parts if p.who == who)
+        least = max(o.min_qty, mine)
+        most = max(least, deal.room(o, sum(p.qty for p in parts)))
         out = []
-        for q in sorted({qty, *(n for n, _ in o.tiers if n < qty), max(o.min_qty, mine.qty)}, reverse=True):
-            q = max(q, o.min_qty, mine.qty)
-            if q > qty or any(c["qty"] == q for c in out):
-                continue
-            few = [mine] + ([deal.Part("", q - mine.qty)] if q > mine.qty else [])
-            pay = max(deal.quote(o, few).each[who], deal.quote(o, parts).each[who] if q == qty else 0)
+        for q in sorted({least, most, *(n for n, _ in o.tiers if least < n < most)}, reverse=True):
+            pay = deal.at_most(o, mine, q)
             if not out or pay > out[-1]["pay"]:
                 out.append({"qty": q, "pay": pay})
             else:
@@ -221,7 +240,9 @@ class Views:
     # ---------------------------------------------------------------- the shop's side
     def _shop_side(self, t: Tx, team: dict, shop: dict, own: dict | None, rows: list[dict], qty: int, people: int, pid: str, in_it: bool) -> dict:
         why = None
-        if in_it:
+        if shop["status"] == "held":
+            why = "shop_held"
+        elif in_it:
             why = "own_team"
         elif shop["currency"] != team["currency"]:
             why = "other_currency"
@@ -233,7 +254,7 @@ class Views:
         still = [_offer(r) for r in rows if r["state"] in ("open", "won")]
         if still and people:
             best = deal.rank(still, qty, people)[0]
-            out["to_beat"] = {"total": deal.total(best, qty, people), "one": _each(deal.total(best, qty, people), qty), "mine": bool(own) and best.id == own["id"]}
+            out["to_beat"] = {"total": deal.total(best, qty, people), "one": _one(best, qty, people), "mine": bool(own) and best.id == own["id"]}
         if own and own["state"] != "withdrawn":
             o = _offer(own)
             ranked = [x.id for x in deal.rank(still, qty, people)]
@@ -251,24 +272,24 @@ class Views:
         """Teams this shop can offer to, and the ones it already did."""
         self.s.tick()
         with self.db.tx() as t:
-            shop = self.s._my_shop(t, pid)
+            shop = self.s._my_shop(t, pid, held=True)
             here = {"lat": shop["lat"], "lon": shop["lon"]}
             mine = {o["team_id"]: o for o in t.all("SELECT * FROM offers WHERE shop_id = ? ORDER BY created_at DESC LIMIT 200", shop["id"])}
             south, north, west, east = box(shop["lat"], shop["lon"], shop["reach_km"] + 100 if shop["reach_km"] else 20000)
-            fresh = []
+            fresh, bought = [], {r["team_id"] for r in t.all("SELECT team_id FROM members WHERE person_id = ? AND state = 'in'", pid)}
             for r in t.all("SELECT * FROM teams WHERE state = 'open' AND private = 0 AND cc = ? AND ends_at > ? AND (reach_km = 0 OR (lat BETWEEN ? AND ? AND lon BETWEEN ? AND ?)) "
-                           "ORDER BY created_at DESC LIMIT 400", shop["cc"], self.s.now(), south, north, west, east):
-                if r["id"] not in mine and r["owner"] != pid and self.s._shop_fits(shop, r) and not t.one(
-                        "SELECT 1 AS x FROM members WHERE team_id = ? AND person_id = ? AND state = 'in'", r["id"], pid):
-                    fresh.append(self._brief(t, r, here))
-            offered = []
+                           "ORDER BY created_at DESC LIMIT 400", shop["cc"], self.s.now(), south, north, west, east) if shop["status"] == "ok" else []:
+                if r["id"] not in mine and r["owner"] != pid and r["id"] not in bought and self.s._shop_fits(shop, r):
+                    fresh.append(r)
+            offered, teams = [], self.s._fresh(t, mine)
+            ready = self._load(t, [*teams, *(r["id"] for r in fresh)])
             for tid, o in mine.items():
-                team = self.s._advance(t, t.lock("teams", tid))
+                team = teams[tid]
                 if team["state"] == "hidden":
                     continue
                 state = t.one("SELECT state FROM offers WHERE id = ?", o["id"])["state"]
                 left = t.one("SELECT COUNT(*) AS n FROM members WHERE team_id = ? AND state = 'booked' AND served_at IS NULL AND missed_at IS NULL", tid)["n"] if state == "won" else 0
-                offered.append({**self._brief(t, team, here), "offer_state": state, "to_serve": left})
+                offered.append({**self._brief(t, team, ready, here), "offer_state": state, "to_serve": left})
             usual = []
             for r in t.all("SELECT * FROM standing WHERE shop_id = ? ORDER BY at DESC", shop["id"]):
                 thing = self.needs.thing(r["item_code"])
@@ -277,7 +298,7 @@ class Views:
                               **{k: (json.loads(v) if k in ("tiers", "fees", "slots") else v) for k, v in o.items()}})
             sums = t.one("SELECT COUNT(*) AS orders, COALESCE(SUM(m.pay_minor), 0) AS money FROM members m JOIN teams x ON x.id = m.team_id JOIN offers o ON o.id = x.winner "
                          "WHERE o.shop_id = ? AND m.state = 'booked' AND m.served_at IS NOT NULL", shop["id"])
-            return {"shop": self.s._shop_view(t, shop, True), "fresh": fresh[:60], "offered": offered, "usual": usual, "orders": int(sums["orders"]), "money": int(sums["money"])}
+            return {"shop": self.s._shop_view(t, shop, True), "fresh": [self._brief(t, r, ready, here) for r in fresh[:60]], "offered": offered, "usual": usual, "orders": int(sums["orders"]), "money": int(sums["money"])}
 
     def shop(self, sid: str) -> dict:
         with self.db.tx() as t:

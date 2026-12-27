@@ -1,4 +1,5 @@
 // Words of the app. The English sentence is the key; i18n/<language>.json holds the same sentence in that language. A missing one shows in English.
+import { readLike } from "./money.js";
 
 /** {code: [own name, English name]}: the languages there is a file for (i18n/languages.json). */
 export let LANGS = { en: ["English", "English"] };
@@ -11,6 +12,7 @@ export async function useLang(code) {
   now = LANGS[code] ? code : "en";
   words = now === "en" ? {} : await fetch(`i18n/${now}.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   units = OWN_UNITS.has(now) ? Object.fromEntries(Object.entries(UNITS).map(([u, unit]) => [u, new Intl.NumberFormat(loc(), { style: "unit", unit }).formatToParts(5).find((p) => p.type === "unit")?.value || u])) : null;
+  readLike(loc());
   document.documentElement.lang = now; document.documentElement.dir = RTL.has(now) ? "rtl" : "ltr";
 }
 /** t("{n} of {goal} people", {n: 3, goal: 20}) */

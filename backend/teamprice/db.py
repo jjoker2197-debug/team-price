@@ -75,6 +75,8 @@ CREATE TABLE IF NOT EXISTS repeats (
   person_id TEXT NOT NULL, team_id TEXT NOT NULL, every_days INTEGER NOT NULL, next_at BIGINT NOT NULL, PRIMARY KEY (person_id, team_id));
 CREATE TABLE IF NOT EXISTS kept (name TEXT PRIMARY KEY, value TEXT NOT NULL, until BIGINT NOT NULL);
 """
+# Columns that came after the first version: a database that is in use already gets them at the next start.
+LATER = (("offers", "firm", "INTEGER NOT NULL DEFAULT 0"),)  # 1: the shop cannot take this price back as a typing mistake any more
 
 
 class Tx:
@@ -82,6 +84,7 @@ class Tx:
 
     def __init__(self, raw, postgres: bool):
         self._raw, self.postgres = raw, postgres
+        self.after: list = []  # what to do once everything is saved, for example messages to phones
 
     def _go(self, sql: str, args):
         cur = self._raw.cursor()
@@ -116,11 +119,13 @@ class Tx:
 class DB:
     def __init__(self, url: str = ""):
         self.uses, self._counting = 0, threading.Lock()  # how often people's requests came here, see Service.wanted
+        self._ready, self._first = False, threading.Lock()
         self.postgres = url.startswith(("postgres://", "postgresql://"))
         if self.postgres:
             from psycopg_pool import ConnectionPool
-            # min_size 0: a free database may go to sleep when nobody uses the app; check: a connection it dropped is replaced.
-            self.pool = ConnectionPool(url, min_size=0, max_size=8, max_idle=240, timeout=25, open=True,
+            # min_size 0: a free database may go to sleep when nobody uses the app; check: a connection it dropped is replaced;
+            # prepare_threshold None: a doorkeeper that shares connections (PgBouncer) would mix prepared statements up.
+            self.pool = ConnectionPool(url, min_size=0, max_size=8, max_idle=240, timeout=12, open=True, kwargs={"prepare_threshold": None},
                                        check=ConnectionPool.check_connection)
         else:
             self._lock = threading.RLock()
@@ -128,16 +133,32 @@ class DB:
             self._raw.execute("PRAGMA foreign_keys = ON")
             if url:
                 self._raw.execute("PRAGMA journal_mode = WAL")
-        with self.tx() as t:
-            for statement in SCHEMA.split(";\n"):
-                if statement.strip():
-                    t.run(statement)
+
+    def _tables(self) -> None:
+        """Before the first use, not at the start: the server must also start while the database cannot be reached."""
+        with self._first:
+            if self._ready:
+                return
+            with self._tx() as t:
+                for statement in SCHEMA.split(";\n"):
+                    if statement.strip():
+                        t.run(statement)
+                for table, column, kind in LATER:
+                    if self.postgres:
+                        t.run(f"ALTER TABLE {table} ADD COLUMN IF NOT EXISTS {column} {kind}")
+                    elif not any(c["name"] == column for c in t.all(f"PRAGMA table_info({table})")):
+                        t.run(f"ALTER TABLE {table} ADD COLUMN {column} {kind}")
+            self._ready = True
 
     @contextmanager
     def tx(self, count: bool = True):
+        if not self._ready:
+            self._tables()
         try:
             with self._tx() as t:
                 yield t
+            for do in t.after:  # only when everything is saved
+                do()
         finally:  # after the end, so that whoever sees the new number also sees what was saved
             if count:
                 with self._counting:
@@ -166,6 +187,12 @@ class DB:
         with self.tx() as t:
             row = t.one("SELECT value FROM kept WHERE name = ? AND until > ?", name, now)
         return json.loads(row["value"]) if row else None
+
+    def keep_first(self, name: str, value, until: int):
+        """Keep it unless there is one already; returns the one that counts, also when two ask at once."""
+        with self.tx() as t:
+            t.run("INSERT INTO kept (name, value, until) VALUES (?, ?, ?) ON CONFLICT (name) DO NOTHING", name, json.dumps(value, ensure_ascii=False), until)
+            return json.loads(t.one("SELECT value FROM kept WHERE name = ?", name)["value"])
 
     def keep(self, name: str, value, until: int) -> None:
         with self.tx() as t:

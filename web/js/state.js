@@ -1,5 +1,5 @@
 // What this phone knows: the person, their place, the list of things. And the two questions the app may have to ask first.
-import { fail, link, post, put, sayProblem, setToken, signedIn, store } from "./api.js";
+import { fail, get, link, post, put, sayProblem, setToken, signedIn, store } from "./api.js";
 import { groupOf, lang, nameOf, num, t, tn } from "./i18n.js";
 import { all, suggest, thing as fromAll } from "./needs.js";
 import { ready } from "./research.js";
@@ -28,7 +28,7 @@ export async function pickThing(themes, title = t("For what?")) {
 // ---------------------------------------------------------------- where?
 /** Any place on earth: typed, the one where the person stands, or picked step by step: country, state, district, village. */
 export async function choosePlace(title = t("Where do you live?"), save = true) {
-  let q = "", found = null, busyNow = false, looking = 0, way = [], list = null, filter = "", more = 120;
+  let q = "", found = null, older = false, busyNow = false, looking = 0, way = [], list = null, filter = "", more = 120;
   const deep = ["", t("Search a state"), t("Search a district"), t("Search a town or village")];
   const open = async (step, el) => {
     way = step; list = null; filter = ""; more = 120; if (el) sheet.draw();
@@ -57,19 +57,20 @@ export async function choosePlace(title = t("Where do you live?"), save = true) 
       q = el.value.trim(); const mine = ++looking;
       if (q.length < 2) { found = null; busyNow = false; return sheet.draw(); }
       const here = S.place?.cc, sort = (all) => all.filter(Boolean).sort((a, b) => (b.cc === here) - (a.cc === here));
-      quick(q).then((r) => { if (mine === looking && r.length && !found?.length) { found = sort(r); sheet.draw(); } }).catch(() => {});
+      older = true; // what is on the screen belongs to fewer letters, until one of the two searches has answered
+      quick(q).then((r) => { if (mine === looking && older) { found = r.length ? sort(r) : null; older = false; sheet.draw(); } }).catch(() => {});
       busyNow = true; sheet.draw();
       setTimeout(async () => {
         if (mine !== looking) return;
-        try { const r = await search(q); if (mine === looking) found = r.length ? sort(r) : found?.length ? found : "none"; } catch { if (mine === looking && !found?.length) found = "bad"; }
-        if (mine === looking) { busyNow = false; sheet.draw(); }
+        try { const r = await search(q); if (mine === looking) found = r.length ? sort(r) : !older && found?.length ? found : "none"; } catch { if (mine === looking && (older || !found?.length)) found = "bad"; }
+        if (mine === looking) { busyNow = older = false; sheet.draw(); }
       }, 500);
     },
     "place-here": (el) => {
       if (!navigator.geolocation) return toast(t("This phone does not share its place. Type your area."), true);
-      busy(el, true);
-      navigator.geolocation.getCurrentPosition(async ({ coords: c }) => { const at = await placeAt(c.latitude, c.longitude); busy(el, false); if (at) sheet.close(at); else toast(t("Your place could not be read. Type your area."), true); },
-        () => { busy(el, false); toast(t("Your place could not be read. Type your area."), true); }, { timeout: 15000, maximumAge: 600000 });
+      const still = sheet.still(); busy(el, true);
+      navigator.geolocation.getCurrentPosition(async ({ coords: c }) => { const at = await placeAt(c.latitude, c.longitude); busy(el, false); if (!still()) return; if (at) sheet.close(at); else toast(t("Your place could not be read. Type your area."), true); },
+        () => { busy(el, false); if (still()) toast(t("Your place could not be read. Type your area."), true); }, { timeout: 15000, maximumAge: 600000 });
     },
     "place-pick": (el) => sheet.close(found[el.dataset.v]),
     "place-world": (el) => { busy(el, true); q = ""; const c = S.place?.cc; open([]).then(() => c && 0); }, "place-type": () => { list = null; way = []; sheet.draw(); }, "place-up": (el) => open(way.slice(0, -1), el), "place-again": (el) => open(way, el),
@@ -77,7 +78,7 @@ export async function choosePlace(title = t("Where do you live?"), save = true) 
     "place-in": async (el) => {
       const x = list[el.dataset.v];
       if (way.length < 3) return open([...way, x], el);
-      const [c, s, d] = way; sheet.close(await make(x.name, [d.name, s.name], c.cc, x.lat, x.lon));
+      const [c, s, d] = way, still = sheet.still(), at = await make(x.name, [d.name, s.name], c.cc, x.lat, x.lon); if (still()) sheet.close(at);
     },
   });
   if (p && save) { setPlace(p); if (signedIn()) put("/v1/me", { place: p }).then(setMe).catch(() => {}); S.draw(); }
@@ -87,16 +88,16 @@ export const needPlace = async () => S.place || choosePlace();
 
 // ---------------------------------------------------------------- who?
 export async function needMe() {
-  if (signedIn()) return true;
+  if (signedIn()) { if (!S.me) try { setMe(await get("/v1/me")); } catch (e) { fail(e); return false; } return true; }
   const made = await sheet.open(() => html`<h2>${t("What should the others call you?")}</h2><p class="q">${t("A first name is enough. No password, no email.")}</p>
     <form data-submit="me-save"><div class="field"><input id="me-name" maxlength="30" required autocomplete="given-name" placeholder="${t("Your first name")}" aria-label="${t("Your first name")}"></div>
     <label class="check"><input type="checkbox" id="me-ok" required><span>${raw(t("I am 18 or older and agree to the {rules}.", { rules: `<a href="#rules" data-do="sheet-close">${esc(t("rules"))}</a>` }))}</span></label>
     <button class="btn">${t("Go on")}</button></form><button class="link" data-do="me-old">${t("I used Team Price on another phone")}</button>`, {
     "me-save": async (form) => {
-      busy($(".btn", form), true);
+      const still = sheet.still(); busy($(".btn", form), true);
       try {
         const r = await post("/v1/me", { name: $("#me-name").value.trim(), lang: lang(), place: S.place, accept_rules: true });
-        setToken(r.token); store.set("recovery", r.recovery); setMe(r.me); sheet.close(true);
+        setToken(r.token); store.set("recovery", r.recovery); setMe(r.me); if (still()) sheet.close(true); else dispatchEvent(new Event("signed-in"));
       } catch (e) { busy($(".btn", form), false); fail(e); }
     },
     "me-old": () => { sheet.drop(); location.hash = "#me/recover"; },

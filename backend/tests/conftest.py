@@ -95,13 +95,12 @@ def world(postgres, things):
     from teamprice.db import DB
     from teamprice.market import Market
     from teamprice.places import Places
-    from teamprice.shops import Finder
     if postgres:
         import psycopg
         with psycopg.connect(postgres, autocommit=True) as c:
             c.execute("DROP SCHEMA public CASCADE; CREATE SCHEMA public")
     db, clock = DB(postgres), Clock()
     nowhere = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(503)))  # no test ever leaves this computer
-    app = create_app(db=db, needs=things, clock=clock, limits=False, places=Places(nowhere), finder=Finder(db, nowhere), market=Market(db, "", nowhere))
+    app = create_app(db=db, needs=things, clock=clock, limits=False, places=Places(nowhere), market=Market(db, "", nowhere))
     yield World(app, clock)
     db.close()

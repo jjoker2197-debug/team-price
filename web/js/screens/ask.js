@@ -1,15 +1,15 @@
 // From words to a team: check that the app understood, see teams that exist already, start a new one.
-import { fail, get, link, post, store } from "../api.js";
+import { fail, get, link, post, sayProblem, staying, store } from "../api.js";
 import { allowed, facts, read as understood } from "../needs.js";
 import { ready, wiki } from "../research.js";
 import { fair } from "../fair.js";
 import { nameOf, num, t, THEME_NAMES, tn } from "../i18n.js";
-import { parseMoney, plain } from "../money.js";
+import { parseMoney, plain, sizeOf } from "../money.js";
 import { view } from "../scene.js";
 import { sizeText } from "../share.js";
 import { cur, needMe, needPlace, S, waiting } from "../state.js";
 import { tip, tipActs } from "./guide.js";
-import { $, busy, chips, empty, head, html, icon, raw, stepper, toast } from "../ui.js";
+import { $, busy, chips, empty, head, html, icon, raw, stepper, swap, toast, typed } from "../ui.js";
 import { teamRow } from "./home.js";
 
 let said = "", needs = null, i = 0, f = null, near = null, looking = 0;
@@ -31,7 +31,7 @@ async function refresh(price = true) {
     get("/v1/near", { lat: p.lat, lon: p.lon, cc: p.cc, km: Math.max(5, f.reach || 100), code: f.code }).then((r) => { if (mine === looking) { near = r; S.draw(); } }).catch(() => {});
   }
 }
-const read = () => { for (const k of ["title", "details", "want", "alone"]) { const el = $("#f-" + k); if (el) f[k] = el.value; } };
+const read = () => { for (const k of ["title", "details", "want", "alone"]) f[k] = typed("f-" + k) ?? f[k]; };
 
 export const ask = {
   nav: "home",
@@ -63,17 +63,20 @@ export const ask = {
   async enter(p, route) {
     if (!(await needPlace())) return void (location.hash = "#");
     near = null;
+    const here = staying();
     if (route === "new") {
       said = ""; needs = null; S.draw();
-      try { await ready(); } catch (e) { fail(e); return history.back(); }
-      const r = facts(p[0], S.place.cc, cur(), { size: p[1] }); if (!r) return void location.replace("#");
+      try { await ready(); } catch (e) { fail(e); if (here()) S.back(); return; }
+      if (!here()) return;
+      const r = facts(p[0], S.place.cc, cur(), { size: p[1] }); if (!r) return void swap("#");
       needs = [{ ...r, others: [] }];
     } else if (route === "again") {
       needs = null; S.draw();
-      try { const o = await get("/v1/teams/" + p[0]); needs = [{ code: o.code, title: o.title, names: o.names, details: o.details, theme: o.theme, kind: o.kind, unit: o.unit, size: o.size, sizes: o.sizes, qty: o.me?.qty || 1, others: [], usual: o.usual, copied: o.id }]; } catch (e) { fail(e); return history.back(); }
+      try { const o = await get("/v1/teams/" + p[0]); if (!here()) return; needs = [{ code: o.code, title: o.title, names: o.names, details: o.details, theme: o.theme, kind: o.kind, unit: o.unit, size: o.size, sizes: o.sizes, qty: o.me?.qty || 1, others: [], usual: o.usual, copied: o.id }]; } catch (e) { fail(e); if (here()) S.back(); return; }
     } else {
       said = p.join("/"); needs = null; S.draw();
-      try { await ready(); } catch (e) { fail(e); link.trouble = e; return S.draw(); }
+      try { await ready(); } catch (e) { fail(e); if (here()) { link.trouble = e; S.draw(); } return; }
+      if (!here()) return;
       if (!allowed(said)) { fail({ code: "not_here", status: 422 }); return void (location.hash = "#"); }
       needs = understood(said, S.place.cc, cur());
     }
@@ -86,7 +89,7 @@ export const ask = {
       needs[i] = { ...r, others: [], details: "", budget_minor: needs[i].budget_minor, ends_at: needs[i].ends_at }; choose(i);
     },
     size: (el) => { read(); f.size = el.dataset.v; S.draw(); refresh(); },
-    "size-in": (el) => { const v = el.value.replace(",", "."); if (/^\d{1,6}(\.\d{1,3})?$/.test(v) && Number(v) > 0) { read(); f.size = v; clearTimeout(ask.w); ask.w = setTimeout(() => { S.draw(); refresh(); }, 500); } },
+    "size-in": (el) => { const v = sizeOf(el.value); if (v) { read(); f.size = v; clearTimeout(ask.w); ask.w = setTimeout(() => { S.draw(); refresh(); }, 500); } },
     unit: (el) => { read(); f.unit = el.value; S.draw(); refresh(); },
     theme: (el) => { read(); f.theme = el.dataset.v; S.draw(); },
     qty: (el) => { read(); f.qty = Math.min(500, Math.max(1, f.qty + +el.dataset.v)); S.draw(); },
@@ -96,14 +99,19 @@ export const ask = {
       read();
       const alone = f.alone.trim() ? parseMoney(f.alone, cur()) : null, want = f.want.trim() ? parseMoney(f.want, cur()) : null;
       if ((f.alone.trim() && !alone) || (f.want.trim() && !want)) return toast(t("Check the prices you typed."), true);
+      const size = $("#f-size") ? sizeOf($("#f-size").value) : f.size; if (!size) { $("#f-size").closest("details").open = true; return toast(sayProblem({ code: "size" }), true); }
+      f.size = size;
       if (!(await needMe())) return;
+      const here = staying();
       busy($(".foot .btn", form), true);
       try {
         const r = await post("/v1/teams", { code: f.code, title: f.title, details: f.details, theme: f.theme, kind: f.kind, unit: f.unit, size: f.size, qty: f.qty, alone_minor: alone, want_minor: want, goal: f.goal, reach_km: f.reach, hours: f.hours, private: f.private,
           place: { name: S.place.name, label: S.place.label, cc: S.place.cc, lat: S.place.lat, lon: S.place.lon }, copied_from: f.copied });
-        needs[i].done = r.id; store.set("fresh", r.id);
+        store.set("fresh", r.id);
+        if (!here()) return toast(t("Team started: {thing}", { thing: nameOf(r) }));
+        needs[i].done = r.id;
         const rest = needs.findIndex((n) => !n.done);
-        if (rest >= 0) { toast(t("Team started: {thing}", { thing: nameOf(r) })); choose(rest); scrollTo(0, 0); } else location.replace("#t/" + r.id);
+        if (rest >= 0) { toast(t("Team started: {thing}", { thing: nameOf(r) })); choose(rest); scrollTo(0, 0); } else swap("#t/" + r.id);
       } catch (e) { fail(e); } finally { busy($(".foot .btn", form), false); }
     },
   },

@@ -46,7 +46,8 @@ def test_same_usual_price(things):
 
 
 def test_same_things_refused(things):
-    words = ["a gun", "whisky 1 bottle", "rice", "life insurance", "AC service", "शराब", "gunny bags", "drugstore soap", "fake shoes", "tabletop"]
+    from test_needs import FINE, REFUSED
+    words = [*FINE, *REFUSED, "rice", "AC service", "whisky 1 bottle", *[t.names["hi"] for t in things.things.values() if "hi" in t.names][::9]]
     assert phone(said=[], allowed=words)["allowed"] == [things.allowed(w) for w in words]
 
 

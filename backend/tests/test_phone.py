@@ -16,7 +16,7 @@ pytestmark = pytest.mark.skipif(not shutil.which("node"), reason="needs Node")
 
 
 def phone(ask):
-    empty = {"quotes": [], "splits": [], "parse": [], "round": [], "packs": [], "qr": []}
+    empty = {"quotes": [], "splits": [], "parse": [], "round": [], "packs": [], "qr": [], "langs": []}
     r = subprocess.run(["node", str(ROOT / "tools/check_money.mjs")], input=json.dumps(empty | ask).encode(), capture_output=True, timeout=60)
     assert r.returncode == 0, r.stderr.decode()[-800:]
     return json.loads(r.stdout)
@@ -91,3 +91,21 @@ def test_a_new_person_sees_the_first_screen_without_our_server():
     assert r.returncode == 0, r.stderr.decode("utf-8")[-800:]
     x = json.loads(r.stdout)
     assert x["place"] is None and x["drawn"] >= 1 and x["search"]
+
+
+@pytest.mark.parametrize("what", ["forms", "team", "price", "race", "slow", "shops", "stores", "back"])
+def test_screens_with_a_difficult_server(what):
+    """The real screens with a server that is slow, late or gone. What each one checks is written in screens.mjs."""
+    r = subprocess.run(["node", str(Path(__file__).parent / "screens.mjs"), what], capture_output=True, timeout=60)
+    assert r.returncode == 0 and r.stdout.decode().strip().endswith("ok"), r.stderr.decode()[-1500:]
+
+
+def test_numbers_as_people_write_them():
+    """Every language with its own digits and signs: what the screen shows reads back, and a size or a number of people can be typed in it."""
+    langs = [("fr", "TND"), ("de", "EUR"), ("ar-EG", "EGP"), ("ar-TN", "TND"), ("ar", "KWD"), ("fa", "IRR"), ("hi", "INR"), ("mr-IN-u-nu-deva", "INR"), ("bn", "BDT"), ("ne", "NPR"), ("my", "MMK"), ("km-u-nu-khmr", "KHR"),
+             ("en", "OMR"), ("es", "CLP"), ("pt-BR", "BRL"), ("ru", "RUB"), ("sv", "SEK"), ("ja", "JPY"), ("ur-PK-u-nu-arabext", "PKR"), ("cs", "CZK")]
+    amounts = [1, 7, 99, 100, 1250, 12345, 129950, 1000000, 123456789]
+    got = phone({"langs": [[lang, cur, amounts] for lang, cur in langs]})["langs"]
+    for (lang, cur), g in zip(langs, got):
+        assert g["back"] == amounts, (lang, cur, g["shown"])
+        assert g["sizes"] == ["2.5", "15", None, None, None] and g["whole"] == [12, None], (lang, g)

@@ -6,7 +6,7 @@ import { film } from "../scene.js";
 import { inApp, tellPhone } from "../speech.js";
 import { choosePlace, needMe, S, setMe, setPlace } from "../state.js";
 import { chooseLang } from "./language.js";
-import { $, ask, busy, chips, empty, esc, head, html, icon, raw, sheet, toast } from "../ui.js";
+import { $, ask, busy, chips, empty, esc, head, html, icon, raw, sheet, toast, typed } from "../ui.js";
 
 let note = null;  // are messages on for this phone?
 const canPush = () => inApp() || ("PushManager" in window && "Notification" in window && !!S.start?.push_key);
@@ -42,7 +42,7 @@ export const me = {
   async enter() { S.draw(); await notifyState(); S.draw(); if (signedIn()) try { setMe(await get("/v1/me")); S.draw(); } catch (e) { fail(e); S.draw(); } },
   acts: {
     start: async () => { if (await needMe()) S.draw(); }, place: () => choosePlace(),
-    name: async (el) => { busy(el, true); try { setMe(await put("/v1/me", { name: $("#n").value.trim() })); toast(t("Saved")); } catch (e) { fail(e); } busy(el, false); S.draw(); },
+    name: async (el) => { busy(el, true); try { setMe(await put("/v1/me", { name: typed("n").trim() })); toast(t("Saved")); } catch (e) { fail(e); } busy(el, false); S.draw(); },
     lang: async () => { await chooseLang(); if (inApp() && note) setNotify(true); }, tint: (el) => { store.set("tint", el.dataset.v || null); document.documentElement.dataset.tint = el.dataset.v; S.draw(); },
     look: (el) => { store.set("look", el.dataset.v || null); document.documentElement.dataset.theme = el.dataset.v; S.draw(); },
     notify: async (el) => { el.disabled = true; try { await setNotify(el.checked); if (note) toast(t("You will get messages from your teams.")); } catch (e) { fail(e); } el.disabled = false; S.draw(); },

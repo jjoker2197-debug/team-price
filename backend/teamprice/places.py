@@ -48,8 +48,13 @@ class Unavailable(RuntimeError):
 
 
 def clean(text, most: int = 60) -> str:
-    text = "".join(c for c in unicodedata.normalize("NFC", str(text or "")) if unicodedata.category(c)[0] != "C" or c in "\u200c\u200d")  # these two join letters in Persian and Indian scripts
+    text = "".join(" " if c in "\n\r\t" else c for c in unicodedata.normalize("NFC", str(text or "")) if c in "\n\r\t" or unicodedata.category(c)[0] != "C" or c in "\u200c\u200d")  # these two join letters in Persian and Indian scripts
     return re.sub(r"\s+", " ", text).strip()[:most].strip()
+
+
+def clean_lines(text, most: int) -> str:
+    """The same for a longer text, where the person's own lines stay lines."""
+    return "\n".join(line for line in map(lambda x: clean(x, most), str(text or "").splitlines()) if line)[:most].strip()
 
 
 def distance_km(a_lat: float, a_lon: float, b_lat: float, b_lon: float) -> float:

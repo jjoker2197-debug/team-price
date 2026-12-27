@@ -61,6 +61,8 @@ async function where(id) {
   }
   return null;
 }
+/** Some addresses in the map hold line breaks, even written out as \\n. */
+const oneLine = (parts) => parts.filter(Boolean).join(", ").replace(/(\s|\\[nrt])+/g, " ").replace(/\s*,[\s,]*/g, ", ").trim().slice(0, 110);
 const first = (s) => { try { return JSON.parse(s)[0] || ""; } catch { return ""; } };
 function read(b, x, y) {
   const all = new Bytes(b), out = [];
@@ -95,7 +97,7 @@ function read(b, x, y) {
       let a = {};
       try { a = JSON.parse(p.addresses)[0] || {}; } catch { /* no address */ }
       const n = 2 ** ZOOM, lon = (x + g[0] / ext) / n * 360 - 180, lat = Math.atan(Math.sinh(Math.PI * (1 - 2 * (y + g[1] / ext) / n))) * 180 / Math.PI;
-      out.push([p.id, String(p["@name"]).slice(0, 90), kind, path, +lat.toFixed(5), +lon.toFixed(5), first(p.phones), first(p.websites), [a.freeform, a.locality, a.postcode].filter(Boolean).join(", ").slice(0, 110), Math.round((p.confidence ?? 0) * 100) / 100]);
+      out.push([p.id, String(p["@name"]).slice(0, 90), kind, path, +lat.toFixed(5), +lon.toFixed(5), first(p.phones), first(p.websites), oneLine([a.freeform, a.locality, a.postcode]), Math.round((p.confidence ?? 0) * 100) / 100]);
     }
   }
   return out;

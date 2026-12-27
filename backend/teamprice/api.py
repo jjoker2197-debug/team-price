@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Annotated, Literal
 
 from fastapi import Body, Depends, FastAPI, Header, Query, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse
@@ -29,7 +30,6 @@ from .market import Market
 from .needs import Needs
 from .places import CURRENCY, Places, Unavailable, clean
 from .service import Refused, Service
-from .shops import Busy, Finder
 from .views import Views
 
 log = logging.getLogger("teamprice.api")
@@ -134,7 +134,8 @@ class Limits:
     def __init__(self, on: bool = True):
         self.on, self._seen, self._lock = on, defaultdict(deque), threading.Lock()
 
-    def check(self, who: str, what: str, most: int, seconds: int) -> None:
+    def check(self, who: str, what: str, most: int, seconds: int, add: bool = True) -> None:
+        """add=False: only look whether the limit is reached already."""
         if not self.on:
             return
         now, key = time.monotonic(), (who, what)
@@ -146,13 +147,36 @@ class Limits:
                 times.popleft()
             if len(times) >= most:
                 raise Refused("slow_down", 429)
-            times.append(now)
+            if add:
+                times.append(now)
 
 
 PUSH_HOSTS = re.compile(r"^https://(?:fcm\.googleapis\.com|[\w.-]+\.push\.services\.mozilla\.com|[\w.-]+\.push\.apple\.com|[\w.-]+\.notify\.windows\.com)/\S+$")
 
 
-def create_app(db: DB | None = None, places: Places | None = None, finder: Finder | None = None, market: Market | None = None, needs: Needs | None = None, clock=time.time, limits: bool = True,
+class Guard:
+    """Whatever goes wrong inside, the phone gets an answer it can read. Without this a fault would leave without the CORS headers, and look like no internet."""
+
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        begun = False
+
+        async def out(message):
+            nonlocal begun
+            begun = True
+            await send(message)
+        try:
+            await self.app(scope, receive, out)
+        except Exception as e:
+            if scope["type"] != "http" or begun:
+                raise
+            log.exception("fault: %s %s", scope["method"], scope["path"])
+            await JSONResponse({"error": "server"}, status_code=500)(scope, receive, send)
+
+
+def create_app(db: DB | None = None, places: Places | None = None, market: Market | None = None, needs: Needs | None = None, clock=time.time, limits: bool = True,
                background: bool = False) -> FastAPI:
     url = os.environ.get("DATABASE_URL", "").strip()
     lasting = url.startswith("postgres")
@@ -165,9 +189,10 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         log.error("push is off: %s", type(e).__name__)
         push = None
     service = Service(db, needs, clock, push)
-    views, finder, market, limit = Views(service), finder or Finder(db), market or Market(db), Limits(limits)
+    views, market, limit = Views(service), market or Market(db), Limits(limits)
 
-    app = FastAPI(title="Team Price", description=ABOUT, version="1.0.0")
+    app = FastAPI(title="Team Price", description=ABOUT, version="1.0.1")
+    app.add_middleware(Guard)
     app.add_middleware(GZipMiddleware, minimum_size=800)
     app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["GET", "POST", "PUT", "DELETE"], allow_headers=["Content-Type", "Authorization", "X-Admin"], max_age=86400)
     app.state.service, app.state.views, app.state.db = service, views, db
@@ -175,6 +200,26 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
     @app.exception_handler(Refused)
     def refused(_: Request, e: Refused):
         return JSONResponse({"error": e.code, **e.more}, status_code=e.status)
+
+    @app.exception_handler(RequestValidationError)
+    def not_possible(_: Request, e: RequestValidationError):
+        """Which field and why, but not what was in it: that can be something no answer can carry, or something private."""
+        return JSONResponse({"error": "check_input", "detail": [{"loc": [str(x) for x in d["loc"]], "type": d["type"], "msg": d["msg"]} for d in e.errors()]}, status_code=422)
+
+    def odd(_: Request, e: Exception):
+        """Text no database can store: half an emoji, a zero byte, a number without end."""
+        log.warning("odd input: %s", type(e).__name__)
+        return JSONResponse({"error": "check_input"}, status_code=422)
+
+    def away(_: Request, e: Exception):
+        log.error("database: %s", type(e).__name__)
+        return JSONResponse({"error": "no_answer"}, status_code=503)
+    app.add_exception_handler(UnicodeEncodeError, odd)
+    app.add_exception_handler(OverflowError, odd)
+    if db.postgres:
+        import psycopg
+        app.add_exception_handler(psycopg.DataError, odd)
+        app.add_exception_handler(psycopg.OperationalError, away)
 
     def address(request: Request) -> str:
         """The visitor's address. Render's doorkeeper (Cloudflare) writes it into cf-connecting-ip itself; the first part of
@@ -196,7 +241,7 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
 
     # ---------------------------------------------------------------- general
     @app.get("/health")
-    def health() -> dict:
+    async def health() -> dict:  # async: it also answers while every other question waits for the database
         return {"ok": True, "version": app.version, "things": len(needs.things), "lasting": lasting, "push": push is not None, "online_prices": market.on}
 
     @app.get("/v1/start")
@@ -305,8 +350,9 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
         if not PUSH_HOSTS.match(endpoint):  # the server writes only to the browsers' own message services
             raise Refused("push_host", 422)
         with db.tx() as t:
-            t.run("DELETE FROM push WHERE endpoint = ?", endpoint)
-            t.add("push", endpoint=endpoint, person_id=pid, keys=json.dumps({"p256dh": p256dh, "auth": auth}), at=service.now())
+            t.run("INSERT INTO push (endpoint, person_id, keys, at) VALUES (?, ?, ?, ?) ON CONFLICT (endpoint) DO UPDATE SET person_id = excluded.person_id, keys = excluded.keys, "
+                  "at = excluded.at", endpoint, pid, json.dumps({"p256dh": p256dh, "auth": auth}), service.now())
+            t.run("DELETE FROM push WHERE person_id = ? AND endpoint NOT IN (SELECT endpoint FROM push WHERE person_id = ? ORDER BY at DESC, endpoint LIMIT 5)", pid, pid)
         return {"ok": True}
 
     @app.delete("/v1/push")
@@ -388,20 +434,6 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
     def repeat(tid: TeamId, pid: Me, days: int = Body(embed=True, ge=0, le=400)) -> dict:
         return act(service.repeat, pid, tid, days)
 
-    @app.get("/v1/teams/{tid}/shops")
-    def shops_near(tid: TeamId, pid: Me, km: int = Query(default=6, ge=1, le=15)) -> dict:
-        """Real shops around the team that could make an offer, from OpenStreetMap."""
-        limit.check(pid, "shops", 30, 3600)
-        with db.tx() as t:
-            row = t.one("SELECT item_code, theme, lat, lon FROM teams WHERE id = ? AND state <> 'hidden'", tid)
-        if not row:
-            raise Refused("no_team", 404)
-        found = needs.thing(row["item_code"])
-        try:
-            return {"shops": finder.near(found.shops if found else [], row["theme"], row["lat"], row["lon"], service.now(), km)}
-        except Busy:
-            raise Refused("map_busy", 503)
-
     @app.post("/v1/teams/{tid}/asked")
     def asked(tid: TeamId, pid: Me, key: str = Body(max_length=40), name: str = Body(max_length=100), how: Literal["whatsapp", "call", "sms", "email", "website", "visit"] = Body(default="whatsapp")) -> dict:
         return act(service.asked, pid, tid, key, name, how)
@@ -468,8 +500,13 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
 
     @app.post("/v1/teams/{tid}/served")
     def served(tid: TeamId, pid: Me, code: str = Body(embed=True, max_length=8)) -> dict:
-        limit.check(pid, f"served-{tid}", 40, 600)  # a shop cannot try all codes
-        who = service.served(pid, tid, code)
+        limit.check(pid, f"wrong-{tid}", 30, 86400, add=False)  # a shop cannot try all codes
+        try:
+            who = service.served(pid, tid, code)
+        except Refused as e:
+            if e.code == "wrong_code":
+                limit.check(pid, f"wrong-{tid}", 30, 86400)
+            raise
         return {"who": who, "team": views.team(pid, tid)}
 
     @app.post("/v1/teams/{tid}/missed")
@@ -509,7 +546,7 @@ def create_app(db: DB | None = None, places: Places | None = None, finder: Finde
                 try:
                     if service.wanted():
                         service.tick()
-                except Exception as e:
+                except Exception as e:  # also when the database is away: the next minute tries again
                     log.warning("tick: %s", type(e).__name__)
         threading.Thread(target=every_minute, daemon=True, name="tick").start()
 

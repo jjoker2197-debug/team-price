@@ -74,9 +74,19 @@ def problem(offer: Offer) -> str | None:
     return None
 
 
+def fits(offer: Offer, qty: int) -> bool:
+    """Can this shop serve the whole team?"""
+    return offer.min_qty <= qty and (offer.max_qty is None or qty <= offer.max_qty)
+
+
+def room(offer: Offer, qty: int) -> int:
+    """How many of these can be ordered from this shop."""
+    return qty if offer.max_qty is None else min(qty, offer.max_qty)
+
+
 def unit_price(offer: Offer, qty: int, cut: int | None = None) -> int:
-    """Price for one when this many are ordered."""
-    price = offer.tiers[0][1]
+    """Price for one when this many are ordered. A shop that takes ten never has to give its price for twenty."""
+    price, qty = offer.tiers[0][1], room(offer, qty)
     for from_qty, tier_price in offer.tiers:
         if qty >= from_qty:
             price = tier_price
@@ -119,6 +129,15 @@ def quote(offer: Offer, parts: list[Part]) -> Quote:
     return Quote(qty, len(parts), unit, sum(each.values()), each)
 
 
+def at_most(offer: Offer, mine: int, qty: int) -> int:
+    """The most somebody who wants `mine` can pay as long as at least `qty` are ordered in all.
+
+    A share of a cost for the whole team is rounded up here: who pays the odd coin depends on who else buys."""
+    qty = max(mine, room(offer, qty))
+    fee = {per: sum(f for _, f, p in offer.fees if p == per) for per in FEE_PER}
+    return (unit_price(offer, qty) + fee["unit"]) * mine + fee["person"] - (-fee["team"] * mine // qty)
+
+
 def alone(offer: Offer, qty: int) -> int:
     """What this shop asks from one person buying without the team: its first price, before any cut, all fees in."""
     return (offer.tiers[0][1] * qty + sum(f * {"unit": qty, "person": 1, "team": 1}[per] for _, f, per in offer.fees))
@@ -130,12 +149,23 @@ def _step(unit: int, currency: str) -> int:
     return one * 10 if unit >= 1000 * one else one if unit >= 10 * one else max(1, one // 20)
 
 
-def compete(offers: list[Offer], qty: int, people: int, currency: str) -> dict[str, int]:
+def compete(offers: list[Offer], qty: int, people: int, currency: str, firm: set[str] | None = None) -> dict[str, int]:
     """Lower the prices for every shop that allowed it, like bidding for them. Returns {offer id: new cut} for changes.
 
     The shop that can go lowest ends just under the best the others can do, or stays where it is if it is already there.
     The others end at their own lowest price. No shop ever goes lower than it allowed, and no price goes back up.
+
+    firm: the offers that stand for good. Any other one may still be a typing mistake: it goes lower against the firm ones
+    as they are, but nobody else goes lower because of it.
     """
+    if firm is not None and any(o.id not in firm for o in offers):
+        sure = [o for o in offers if o.id in firm]
+        cuts = compete(sure, qty, people, currency)
+        fixed = [replace(o, cut=cuts.get(o.id, o.cut), max_cut=cuts.get(o.id, o.cut)) for o in sure]
+        for o in offers:
+            if o.id not in firm and fixed:
+                cuts |= compete([*fixed, o], qty, people, currency)
+        return cuts
     if qty <= 0 or people <= 0 or len(offers) < 2:
         return {}
     lowest = {o.id: total(o, qty, people, o.max_cut) for o in offers}
@@ -155,8 +185,7 @@ def compete(offers: list[Offer], qty: int, people: int, currency: str) -> dict[s
 def rank(offers: list[Offer], qty: int, people: int) -> list[Offer]:
     """Best first: offers that can take the whole team, then the lowest price with every fee in, then the earliest."""
     def key(o: Offer):
-        fits = o.min_qty <= qty and (o.max_qty is None or qty <= o.max_qty)
-        return (not fits, total(o, max(qty, 1), max(people, 1)), o.since, o.id)
+        return (not fits(o, qty), total(o, max(qty, 1), max(people, 1)), o.since, o.id)
     return sorted(offers, key=key)
 
 

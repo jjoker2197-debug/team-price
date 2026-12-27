@@ -36,6 +36,13 @@ export function patch(el, next) {
   to.innerHTML = String(next);
   children(el, to.content);
 }
+/** What the screen wants a field to say; undefined where it leaves the field to the person. */
+const wish = (el) => el.type === "checkbox" || el.type === "radio" ? el.hasAttribute("checked") : el.tagName === "SELECT" ? $("[selected]", el)?.value : el.tagName === "TEXTAREA" ? el.defaultValue : el.getAttribute("value") ?? undefined;
+const says = (el) => (el.type === "checkbox" || el.type === "radio" ? el.checked : el.value);
+/** The app has read this field: from now on a screen may write into it again. Until then a redraw leaves alone what somebody types. */
+export const known = (el) => { if (el) el.known = says(el); };
+/** What stands in the field with this id. */
+export const typed = (id) => { const el = $("#" + id); known(el); return el?.value; };
 const nameOf = (n) => n.nodeType === 1 ? n.tagName + "|" + (n.id || n.dataset.k || "") : "#" + n.nodeType;
 function children(from, to) {
   const keep = new Map();
@@ -47,15 +54,15 @@ function children(from, to) {
     if (have !== at) from.insertBefore(have, at); else at = at.nextSibling;
     if (have.nodeType !== 1) { if (have.data !== want.data) have.data = want.data; continue; }
     if (have.dataset.same != null && have.dataset.same === want.dataset.same) continue;
+    const field = /^(INPUT|TEXTAREA|SELECT)$/.test(have.tagName), had = field && (have.known ?? wish(have)), now = field ? wish(want) : undefined;
+    if (have.classList.contains("busy") && have.dataset.do === want.dataset.do) { want.classList.add("busy"); want.setAttribute("disabled", ""); } // its press is still being answered
     for (const a of [...have.attributes]) if (!want.hasAttribute(a.name) && !(a.name === "open" && have.tagName === "DETAILS")) have.removeAttribute(a.name);
     for (const a of want.attributes) if (have.getAttribute(a.name) !== a.value) have.setAttribute(a.name, a.value);
-    if (/^(INPUT|TEXTAREA|SELECT)$/.test(have.tagName)) {
-      if (have.type === "checkbox" || have.type === "radio") have.checked = want.hasAttribute("checked");
-      else if (have !== document.activeElement && have.tagName !== "SELECT") have.value = want.tagName === "TEXTAREA" ? want.textContent : want.getAttribute("value") ?? "";
-      if (have.tagName === "TEXTAREA") continue;
-    }
-    children(have, want);
-    if (have.tagName === "SELECT") { const sel = want.querySelector("[selected]"); if (sel && have !== document.activeElement) have.value = sel.value; }
+    if (have.tagName !== "TEXTAREA") children(have, want);
+    if (field) have.known = had;
+    if (now === undefined || now === had || (have === document.activeElement && typeof now === "string")) continue; // nobody loses the letters under the cursor
+    if (typeof now === "boolean") have.checked = now; else have.value = now;
+    have.known = now;
   }
   while (at) { const next = at.nextSibling; at.remove(); at = next; }
 }
@@ -69,20 +76,25 @@ export function toast(text, bad = false) {
 
 /** Open a sheet over the page. `make()` returns its html and may be called again with sheet.draw(). Resolves with what close(value) got. */
 export const sheet = {
+  turn: 0,
   open(make, acts = {}) {
     const d = $("#sheet");
     if (d.open) this.close();
-    this.make = make; this.acts = acts;
+    this.turn++; this.make = make; this.acts = acts;
     d.innerHTML = ""; this.draw(); d.showModal(); d.scrollTop = 0;
     return new Promise((done) => { this.done = done; });
   },
   draw() { patch($("#sheet"), html`<button class="x" data-do="sheet-close" aria-label="${t("Close")}">${icon.close}</button>${this.make()}`); },
+  /** For answers that come late: is the question that is open now still the open one then? */
+  still() { const mine = this.turn; return () => mine === this.turn && $("#sheet").open; },
   /** The person left the screen: its question is gone, and nothing that waited for the answer goes on. */
   drop() { this.done = null; this.close(); },
   close(value) { const d = $("#sheet"), done = this.done; this.done = null; this.acts = {}; if (d.open) d.close(); done?.(value); },
 };
 export const ask = (title, text, yes, no = t("No, go back")) => sheet.open(() => html`<h2>${title}</h2><p>${text}</p><div class="col"><button class="btn" data-do="sheet-yes">${yes}</button><button class="btn plain" data-do="sheet-close">${no}</button></div>`,
-  { "sheet-yes": () => sheet.close(true) });
+  { "sheet-yes": () => sheet.close(true) }).then((v) => v === true);
+/** Another screen in the place of this one: the back arrow does not come back here. */
+export const swap = (to) => { history.replaceState(history.state, "", to); dispatchEvent(new Event("hashchange")); };
 
 export const busy = (el, on) => { if (el) { el.disabled = on; el.classList.toggle("busy", on); } };
 export const chips = (name, options, chosen) => html`<div class="pick" role="group">${options.map(([v, label]) => html`<button type="button" data-do="${name}" data-v="${v}" aria-pressed="${String(v) === String(chosen)}">${label}</button>`)}</div>`;

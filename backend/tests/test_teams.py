@@ -21,6 +21,7 @@ def test_a_whole_deal(world):
     assert w.news(corner) == ["shop_new_team"] or w.news(corner) == []  # the shop opened after the team started
     v = w.offer(blue, tid, [[1, 69900], [3, 60000]], max_cut=5000)
     assert v["shop"]["offer"]["rank"] == 1 and v["shop"]["to_beat"] == {"total": 69900, "one": 69900, "mine": True}
+    w.clock.on(0, 601)  # after ten minutes the offer stands for good
     people = fill(w, tid, 4)
     t = w.team(meera, tid)
     assert t["people"] == 5 and t["offers"][0]["unit"] == 60000 and t["offers"][0]["total"] == 300000 and t["offers"][0]["mine"] == 60000
@@ -28,6 +29,9 @@ def test_a_whole_deal(world):
 
     # Corner Nine may go down to 520; Blue Door can only go down to 550.
     v = w.offer(corner, tid, [[1, 68000], [5, 58000]], max_cut=6000, includes="Full wash, gas check", slots=["Saturday", "Sunday"])
+    assert v["shop"]["offer"]["rank"] == 1 and v["shop"]["offer"]["unit"] == 58000 and w.team(meera, tid)["offers"][1]["unit"] == 60000  # the new price may still be a mistake
+    w.clock.on(0, 601)
+    v = w.team(corner, tid)
     assert v["shop"]["offer"]["rank"] == 1 and v["shop"]["offer"]["unit"] == 54900 and v["shop"]["offer"]["max_cut"] == 6000 - 3100
     t = w.team(meera, tid)
     assert [o["shop"]["name"] for o in t["offers"]] == ["Corner Nine", "Blue Door"] and [o["unit"] for o in t["offers"]] == [54900, 55000]
@@ -81,7 +85,7 @@ def test_savings_are_counted_against_a_real_price(world):
     w.call("POST", f"/v1/teams/{tid}/close", b, 403)
     w.call("POST", f"/v1/teams/{tid}/close", a)
     t = w.team(a, tid)
-    assert t["me"]["choices"][0] == {"qty": 3, "pay": 53334 if t["offers"][0]["mine"] == 53334 else t["offers"][0]["mine"]}
+    assert t["me"]["choices"][0] == {"qty": 3, "pay": 53334}  # the odd coin can fall on anybody
     w.answer(a, tid); w.answer(b, tid)
     pays = [w.team(p, tid)["me"]["pay_minor"] for p in (a, b)]
     assert sum(pays) == 160000 and pays in ([53333, 106667], [53334, 106666])
@@ -319,20 +323,301 @@ def test_reports_and_blocks(world, monkeypatch):
     assert len(w.team(a, tid)["messages"]) == 1
     for p in people[1:]:
         w.call("POST", f"/v1/report?kind=team&target={tid}", p)
+    assert w.team(a, tid)["state"] == "open"  # people who came a minute ago cannot hide a team
+    w.clock.on(25)
+    w.call("POST", f"/v1/report?kind=team&target={tid}", people[0])
     w.team(a, tid, 404)
+    w.call("POST", f"/v1/admin/judge?kind=team&target={tid}&keep=true", headers=head)  # the owner of the app looked, and nothing was wrong
+    t = w.team(a, tid)
+    assert t["state"] == "open" and t["people"] == 5 and t["ends_at"] >= w.clock.t + 86400
+    w.call("POST", f"/v1/admin/judge?kind=team&target={tid}&keep=false", headers=head)
+    w.team(a, tid, 404)
+    assert "cancelled" in w.news(people[0]) and w.call("GET", "/v1/mine", a)["now"] == []
+    w.call("POST", f"/v1/admin/judge?kind=team&target={tid}&keep=true", headers=head)
+    w.team(a, tid, 404)  # ended for good
 
 
-def test_a_reported_shop_is_held(world):
+def test_a_reported_shop_is_held(world, monkeypatch):
     w = world
     a, s = w.person(), w.shop("Bad")
-    tid = w.start(a)["id"]
-    w.offer(s, tid, [[1, 100]])
+    tid, won = w.start(a, hours=100)["id"], w.start(a)["id"]
+    w.offer(s, tid, [[1, 100]]); w.offer(s, won, [[1, 500]])
+    w.call("POST", f"/v1/teams/{won}/close", a); w.answer(a, won)
     sid = w.team(a, tid)["offers"][0]["shop"]["id"]
-    for p in [a, *fill(w, tid, 2)]:
+    people = [a, *fill(w, tid, 2)]
+    w.clock.on(25)
+    for p in people:
         w.call("POST", f"/v1/report?kind=shop&target={sid}", p)
-    assert w.team(a, tid)["offers"] == []
+    t = w.team(a, tid)
+    assert t["offers"] == [] and t["best"] is None
     w.call("GET", f"/v1/shops/{sid}", status=404)
-    w.call("GET", "/v1/shop", s, 403)
+    assert w.offer(s, tid, [[1, 90]], 403)["error"] == "shop_held" and w.team(s, tid)["shop"]["why"] == "shop_held"
+    page = w.call("GET", "/v1/shop", s)  # it still sees the customers it has, and serves them
+    assert page["shop"]["status"] == "held" and page["fresh"] == [] and next(o for o in page["offered"] if o["id"] == won)["to_serve"] == 1
+    w.call("POST", f"/v1/teams/{won}/served?code={w.team(a, won)['me']['code']}", s)
+    monkeypatch.setenv("ADMIN_KEY", "a-long-test-value-123")
+    head = {"X-Admin": "a-long-test-value-123"}
+    w.call("POST", f"/v1/admin/judge?kind=shop&target={sid}&keep=true", headers=head)
+    assert w.team(a, tid)["offers"][0]["unit"] == 100 and w.call("GET", f"/v1/shops/{sid}")["name"] == "Bad"  # back as it was
+    w.call("POST", f"/v1/admin/judge?kind=shop&target={sid}&keep=false", headers=head)
+    assert w.team(a, tid)["offers"] == []
+
+
+def test_a_held_shop_cannot_win(world):
+    w = world
+    a, s = w.person(), w.shop("Shop S")
+    tid = w.start(a)["id"]
+    w.offer(s, tid, [[1, 500]])
+    w.call("POST", f"/v1/teams/{tid}/close", a)
+    w.app.state.service.judge("shop", w.team(a, tid)["offers"][0]["shop"]["id"], False)
+    assert w.answer(a, tid)["why"] == "shop_left" and w.team(a, tid)["state"] == "failed"
+
+
+def test_nobody_is_booked_above_what_they_saw(world):
+    w = world
+    a, s = w.person(), w.shop("Shop S")
+    tid = w.start(a)["id"]
+    people = fill(w, tid, 4)
+    w.offer(s, tid, [[1, 60000], [5, 40000]])
+    w.call("POST", f"/v1/teams/{tid}/close", a)
+    saw = w.team(a, tid)["me"]["choices"]
+    assert saw == [{"qty": 5, "pay": 40000}, {"qty": 1, "pay": 60000}]
+    w.answer(people[0], tid, yes=False)  # now five are out of reach
+    t = w.team(a, tid)
+    assert (t["people"], t["offers"][0]["mine"], t["me"]["choices"]) == (4, 60000, [{"qty": 1, "pay": 60000}])
+    assert w.answer(a, tid, status=409, most_minor=saw[0]["pay"])["error"] == "price_changed"
+    w.answer(a, tid, most_minor=60000)
+    assert w.answer(people[0], tid, most_minor=60000)["me"]["most_minor"] == 60000  # and a no can still become a yes
+
+
+def test_the_odd_coin_never_ends_a_deal(world):
+    """100 shared by three is 33.33, 33.33 and 33.34. Who pays the odd coin depends on who answers first."""
+    w = world
+    for order in ((0, 1, 2), (2, 1, 0), (1, 2, 0)):
+        people, s = [w.person() for _ in range(3)], w.shop("Shop S")
+        tid = w.start(people[0])["id"]
+        for p in people[1:]:
+            w.clock.on(0, 5); w.join(p, tid)
+        w.offer(s, tid, [[1, 10000]], fees=[["Van", 10000, "team"]])
+        w.call("POST", f"/v1/teams/{tid}/close", people[0])
+        for i in order:
+            w.clock.on(0, 5); w.answer(people[i], tid, most_minor=w.team(people[i], tid)["me"]["choices"][0]["pay"])
+        t = w.team(people[0], tid)
+        assert t["state"] == "booked" and t["people"] == 3 and t["offers"][0]["total"] == 40000
+
+
+def test_a_typing_mistake_moves_nobody_else(world):
+    w = world
+    a, good, wrong = w.person(), w.shop("Good"), w.shop("Wrong")
+    tid = w.start(a)["id"]
+    unit = lambda name: next(o["unit"] for o in w.team(a, tid)["offers"] if o["shop"]["name"] == name)
+    w.offer(good, tid, [[1, 60000]], max_cut=20000)
+    w.clock.on(1)
+    w.offer(wrong, tid, [[1, 550]])       # meant 55000
+    assert unit("Good") == 60000
+    w.clock.on(0, 300)
+    w.offer(wrong, tid, [[1, 55000]])
+    w.clock.on(0, 500)
+    assert unit("Good") == 60000          # ten minutes start again with the new price
+    w.clock.on(0, 200)
+    assert unit("Good") == 54900 and "outbid" in w.news(wrong)
+    late = w.shop("Late")
+    w.offer(late, tid, [[1, 45000]])
+    w.call("DELETE", f"/v1/teams/{tid}/offer", late)  # taken back at once: as if it had never been there
+    w.clock.on(1)
+    assert unit("Good") == 54900
+    big = w.shop("Big")
+    w.offer(big, tid, [[1, 100]], min_qty=50)
+    w.clock.on(1)
+    assert unit("Good") == 54900          # an offer this team cannot take is no reason to go lower
+    last = w.shop("Last")
+    w.offer(last, tid, [[1, 50000]])
+    w.call("POST", f"/v1/teams/{tid}/close", a)
+    t = w.team(a, tid)                    # when the team decides, everybody has answered the last price
+    assert unit("Good") == 49900 and t["best"] == next(o["id"] for o in t["offers"] if o["shop"]["name"] == "Good") and t["moves"][-1]["total"] == 49900
+
+
+def test_ten_minutes_pass_without_anybody_looking(world):
+    w, s = world, world.app.state.service
+    a, good, other = w.person(), w.shop("Good"), w.shop("Other")
+    tid = w.start(a)["id"]
+    w.offer(good, tid, [[1, 60000]], max_cut=20000); w.offer(other, tid, [[1, 55000]])
+    s.tick()
+    assert not s.wanted()
+    w.clock.on(0, 601)
+    assert s.wanted() and s.tick() == 1 and "outbid" in w.news(other)
+    w.clock.on(0, 60)
+    s.tick()
+    w.clock.on(0, 60)
+    assert not s.wanted()
+
+
+def test_a_shop_without_room_for_all(world):
+    w = world
+    a, s = w.person(), w.shop("Shop S")
+    tid = w.start(a)["id"]
+    people = fill(w, tid, 5)
+    w.offer(s, tid, [[1, 60000], [3, 50000], [6, 10000]], max_qty=4, fees=[["Van", 1000, "team"]])
+    t = w.team(a, tid)
+    assert t["offers"][0]["unit"] == 50000 and t["offers"][0]["mine"] == 50250 and t["next"] is None and not t["offers"][0]["fits"]
+    w.call("POST", f"/v1/teams/{tid}/close", a)
+    for p in [a, *people[:3]]:
+        c = w.team(p, tid)["me"]["choices"]
+        assert c[0] == {"qty": 4, "pay": 50250}
+        w.answer(p, tid, most_minor=c[0]["pay"])
+    assert w.answer(people[3], tid, status=409)["error"] == "shop_full"
+    w.clock.on(25)
+    t = w.team(a, tid)
+    assert t["state"] == "booked" and t["people"] == 4 and t["me"]["pay_minor"] == 50250
+
+
+def test_a_shop_does_not_vanish_with_customers(world):
+    w = world
+    a, s = w.person(), w.shop("Shop S")
+    tid = w.start(a)["id"]
+    b = fill(w, tid, 1)[0]
+    w.offer(s, tid, [[1, 60000]])
+    w.call("POST", f"/v1/teams/{tid}/close", a); w.answer(a, tid, contact="Flat 2"); w.answer(b, tid)
+    assert w.call("DELETE", "/v1/shop", s, 409)["error"] == "customers_wait"
+    w.call("POST", f"/v1/teams/{tid}/served?code={w.team(a, tid)['me']['code']}", s)
+    w.call("DELETE", "/v1/me", s)  # everybody may erase themselves, but the others get to know
+    assert "failed" in w.news(b) and (w.team(b, tid)["me"]["state"], w.team(b, tid)["why"]) == ("out", "shop_left")
+    t = w.team(a, tid)
+    assert t["state"] == "done" and t["me"]["state"] == "booked" and w.call("GET", "/v1/saved", a)["deals"][0]["pay_minor"] == 60000
+    other, s2 = w.start(a, code="T-ac-repair")["id"], w.shop("Shop T")
+    w.offer(s2, other, [[1, 60000]]); w.call("POST", f"/v1/teams/{other}/close", a); w.answer(a, other)
+    w.call("DELETE", "/v1/me", s2)
+    assert (w.team(a, other)["state"], w.team(a, other)["why"]) == ("failed", "shop_left")
+
+
+def test_a_new_country_starts_with_an_empty_price_list(world):
+    w = world
+    s = w.shop("Fast")
+    w.call("POST", "/v1/shop/usual", s, json={"code": "T-ac-service", "unit": "job", "size": "1", "tiers": [[1, 55000]]})
+    page = {"name": "Fast", "phone": "+911234567890", "kinds": ["appliance"], "reach_km": 10}
+    w.call("PUT", "/v1/shop", s, json={**page, "place": MUMBAI})
+    assert len(w.call("GET", "/v1/shop", s)["usual"]) == 1
+    w.call("PUT", "/v1/shop", s, json={**page, "place": LONDON})
+    assert w.call("GET", "/v1/shop", s)["usual"] == []
+    assert w.team(None, w.start(w.person(place=LONDON), place=LONDON)["id"])["offers"] == []
+
+
+def test_blocked_and_withdrawn_hear_nothing(world):
+    w = world
+    a, s = w.person("A"), w.shop("Shop S")
+    tid = w.start(a)["id"]
+    b = fill(w, tid, 1)[0]
+    w.offer(s, tid, [[1, 60000]])
+    w.call("POST", f"/v1/teams/{tid}/say?text=rude", b)
+    assert "message" in w.news(a) and w.team(s, tid)["messages"]
+    w.call("POST", f"/v1/teams/{tid}/block?member={w.team(a, tid)['messages'][0]['member']}", a)
+    w.call("POST", "/v1/news/read", a)
+    w.call("POST", f"/v1/teams/{tid}/say?text=again", b)
+    unread = [n for n in w.call("GET", "/v1/news", a) if not n["read"]]
+    assert unread == [] and "message" in w.news(s)
+    w.call("DELETE", f"/v1/teams/{tid}/offer", s)
+    assert "messages" not in w.team(s, tid) and "asked" not in w.team(s, tid)
+
+
+def test_phone_messages(world):
+    """One list of phones per person, five at most, none for the old phone after moving, and nothing is sent about something that was not saved."""
+    w, sent = world, []
+
+    class Push:
+        wanted = staticmethod(lambda kind: True)
+        send = staticmethod(lambda subs, words: sent.append((len(subs), words["kind"])))
+    w.app.state.service.push = Push
+    made = w.call("POST", "/v1/me", json={"name": "Zed", "place": DELHI, "accept_rules": True})
+    a = made["token"]
+    phone = lambda who, n: w.call("POST", "/v1/push", who, json={"endpoint": f"https://fcm.googleapis.com/x/{n}", "p256dh": "a" * 87, "auth": "b" * 22})
+    for n in range(8):
+        phone(a, n); phone(a, n); w.clock.on(0, 1)
+    tid = w.start(a)["id"]
+    w.join(w.person("B"), tid)
+    assert (5, "joined") in sent
+    sent.clear()
+    import pytest
+    with pytest.raises(ZeroDivisionError), w.app.state.db.tx() as t:
+        w.app.state.service._tell_team(t, tid, "goal", qty=1)
+        raise ZeroDivisionError
+    assert sent == []
+    w.call("POST", f"/v1/recover?code={made['recovery']}")
+    w.join(w.person("C"), tid)
+    assert sent == []
+
+
+def test_limits_on_lists_and_codes(world):
+    from fastapi.testclient import TestClient
+
+    from teamprice.api import create_app
+    w = world
+    a, s = w.person(), w.shop("Shop S")
+    tid = w.start(a)["id"]
+    for i in range(70):
+        w.app.state.service.asked(w.call("GET", "/v1/me", a)["id"], tid, f"n{i}", "Cool Air", "call")
+    assert len(w.team(a, tid)["asked"]) == 60
+    w.offer(s, tid, [[1, 60000]]); w.call("POST", f"/v1/teams/{tid}/close", a); w.answer(a, tid)
+    right = w.team(a, tid)["me"]["code"]
+    with TestClient(create_app(db=w.app.state.db, needs=w.app.state.views.needs, clock=w.clock)) as http:
+        say = lambda code: http.post(f"/v1/teams/{tid}/served", json={"code": code}, headers={"Authorization": f"Bearer {s}"}).status_code
+        assert [say("0000" if right != "0000" else "1111") for _ in range(32)] == [404] * 30 + [429] * 2 and say(right) == 429
+
+
+def test_odd_input_gets_a_plain_answer(world):
+    w = world
+    a = w.person("A")
+    tid = w.start(a)["id"]
+    head = {"Authorization": f"Bearer {a}", "Content-Type": "application/json"}
+    post = lambda path, raw: w.http.post(path, headers=head, content=raw)
+    for path, raw in ((f"/v1/teams/{tid}/say", '{"text": "half \\ud83d"}'), ("/v1/me", '{"name": "\\ud83d", "accept_rules": true}'), (f"/v1/teams/{tid}/join", '{"qty": NaN}'),
+                      (f"/v1/teams/{tid}/join", '{"qty": 1e999}'), ("/v1/teams", '{"title": "Chairs", "place": {"name": "X", "cc": "IN", "lat": NaN, "lon": Infinity}}'), (f"/v1/teams/{tid}/say", "[" * 50)):
+        r = post(path, raw)
+        assert r.status_code < 500 and "NaN" not in r.text, (path, raw, r.status_code, r.text[:200])
+    for path in ("/v1/shops/%00", "/v1/shops/x%00y", "/v1/near?lat=nan&lon=1&cc=IN", "/v1/near?lat=1&lon=1&cc=IN&code=%00"):
+        assert w.http.get(path, headers=head).status_code < 500, path
+    assert post("/v1/report", '{"kind": "team", "target": "a\\u0000b"}').status_code < 500
+
+
+def test_a_fault_is_still_an_answer(world, monkeypatch):
+    """The phone must be able to read what went wrong: with the CORS headers, and with words it knows."""
+    from fastapi.testclient import TestClient
+    w = world
+    http = TestClient(w.app, raise_server_exceptions=False)
+    monkeypatch.setattr(w.app.state.views, "numbers", lambda cc: 1 / 0)
+    r = http.get("/v1/start", headers={"Origin": "https://x.example"})
+    assert (r.status_code, r.json(), r.headers["access-control-allow-origin"]) == (500, {"error": "server"}, "*")
+
+
+def test_the_server_starts_without_its_database():
+    import pytest
+    pytest.importorskip("psycopg_pool")
+    from fastapi.testclient import TestClient
+
+    from teamprice.api import create_app
+    from teamprice.db import DB
+    db = DB("postgresql://nobody@127.0.0.1:9/none")
+    db.pool.timeout = 0.3
+    http = TestClient(create_app(db=db))
+    assert http.get("/health").json()["ok"]
+    r = http.get("/v1/start", headers={"Origin": "https://x.example"})
+    assert (r.status_code, r.json(), r.headers["access-control-allow-origin"]) == (503, {"error": "no_answer"}, "*")
+    db.close()
+
+
+def test_an_old_database_gets_the_new_columns(tmp_path):
+    import sqlite3
+
+    from teamprice.db import DB
+    path = str(tmp_path / "old.db")
+    with sqlite3.connect(path) as c:
+        c.execute("CREATE TABLE offers (id TEXT PRIMARY KEY, team_id TEXT, shop_id TEXT)")
+        c.execute("INSERT INTO offers VALUES ('o', 't', 's')")
+    c.close()
+    for _ in range(2):
+        db = DB(path)
+        with db.tx() as t:
+            assert t.one("SELECT * FROM offers")["firm"] == 0
+        db.close()
 
 
 def test_not_everything_is_sold_here(world):
