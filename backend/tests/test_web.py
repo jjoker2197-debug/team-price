@@ -91,3 +91,13 @@ def test_every_kind_has_its_pictures_and_every_picture_its_credit():
         for what in all_of.values():
             assert what["page"].startswith("https://") and (what["creator"] or what["source"]) and re.search(r"CC0|Free|Public|CC BY", what["license"]), (theme, what)
             assert "Restricted" not in what["license"]
+
+
+def test_the_design_works_in_older_browsers():
+    """Android 14 without updates has the engine of 2023, many iPhones stop at iOS 16: colours they do not know leave the page without any."""
+    css, js = re.sub(r"/\*.*?\*/", "", text("app.css"), flags=re.S), "".join(p.read_text("utf-8") for p in (WEB / "js").rglob("*.js"))
+    for new in ("light-dark(", "(from ", "@scope", "@starting-style", "@position-try", "contrast-color(", "if("):
+        assert new not in css, new
+    for new in (".groupBy(", ".withResolvers(", ".fromAsync(", ".difference(", ".intersection(", "light-dark("):
+        assert new not in js, new
+    assert css.count("var(--L,") == css.count("var(--D,") > 40
