@@ -3,11 +3,15 @@
 Read this first when picking the work up again, in any account or on any computer.
 
 ## How it is published
-Nothing is online yet: the owner has not said yes to the public GitHub project `team-price` and the free Render server `teamprice-api`.
+Online since 27 December 2026: web https://jjoker2197-debug.github.io/team-price/ , server https://teamprice-api.onrender.com ,
+project https://github.com/jjoker2197-debug/team-price .
+Render was given only the public address of the project, not access to it, so **the server does not update by itself**: after a change in `backend/` or
+`render.yaml` open Render > teamprice-api > Manual Deploy > Deploy latest commit. (To make it automatic, the owner allows Render to read the
+project `team-price` in GitHub > Settings > Applications > Render.)
 
 | Part | Where | How it updates |
 |---|---|---|
-| Server | Render free web service `teamprice-api`, made from `render.yaml` | By itself on every push to `main` |
+| Server | Render free web service `teamprice-api`, made from `render.yaml` | By hand in Render, see above |
 | Database | A free PostgreSQL that stays (neon.tech), address in Render as `DATABASE_URL` | - |
 | Web app | GitHub Pages (Actions) | By itself on every push to `main` that changes `web/` |
 | Android APK | GitHub Releases (Actions) | Push a tag `vX.Y.Z`; raise `versionCode` in `android/app/build.gradle.kts` first |

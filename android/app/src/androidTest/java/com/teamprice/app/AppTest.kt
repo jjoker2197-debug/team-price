@@ -31,7 +31,7 @@ class AppTest {
             waitFor(scenario, "document.querySelectorAll('.toolgrid a').length > 4", "true")
             picture("2-tools")
             ask(scenario, "location.hash='list/grocery'")
-            waitFor(scenario, "document.querySelectorAll('[data-do=pick]').length > 20", "true")
+            waitFor(scenario, "document.querySelectorAll('.list > *').length > 20", "true")
             Thread.sleep(2500)
             picture("3-groceries")
             ask(scenario, "location.hash='how'")
@@ -45,15 +45,33 @@ class AppTest {
         }
     }
 
+    /** With the internet of the phone: a place of the world, the shops around it, another language. */
+    @Test
+    fun thePhoneFindsPlacesAndShops() {
+        ActivityScenario.launch(MainActivity::class.java).use { scenario ->
+            waitFor(scenario, "!!document.querySelector('#q')", "true")
+            ask(scenario, "import('./js/world.js').then(w => w.search('Reykjavik')).then(x => { window.tpPlace = x[0].cc })")
+            waitFor(scenario, "window.tpPlace", "\"IS\"", 180)
+            ask(scenario, "import('./js/state.js').then(m => { m.setPlace({name:'Jaipur',label:'Rajasthan, India',cc:'IN',currency:'INR',lat:26.92,lon:75.82}); location.hash='shops' })")
+            waitFor(scenario, "import('./js/shops.js').then(m => { window.tpShops = m.around.shops.size }), (window.tpShops || 0) > 300", "true", 180)
+            Thread.sleep(3000)
+            picture("5-shops")
+            ask(scenario, "import('./js/i18n.js').then(m => m.useLang('hi')).then(() => { location.hash='item/T-rice' })")
+            waitFor(scenario, "document.documentElement.lang === 'hi' && document.querySelectorAll('.pad').length > 0", "true")
+            Thread.sleep(6000)
+            picture("6-rice-in-hindi")
+        }
+    }
+
     /** Keeps a screenshot where tools/phone-ci.sh collects it. */
     private fun picture(name: String) {
         val folder = File(inst.targetContext.getExternalFilesDir(null), "screens").apply { mkdirs() }
         File(folder, "$name.png").outputStream().use { inst.uiAutomation.takeScreenshot().compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
-    private fun waitFor(scenario: ActivityScenario<MainActivity>, js: String, wanted: String) {
+    private fun waitFor(scenario: ActivityScenario<MainActivity>, js: String, wanted: String, times: Int = 60) {
         var got = ""
-        repeat(60) {
+        repeat(times) {
             got = ask(scenario, js)
             if (got == wanted) return
             Thread.sleep(500)
