@@ -68,3 +68,12 @@ def test_qr_codes_can_be_read():
         img = np.kron(np.pad(1 - np.array(rows, np.uint8), 4, constant_values=1), np.ones((8, 8), np.uint8)) * 255
         found = zxingcpp.read_barcodes(img)
         assert [f.text for f in found] == [text], (len(rows), text)
+
+
+def test_no_square_of_the_map_is_lost():
+    """Three squares are asked for at once; the first ones must wait until the map is open."""
+    r = subprocess.run(["node", str(Path(__file__).parent / "shops_worker.mjs")], capture_output=True, timeout=60)
+    assert r.returncode == 0, r.stderr.decode("utf-8")[-800:]
+    x = json.loads(r.stdout)
+    assert (x["failed"], x["left"]) == (0, 0) and x["done"] > 9
+    assert x["ranges"].count("bytes=0-16383") == 1 and not [k for k in x["ranges"] if "NaN" in k]

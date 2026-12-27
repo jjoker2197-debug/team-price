@@ -23,7 +23,7 @@ async function release() {  // the map is renewed every month and old ones go aw
   } catch { /* the last one known */ }
   return kept?.name || KNOWN;
 }
-const piece = async (from, n) => { const r = await fetch(map.url, { headers: { Range: `bytes=${from}-${from + n - 1}` }, signal: AbortSignal.timeout(40000) }); if (r.status !== 206) throw new Error("map " + r.status); return new Uint8Array(await r.arrayBuffer()); };
+const piece = async (from, n, url = map.url) => { const r = await fetch(url, { headers: { Range: `bytes=${from}-${from + n - 1}` }, signal: AbortSignal.timeout(40000) }); if (r.status !== 206) throw new Error("map " + r.status); return new Uint8Array(await r.arrayBuffer()); };
 function list(b) {
   const p = new Bytes(b), n = p.num(), e = Array.from({ length: n }, () => ({}));
   let id = 0;
@@ -33,14 +33,12 @@ function list(b) {
   e.forEach((x, i) => { const v = p.num(); x.at = v === 0 && i ? e[i - 1].at + e[i - 1].len : v - 1; });
   return e;
 }
-async function open() {
-  if (map) return;
-  map = { url: MAP(await release()), lists: new Map() };
-  try {
-    const h = await piece(0, 16384), d = new DataView(h.buffer), at = (o) => Number(d.getBigUint64(o, true));
-    map.root = list(await unzip(h.subarray(at(8), at(8) + at(16)))); map.leaf = at(40); map.data = at(56);
-  } catch (e) { map = null; throw e; }
-}
+// Three squares are read at the same time, so all wait for one opening; the map is only set when it is complete.
+let opening = null;
+const open = () => (opening ??= (async () => {
+  const url = MAP(await release()), h = await piece(0, 16384, url), d = new DataView(h.buffer), at = (o) => Number(d.getBigUint64(o, true));
+  map = { url, lists: new Map(), root: list(await unzip(h.subarray(at(8), at(8) + at(16)))), leaf: at(40), data: at(56) };
+})().catch((e) => { opening = null; throw e; }));
 function number(x, y) {  // place of a square in the file: along a Hilbert curve
   let at = (4 ** ZOOM - 1) / 3;
   for (let s = 2 ** (ZOOM - 1); s >= 1; s /= 2) {
