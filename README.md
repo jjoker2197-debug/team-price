@@ -22,6 +22,12 @@ needed for teams. So the first screens also work when the server sleeps.
 | Prices really seen | World Food Programme (markets), Open Prices (receipts of shoppers) | where they have some, with date and place |
 | Languages | English first; 50 more, offered by place | translated by computer, see `docs/HANDOFF.md` |
 
+## Use it
+- Web, also on iPhone and computers: https://jjoker2197-debug.github.io/team-price/
+- Android: https://github.com/jjoker2197-debug/team-price/releases/latest/download/TeamPrice.apk
+
+This is a test version: until the lasting database is connected, teams can disappear when the server restarts. The app says so on top.
+
 ## Try it on your own computer
 ```
 python -m venv .venv
