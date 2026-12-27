@@ -93,12 +93,12 @@ const checks = {
   /** The page of all shops says that it is looking only while it is looking. */
   async stores() {
     world(); let found = 3, broken = 0;
-    const ODD = [["https://HTTPS://www.a.com/", "Moi Avenue null, Nairobi, Nairobi, <<not-applicable>>"], ["Http://b.com", "-, London"], ["c.com/x", "Nulland Street 5\uFFFD, Oslo"], ["none", "<<not-applicable>>"]];
+    const ODD = [["https://HTTPS://www.a.com/", "Moi Avenue null, Nairobi, Nairobi, <<not-applicable>>"], ["Http://b.com", "-, London"], ["c.com/x", "Nulland Street 5\uFFFD, Oslo"], ["none", "\\nMill Road\\\\, Leeds, <<not-appl"]];
     globalThis.Worker = class { postMessage({ id }) { setTimeout(() => this.onmessage({ data: { id, end: true, done: 1, left: 0, bytes: 1000, failed: broken, shops: found ? [...Array.from({ length: found }, (_, i) => ["g" + i, "Shop " + i, "grocery_store", "", 18.5 + i / 2000, 73.8, "", "", "5 Main Road, Pune, 411001", .6]), ["again", "shop 1", "grocery_store", "", 18.51, 73.8, "+91 20 1234", "", "5 Main Road, Pune, 411001", .9], ...ODD.map(([web, address], i) => ["odd" + i, "Odd\uFFFD " + i, "grocery_store", "", 18.6 + i / 100, 73.8, "", web, address, 1])] : [] } }), 30); } };
     const { S } = await load("state.js"), { stores } = await load("screens/stores.js"), { patch, $ } = await load("ui.js"), looking = /Looking for shops around you/; S.draw = () => patch($("#view"), stores.render());
     const place = S.place; S.place = null; stores.enter([]); await later(5); assert.doesNotMatch($("#view").textContent, looking); S.place = place;
     stores.enter([]); await later(5); assert.match($("#view").textContent, looking); await later(1500); assert.match($("#view").textContent, /7 shops and services within|3 shops and services within/);
-    const { around } = await load("shops.js"); assert.deepEqual(ODD.map((_, i) => { const s = around.shops.get("odd" + i); return [s.name, s.web, s.address]; }), [["Odd 0", "https://www.a.com/", "Moi Avenue, Nairobi"], ["Odd 1", "http://b.com", "London"], ["Odd 2", "https://c.com/x", "Nulland Street 5, Oslo"], ["Odd 3", "", ""]]);
+    const { around } = await load("shops.js"); assert.deepEqual(ODD.map((_, i) => { const s = around.shops.get("odd" + i); return [s.name, s.web, s.address]; }), [["Odd 0", "https://www.a.com/", "Moi Avenue, Nairobi"], ["Odd 1", "http://b.com", "London"], ["Odd 2", "https://c.com/x", "Nulland Street 5, Oslo"], ["Odd 3", "", "Mill Road, Leeds"]]);
     assert.deepEqual([around.shops.size - ODD.length, around.shops.get("g1").phone, around.shops.get("g1").sure], [3, "+91201234", .9]); // one shop the map knows twice
     for (const [i, bad] of [0, 1].entries()) { found = 0; broken = bad; S.place = { ...place, name: "Elsewhere", lat: 40 + i, lon: 10 }; await stores.enter([]); await later(1500); assert.doesNotMatch($("#view").textContent, looking); assert.match($("#view").textContent, bad ? /map did not answer/ : /Nothing found in this circle/); }
   },

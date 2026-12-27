@@ -35,7 +35,7 @@ export function look(place, reach, show, most = 6e6) {
   worker.postMessage({ id, lat: place.lat, lon: place.lon, km: reach, most });
 }
 /** Shops write themselves into the map: "null", "<<not-applicable>>", broken letters and links with two beginnings are taken out. */
-const tidy = (s) => String(s || "").replace(/<<[^>]*>>|\uFFFD/g, " ").replace(/\s+/g, " ").trim();
+const tidy = (s) => String(s || "").replace(/<<[^>]*>{0,2}|\\[nrt]?|\uFFFD/g, " ").replace(/\s+/g, " ").trim();
 const tidyAddress = (s) => tidy(s).split(",").map((x) => x.replace(/(^|\s)null(?=\s|$)/gi, " ").replace(/\s+/g, " ").trim()).filter((x, i, all) => /[\p{L}\p{N}]/u.test(x) && x !== all[i - 1]).join(", ");
 const tidyWeb = (s) => { const w = tidy(s).replace(/^(https?:\/+)+/i, (m) => (/^http:\/+$/i.test(m) ? "http://" : "https://")), all = !w || /^https?:/.test(w) ? w : "https://" + w; return /^https?:\/\/[^\s/]+\.[^\s]+$/.test(all) ? all : ""; };
 /** The map knows some shops twice: the same kind, the same name, and the same street or a few steps away. They become one, with everything known about both. */
