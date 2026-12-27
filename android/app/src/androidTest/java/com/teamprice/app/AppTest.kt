@@ -38,6 +38,7 @@ class AppTest {
             waitFor(scenario, "document.querySelectorAll('.story .film').length > 2", "true")
             Thread.sleep(2500)
             picture("4-how")
+            waitFor(scenario, "(x => !x.length || (x.some(v => !v.paused) && x.some(v => v.paused)))([...document.querySelectorAll('video')])", "true")  // only the films on the screen run
             assertEquals("true", ask(scenario, "window.tpBack()"))   // the Back button goes back
             waitFor(scenario, "location.hash", "\"#list/grocery\"")
             ask(scenario, "location.hash=''")

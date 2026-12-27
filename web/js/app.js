@@ -26,13 +26,15 @@ function find() {
   return [ROUTES[name] || home, p, name];
 }
 const NAV = () => [["", "home", t("Home"), icon.home], ["shops", "shops", t("Shops"), icon.shop], ["teams", "teams", t("Teams"), icon.teams], ["tools", "tools", t("Tools"), icon.tools], ["me", "me", t("Me"), icon.me]];
+/** A film loads and runs only while it can be seen. (By itself the Android app would run every film of a screen at once.) */
+const films = new IntersectionObserver((all) => { for (const { target: film, isIntersecting: seen } of all) if (seen) film.play().catch(() => { /* the photo stays */ }); else film.pause(); });
 function draw() {
   $("#old").hidden = !link.old;
   if (link.old) patch($("#old"), html`${t("No answer from the server. Last answer: {time}.", { time: ago(Date.now() / 1000 - link.old) })} <button data-do="retry">${t("Try again")}</button>`);
   patch($("#view"), screen.render());
   patch($("#nav"), html`<a class="logo" href="#">${icon.logo}Team Price</a>${NAV().map(([to, k, label, pic]) => html`<a href="#${to}" class="${label.length > 8 ? "long" : ""}" ${screen.nav === k ? html`aria-current="page"` : ""}>${pic}<span>${label}</span></a>`)}`);
 }
-S.draw = () => { if (screen) { draw(); bars(); } };
+S.draw = () => { if (screen) { draw(); bars(); $("#view").querySelectorAll("video").forEach((film) => films.observe(film)); } };
 guideDraw(() => S.draw());
 /** In the Android app the clock and the battery stand on the page: dark signs on light screens, white ones on dark. */
 let told = null;

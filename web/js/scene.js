@@ -10,7 +10,7 @@ export const quiet = () => matchMedia("(prefers-reduced-motion: reduce)").matche
 /** A film loop, or a photo with a very slow camera move. */
 export const film = (name, cls = "film") => {
   const m = FILMS.includes(name) ? name : themeOf(name);
-  return html`<div class="${cls}" data-k="film-${m}" data-same="${m}">${FILMS.includes(m) && !quiet() ? html`<video src="media/${m}.mp4" poster="media/${m}.webp" muted loop playsinline autoplay disablepictureinpicture tabindex="-1" aria-hidden="true"></video>` : ""}<img class="${FILMS.includes(m) ? "" : "zoom"}" src="media/${m}.webp" alt=""></div>`;
+  return html`<div class="${cls}" data-k="film-${m}" data-same="${m}">${FILMS.includes(m) && !quiet() ? html`<video src="media/${m}.mp4" poster="media/${m}.webp" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true"></video>` : ""}<img class="${FILMS.includes(m) ? "" : "zoom"}" src="media/${m}.webp" alt=""></div>`;
 };
 /** The real photo of exactly this thing (from Wikipedia, with its source), or the photo of its kind. */
 export const view = (theme, w) => (w?.photo ? html`<div class="film" data-k="w-${w.photo}" style="background-image:url(media/${themeOf(theme)}.webp)"><img class="zoom" src="${w.photo}" alt="" referrerpolicy="no-referrer"><a class="by" href="${w.file}" target="_blank" rel="noopener noreferrer" aria-label="${t("who made the photo")}">Wikipedia</a></div>` : film(theme));

@@ -17,7 +17,13 @@ concurrency:
 jobs:
   phone:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:   # two phones at the same time; the second is one whose owner switched movement off
+        include:
+          - { test: screensOpenAndReachThePhone, still: false }
+          - { test: thePhoneFindsPlacesAndShops, still: true }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -42,10 +48,12 @@ jobs:
           arch: x86_64
           target: google_apis
           profile: pixel_6
-          disable-animations: true   # no graphics chip here: films would take all its time
-          script: sh tools/phone-ci.sh
+          cores: 4
+          ram-size: 4096M
+          disable-animations: ${{ matrix.still }}
+          script: sh tools/phone-ci.sh ${{ matrix.test }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: phone-screens
+          name: phone-${{ matrix.test }}
           path: out
