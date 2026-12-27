@@ -10,6 +10,7 @@ for (const lang of show.length ? show : Object.keys(read("i18n/languages.json"))
   let known = 0;
   for (const [s, code] of EXAMPLES) if (!words[s]) wrong.push(`no ${s}`); else if (hear(words[s])?.code !== code) wrong.push(`${words[s]} -> ${hear(words[s])?.code}`);
   for (const [code, title, , , , , main] of D.things) if (main && words[title]) { known++; if (hear(words[title])?.code !== code) other.push(`${words[title]} (${title}) -> ${hear(words[title])?.code}`); }
-  result[lang] = { wrong, names: `${known - other.length} of ${known}`, ...(show.length && { other }) };
+  const others = Object.values(more), lost = others.filter((n, i) => i % 6 === 0 && !hear(n)?.code);  // every sixth of the other names: is anything understood?
+  result[lang] = { wrong, lost, names: `${known - other.length} of ${known}`, ...(show.length && { other }) };
 }
 console.log(JSON.stringify(result, null, show.length ? 1 : 0));

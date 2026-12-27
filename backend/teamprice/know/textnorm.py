@@ -62,7 +62,7 @@ def has_no_space_script(text: str) -> bool:
 
 def norm(text: str) -> str:
     """Compatibility-normalise, case-fold and convert digits. Keeps punctuation."""
-    return to_ascii_digits(unicodedata.normalize("NFKC", text)).casefold()
+    return to_ascii_digits(unicodedata.normalize("NFKC", text)).casefold().replace("i\u0307", "i")  # the Turkish capital "İ"
 
 
 def words(text: str) -> list[str]:

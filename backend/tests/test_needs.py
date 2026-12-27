@@ -95,6 +95,12 @@ def test_several_at_once(things):
     assert things.understand("...", "INR", NOW) == []
 
 
+@pytest.mark.parametrize("text, title", [("चॉकलेट", "Milk chocolate bar"), ("ब्रोकली", "Broccoli"), ("İçli köfte", "İçli köfte"), ("सोमवार तक चॉकलेट", "Milk chocolate bar")])
+def test_no_letters_get_lost(things, text, title):
+    """"कल" (tomorrow) stands inside "चॉकलेट"; a small "İ" is two signs in Unicode."""
+    assert one(things, text)["title"] == title
+
+
 @pytest.mark.parametrize("text, minor", [("2 kg tomatoes under rs 80", 8000), ("wheat flour 10 kg under ₹400", 40000), ("sofa budget 25k", 2500000), ("ac service", None), ("car wash 300 rupees", 30000),
                                          ("Skolböcker för årskurs 5", None), ("english kurs 5", None), ("rs500 rice", 50000), ("sofa unter 300 €", 30000), ("चावल 500 रुपये से कम", 50000)])
 def test_budget(things, text, minor):

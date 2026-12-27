@@ -54,10 +54,10 @@ _SPLIT = re.compile(r"\s*(?:[;\n+]|,(?!\d)|\band\b|&|\baur\b|\bor\b|(?<!\S)(?:�
 _DAYS = {"monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5, "sunday": 6,
          "सोमवार": 0, "मंगलवार": 1, "बुधवार": 2, "गुरुवार": 3, "शुक्रवार": 4, "शनिवार": 5, "रविवार": 6}
 _WHEN = re.compile(r"\b(?:(?:by|on|before|this|next|until|till)\s+)?(today|tonight|now|immediately|tomorrow|day after tomorrow|weekend|"
-                   + "|".join(d for d in _DAYS if d.isascii()) + r"|this week|next week|this month)\b|(आज|कल|" + "|".join(d for d in _DAYS if not d.isascii()) + ")")
+                   + "|".join(d for d in _DAYS if d.isascii()) + r"|this week|next week|this month)\b|(?<!\S)(आज|कल|" + "|".join(d for d in _DAYS if not d.isascii()) + r")(?: तक| को| से पहले)?(?!\S)")  # not in चॉकलेट
 _HOUR = 3600
 # Words that describe a thing without changing what it is: "fresh rice" is rice, but a "rice cooker" is not.
-_TO_BUY = re.compile(r"\b(?:new|buy|purchase|nuevo|nueva|neue|novo|nova|naya|nayi)\b|नया|नयी|नई|खरीद")
+_TO_BUY = re.compile(r"\b(?:new|buy|purchase|nuevo|nueva|neue|novo|nova|naya|nayi)\b|(?<!\S)(?:नया|नयी|नई)(?!\S)|खरीद")
 _HARMLESS = set("""fresh organic big small large medium family house home kid kids school full half double single branded brand original
 quality good pure natural white black red blue green yellow brown silver gold gray grey local daily weekly monthly every month week year per day
 1st 2nd first second old new used split window inverter fast faster quick simple basic electric automatic smart people person persons members
@@ -313,7 +313,7 @@ class Needs:
 
     def understand(self, text: str, currency: str, now: int, tz_minutes: int = 0) -> list[dict]:
         """One or more needs in the order they were said. Empty only for a text without words."""
-        written = {w.casefold(): w for w in re.findall(r"[^\s,.;?!]+", clean(text, 400))}  # "iPhone", as the person wrote it
+        written = {w.casefold().replace("i\u0307", "i"): w for w in re.findall(r"[^\s,.;?!]+", clean(text, 400))}  # "iPhone", as the person wrote it
         said, budget = _money(norm(clean(text, 400)), currency)
         ends = _when(said, now, tz_minutes)
         said = _WHEN.sub(" ", said)

@@ -58,7 +58,8 @@ export const shopKinds = (code, theme) => { const s = thing(code)?.shops; return
 // ---------------------------------------------------------------- words, as in know/textnorm.py and know/taxonomy.py
 const all_ = (re, s, f) => s.replace(new RegExp(re.source, "gu"), f);
 const digits = (s) => s.replace(/\p{Nd}/gu, (c) => { if (c >= "0" && c <= "9") return c; let p = c.codePointAt(0), n = 0; while (n < 10 && /\p{Nd}/u.test(String.fromCodePoint(p - n - 1))) n++; return String(n % 10); }).replace(/\u066b/g, ".").replace(/\u066c/g, ",");
-const norm = (s) => digits(s.normalize("NFKC").toLowerCase());
+const small = (s) => s.toLowerCase().replaceAll("i\u0307", "i");  // the Turkish capital "İ"
+const norm = (s) => digits(small(s.normalize("NFKC")));
 const clean = (s, most = 60) => s.normalize("NFC").replace(/(?![\u200c\u200d])\p{C}/gu, "").replace(/\s+/g, " ").trim().slice(0, most).trim();
 const NOSPACE = /[\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\u{20000}-\u{2fa1f}]/u;
 const normalise = (s) => norm(s).replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ").replace(new RegExp(`(?<![${L}])(\\d)\\s*(?:bhk|rk)(?![${L}])`, "gu"), "$1bhk").replace(new RegExp(`(?<![${L}])(\\d{1,3})\\s*inch(?:es)?(?![${L}])`, "gu"), "$1inch").replace(/\s+/g, " ").trim();
@@ -104,7 +105,7 @@ export const allowed = (...texts) => !texts.some((x) => R.not_here.test(normalis
 /** One or more needs in the order they were said. now: seconds; tz: minutes east of London. */
 export function understand(text, currency, now = Date.now() / 1000, tz = -new Date().getTimezoneOffset(), exp = exponent(currency)) {
   const written = {};
-  for (const w of clean(text, 400).match(/[^\s,.;?!]+/g) || []) written[w.toLowerCase()] = w;
+  for (const w of clean(text, 400).match(/[^\s,.;?!]+/g) || []) written[small(w)] = w;
   let [said, budget] = money(norm(clean(text, 400)), exp);
   const ends = when(said, now, tz);
   said = all_(R.when, said, " ");

@@ -56,4 +56,4 @@ def test_every_language_is_understood():
     assert r.returncode == 0, r.stderr.decode("utf-8")[-800:]
     for lang, x in json.loads(r.stdout.decode("utf-8")).items():
         good, many = map(int, x["names"].split(" of "))
-        assert not x["wrong"] and good >= .94 * many, (lang, x)
+        assert not x["wrong"] and good >= .94 * many and len(x["lost"]) <= 3, (lang, x)
