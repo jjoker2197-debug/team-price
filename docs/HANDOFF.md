@@ -80,6 +80,7 @@ guide), `check_things.py`, `make_pictures.py` (photos, films, credits), `make_ic
   prices are kept the same way.
 - Both apps live under one web address (`jjoker2197-debug.github.io`), so they share the browser's storage: every name here starts with `tp.` or
   `teamprice-`. When the first app gets a new version it empties all offline copies, also this app's; they fill again at the next visit.
+- Shops are kept for two weeks in `teamprice-shops-2` (`shops-worker.js` and `sw.js`): raise the number in both when the way of reading them changes.
 - New files in `web/js` must be added to the list in `web/sw.js` (tested).
 - Overpass and Photon are free public services with fair-use rules: one question at a time, answers kept for two weeks. With many thousands of users
   a day they will ask us to use our own copy or a paid service.

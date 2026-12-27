@@ -20,7 +20,7 @@ export const around = { key: "", shops: new Map(), done: 0, left: 0, bytes: 0, b
 export function look(place, reach, show, most = 6e6) {
   const key = `${place.lat},${place.lon}`;
   tell = show; // also a search that is running already reports to the screen that asked last
-  if (key !== around.key) { Object.assign(around, { key, shops: new Map(), bytes: 0 }); asked.clear(); }
+  if (key !== around.key) { Object.assign(around, { key, shops: new Map(), bytes: 0 }); asked.clear(); twins.clear(); }
   else if (!around.trouble && around.reach >= reach && (around.busy || !around.left)) return around.busy ? undefined : show();
   Object.assign(around, { busy: true, trouble: false, reach, done: 0, left: 0 });
   const id = ++turn;
@@ -34,7 +34,16 @@ export function look(place, reach, show, most = 6e6) {
   };
   worker.postMessage({ id, lat: place.lat, lon: place.lon, km: reach, most });
 }
-const add = (s) => { s.phone = String(s.phone || "").replace(/[^\d+]/g, ""); if (!/^https?:\/\//.test(s.web)) s.web = s.web ? "https://" + s.web : ""; if (allowed(s.path || s.kind)) around.shops.set(s.id, s); };
+/** The map knows some shops twice: the same kind, the same name, and the same street or a few steps away. They become one, with everything known about both. */
+const twins = new Map();
+function add(s) {
+  s.phone = String(s.phone || "").replace(/[^\d+]/g, ""); if (!/^https?:\/\//.test(s.web)) s.web = s.web ? "https://" + s.web : "";
+  if (!allowed(s.path || s.kind)) return;
+  const key = `${s.kind}|${s.name.toLowerCase().trim()}`, same = twins.get(key) || [], where = s.address.toLowerCase(), street = where.split(",").length > 2;
+  const twin = same.find((o) => o.id === s.id || (street && o.address.toLowerCase() === where) || km(o.lat, o.lon, s.lat, s.lon) < .04);
+  if (twin) { twin.phone ||= s.phone; twin.web ||= s.web; twin.address ||= s.address; twin.hours ||= s.hours; twin.sure = Math.max(twin.sure, s.sure); return; }
+  same.push(s); twins.set(key, same); around.shops.set(s.id, s);
+}
 /** Things nobody can buy together here, and places that sell nothing. */
 const NOT = /(^|\/)(geographic_entities|adult_store|adult_entertainment\w*|gun_and_ammo_store|gunsmith|tobacco_shop|smoke_and_vape_store|cannabis\w*|\w*cannabis\w*|liquor_store|beer_wine_spirits_store|alcoholic_beverage_venue|bar|casino|betting_center|gambling\w*|fireworks_store|strip_club|escort\w*|pawn_shop|payday\w*|firearm_training|erotic\w*|hookah\w*|place_of_worship|cemeter\w*|monument|military\w*)(\/|$)/;
 export const allowed = (path) => !NOT.test(path);

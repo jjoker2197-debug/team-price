@@ -1,7 +1,7 @@
 // Finds every shop and service around a place on the open world map of businesses (Overture Maps, more than 70 million places).
 // The map is one very big file cut into small squares; the phone itself reads only the squares it needs, unpacks them here,
 // beside the screen, and keeps them for two weeks. No server of ours and no key is involved.
-const MAP = (release) => `https://tiles.overturemaps.org/${release}/places.pmtiles`, KNOWN = "2026-12-16.0", KEEP = "teamprice-shops-1", ZOOM = 14, DAY = 86400000;
+const MAP = (release) => `https://tiles.overturemaps.org/${release}/places.pmtiles`, KNOWN = "2026-12-16.0", KEEP = "teamprice-shops-2", ZOOM = 14, DAY = 86400000;
 const unzip = async (b) => new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
 
 class Bytes {  // protocol buffers, only what map squares use

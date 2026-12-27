@@ -10,7 +10,7 @@ const SHELL = ["./", "index.html", "app.css", "manifest.webmanifest", "config.js
 
 self.addEventListener("install", (e) => e.waitUntil(caches.open(SHELL_CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(
-  caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith("teamprice-") && k !== SHELL_CACHE && k !== MEDIA && !k.startsWith("teamprice-shops")).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
+  caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith("teamprice-") && k !== SHELL_CACHE && k !== MEDIA && k !== "teamprice-shops-2").map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 
 const keep = (cache, request, answer) => { if (answer.ok && answer.status === 200) { const copy = answer.clone(); caches.open(cache).then((c) => c.put(request, copy)); } return answer; };
 self.addEventListener("fetch", (e) => {
