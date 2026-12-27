@@ -82,8 +82,10 @@ guide), `check_things.py`, `make_pictures.py` (photos, films, credits), `make_ic
   a day they will ask us to use our own copy or a paid service.
 - Online prices are asked from the first app's server (`PRICEFAIR_API`), which has its own monthly limit.
 - Insurance, alcohol, tobacco, medicines on prescription and baby formula are left out on purpose (laws on selling or advertising them).
-- Push to a `feat/...` branch to run the Android app on a virtual phone; the screenshots are under Artifacts of that run. The Android part has never
-  been built on the owner's computer (no Java there).
+- Android on a virtual phone: GitHub > Actions > Android test > Run workflow (or push to a `feat/...` branch). Two phones run at the same time,
+  one with films and one with movement switched off; screenshots are under Artifacts of that run. A phone that stops without a result gets one
+  more try, a failed check never. It has not been tried on a real phone by us.
+- Films run only while they are on the screen (`films` in `web/js/app.js`): the Android app would otherwise play all of them at once.
 
 ## Still to do (most useful first)
 1. Publish (see the top) and try it on real phones.
