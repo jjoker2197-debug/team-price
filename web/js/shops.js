@@ -34,11 +34,15 @@ export function look(place, reach, show, most = 6e6) {
   };
   worker.postMessage({ id, lat: place.lat, lon: place.lon, km: reach, most });
 }
+/** Shops write themselves into the map: "null", "<<not-applicable>>", broken letters and links with two beginnings are taken out. */
+const tidy = (s) => String(s || "").replace(/<<[^>]*>>|\uFFFD/g, " ").replace(/\s+/g, " ").trim();
+const tidyAddress = (s) => tidy(s).split(",").map((x) => x.replace(/(^|\s)null(?=\s|$)/gi, " ").replace(/\s+/g, " ").trim()).filter((x, i, all) => /[\p{L}\p{N}]/u.test(x) && x !== all[i - 1]).join(", ");
+const tidyWeb = (s) => { const w = tidy(s).replace(/^(https?:\/+)+/i, (m) => (/^http:\/+$/i.test(m) ? "http://" : "https://")), all = !w || /^https?:/.test(w) ? w : "https://" + w; return /^https?:\/\/[^\s/]+\.[^\s]+$/.test(all) ? all : ""; };
 /** The map knows some shops twice: the same kind, the same name, and the same street or a few steps away. They become one, with everything known about both. */
 const twins = new Map();
 function add(s) {
-  s.phone = String(s.phone || "").replace(/[^\d+]/g, ""); if (!/^https?:\/\//.test(s.web)) s.web = s.web ? "https://" + s.web : "";
-  if (!allowed(s.path || s.kind)) return;
+  s.name = tidy(s.name); if (!s.name || !allowed(s.path || s.kind)) return;
+  s.phone = String(s.phone || "").replace(/[^\d+]/g, ""); s.web = tidyWeb(s.web); s.address = tidyAddress(s.address);
   const key = `${s.kind}|${s.name.toLowerCase().trim()}`, same = twins.get(key) || [], where = s.address.toLowerCase(), street = where.split(",").length > 2;
   const twin = same.find((o) => o.id === s.id || (street && o.address.toLowerCase() === where) || km(o.lat, o.lon, s.lat, s.lon) < .04);
   if (twin) { twin.phone ||= s.phone; twin.web ||= s.web; twin.address ||= s.address; twin.hours ||= s.hours; twin.sure = Math.max(twin.sure, s.sure); return; }
